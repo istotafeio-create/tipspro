@@ -52,6 +52,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .wallet .num{font-size:26px;color:var(--lamp)}
 .wallet button{background:var(--lamp);color:#1b1a06;min-height:40px;border-radius:999px}
 .coin{width:22px;height:22px;flex:none}
+.acct{background:transparent;color:var(--chalk);border:1px solid rgba(255,255,255,.35);min-height:40px;border-radius:999px}
 nav{position:relative;max-width:1240px;margin:auto;display:flex;gap:4px;padding:12px max(5vw,16px) 0;overflow-x:auto}
 nav a{flex:none;color:var(--chalk);text-decoration:none;padding:10px 14px;border-radius:10px 10px 0 0;font-weight:600;opacity:.8}
 nav a[aria-current=page]{background:var(--bg);color:var(--ink);opacity:1}
@@ -135,6 +136,7 @@ footer b{color:var(--ink)}
 <div class="bar">
 <div class="logo"><svg class="coin" style="width:34px;height:34px"><use href="#coin"/></svg><div><b>Tips<i>Pro</i></b><small>Prognósticos de Futebol, Basquetebol e Hóquei</small></div></div>
 <div class="wallet" aria-live="polite"><svg class="coin"><use href="#coin"/></svg><span class="num" id="coins">0</span><span style="font-size:13px;opacity:.85">moedas</span><button type="button" id="buyBtn">+ Moedas</button></div>
+<button type="button" id="acctBtn" class="acct">Entrar</button>
 </div>
 <nav aria-label="Secções">
 <a href="#prognosticos">Prognósticos</a><a href="#historico">Histórico</a><a href="#moedas">Moedas</a><a href="#admin">Admin</a>
@@ -150,7 +152,7 @@ footer b{color:var(--ink)}
 
 <footer>
 <p><b>18+ | Joga com responsabilidade.</b> Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em Portugal: SICAD, linha 1414).</p>
-<p>Versão de demonstração: os jogos e o histórico são dados de exemplo e os pagamentos são simulados. As moedas ficam guardadas só neste navegador.</p>
+<p>As moedas ficam guardadas na tua conta e não têm valor monetário. Os palpites publicados até 13/12/2026 são exemplos.</p>
 </footer>
 
 <div class="ov" id="age" hidden><div class="dlg" role="dialog" aria-modal="true" aria-labelledby="ageT">
@@ -162,121 +164,88 @@ footer b{color:var(--ink)}
 <div class="ov" id="dlg" hidden><div class="dlg" role="dialog" aria-modal="true" id="dlgBox"></div></div>
 <div class="toast" id="toast" role="status" hidden></div>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 {
-const KEY='tipspro_v1';
+// Ligação ao Supabase. Estas duas chaves são públicas (a segurança está nas regras da base de dados).
+const SB_URL='__SB_URL__';
+const SB_KEY='__SB_KEY__';
+const sb=window.supabase.createClient(SB_URL,SB_KEY);
 const SPORTS={futebol:'Futebol',basquetebol:'Basquetebol',hoquei:'Hóquei no gelo',tenis:'Ténis'};
 const TYPES={simples:{n:'Simples',c:1},combinada:{n:'Combinada',c:2},dia:{n:'Tip do dia',c:3}};
 const PACKS=[{id:'p20',coins:20,price:'1,99 €'},{id:'p50',coins:50,price:'4,99 €',hot:1,label:'Mais escolhido'},{id:'p120',coins:120,price:'9,99 €',label:'+20% bónus'},{id:'vip',coins:0,price:'19,99 €/mês',vip:1,label:'VIP: tudo desbloqueado'}];
-const ADMIN_PIN='1234';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 const localDay=(d=new Date())=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const lisbonDay=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Lisbon'});
 const at=(off,h,m)=>{const d=new Date();d.setDate(d.getDate()+off);return `${localDay(d)}T${pad(h)}:${pad(m)}`};
-const D=(d,h,m)=>`2026-12-${pad(d)}T${pad(h)}:${pad(m)}`;
-const T=(sport,league,home,away,date,type,pick,why,conf,status='pendente')=>({id:Math.random().toString(36).slice(2,10),sport,league,home,away,date,type,pick,why,conf,status});
-const seed=()=>[
-// Jogos reais de 11 a 13/12/2026, hora de Portugal. Palpites e análises de exemplo.
-T('futebol','Saudi Pro League','Al Kholood','Al Hilal',D(11,14,50),'simples','Al Hilal vence','O Al Hilal é dos plantéis mais fortes da liga e chega como claro favorito frente a uma equipa da metade de baixo.',4),
-T('futebol','Saudi Pro League','Al Ittihad','Al-Ahli',D(11,17,30),'simples','Ambas marcam: Sim','Clássico de Jedá entre dois ataques com muita qualidade individual; jogo aberto é o cenário mais provável.',3),
-T('futebol','Ekstraklasa','Wisła Płock','Raków Częstochowa',D(11,17,0),'simples','Menos de 2,5 golos','O Raków é uma equipa muito organizada a defender e a Wisła joga com blocos baixos em casa.',3),
-T('futebol','Süper Lig','Çorum','Amed SK',D(11,17,0),'simples','Mais de 1,5 golos','Duas equipas que costumam conceder; espera-se pelo menos dois golos.',3),
-T('futebol','3. Liga (Alemanha)','Viktoria Köln','Fortuna Düsseldorf',D(11,18,0),'simples','Ambas marcam: Sim','O Düsseldorf tem mais qualidade, mas o Viktoria Köln é perigoso em casa e costuma marcar.',3),
-T('futebol','Bundesliga','Hamburger SV','Schalke 04',D(11,19,30),'combinada','HSV não perde + Mais de 1,5 golos','Clássico com estádio cheio em Hamburgo. O HSV é forte em casa e o jogo deve ter golos.',4),
-T('futebol','Ekstraklasa','Legia Varsóvia','Pogoń Szczecin',D(11,19,30),'simples','Legia vence','O Legia é muito forte em Varsóvia e tem mais profundidade de plantel.',3),
-T('futebol','Serie A','Udinese','Frosinone',D(11,19,45),'simples','Udinese vence','A Udinese é sólida no Friuli e o Frosinone tem tido dificuldades fora de casa.',4),
-T('futebol','Ligue 1','Auxerre','Toulouse',D(11,19,45),'simples','Menos de 2,5 golos','Duas equipas de meio da tabela, cautelosas e com poucos golos nos confrontos diretos.',3),
-T('futebol','Championship','Bolton Wanderers','Wrexham',D(11,20,0),'simples','Ambas marcam: Sim','Jogo com muita intensidade e dois ataques diretos; os dois devem marcar.',3),
-T('futebol','LaLiga','Elche','Sevilla',D(11,20,0),'combinada','Ambas marcam + Mais de 2,5 golos','O Elche é atrevido em casa e o Sevilla tem concedido muito. Bom cenário para golos dos dois lados.',3),
-T('futebol','Liga Portugal','Académico de Viseu','Arouca',D(11,20,15),'dia','Arouca não perde (X2)','O Arouca tem mais qualidade com bola e mais experiência na Liga; um ponto em Viseu é um cenário realista.',4),
-T('futebol','A-League','Adelaide United','Macarthur FC',D(11,8,40),'simples','Adelaide vence','O Adelaide é muito forte em casa e tem um dos ataques mais produtivos da liga.',3),
-T('futebol','A-League','Perth Glory','Melbourne City',D(11,10,45),'simples','Melbourne City vence','O City é dos candidatos ao título e o Perth tem um plantel bem mais curto.',4),
-T('futebol','A-League','Auckland FC','Sydney FC',D(12,4,0),'simples','Auckland não perde (1X)','O Auckland é muito difícil de bater em casa e o Sydney chega depois de viagem longa.',3),
-T('basquetebol','EuroLeague','Dubai Basketball','Beşiktaş',D(11,16,0),'simples','Dubai vence','O Dubai tem um plantel mais completo e joga em casa.',3),
-T('basquetebol','EuroLeague','Panathinaikos','Olympiacos',D(11,19,15),'dia','Menos de 160,5 pontos','Dérbi de Atenas: jogos tensos, muito físicos e de ritmo lento entre duas das melhores defesas da Europa.',4),
-T('basquetebol','EuroLeague','Virtus Bolonha','Maccabi Tel Aviv',D(11,19,30),'simples','Mais de 165,5 pontos','O Maccabi joga com muito ritmo e defende pouco fora; espera-se um jogo de muitos pontos.',3),
-T('basquetebol','EuroLeague','Partizan','Barcelona',D(11,19,45),'simples','Partizan vence','A Arena de Belgrado é das mais difíceis da Europa e o Partizan cresce muito em casa.',3),
-T('basquetebol','NBA Cup (final)','Boston Celtics','San Antonio Spurs',D(12,1,0),'combinada','Spurs vence + Mais de 215,5 pontos','Final em campo neutro. Os Spurs têm vantagem física no garrafão e as duas equipas chegaram com ataques em forma.',3),
-T('basquetebol','NBA','Memphis Grizzlies','Milwaukee Bucks',D(12,22,0),'simples','Bucks vence','Os Bucks têm mais talento nos titulares e chegam como favoritos mesmo fora de casa.',3),
-T('basquetebol','NBA','Cleveland Cavaliers','Golden State Warriors',D(13,1,0),'simples','Cavaliers vence','Os Cavaliers são muito fortes em casa e os Warriors estão em viagem pela Costa Leste.',3),
-T('basquetebol','NBA','Miami Heat','New York Knicks',D(13,1,30),'simples','Menos de 222,5 pontos','Rivalidade com jogos lentos e físicos; ambas as equipas privilegiam a defesa.',3),
-T('basquetebol','NBA','Phoenix Suns','Minnesota Timberwolves',D(13,2,0),'simples','Timberwolves vence','Os Timberwolves têm uma das defesas mais fortes da liga e mais tamanho no garrafão.',3),
-T('basquetebol','NBA','Utah Jazz','Denver Nuggets',D(13,2,30),'simples','Nuggets vence','Os Nuggets são claramente superiores e os Jazz estão em reconstrução.',4),
-T('hoquei','DEL (Alemanha)','Grizzlys Wolfsburg','Straubing Tigers',D(11,18,30),'simples','Straubing vence (incl. prolongamento)','O Straubing tem sido mais consistente esta época e tem um power play eficaz.',3),
-T('hoquei','DEL (Alemanha)','Schwenninger Wild Wings','Adler Mannheim',D(11,18,30),'simples','Mannheim vence (incl. prolongamento)','O Mannheim tem um dos plantéis mais caros da liga e é favorito mesmo fora.',3),
-T('hoquei','DEL (Alemanha)','Red Bull München','Eisbären Berlin',D(11,18,30),'dia','Mais de 5,5 golos','Duelo entre os dois grandes da DEL, ambos com ataques de muita qualidade.',4),
-T('hoquei','DEL (Alemanha)','Iserlohn Roosters','Fischtown Pinguins',D(11,18,30),'simples','Bremerhaven vence (incl. prolongamento)','O Bremerhaven é mais organizado e tem melhor guarda-redes.',3),
-T('hoquei','DEL (Alemanha)','Krefeld Pinguine','Löwen Frankfurt',D(11,18,30),'simples','Mais de 5,5 golos','Duas defesas permeáveis; jogo com tendência para muitos golos.',3),
-T('hoquei','DEL (Alemanha)','Kölner Haie','Augsburger Panther',D(11,18,30),'combinada','Köln vence + Mais de 4,5 golos','O Köln enche a arena e é muito forte em casa; o Augsburg concede muito fora.',4),
-T('hoquei','NHL','Detroit Red Wings','New York Rangers',D(12,0,0),'simples','Red Wings vence (incl. prolongamento)','Os Red Wings estão fortes em casa e os Rangers têm tido irregularidade fora.',3),
-T('hoquei','NHL','Philadelphia Flyers','Calgary Flames',D(12,0,0),'simples','Menos de 6,5 golos','Duas equipas de jogo fechado, com guarda-redes em boa forma.',3),
-T('hoquei','NHL','Carolina Hurricanes','New York Islanders',D(12,0,0),'simples','Hurricanes vence (incl. prolongamento)','Os Hurricanes dominam a posse e os remates; são favoritos claros em casa.',4),
-T('hoquei','NHL','San Jose Sharks','Los Angeles Kings',D(12,3,0),'simples','Kings vence (incl. prolongamento)','Dérbi da Califórnia; os Kings têm uma estrutura defensiva bem mais sólida.',3),
-T('futebol','Liga Portugal','FC Porto','Vitória SC',at(-1,20,15),'dia','FC Porto vence','Superioridade clara no meio-campo e 9 vitórias seguidas no Dragão.',5,'ganhou'),
-T('hoquei','NHL','Edmonton Oilers','Calgary Flames',at(-1,3,0),'simples','Mais de 6,5 golos','Média de 7,2 golos nos últimos 5 dérbis de Alberta.',3,'ganhou'),
-T('futebol','Serie A','Inter','Napoli',at(-2,19,45),'simples','Inter vence','Inter invicto em casa há 20 jogos.',4,'perdeu'),
-T('basquetebol','NBA','Denver Nuggets','Phoenix Suns',at(-2,2,0),'simples','Denver -5,5','Jokić com triplo-duplo em 4 dos últimos 5 jogos.',4,'ganhou'),
-T('futebol','Bundesliga','Bayern','Leipzig',at(-3,17,30),'combinada','Bayern vence + Mais de 2,5 golos','Bayern marcou 3+ golos em 7 dos últimos 8 jogos em casa.',4,'ganhou'),
-T('tenis','ATP Finals','Alcaraz','Zverev',at(-3,20,0),'simples','Alcaraz vence','Alcaraz 6-1 nos últimos 7 confrontos em piso rápido.',3,'perdeu'),
-T('hoquei','NHL','NY Rangers','NJ Devils',at(-4,0,0),'simples','Menos de 6,5 golos','Dois guarda-redes em grande forma (93% defesas).',3,'ganhou'),
-T('futebol','Premier League','Liverpool','Chelsea',at(-5,16,30),'dia','Liverpool vence','Liverpool com 85% de vitórias em Anfield esta época.',5,'ganhou'),
-T('basquetebol','EuroLeague','Barcelona','Fenerbahçe',at(-6,19,0),'simples','Fenerbahçe +6,5','Fenerbahçe perdeu só um jogo por mais de 6 pontos fora.',3,'perdeu')];
-let S;
-const load=()=>{try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){S=null}
- if(S&&S.seedV!==3)S=null;
- if(!S||!Array.isArray(S.tips))S={seedV:3,coins:5,unlocked:[],tips:seed(),bonusDay:'',vip:false,age:false,log:[{d:Date.now(),t:'Bónus de boas-vindas',v:5}]}};
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-load();
+// Estado: prognósticos vêm do servidor; a idade fica guardada neste navegador.
+const S={tips:[],user:null,profile:null,log:[],loading:true,age:localStorage.getItem('tipspro_age')==='1'};
+const isVip=()=>!!(S.profile?.vip_until&&new Date(S.profile.vip_until)>new Date());
+const coins=()=>S.profile?.coins??0;
 const $=id=>document.getElementById(id);
-let filter='todos',admin=false;
+let filter='todos';
 const toast=m=>{const t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>t.hidden=true,2600)};
-const setCoins=(delta,why)=>{S.coins+=delta;S.log.unshift({d:Date.now(),t:why,v:delta});S.log=S.log.slice(0,40);save();const c=$('coins');c.textContent=S.coins;c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')};
+const showCoins=(pop)=>{const c=$('coins');c.textContent=S.user?coins():'–';if(pop){c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')}
+ $('acctBtn').textContent=S.user?'Sair':'Entrar'};
 const fmt=s=>{const d=new Date(s);const today=localDay(),tom=localDay(new Date(Date.now()+864e5)),day=localDay(d);
  const h=`${pad(d.getHours())}:${pad(d.getMinutes())}`;
  return day===today?`Hoje ${h}`:day===tom?`Amanhã ${h}`:`${pad(d.getDate())}/${pad(d.getMonth()+1)} ${h}`};
-const isOpen=t=>S.vip||t.status!=='pendente'||S.unlocked.includes(t.id);
+const secretOf=t=>Array.isArray(t.tip_secrets)?t.tip_secrets[0]:t.tip_secrets;
+const loadTips=async()=>{const {data,error}=await sb.from('tips').select('*, tip_secrets(pick,why)').order('starts_at');
+ if(error){toast('Não foi possível carregar os prognósticos');return}
+ S.tips=data.map(t=>{const s=secretOf(t);return{...t,date:t.starts_at,pick:s?.pick,why:s?.why,open:!!s}})};
+const loadMe=async()=>{if(!S.user){S.profile=null;S.log=[];return}
+ const [p,l]=await Promise.all([sb.from('profiles').select('*').eq('id',S.user.id).maybeSingle(),
+  sb.from('coin_ledger').select('delta,reason,created_at').order('created_at',{ascending:false}).limit(10)]);
+ S.profile=p.data;S.log=l.data||[]};
+const refresh=async()=>{await Promise.all([loadTips(),loadMe()]);S.loading=false;showCoins();route()};
 const stars=n=>'★'.repeat(n)+'<span style="opacity:.25">'+'★'.repeat(5-n)+'</span>';
-const ticket=t=>{const ty=TYPES[t.type]||TYPES.simples,open=isOpen(t);
+const ticket=t=>{const ty=TYPES[t.type]||TYPES.simples,open=t.open;
  return `<article class="tk"><div class="main">
  <div class="meta"><span>${esc(SPORTS[t.sport]||t.sport)} · ${esc(t.league)}</span><span class="t">${esc(fmt(t.date))}</span></div>
  <h3 class="teams">${esc(t.home)} <span>vs</span> ${esc(t.away)}</h3>
  <span class="tag ${t.type==='dia'?'dia':''}">${ty.n}</span> <span class="conf" aria-label="Confiança ${t.conf} de 5">${stars(+t.conf||3)}</span>
- ${open?`<p class="why">${esc(t.why)}</p>`:''}
+ ${open&&t.why?`<p class="why">${esc(t.why)}</p>`:''}
  </div><div class="stub">
  <div class="pick">${open?`<small>Prognóstico</small><b>${esc(t.pick)}</b>`:`<small>Prognóstico bloqueado</small><b class="blur" aria-hidden="true">Equipa vence e golos</b>`}</div>
  ${t.status!=='pendente'?`<span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}</span>`:open?`<span class="res pendente">Desbloqueado</span>`:
  `<button class="unlock" data-un="${esc(t.id)}"><svg width="16" height="16"><use href="#lock"/></svg>${ty.c} <svg class="coin" width="18" height="18" style="width:18px;height:18px"><use href="#coin"/></svg></button>`}
  </div></article>`};
 const calc=list=>{const s=list.filter(t=>t.status!=='pendente'),w=s.filter(t=>t.status==='ganhou').length;return{n:s.length,w,p:s.length?Math.round(w/s.length*100):0}};
+const loginBox=msg=>`<div class="empty"><p style="margin-top:0">${msg}</p><button class="btn" data-login>Entrar ou criar conta</button></div>`;
 const views={
-prognosticos(){const up=S.tips.filter(t=>t.status==='pendente'&&(filter==='todos'||t.sport===filter)).sort((a,b)=>a.date.localeCompare(b.date));
+prognosticos(){if(S.loading)return '<div class="empty">A carregar prognósticos…</div>';
+ const up=S.tips.filter(t=>t.status==='pendente'&&(filter==='todos'||t.sport===filter)).sort((a,b)=>a.date.localeCompare(b.date));
  const r=calc(S.tips);
  return `<div class="head"><h1>Jogos de hoje e do fim de semana</h1><div class="chips">${['todos',...Object.keys(SPORTS)].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${k==='todos'?'Todos':SPORTS[k]}</button>`).join('')}</div></div>
- <p class="note" style="margin:-6px 0 16px">${r.p}% de acertos em ${r.n} prognósticos fechados · Simples 1 moeda, Combinada 2, Tip do dia 3 · Jogos reais, horas de Portugal, palpites de exemplo</p>
+ <p class="note" style="margin:-6px 0 16px">${r.p}% de acertos em ${r.n} prognósticos fechados · Simples 1 moeda, Combinada 2, Tip do dia 3 · Horas de Portugal</p>
  ${up.length?`<div class="grid">${up.map(ticket).join('')}</div>`:`<div class="empty">${filter==='tenis'?'O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.':'Ainda não há prognósticos para este desporto. Volta mais logo.'}</div>`}`},
-historico(){const done=S.tips.filter(t=>t.status!=='pendente').sort((a,b)=>b.date.localeCompare(a.date)),all=calc(S.tips);
+historico(){if(S.loading)return '<div class="empty">A carregar…</div>';
+ const done=S.tips.filter(t=>t.status!=='pendente').sort((a,b)=>b.date.localeCompare(a.date)),all=calc(S.tips);
  const by=Object.keys(SPORTS).map(k=>({k,...calc(S.tips.filter(t=>t.sport===k))})).filter(x=>x.n);
- return `<div class="head"><h1>${all.p}% de acertos</h1><span class="note">Todos os prognósticos fechados ficam públicos e gratuitos. Dados de exemplo.</span></div>
+ return `<div class="head"><h1>${all.p}% de acertos</h1><span class="note">Todos os prognósticos fechados ficam públicos e gratuitos.</span></div>
  <div class="stats"><div class="stat"><div class="num">${all.w}/${all.n}</div><small>Acertos no total</small><div class="meter"><i style="width:${all.p}%"></i></div></div>
  ${by.map(x=>`<div class="stat"><div class="num">${x.p}%</div><small>${SPORTS[x.k]} · ${x.w} de ${x.n}</small><div class="meter"><i style="width:${x.p}%"></i></div></div>`).join('')}</div>
  <table class="stack"><thead><tr><th>Data</th><th>Jogo</th><th>Prognóstico</th><th>Resultado</th></tr></thead><tbody>
  ${done.map(t=>`<tr><td style="white-space:nowrap">${esc(fmt(t.date))}</td><td>${esc(t.home)} vs ${esc(t.away)}<br><span class="note">${esc(SPORTS[t.sport])} · ${esc(t.league)}</span></td><td>${esc(t.pick)}</td><td><span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}</span></td></tr>`).join('')||'<tr><td colspan="4">Ainda sem resultados.</td></tr>'}
  </tbody></table>`},
-moedas(){const today=localDay(),bonusDone=S.bonusDay===today;
- return `<div class="head"><h1>Moedas</h1><span class="note">Tens ${S.coins} moedas${S.vip?' e acesso VIP ativo':''}. Pagamentos simulados nesta versão.</span></div>
+moedas(){if(!S.user)return `<div class="head"><h1>Moedas</h1></div>`+loginBox('Cria uma conta grátis e recebe 5 moedas para desbloquear prognósticos.');
+ const bonusDone=S.profile?.bonus_day===lisbonDay();
+ return `<div class="head"><h1>Moedas</h1><span class="note">Tens ${coins()} moedas${isVip()?' e acesso VIP ativo':''}.</span></div>
  <div class="packs">${PACKS.map(p=>`<div class="pack ${p.hot?'hot':''}">${p.label?`<span class="tag ${p.hot?'dia':''}">${p.label}</span>`:''}
  <div class="num">${p.vip?'VIP':`<svg class="coin" style="width:36px;height:36px"><use href="#coin"/></svg>${p.coins}`}</div>
  <div class="price">${p.price}</div><span class="note">${p.vip?'Todos os prognósticos abertos durante 30 dias.':`Desbloqueia até ${p.coins} prognósticos simples.`}</span>
- <button data-buy="${p.id}" ${p.vip&&S.vip?'disabled':''}>${p.vip&&S.vip?'Ativo':'Comprar'}</button></div>`).join('')}</div>
+ <button data-buy="${p.id}" ${p.vip&&isVip()?'disabled':''}>${p.vip&&isVip()?'Ativo':'Comprar'}</button></div>`).join('')}</div>
  <h2 style="font-size:32px;margin-top:32px">Moedas grátis</h2>
  <div class="free"><div><span><b>Bónus diário</b><br><span class="note">+2 moedas por dia</span></span><button id="bonus" ${bonusDone?'disabled':''}>${bonusDone?'Volta amanhã':'Receber'}</button></div>
- <div><span><b>Convidar amigos</b><br><span class="note">+5 quando o amigo se regista</span></span><button id="invite">Copiar convite</button></div></div>
+ <div><span><b>Convidar amigos</b><br><span class="note">Partilha o TipsPro com quem gosta de desporto</span></span><button id="invite">Copiar convite</button></div></div>
  <h2 style="font-size:32px;margin-top:32px">Movimentos</h2>
- <table><tbody>${S.log.slice(0,10).map(l=>`<tr><td>${esc(new Date(l.d).toLocaleString('pt-PT',{dateStyle:'short',timeStyle:'short'}))}</td><td>${esc(l.t)}</td><td style="text-align:right;white-space:nowrap;font-weight:600;color:${l.v<0?'var(--loss)':'var(--win)'}">${l.v>0?'+':''}${l.v}</td></tr>`).join('')}</tbody></table>`},
-admin(){if(!admin)return `<div class="head"><h1>Painel de administração</h1></div>
- <form class="admin" id="pinF" style="max-width:420px"><label class="wide">Código de acesso<input id="pin" type="password" inputmode="numeric" autocomplete="off"></label><button class="btn wide">Entrar</button><p class="note wide">Na demonstração o código é 1234. Na versão final, o acesso é feito com conta de administrador no servidor.</p></form>`;
+ <table><tbody>${S.log.map(l=>`<tr><td>${esc(new Date(l.created_at).toLocaleString('pt-PT',{dateStyle:'short',timeStyle:'short'}))}</td><td>${esc(l.reason)}</td><td style="text-align:right;white-space:nowrap;font-weight:600;color:${l.delta<0?'var(--loss)':'var(--win)'}">${l.delta>0?'+':''}${l.delta}</td></tr>`).join('')||'<tr><td>Sem movimentos.</td></tr>'}</tbody></table>`},
+admin(){if(!S.user)return `<div class="head"><h1>Painel de administração</h1></div>`+loginBox('Entra com a tua conta de administrador.');
+ if(!S.profile?.is_admin)return `<div class="head"><h1>Painel de administração</h1></div><div class="empty">Esta conta não é de administrador.</div>`;
  const pend=S.tips.filter(t=>t.status==='pendente').sort((a,b)=>a.date.localeCompare(b.date));
- return `<div class="head"><h1>Painel de administração</h1><button class="ghost" id="reset">Repor dados de exemplo</button></div>
+ return `<div class="head"><h1>Painel de administração</h1></div>
  <form class="admin" id="addF">
  <label>Desporto<select name="sport">${Object.entries(SPORTS).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></label>
  <label>Liga<input name="league" required placeholder="Liga Portugal"></label>
@@ -293,38 +262,64 @@ admin(){if(!admin)return `<div class="head"><h1>Painel de administração</h1></
  </tbody></table>`}};
 const route=()=>{let h=location.hash.slice(1);if(!views[h])h='prognosticos';
  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+h?'page':'false'));
- $('view').innerHTML=views[h]();$('coins').textContent=S.coins;route.cur=h};
+ $('view').innerHTML=views[h]();showCoins();route.cur=h};
 const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
-const dialog=html=>{$('dlgBox').innerHTML=html;$('dlg').hidden=false;$('dlgBox').querySelector('button')?.focus()};
+const dialog=html=>{$('dlgBox').innerHTML=html;$('dlg').hidden=false;$('dlgBox').querySelector('input,button')?.focus()};
 const closeDlg=()=>{$('dlg').hidden=true};
-const unlock=id=>{const t=S.tips.find(x=>x.id===id);if(!t)return;const c=(TYPES[t.type]||TYPES.simples).c;
- if(S.coins<c){dialog(`<h2>Faltam moedas</h2><p>Este prognóstico custa ${c} moeda${c>1?'s':''} e tens ${S.coins}. Compra um pacote ou recebe moedas grátis.</p><div class="row"><button class="btn" data-go="moedas">Ver pacotes</button><button class="ghost" data-close>Fechar</button></div>`);return}
- S.unlocked.push(id);setCoins(-c,`Desbloqueio: ${t.home} vs ${t.away}`);route();toast(`Desbloqueado por ${c} moeda${c>1?'s':''}`)};
+const loginDlg=(mode='login')=>dialog(`<h2>${mode==='login'?'Entrar':'Criar conta'}</h2>
+ <p class="note" style="margin-top:0">${mode==='login'?'Entra para usar as tuas moedas.':'Conta grátis com 5 moedas de boas-vindas.'}</p>
+ <form id="authF" data-mode="${mode}" style="display:grid;gap:12px">
+ <label>Email<input name="email" type="email" required autocomplete="email"></label>
+ <label>Palavra-passe<input name="password" type="password" required minlength="6" autocomplete="${mode==='login'?'current-password':'new-password'}"></label>
+ <button class="btn">${mode==='login'?'Entrar':'Criar conta'}</button></form>
+ <div class="row" style="margin-top:12px"><button class="ghost" data-mode-sw="${mode==='login'?'signup':'login'}">${mode==='login'?'Não tenho conta':'Já tenho conta'}</button><button class="ghost" data-close>Fechar</button></div>`);
+const errPt=m=>/Invalid login/i.test(m)?'Email ou palavra-passe errados.':/already registered/i.test(m)?'Já existe uma conta com este email.':/Email not confirmed/i.test(m)?'Confirma primeiro o teu email (vê a caixa de correio).':/rate limit/i.test(m)?'Demasiadas tentativas. Tenta daqui a pouco.':/Password/i.test(m)?'A palavra-passe tem de ter pelo menos 6 caracteres.':'Algo correu mal. Tenta outra vez.';
+const unlock=async id=>{if(!S.user){loginDlg('signup');return}
+ const t=S.tips.find(x=>x.id===id);if(!t)return;const c=(TYPES[t.type]||TYPES.simples).c;
+ if(coins()<c&&!isVip()){dialog(`<h2>Faltam moedas</h2><p>Este prognóstico custa ${c} moeda${c>1?'s':''} e tens ${coins()}. Compra um pacote ou recebe moedas grátis.</p><div class="row"><button class="btn" data-go="moedas">Ver moedas</button><button class="ghost" data-close>Fechar</button></div>`);return}
+ const {data,error}=await sb.rpc('unlock_tip',{p_tip:id});
+ if(error){toast(/not_enough/.test(error.message)?'Não tens moedas suficientes':'Não foi possível desbloquear');return}
+ Object.assign(t,{pick:data.pick,why:data.why,open:true});S.profile.coins=data.coins;
+ loadMe().then(()=>showCoins());showCoins(true);route();toast(`Desbloqueado por ${c} moeda${c>1?'s':''}`)};
 const buy=id=>{const p=PACKS.find(x=>x.id===id);
- dialog(`<h2>${p.vip?'Assinar VIP':`Comprar ${p.coins} moedas`}</h2><p>Total: <b>${p.price}</b></p><p class="note">Pagamento simulado. Na app da Play Store este passo usa o Google Play Billing; no site usa Stripe.</p><div class="row"><button class="btn" data-pay="${p.id}">Pagar ${p.price}</button><button class="ghost" data-close>Cancelar</button></div>`)};
-document.addEventListener('click',e=>{const b=e.target.closest('button,[data-close]');if(!b)return;const d=b.dataset;
- if(d.un)unlock(d.un);
+ dialog(`<h2>${p.vip?'Assinar VIP':`Comprar ${p.coins} moedas`}</h2><p>Total: <b>${p.price}</b></p><p class="note">Os pagamentos com cartão e MB WAY estão a ser ativados e chegam muito em breve. Até lá, usa o bónus diário para ganhar moedas grátis.</p><div class="row"><button class="ghost" data-close>Fechar</button></div>`)};
+const busy=(b,on)=>{if(b){b.disabled=on}};
+document.addEventListener('click',async e=>{const b=e.target.closest('button,[data-close]');if(!b)return;const d=b.dataset;
+ if(d.un){busy(b,true);await unlock(d.un);busy(b,false)}
  else if(d.f){filter=d.f;route()}
  else if(d.buy)buy(d.buy);
- else if(d.pay){const p=PACKS.find(x=>x.id===d.pay);closeDlg();if(p.vip){S.vip=true;S.log.unshift({d:Date.now(),t:'Subscrição VIP',v:0});save();route();toast('VIP ativo: todos os prognósticos abertos')}else{setCoins(p.coins,`Compra de ${p.coins} moedas`);route();toast(`+${p.coins} moedas`)}}
  else if(d.go){closeDlg();go(d.go)}
+ else if('login' in d)loginDlg('signup');
+ else if(d.modeSw)loginDlg(d.modeSw);
  else if('close' in d)closeDlg();
- else if(b.id==='buyBtn')go('moedas');
- else if(b.id==='bonus'){S.bonusDay=localDay();setCoins(2,'Bónus diário');route();toast('+2 moedas')}
- else if(b.id==='invite'){const txt='Junta-te ao TipsPro e recebe 5 moedas grátis para desbloquear prognósticos. Código: TIPS-'+(S.log.length*37%9000+1000);
+ else if(b.id==='buyBtn'){S.user?go('moedas'):loginDlg('signup')}
+ else if(b.id==='acctBtn'){if(S.user){await sb.auth.signOut();toast('Sessão terminada')}else loginDlg('login')}
+ else if(b.id==='bonus'){busy(b,true);const {data,error}=await sb.rpc('claim_daily_bonus');
+  if(error){toast(/already/.test(error.message)?'Já recebeste o bónus de hoje':'Não foi possível receber o bónus');busy(b,false);return}
+  S.profile.coins=data;S.profile.bonus_day=lisbonDay();await loadMe();showCoins(true);route();toast('+2 moedas')}
+ else if(b.id==='invite'){const txt='Junta-te ao TipsPro: prognósticos de futebol, basquetebol e hóquei, com 5 moedas grátis para começar. https://www.tipsprobet.com';
   (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast('Convite copiado'),()=>dialog(`<h2>Convite</h2><p>${esc(txt)}</p><button class="ghost" data-close>Fechar</button>`))}
- else if(b.id==='reset'){S.tips=seed();S.unlocked=[];save();route();toast('Dados de exemplo repostos')}
- else if(d.set){const t=S.tips.find(x=>x.id===d.id);if(t){t.status=d.set;save();route();toast('Resultado guardado')}}
- else if(d.del){S.tips=S.tips.filter(x=>x.id!==d.del);save();route();toast('Prognóstico apagado')}
+ else if(d.set){busy(b,true);const {error}=await sb.from('tips').update({status:d.set}).eq('id',d.id);if(error){toast('Erro ao guardar');busy(b,false);return}await loadTips();route();toast('Resultado guardado')}
+ else if(d.del){if(!confirm('Apagar este prognóstico?'))return;const {error}=await sb.from('tips').delete().eq('id',d.del);if(error){toast('Erro ao apagar');return}await loadTips();route();toast('Prognóstico apagado')}
 });
-document.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
- if(f.id==='pinF'){if($('pin').value===ADMIN_PIN){admin=true;route()}else toast('Código errado')}
- if(f.id==='addF'){const v=Object.fromEntries(new FormData(f));S.tips.push(T(v.sport,v.league.trim(),v.home.trim(),v.away.trim(),v.date,v.type,v.pick.trim(),v.why.trim(),+v.conf));save();route();toast('Prognóstico publicado')}});
+document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,btn=f.querySelector('button');
+ if(f.id==='authF'){const v=Object.fromEntries(new FormData(f));busy(btn,true);
+  const r=f.dataset.mode==='login'?await sb.auth.signInWithPassword(v):await sb.auth.signUp({...v,options:{emailRedirectTo:location.origin}});
+  busy(btn,false);
+  if(r.error){toast(errPt(r.error.message));return}
+  if(f.dataset.mode==='signup'&&!r.data.session){dialog(`<h2>Confirma o teu email</h2><p>Enviámos um link para <b>${esc(v.email)}</b>. Abre-o para ativar a conta e receber as 5 moedas.</p><button class="ghost" data-close>Fechar</button>`);return}
+  closeDlg();toast(f.dataset.mode==='login'?'Sessão iniciada':'Conta criada: +5 moedas')}
+ if(f.id==='addF'){const v=Object.fromEntries(new FormData(f));busy(btn,true);
+  const {data,error}=await sb.from('tips').insert({sport:v.sport,league:v.league.trim(),home:v.home.trim(),away:v.away.trim(),starts_at:new Date(v.date).toISOString(),type:v.type,conf:+v.conf}).select('id').single();
+  if(!error){const r=await sb.from('tip_secrets').insert({tip_id:data.id,pick:v.pick.trim(),why:v.why.trim()});if(r.error)await sb.from('tips').delete().eq('id',data.id);busy(btn,false);if(r.error){toast('Erro ao publicar');return}}
+  else{busy(btn,false);toast('Erro ao publicar');return}
+  await loadTips();route();toast('Prognóstico publicado')}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('dlg').hidden)closeDlg()});
 $('dlg').addEventListener('click',e=>{if(e.target.id==='dlg')closeDlg()});
-$('ageYes').onclick=()=>{S.age=true;save();$('age').hidden=true};
+$('ageYes').onclick=()=>{S.age=true;try{localStorage.setItem('tipspro_age','1')}catch(e){};$('age').hidden=true};
 $('ageNo').onclick=()=>{$('age').querySelector('.dlg').innerHTML='<h2>Até breve</h2><p>O TipsPro é só para maiores de 18 anos.</p>'};
 window.addEventListener('hashchange',route);
+sb.auth.onAuthStateChange((ev,session)=>{if(ev==='TOKEN_REFRESHED')return;S.user=session?.user||null;setTimeout(refresh,0)});
 route();
 if(!S.age){$('age').hidden=false;$('ageYes').focus()}
 try{if('serviceWorker' in navigator&&window.top===window&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
