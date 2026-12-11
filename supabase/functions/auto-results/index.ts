@@ -147,12 +147,22 @@ const findGame = async (src: Source, starts: Date, home: string, away: string): 
 
 Deno.serve(async () => {
   const now = Date.now();
-  const { data: tips, error } = await db.from("tips").select("id,sport,league,home,away,starts_at,tip_secrets(pick)")
+  const { data: tips, error } = await db.from("tips").select("id,sport,league,home,away,starts_at,legs,tip_secrets(pick)")
     .eq("status", "pendente").lt("starts_at", new Date(now - 2.5 * 3600000).toISOString())
     .gt("starts_at", new Date(now - 4 * 86400000).toISOString()).limit(100);
   if (error) return new Response(error.message, { status: 500 });
   const done: string[] = [], skipped: string[] = [];
   for (const t of tips ?? []) {
+    // Combinada: ganha se todos os jogos ganharem, perde se um perder.
+    if ((t as any).legs?.length) {
+      const { data: ls } = await db.from("tips").select("status").in("id", (t as any).legs);
+      const st = (ls ?? []).map((x) => x.status);
+      const res = st.includes("perdeu") ? "perdeu" : st.length === (t as any).legs.length && st.every((x) => x === "ganhou") ? "ganhou" : null;
+      if (!res) { skipped.push(`Combinada ${t.starts_at.slice(0, 10)}: à espera dos jogos`); continue; }
+      await db.from("tips").update({ status: res }).eq("id", t.id).eq("status", "pendente");
+      done.push(`Combinada ${t.starts_at.slice(0, 10)} ${res}`);
+      continue;
+    }
     const path = sourceFor(t.sport, t.league ?? "");
     const pick = (t as any).tip_secrets?.pick ?? (t as any).tip_secrets?.[0]?.pick;
     const name = `${t.home}-${t.away}`;

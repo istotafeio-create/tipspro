@@ -152,7 +152,7 @@ footer b{color:var(--ink)}
 
 <footer>
 <p><b>18+ | Joga com responsabilidade.</b> Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).</p>
-<p>As moedas ficam guardadas na tua conta e não têm valor monetário. Os palpites publicados até 13/12/2026 são exemplos.</p>
+<p>As moedas ficam guardadas na tua conta e não têm valor monetário.</p>
 </footer>
 
 <div class="ov" id="age" hidden><div class="dlg" role="dialog" aria-modal="true" aria-labelledby="ageT">
@@ -204,15 +204,17 @@ const loadMe=async()=>{if(!S.user){S.profile=null;S.log=[];return}
   sb.from('coin_ledger').select('delta,reason,created_at').order('created_at',{ascending:false}).limit(10)]);
  S.profile=p.data;S.log=l.data||[]};
 const refresh=async()=>{await Promise.all([loadTips(),loadMe()]);S.loading=false;showCoins();route();if(!refresh.done&&S.user){refresh.done=1;afterPay()}};
+const gname=t=>t.legs?.length?`Combinada de ${t.legs.length} jogos`:`${t.home} vs ${t.away}`;
+const legsOf=t=>(t.legs||[]).map(id=>S.tips.find(x=>x.id===id)).filter(Boolean);
 const stars=n=>'★'.repeat(n)+'<span style="opacity:.25">'+'★'.repeat(5-n)+'</span>';
 const ticket=t=>{const ty=TYPES[t.type]||TYPES.simples,open=t.open;
  return `<article class="tk"><div class="main">
  <div class="meta"><span>${esc(SPORTS[t.sport]||t.sport)} · ${esc(t.league)}</span><span class="t">${esc(fmt(t.date))}</span></div>
- <h3 class="teams">${esc(t.home)} <span>vs</span> ${esc(t.away)}</h3>
+ ${t.legs?.length?`<h3 class="teams">Combinada <span>de</span> ${t.legs.length} jogos</h3><ul class="note" style="margin:4px 0 8px;padding-left:18px">${legsOf(t).map(l=>`<li>${esc(l.home)} vs ${esc(l.away)} · ${esc(fmt(l.date))}</li>`).join('')}</ul>`:`<h3 class="teams">${esc(t.home)} <span>vs</span> ${esc(t.away)}</h3>`}
  <span class="tag ${t.type==='dia'?'dia':''}">${ty.n}</span> <span class="conf" aria-label="Confiança ${t.conf} de 5">${stars(+t.conf||3)}</span>
  ${open&&t.why?`<p class="why">${esc(t.why)}</p>`:''}
  </div><div class="stub">
- <div class="pick">${open?`<small>Prognóstico</small><b>${esc(t.pick)}</b>`:`<small>Prognóstico bloqueado</small><b class="blur" aria-hidden="true">Equipa vence e golos</b>`}</div>
+ <div class="pick">${open?`<small>Prognóstico</small><b>${t.legs?.length?esc(t.pick).split(' + ').join('<br>'):esc(t.pick)}</b>`:`<small>Prognóstico bloqueado</small><b class="blur" aria-hidden="true">Equipa vence e golos</b>`}</div>
  ${t.status!=='pendente'?`<span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}${t.score?' · '+esc(t.score):''}</span>`:open?`<span class="res pendente">Desbloqueado</span>`:
  `<button class="unlock" data-un="${esc(t.id)}"><svg width="16" height="16"><use href="#lock"/></svg>${ty.c} <svg class="coin" width="18" height="18" style="width:18px;height:18px"><use href="#coin"/></svg></button>`}
  </div></article>`};
@@ -220,9 +222,10 @@ const calc=list=>{const s=list.filter(t=>t.status!=='pendente'),w=s.filter(t=>t.
 const loginBox=msg=>`<div class="empty"><p style="margin-top:0">${msg}</p><button class="btn" data-login>Entrar ou criar conta</button></div>`;
 const views={
 prognosticos(){if(S.loading)return '<div class="empty">A carregar prognósticos…</div>';
- const up=S.tips.filter(t=>t.status==='pendente'&&(filter==='todos'||t.sport===filter)).sort((a,b)=>a.date.localeCompare(b.date));
+ const day0=localDay(new Date(Date.now()-8*3600e3));
+ const up=S.tips.filter(t=>t.status==='pendente'&&localDay(new Date(t.date))>=day0&&(filter==='todos'||t.sport===filter)).sort((a,b)=>a.date.localeCompare(b.date));
  const r=calc(S.tips);
- return `<div class="head"><h1>Jogos de hoje e do fim de semana</h1><div class="chips">${['todos',...Object.keys(SPORTS)].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${k==='todos'?'Todos':SPORTS[k]}</button>`).join('')}</div></div>
+ return `<div class="head"><h1>Jogos de hoje e de amanhã</h1><div class="chips">${['todos',...Object.keys(SPORTS)].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${k==='todos'?'Todos':SPORTS[k]}</button>`).join('')}</div></div>
  <p class="note" style="margin:-6px 0 16px">${r.p}% de acertos em ${r.n} prognósticos fechados · Simples 1 moeda, Combinada 2, Tip do dia 3 · Horas de Portugal · Prognósticos de modelo estatístico revistos pela equipa, sem garantia de ganhos</p>
  ${up.length?`<div class="grid">${up.map(ticket).join('')}</div>`:`<div class="empty">${filter==='tenis'?'O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.':'Ainda não há prognósticos para este desporto. Volta mais logo.'}</div>`}`},
 historico(){if(S.loading)return '<div class="empty">A carregar…</div>';
@@ -232,7 +235,7 @@ historico(){if(S.loading)return '<div class="empty">A carregar…</div>';
  <div class="stats"><div class="stat"><div class="num">${all.w}/${all.n}</div><small>Acertos no total</small><div class="meter"><i style="width:${all.p}%"></i></div></div>
  ${by.map(x=>`<div class="stat"><div class="num">${x.p}%</div><small>${SPORTS[x.k]} · ${x.w} de ${x.n}</small><div class="meter"><i style="width:${x.p}%"></i></div></div>`).join('')}</div>
  <table class="stack"><thead><tr><th>Data</th><th>Jogo</th><th>Prognóstico</th><th>Resultado</th></tr></thead><tbody>
- ${done.map(t=>`<tr><td style="white-space:nowrap">${esc(fmt(t.date))}</td><td>${esc(t.home)} vs ${esc(t.away)}<br><span class="note">${esc(SPORTS[t.sport])} · ${esc(t.league)}</span></td><td>${esc(t.pick)}</td><td><span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}${t.score?' · '+esc(t.score):''}</span></td></tr>`).join('')||'<tr><td colspan="4">Ainda sem resultados.</td></tr>'}
+ ${done.map(t=>`<tr><td style="white-space:nowrap">${esc(fmt(t.date))}</td><td>${esc(gname(t))}<br><span class="note">${esc(t.legs?.length?'Combinada do dia':SPORTS[t.sport]+' · '+t.league)}</span></td><td>${esc(t.pick)}</td><td><span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}${t.score?' · '+esc(t.score):''}</span></td></tr>`).join('')||'<tr><td colspan="4">Ainda sem resultados.</td></tr>'}
  </tbody></table>`},
 moedas(){if(!S.user)return `<div class="head"><h1>Moedas</h1></div>`+loginBox('Cria uma conta grátis e recebe 5 moedas para desbloquear prognósticos.');
  const bonusDone=S.profile?.bonus_day===lisbonDay();
@@ -271,7 +274,7 @@ admin(){if(!S.user)return `<div class="head"><h1>Painel de administração</h1><
  <button class="btn wide">Publicar prognóstico</button></form>
  <h2 style="font-size:32px;margin-bottom:12px">Marcar resultados</h2>
  <table class="stack"><thead><tr><th>Jogo</th><th>Prognóstico</th><th>Ações</th></tr></thead><tbody>
- ${pend.map(t=>`<tr><td>${esc(t.home)} vs ${esc(t.away)}${t.score?` <b>(${esc(t.score)})</b>`:''}<br><span class="note">${esc(fmt(t.date))} · ${esc(TYPES[t.type]?.n)}</span></td><td>${esc(t.pick)}</td><td><div class="row"><button class="ok" data-set="ganhou" data-id="${esc(t.id)}">Acertou</button><button class="no" data-set="perdeu" data-id="${esc(t.id)}">Falhou</button><button class="ghost" data-del="${esc(t.id)}">Apagar</button></div></td></tr>`).join('')||'<tr><td colspan="3">Sem prognósticos pendentes.</td></tr>'}
+ ${pend.map(t=>`<tr><td>${esc(gname(t))}${t.score?` <b>(${esc(t.score)})</b>`:''}<br><span class="note">${esc(fmt(t.date))} · ${esc(TYPES[t.type]?.n)}</span></td><td>${esc(t.pick)}</td><td><div class="row"><button class="ok" data-set="ganhou" data-id="${esc(t.id)}">Acertou</button><button class="no" data-set="perdeu" data-id="${esc(t.id)}">Falhou</button><button class="ghost" data-del="${esc(t.id)}">Apagar</button></div></td></tr>`).join('')||'<tr><td colspan="3">Sem prognósticos pendentes.</td></tr>'}
  </tbody></table>`}};
 const route=()=>{let h=location.hash.slice(1);if(!views[h])h='prognosticos';
  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+h?'page':'false'));

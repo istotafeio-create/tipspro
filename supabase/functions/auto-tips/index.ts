@@ -96,10 +96,11 @@ const analyse = (m: any, t: Table) => {
     `O modelo estima ${fmt1(lh)} golos para o ${home} e ${fmt1(la)} para o ${away}, ` +
     `e dá ${pct(best.p)} de probabilidade a ${best.label}. Prognóstico estatístico, não garante ganhos.`;
   const conf = Math.max(1, Math.min(5, Math.round(2.5 + best.edge * 15)));
-  return { home, away, pick: best.pick, why, conf, edge: best.edge };
+  return { home, away, pick: best.pick, why, conf, edge: best.edge, p: best.p };
 };
 
-type Pick = { home: string; away: string; pick: string; why: string; conf: number; edge: number;
+type Pick = { home: string; away: string; pick: string; why: string; conf: number; edge: number; p: number;
+  id?: string;
   sport: string; league: string; start: string; source: string; top?: boolean };
 
 // ---------- Hóquei (NHL) ----------
@@ -151,7 +152,7 @@ const nhlPicks = async (now: number): Promise<Pick[]> => {
     const why = `${home} (${h.leagueSequence}.º da NHL) em casa: marca ${fmt1(h.homeGoalsFor / h.homeGamesPlayed)} e sofre ${fmt1(h.homeGoalsAgainst / h.homeGamesPlayed)} golos por jogo. ` +
       `${away} (${a.leagueSequence}.º) fora: marca ${fmt1(a.roadGoalsFor / a.roadGamesPlayed)} e sofre ${fmt1(a.roadGoalsAgainst / a.roadGamesPlayed)}. ` +
       `O modelo estima ${fmt1(lh)} golos para ${home} e ${fmt1(la)} para ${away}, e dá ${pct(best.p)} de probabilidade a ${best.label}. Prognóstico estatístico, não garante ganhos.`;
-    out.push({ home, away, pick: best.pick, why, conf: Math.max(1, Math.min(5, Math.round(2.5 + best.edge * 15))), edge: best.edge,
+    out.push({ home, away, pick: best.pick, why, conf: Math.max(1, Math.min(5, Math.round(2.5 + best.edge * 15))), edge: best.edge, p: best.p,
       sport: "hoquei", league: "NHL", start: g.startTimeUTC, source: `nhl:${g.id}` });
   }
   return out.sort((x, y) => y.edge - x.edge).slice(0, MAX_NHL);
@@ -218,7 +219,31 @@ Deno.serve(async () => {
     if (error) { notes.push(`${p.home}-${p.away}: ${error.message}`); continue; }
     const r = await db.from("tip_secrets").insert({ tip_id: tip.id, pick: p.pick, why: p.why });
     if (r.error) { await db.from("tips").delete().eq("id", tip.id); notes.push(`${p.home}-${p.away}: ${r.error.message}`); continue; }
+    p.id = tip.id;
     made.push(`${p.home}-${p.away}: ${p.pick}${p.top ? " (Tip do dia)" : ""}`);
+  }
+
+  // Combinada do dia: os 3 prognósticos mais prováveis de cada dia, num só bilhete.
+  for (const d of days) {
+    const legs = picks.filter((p) => p.id && p.start.slice(0, 10) === d && p.p >= 0.6).sort((a, b) => b.p - a.p).slice(0, 3);
+    if (legs.length < 3) continue;
+    const src = `combo:${d}`;
+    const { count } = await db.from("tips").select("id", { count: "exact", head: true }).eq("source_id", src);
+    if (count) continue;
+    const prob = legs.reduce((x, l) => x * l.p, 1);
+    const sports = [...new Set(legs.map((l) => l.sport))];
+    const { data: tip, error } = await db.from("tips").insert({
+      sport: sports.length === 1 ? sports[0] : "futebol", league: "Combinada do dia", home: "Combinada", away: `${legs.length} jogos`,
+      starts_at: legs.map((l) => l.start).sort()[0], type: "combinada", conf: Math.max(1, Math.min(5, Math.round(prob * 10))),
+      published: true, source_id: src, legs: legs.map((l) => l.id),
+    }).select("id").single();
+    if (error) { notes.push(`combinada ${d}: ${error.message}`); continue; }
+    const pick = legs.map((l) => `${l.home} x ${l.away}: ${l.pick}`).join(" + ");
+    const why = legs.map((l) => `${l.home} x ${l.away}: ${pct(l.p)}`).join("; ") +
+      `. Juntos, o modelo dá ${pct(prob)} de probabilidade de acertar os ${legs.length}. Odd combinada mais alta, risco maior. Prognóstico estatístico, não garante ganhos.`;
+    const r = await db.from("tip_secrets").insert({ tip_id: tip.id, pick, why });
+    if (r.error) { await db.from("tips").delete().eq("id", tip.id); notes.push(`combinada ${d}: ${r.error.message}`); continue; }
+    made.push(`Combinada ${d}: ${pick}`);
   }
   return new Response(JSON.stringify({ matches: matches.length, new: todo.length, leagues: [...tables.keys()], made, notes }),
     { headers: { "Content-Type": "application/json" } });
