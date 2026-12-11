@@ -253,10 +253,10 @@ admin(){if(!S.user)return `<div class="head"><h1>Painel de administração</h1><
  const dr=(S.drafts||[]).sort((a,b)=>a.date.localeCompare(b.date));
  return `<div class="head"><h1>Painel de administração</h1></div>
  <h2 style="font-size:32px;margin-bottom:6px">Rascunhos automáticos</h2>
- <p class="note" style="margin-top:0">Criados todos os dias às 8h10 (hora de França) pelo modelo estatístico. Só aparecem no site depois de publicares.</p>
+ <p class="note" style="margin-top:0">Os prognósticos automáticos são publicados sozinhos todos os dias às 8h (hora de França). Aqui só aparecem os que ficarem por publicar.</p>
  ${dr.length?`<div class="row" style="margin-bottom:10px"><button class="ok" data-pub="all">Publicar todos (${dr.length})</button></div>`:''}
  <table class="stack" style="margin-bottom:32px"><thead><tr><th>Jogo</th><th>Prognóstico</th><th>Ações</th></tr></thead><tbody>
- ${dr.map(t=>`<tr><td>${esc(t.home)} vs ${esc(t.away)}<br><span class="note">${esc(fmt(t.date))} · ${esc(t.league)} · ${esc(TYPES[t.type]?.n)} · ${stars(+t.conf||3)}</span></td><td><b>${esc(t.pick)}</b><br><span class="note">${esc(t.why)}</span></td><td><div class="row"><button class="ok" data-pub="${esc(t.id)}">Publicar</button><button class="ghost" data-del="${esc(t.id)}">Apagar</button></div></td></tr>`).join('')||'<tr><td colspan="3">Sem rascunhos. Os próximos chegam amanhã de manhã.</td></tr>'}
+ ${dr.map(t=>`<tr><td>${esc(t.home)} vs ${esc(t.away)}<br><span class="note">${esc(fmt(t.date))} · ${esc(t.league)} · ${esc(TYPES[t.type]?.n)} · ${stars(+t.conf||3)}</span></td><td><b>${esc(t.pick)}</b><br><span class="note">${esc(t.why)}</span></td><td><div class="row"><button class="ok" data-pub="${esc(t.id)}">Publicar</button><button class="ghost" data-del="${esc(t.id)}">Apagar</button></div></td></tr>`).join('')||'<tr><td colspan="3">Nada por publicar.</td></tr>'}
  </tbody></table>
  <h2 style="font-size:32px;margin-bottom:12px">Novo prognóstico</h2>
  <form class="admin" id="addF">
