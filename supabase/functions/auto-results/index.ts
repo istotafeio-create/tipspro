@@ -94,12 +94,15 @@ const cache = new Map<string, Game[]>();
 const notes: string[] = [];
 const num0 = (x: unknown) => (x === null || x === undefined ? NaN : Number(x));
 
-const fetchFootball = async (day: string): Promise<Game[]> => {
-  const r = await fetch(`https://api.football-data.org/v4/matches?dateFrom=${day}&dateTo=${day}`, {
+// Uma só chamada para os últimos dias (o plano grátis permite 10 chamadas por minuto).
+const fetchFootball = async (): Promise<Game[]> => {
+  const from = ymd(new Date(Date.now() - 5 * 86400000)), to = ymd(new Date(Date.now() + 86400000));
+  const r = await fetch(`https://api.football-data.org/v4/matches?dateFrom=${from}&dateTo=${to}`, {
     headers: { "X-Auth-Token": Deno.env.get("FOOTBALL_DATA_KEY") ?? "" },
   });
-  if (!r.ok) { notes.push(`football-data ${day}: HTTP ${r.status}`); return []; }
+  if (!r.ok) { notes.push(`football-data: HTTP ${r.status}`); return []; }
   const j = await r.json();
+  notes.push(`football-data ${from}..${to}: ${j.resultSet?.count ?? 0} jogos (${(j.resultSet?.competitions ?? "")})`);
   return (j.matches ?? []).map((m: any) => {
     // Apostas de futebol contam os 90 minutos: se houve prolongamento, usa o resultado do tempo regulamentar.
     const sc = m.score?.regularTime ?? m.score?.fullTime ?? {};
@@ -120,10 +123,10 @@ const fetchNhl = async (day: string): Promise<Game[]> => {
 };
 
 const games = async (src: Source, day: string): Promise<Game[]> => {
-  const key = src + day;
+  const key = src === "football" ? "football" : src + day;
   if (cache.has(key)) return cache.get(key)!;
   let out: Game[] = [];
-  try { out = src === "football" ? await fetchFootball(day) : await fetchNhl(day); }
+  try { out = src === "football" ? await fetchFootball() : await fetchNhl(day); }
   catch (e) { notes.push(`${src} ${day}: ${(e as Error).message}`); }
   cache.set(key, out);
   return out;
