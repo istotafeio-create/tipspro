@@ -158,7 +158,8 @@ const nhlPicks = async (now: number): Promise<Pick[]> => {
   return out.sort((x, y) => y.edge - x.edge).slice(0, MAX_NHL);
 };
 
-Deno.serve(async () => {
+Deno.serve(async (req) => {
+  const opts = await req.json().catch(() => ({}));
   if (!KEY) return new Response("Falta o segredo FOOTBALL_DATA_KEY", { status: 500 });
   const now = Date.now();
   // Rascunhos de jogos que já começaram já não servem.
@@ -196,7 +197,7 @@ Deno.serve(async () => {
   let hockey: Pick[] = [];
   try { hockey = await nhlPicks(now); } catch (e) { notes.push(`nhl: ${(e as Error).message}`); }
 
-  const picks = [...foot, ...hockey];
+  const picks = opts.combosOnly ? [] : [...foot, ...hockey];
   // O melhor de cada dia é a "Tip do dia" (só uma por dia).
   const days = [...new Set(picks.map((p) => p.start.slice(0, 10)))];
   const hasTop = new Set<string>();
@@ -223,23 +224,30 @@ Deno.serve(async () => {
     made.push(`${p.home}-${p.away}: ${p.pick}${p.top ? " (Tip do dia)" : ""}`);
   }
 
-  // Combinada do dia: os 3 prognósticos mais prováveis de cada dia, num só bilhete.
-  for (const d of days) {
-    const legs = picks.filter((p) => p.id && p.start.slice(0, 10) === d && p.p >= 0.6).sort((a, b) => b.p - a.p).slice(0, 3);
-    if (legs.length < 3) continue;
+  // Combinada do dia: os 3 prognósticos mais prováveis de cada dia (hoje e amanhã), num só bilhete.
+  for (const d of [day(0), day(1)]) {
     const src = `combo:${d}`;
     const { count } = await db.from("tips").select("id", { count: "exact", head: true }).eq("source_id", src);
     if (count) continue;
-    const prob = legs.reduce((x, l) => x * l.p, 1);
-    const sports = [...new Set(legs.map((l) => l.sport))];
+    const { data: cand } = await db.from("tips").select("id,sport,home,away,starts_at,source_id,tip_secrets(pick,why)")
+      .eq("published", true).eq("status", "pendente").is("legs", null).not("source_id", "is", null)
+      .gte("starts_at", `${d}T00:00:00Z`).lte("starts_at", `${d}T23:59:59Z`).gt("starts_at", new Date(now + 3600000).toISOString());
+    const legs = (cand ?? []).map((t: any) => {
+      const sec = Array.isArray(t.tip_secrets) ? t.tip_secrets[0] : t.tip_secrets;
+      const m = sec?.why?.match(/dá (\d+)% de probabilidade/);
+      return { ...t, pick: sec?.pick, p: m ? Number(m[1]) / 100 : 0 };
+    }).filter((l: any) => l.pick && l.p >= 0.6 && !/^combo:/.test(l.source_id)).sort((x: any, y: any) => y.p - x.p).slice(0, 3);
+    if (legs.length < 3) continue;
+    const prob = legs.reduce((x: number, l: any) => x * l.p, 1);
+    const sports = [...new Set(legs.map((l: any) => l.sport))];
     const { data: tip, error } = await db.from("tips").insert({
       sport: sports.length === 1 ? sports[0] : "futebol", league: "Combinada do dia", home: "Combinada", away: `${legs.length} jogos`,
-      starts_at: legs.map((l) => l.start).sort()[0], type: "combinada", conf: Math.max(1, Math.min(5, Math.round(prob * 10))),
-      published: true, source_id: src, legs: legs.map((l) => l.id),
+      starts_at: legs.map((l: any) => l.starts_at).sort()[0], type: "combinada", conf: Math.max(1, Math.min(5, Math.round(prob * 10))),
+      published: true, source_id: src, legs: legs.map((l: any) => l.id),
     }).select("id").single();
     if (error) { notes.push(`combinada ${d}: ${error.message}`); continue; }
-    const pick = legs.map((l) => `${l.home} x ${l.away}: ${l.pick}`).join(" + ");
-    const why = legs.map((l) => `${l.home} x ${l.away}: ${pct(l.p)}`).join("; ") +
+    const pick = legs.map((l: any) => `${l.home} x ${l.away}: ${l.pick}`).join(" + ");
+    const why = legs.map((l: any) => `${l.home} x ${l.away}: ${pct(l.p)}`).join("; ") +
       `. Juntos, o modelo dá ${pct(prob)} de probabilidade de acertar os ${legs.length}. Odd combinada mais alta, risco maior. Prognóstico estatístico, não garante ganhos.`;
     const r = await db.from("tip_secrets").insert({ tip_id: tip.id, pick, why });
     if (r.error) { await db.from("tips").delete().eq("id", tip.id); notes.push(`combinada ${d}: ${r.error.message}`); continue; }
