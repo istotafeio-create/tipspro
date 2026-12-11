@@ -1,5 +1,5 @@
 // TipsPro: recebe os avisos de pagamento do Stripe e dá as moedas ou o VIP.
-// Precisa do segredo STRIPE_WEBHOOK_SECRET (Supabase > Edge Functions > Secrets).
+// Precisa dos segredos STRIPE_WEBHOOK_SECRET (teste) e STRIPE_WEBHOOK_SECRET_LIVE (real) em Supabase > Edge Functions > Secrets.
 import Stripe from "npm:stripe@17";
 import { createClient } from "npm:@supabase/supabase-js@2";
 
@@ -23,6 +23,10 @@ const BY_LINK: Record<string, Pack> = {
   plink_1UlZGMGycOG7reQGQkRbVlo7: P50, // teste
   plink_1UlZH9GycOG7reQGbueluIEA: P120, // teste
   plink_1UlZI4GycOG7reQGQnJqJEpv: VIP, // teste
+  plink_1UlZzvK5pyWyPLyWRuGmcDYJ: P20, // real
+  plink_1Ula0nK5pyWyPLyW5NzFNuUw: P50, // real
+  plink_1Ula1UK5pyWyPLyWPjpiGU4z: P120, // real
+  plink_1Ula2yK5pyWyPLyWIgXPafRg: VIP, // real
 };
 // Plano B: preço pago em euros (cêntimos).
 const BY_AMOUNT: Record<number, Pack> = { 199: P20, 499: P50, 999: P120, 1999: VIP };
@@ -37,14 +41,16 @@ const credit = (ev: Stripe.Event, user: string | null, customer: string | null, 
 
 Deno.serve(async (req) => {
   const sig = req.headers.get("stripe-signature");
-  const secret = Deno.env.get("STRIPE_WEBHOOK_SECRET");
-  if (!sig || !secret) return new Response("missing signature", { status: 400 });
-  let ev: Stripe.Event;
-  try {
-    ev = await stripe.webhooks.constructEventAsync(await req.text(), sig, secret, undefined, crypto);
-  } catch (e) {
-    return new Response(`bad signature: ${(e as Error).message}`, { status: 400 });
+  const secrets = [Deno.env.get("STRIPE_WEBHOOK_SECRET_LIVE"), Deno.env.get("STRIPE_WEBHOOK_SECRET")].filter(Boolean) as string[];
+  if (!sig || !secrets.length) return new Response("missing signature", { status: 400 });
+  const body = await req.text();
+  let ev: Stripe.Event | null = null;
+  let err = "";
+  for (const secret of secrets) {
+    try { ev = await stripe.webhooks.constructEventAsync(body, sig, secret, undefined, crypto); break; }
+    catch (e) { err = (e as Error).message; }
   }
+  if (!ev) return new Response(`bad signature: ${err}`, { status: 400 });
 
   if (ev.type === "checkout.session.completed" || ev.type === "checkout.session.async_payment_succeeded") {
     const s = ev.data.object as Stripe.Checkout.Session;
