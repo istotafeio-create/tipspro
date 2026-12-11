@@ -91,12 +91,16 @@ const leg = (raw: string, g: Game): boolean | null => {
 
 const ymd = (d: Date) => d.toISOString().slice(0, 10).replace(/-/g, "");
 const cache = new Map<string, Game[]>();
+const notes: string[] = [];
 const games = async (path: string, day: string): Promise<Game[]> => {
   const key = path + day;
   if (cache.has(key)) return cache.get(key)!;
   let out: Game[] = [];
   try {
-    const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/${path}/scoreboard?dates=${day}&limit=900`);
+    const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/${path}/scoreboard?dates=${day}&limit=900`, {
+      headers: { "User-Agent": "Mozilla/5.0 (compatible; TipsProBot/1.0)", Accept: "application/json" },
+    });
+    if (!r.ok) notes.push(`${path} ${day}: HTTP ${r.status}`);
     if (r.ok) {
       const j = await r.json();
       out = (j.events ?? []).map((e: any) => {
@@ -106,7 +110,7 @@ const games = async (path: string, day: string): Promise<Game[]> => {
         return { home: names(t("home")), away: names(t("away")), hs: Number(t("home").score), as: Number(t("away").score), final: !!e.status?.type?.completed };
       });
     }
-  } catch (_) { /* sem resultados desta vez */ }
+  } catch (e) { notes.push(`${path} ${day}: ${(e as Error).message}`); }
   cache.set(key, out);
   return out;
 };
@@ -145,5 +149,5 @@ Deno.serve(async () => {
     await db.from("tips").update(upd).eq("id", t.id).eq("status", "pendente");
     done.push(`${t.home}-${t.away} ${g.hs}-${g.as} ${won === null ? "?" : won ? "ganhou" : "perdeu"}`);
   }
-  return new Response(JSON.stringify({ checked: tips?.length ?? 0, done, skipped, espn: [...cache.entries()].map(([k, v]) => `${k}: ${v.length}`) }), { headers: { "Content-Type": "application/json" } });
+  return new Response(JSON.stringify({ checked: tips?.length ?? 0, done, skipped, espn: [...cache.entries()].map(([k, v]) => `${k}: ${v.length}`), notes }), { headers: { "Content-Type": "application/json" } });
 });
