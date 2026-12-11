@@ -212,7 +212,7 @@ const ticket=t=>{const ty=TYPES[t.type]||TYPES.simples,open=t.open;
  ${open&&t.why?`<p class="why">${esc(t.why)}</p>`:''}
  </div><div class="stub">
  <div class="pick">${open?`<small>Prognóstico</small><b>${esc(t.pick)}</b>`:`<small>Prognóstico bloqueado</small><b class="blur" aria-hidden="true">Equipa vence e golos</b>`}</div>
- ${t.status!=='pendente'?`<span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}</span>`:open?`<span class="res pendente">Desbloqueado</span>`:
+ ${t.status!=='pendente'?`<span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}${t.score?' · '+esc(t.score):''}</span>`:open?`<span class="res pendente">Desbloqueado</span>`:
  `<button class="unlock" data-un="${esc(t.id)}"><svg width="16" height="16"><use href="#lock"/></svg>${ty.c} <svg class="coin" width="18" height="18" style="width:18px;height:18px"><use href="#coin"/></svg></button>`}
  </div></article>`};
 const calc=list=>{const s=list.filter(t=>t.status!=='pendente'),w=s.filter(t=>t.status==='ganhou').length;return{n:s.length,w,p:s.length?Math.round(w/s.length*100):0}};
@@ -231,7 +231,7 @@ historico(){if(S.loading)return '<div class="empty">A carregar…</div>';
  <div class="stats"><div class="stat"><div class="num">${all.w}/${all.n}</div><small>Acertos no total</small><div class="meter"><i style="width:${all.p}%"></i></div></div>
  ${by.map(x=>`<div class="stat"><div class="num">${x.p}%</div><small>${SPORTS[x.k]} · ${x.w} de ${x.n}</small><div class="meter"><i style="width:${x.p}%"></i></div></div>`).join('')}</div>
  <table class="stack"><thead><tr><th>Data</th><th>Jogo</th><th>Prognóstico</th><th>Resultado</th></tr></thead><tbody>
- ${done.map(t=>`<tr><td style="white-space:nowrap">${esc(fmt(t.date))}</td><td>${esc(t.home)} vs ${esc(t.away)}<br><span class="note">${esc(SPORTS[t.sport])} · ${esc(t.league)}</span></td><td>${esc(t.pick)}</td><td><span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}</span></td></tr>`).join('')||'<tr><td colspan="4">Ainda sem resultados.</td></tr>'}
+ ${done.map(t=>`<tr><td style="white-space:nowrap">${esc(fmt(t.date))}</td><td>${esc(t.home)} vs ${esc(t.away)}<br><span class="note">${esc(SPORTS[t.sport])} · ${esc(t.league)}</span></td><td>${esc(t.pick)}</td><td><span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}${t.score?' · '+esc(t.score):''}</span></td></tr>`).join('')||'<tr><td colspan="4">Ainda sem resultados.</td></tr>'}
  </tbody></table>`},
 moedas(){if(!S.user)return `<div class="head"><h1>Moedas</h1></div>`+loginBox('Cria uma conta grátis e recebe 5 moedas para desbloquear prognósticos.');
  const bonusDone=S.profile?.bonus_day===lisbonDay();
@@ -262,7 +262,7 @@ admin(){if(!S.user)return `<div class="head"><h1>Painel de administração</h1><
  <button class="btn wide">Publicar prognóstico</button></form>
  <h2 style="font-size:32px;margin-bottom:12px">Marcar resultados</h2>
  <table class="stack"><thead><tr><th>Jogo</th><th>Prognóstico</th><th>Ações</th></tr></thead><tbody>
- ${pend.map(t=>`<tr><td>${esc(t.home)} vs ${esc(t.away)}<br><span class="note">${esc(fmt(t.date))} · ${esc(TYPES[t.type]?.n)}</span></td><td>${esc(t.pick)}</td><td><div class="row"><button class="ok" data-set="ganhou" data-id="${esc(t.id)}">Acertou</button><button class="no" data-set="perdeu" data-id="${esc(t.id)}">Falhou</button><button class="ghost" data-del="${esc(t.id)}">Apagar</button></div></td></tr>`).join('')||'<tr><td colspan="3">Sem prognósticos pendentes.</td></tr>'}
+ ${pend.map(t=>`<tr><td>${esc(t.home)} vs ${esc(t.away)}${t.score?` <b>(${esc(t.score)})</b>`:''}<br><span class="note">${esc(fmt(t.date))} · ${esc(TYPES[t.type]?.n)}</span></td><td>${esc(t.pick)}</td><td><div class="row"><button class="ok" data-set="ganhou" data-id="${esc(t.id)}">Acertou</button><button class="no" data-set="perdeu" data-id="${esc(t.id)}">Falhou</button><button class="ghost" data-del="${esc(t.id)}">Apagar</button></div></td></tr>`).join('')||'<tr><td colspan="3">Sem prognósticos pendentes.</td></tr>'}
  </tbody></table>`}};
 const route=()=>{let h=location.hash.slice(1);if(!views[h])h='prognosticos';
  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+h?'page':'false'));
