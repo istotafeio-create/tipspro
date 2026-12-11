@@ -1,0 +1,15 @@
+{
+  "name": "TipsPro - Prognósticos de Futebol, Basquetebol e Hóquei",
+  "short_name": "TipsPro",
+  "lang": "pt-PT",
+  "start_url": "./index.html#prognosticos",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c3b2c",
+  "theme_color": "#0c3b2c",
+  "categories": ["sports"],
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
