@@ -1,5 +1,6 @@
 // TipsPro: marca sozinho os prognósticos como "ganhou" ou "perdeu" quando o jogo acaba.
-// Corre de 30 em 30 minutos (pg_cron). Usa os resultados públicos da ESPN.
+// Corre de 30 em 30 minutos (pg_cron). Fontes: football-data.org (futebol, precisa do segredo FOOTBALL_DATA_KEY)
+// e a API oficial da NHL (hóquei).
 // O que não conseguir perceber (ligas sem cobertura, palpites invulgares) fica "pendente" para o admin marcar à mão.
 import { createClient } from "npm:@supabase/supabase-js@2";
 
@@ -9,12 +10,11 @@ const secretKey = (() => {
 })();
 const db = createClient(Deno.env.get("SUPABASE_URL")!, secretKey, { auth: { persistSession: false } });
 
-// Desporto/liga do TipsPro -> marcador da ESPN.
-const pathFor = (sport: string, league: string): string | null => {
-  const l = norm(league);
-  if (sport === "futebol") return "soccer/all";
-  if (sport === "basquetebol") return /\bnba\b/.test(l) ? "basketball/nba" : /wnba/.test(l) ? "basketball/wnba" : null;
-  if (sport === "hoquei") return /\bnhl\b/.test(l) ? "hockey/nhl" : null;
+// Desporto/liga do TipsPro -> fonte de resultados.
+type Source = "football" | "nhl";
+const sourceFor = (sport: string, league: string): Source | null => {
+  if (sport === "futebol") return Deno.env.get("FOOTBALL_DATA_KEY") ? "football" : null;
+  if (sport === "hoquei" && /\bnhl\b/.test(norm(league))) return "nhl";
   return null;
 };
 
@@ -89,37 +89,51 @@ const leg = (raw: string, g: Game): boolean | null => {
   return null;
 };
 
-const ymd = (d: Date) => d.toISOString().slice(0, 10).replace(/-/g, "");
+const ymd = (d: Date) => d.toISOString().slice(0, 10);
 const cache = new Map<string, Game[]>();
 const notes: string[] = [];
-const games = async (path: string, day: string): Promise<Game[]> => {
-  const key = path + day;
+const num0 = (x: unknown) => (x === null || x === undefined ? NaN : Number(x));
+
+const fetchFootball = async (day: string): Promise<Game[]> => {
+  const r = await fetch(`https://api.football-data.org/v4/matches?dateFrom=${day}&dateTo=${day}`, {
+    headers: { "X-Auth-Token": Deno.env.get("FOOTBALL_DATA_KEY") ?? "" },
+  });
+  if (!r.ok) { notes.push(`football-data ${day}: HTTP ${r.status}`); return []; }
+  const j = await r.json();
+  return (j.matches ?? []).map((m: any) => {
+    // Apostas de futebol contam os 90 minutos: se houve prolongamento, usa o resultado do tempo regulamentar.
+    const sc = m.score?.regularTime ?? m.score?.fullTime ?? {};
+    const names = (t: any) => [t?.name, t?.shortName, t?.tla].filter(Boolean);
+    return { home: names(m.homeTeam), away: names(m.awayTeam), hs: num0(sc.home), as: num0(sc.away), final: m.status === "FINISHED" };
+  });
+};
+
+const fetchNhl = async (day: string): Promise<Game[]> => {
+  const r = await fetch(`https://api-web.nhle.com/v1/score/${day}`);
+  if (!r.ok) { notes.push(`nhl ${day}: HTTP ${r.status}`); return []; }
+  const j = await r.json();
+  const names = (t: any) => [t?.name?.default, t?.placeName?.default && `${t.placeName.default} ${t?.name?.default ?? ""}`, t?.commonName?.default, t?.abbrev].filter(Boolean);
+  return (j.games ?? []).map((g: any) => ({
+    home: names(g.homeTeam), away: names(g.awayTeam), hs: num0(g.homeTeam?.score), as: num0(g.awayTeam?.score),
+    final: g.gameState === "OFF" || g.gameState === "FINAL",
+  }));
+};
+
+const games = async (src: Source, day: string): Promise<Game[]> => {
+  const key = src + day;
   if (cache.has(key)) return cache.get(key)!;
   let out: Game[] = [];
-  try {
-    const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/${path}/scoreboard?dates=${day}&limit=900`, {
-      headers: { "User-Agent": "Mozilla/5.0 (compatible; TipsProBot/1.0)", Accept: "application/json" },
-    });
-    if (!r.ok) notes.push(`${path} ${day}: HTTP ${r.status}`);
-    if (r.ok) {
-      const j = await r.json();
-      out = (j.events ?? []).map((e: any) => {
-        const c = e.competitions?.[0]?.competitors ?? [];
-        const t = (side: string) => c.find((x: any) => x.homeAway === side) ?? {};
-        const names = (x: any) => [x.team?.displayName, x.team?.shortDisplayName, x.team?.name, x.team?.location, x.team?.abbreviation].filter(Boolean);
-        return { home: names(t("home")), away: names(t("away")), hs: Number(t("home").score), as: Number(t("away").score), final: !!e.status?.type?.completed };
-      });
-    }
-  } catch (e) { notes.push(`${path} ${day}: ${(e as Error).message}`); }
+  try { out = src === "football" ? await fetchFootball(day) : await fetchNhl(day); }
+  catch (e) { notes.push(`${src} ${day}: ${(e as Error).message}`); }
   cache.set(key, out);
   return out;
 };
 
-const findGame = async (path: string, starts: Date, home: string, away: string): Promise<Game | null> => {
+const findGame = async (src: Source, starts: Date, home: string, away: string): Promise<Game | null> => {
   const days = [-1, 0, 1].map((o) => ymd(new Date(starts.getTime() + o * 86400000)));
   let best: Game | null = null, bestScore = 0;
   for (const d of days) {
-    for (const g of await games(path, d)) {
+    for (const g of await games(src, d)) {
       const sh = Math.max(...g.home.map((n) => sim(home, n))), sa = Math.max(...g.away.map((n) => sim(away, n)));
       const score = Math.min(sh, sa);
       if (score > bestScore) { best = g; bestScore = score; }
@@ -136,7 +150,7 @@ Deno.serve(async () => {
   if (error) return new Response(error.message, { status: 500 });
   const done: string[] = [], skipped: string[] = [];
   for (const t of tips ?? []) {
-    const path = pathFor(t.sport, t.league ?? "");
+    const path = sourceFor(t.sport, t.league ?? "");
     const pick = (t as any).tip_secrets?.pick ?? (t as any).tip_secrets?.[0]?.pick;
     const name = `${t.home}-${t.away}`;
     if (!path || !pick) { skipped.push(`${name}: ${!path ? "liga sem cobertura" : "sem palpite"}`); continue; }
@@ -149,5 +163,5 @@ Deno.serve(async () => {
     await db.from("tips").update(upd).eq("id", t.id).eq("status", "pendente");
     done.push(`${t.home}-${t.away} ${g.hs}-${g.as} ${won === null ? "?" : won ? "ganhou" : "perdeu"}`);
   }
-  return new Response(JSON.stringify({ checked: tips?.length ?? 0, done, skipped, espn: [...cache.entries()].map(([k, v]) => `${k}: ${v.length}`), notes }), { headers: { "Content-Type": "application/json" } });
+  return new Response(JSON.stringify({ checked: tips?.length ?? 0, done, skipped, sources: [...cache.entries()].map(([k, v]) => `${k}: ${v.length}`), notes }), { headers: { "Content-Type": "application/json" } });
 });
