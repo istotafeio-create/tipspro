@@ -48,11 +48,11 @@ begin
     'coins', (select coins from public.profiles where id = uid));
 end $$;
 
--- Todos os dias às 07:10 (UTC) cria os rascunhos de hoje e amanhã.
+-- Todos os dias às 07:00 UTC (8h em França) escolhe e publica os prognósticos de hoje e amanhã.
 select cron.unschedule(jobid) from cron.job where jobname = 'tipspro-auto-tips';
 select cron.schedule(
   'tipspro-auto-tips',
-  '10 7 * * *',
+  '0 7 * * *',
   $$ select net.http_post(
        url := 'https://ueulmxornbtwnyhtaafk.supabase.co/functions/v1/auto-tips',
        headers := '{"Content-Type":"application/json","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVldWxteG9ybmJ0d255aHRhYWZrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwMDcxODIsImV4cCI6MjExMjU4MzE4Mn0.1cCLrwFGcw_ycR1PqE16l_gFhCjXXC2J1Kjz_v5iGJE"}'::jsonb,

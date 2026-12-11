@@ -1,7 +1,7 @@
-// TipsPro: cria sozinho os prognósticos de futebol para hoje e amanhã, como RASCUNHO.
-// O admin vê-os no separador Admin e carrega em "Publicar" nos que quiser.
-// Modelo estatístico simples: golos marcados e sofridos em casa / fora (football-data.org) + distribuição de Poisson.
-// Corre uma vez por dia (pg_cron). Precisa do segredo FOOTBALL_DATA_KEY.
+// TipsPro: escolhe e PUBLICA sozinho os prognósticos de hoje e amanhã (futebol e NHL).
+// Modelo estatístico simples: golos marcados e sofridos em casa / fora + distribuição de Poisson.
+// Futebol: football-data.org (segredo FOOTBALL_DATA_KEY). Hóquei: API oficial da NHL (sem chave).
+// Corre todos os dias às 8h de França (pg_cron).
 import { createClient } from "npm:@supabase/supabase-js@2";
 
 const secretKey = (() => {
@@ -15,7 +15,8 @@ const LEAGUES: Record<string, string> = {
   PPL: "Liga Portugal", PL: "Premier League", ELC: "Championship", PD: "LaLiga", SA: "Serie A",
   BL1: "Bundesliga", FL1: "Ligue 1", DED: "Eredivisie", CL: "Liga dos Campeões", BSA: "Brasileirão",
 };
-const MAX_NEW = 10;      // prognósticos novos por dia, no máximo
+const MAX_NEW = 8;       // prognósticos de futebol novos por dia, no máximo
+const MAX_NHL = 3;       // prognósticos de hóquei novos por dia, no máximo
 const MIN_GAMES = 4;     // cada equipa tem de ter jogado pelo menos isto
 const SHRINK = 3;        // puxa equipas com poucos jogos para a média da liga
 
@@ -98,6 +99,64 @@ const analyse = (m: any, t: Table) => {
   return { home, away, pick: best.pick, why, conf, edge: best.edge };
 };
 
+type Pick = { home: string; away: string; pick: string; why: string; conf: number; edge: number;
+  sport: string; league: string; start: string; source: string; top?: boolean };
+
+// ---------- Hóquei (NHL) ----------
+const nhlJson = async (path: string) => {
+  const r = await fetch(`https://api-web.nhle.com/v1/${path}`, { redirect: "follow" });
+  if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+  return await r.json();
+};
+const nhlPicks = async (now: number): Promise<Pick[]> => {
+  const st = await nhlJson("standings/now");
+  const teams = new Map<string, any>((st.standings ?? []).map((t: any) => [t.teamAbbrev?.default, t]));
+  let hg = 0, hn = 0, ag = 0, an = 0;
+  for (const t of teams.values()) { hg += t.homeGoalsFor; hn += t.homeGamesPlayed; ag += t.roadGoalsFor; an += t.roadGamesPlayed; }
+  const H = hn ? hg / hn : 3.2, A = an ? ag / an : 2.9, K = 5;
+  const sch = await nhlJson(`schedule/${new Date(now).toISOString().slice(0, 10)}`);
+  const games = (sch.gameWeek ?? []).flatMap((d: any) => d.games ?? []).filter((g: any) => {
+    const t = new Date(g.startTimeUTC).getTime();
+    return g.gameType === 2 && g.gameState === "FUT" && t > now + 3600000 && t < now + 48 * 3600000;
+  });
+  const ids = games.map((g: any) => `nhl:${g.id}`);
+  const { data: have } = ids.length ? await db.from("tips").select("source_id").in("source_id", ids) : { data: [] as any[] };
+  const seen = new Set((have ?? []).map((x: any) => x.source_id));
+  const out: Pick[] = [];
+  for (const g of games) {
+    if (seen.has(`nhl:${g.id}`)) continue;
+    const h = teams.get(g.homeTeam?.abbrev), a = teams.get(g.awayTeam?.abbrev);
+    if (!h || !a || h.homeGamesPlayed < 4 || a.roadGamesPlayed < 4) continue;
+    const attH = (h.homeGoalsFor + K * H) / (h.homeGamesPlayed + K) / H, defH = (h.homeGoalsAgainst + K * A) / (h.homeGamesPlayed + K) / A;
+    const attA = (a.roadGoalsFor + K * A) / (a.roadGamesPlayed + K) / A, defA = (a.roadGoalsAgainst + K * H) / (a.roadGamesPlayed + K) / H;
+    const lh = H * attH * defA, la = A * attA * defH;
+    let pH = 0, pD = 0, pA = 0, pO = 0;
+    for (let i = 0; i <= 12; i++) for (let j = 0; j <= 12; j++) {
+      const p = pois(lh, i) * pois(la, j);
+      if (i > j) pH += p; else if (i === j) pD += p; else pA += p;
+      if (i + j > 5.5) pO += p;
+    }
+    // Empate no fim do tempo regulamentar vai a prolongamento: a casa ganha um pouco mais de metade.
+    const wH = pH + pD * 0.52, wA = pA + pD * 0.48;
+    const home = `${g.homeTeam.placeName?.default ?? ""} ${g.homeTeam.commonName?.default ?? ""}`.trim();
+    const away = `${g.awayTeam.placeName?.default ?? ""} ${g.awayTeam.commonName?.default ?? ""}`.trim();
+    const cands = [
+      { pick: `${home} vence (incl. prolongamento)`, p: wH, edge: wH - 0.60, label: `vitória dos ${home}` },
+      { pick: `${away} vence (incl. prolongamento)`, p: wA, edge: wA - 0.56, label: `vitória dos ${away}` },
+      { pick: "Mais de 5,5", p: pO, edge: pO - 0.60, label: "mais de 5,5 golos" },
+      { pick: "Menos de 5,5", p: 1 - pO, edge: 1 - pO - 0.62, label: "menos de 5,5 golos" },
+    ];
+    const best = cands.filter((c) => c.edge > 0).sort((x, y) => y.edge - x.edge)[0];
+    if (!best) continue;
+    const why = `${home} (${h.leagueSequence}.º da NHL) em casa: marca ${fmt1(h.homeGoalsFor / h.homeGamesPlayed)} e sofre ${fmt1(h.homeGoalsAgainst / h.homeGamesPlayed)} golos por jogo. ` +
+      `${away} (${a.leagueSequence}.º) fora: marca ${fmt1(a.roadGoalsFor / a.roadGamesPlayed)} e sofre ${fmt1(a.roadGoalsAgainst / a.roadGamesPlayed)}. ` +
+      `O modelo estima ${fmt1(lh)} golos para ${home} e ${fmt1(la)} para ${away}, e dá ${pct(best.p)} de probabilidade a ${best.label}. Prognóstico estatístico, não garante ganhos.`;
+    out.push({ home, away, pick: best.pick, why, conf: Math.max(1, Math.min(5, Math.round(2.5 + best.edge * 15))), edge: best.edge,
+      sport: "hoquei", league: "NHL", start: g.startTimeUTC, source: `nhl:${g.id}` });
+  }
+  return out.sort((x, y) => y.edge - x.edge).slice(0, MAX_NHL);
+};
+
 Deno.serve(async () => {
   if (!KEY) return new Response("Falta o segredo FOOTBALL_DATA_KEY", { status: 500 });
   const now = Date.now();
@@ -127,26 +186,39 @@ Deno.serve(async () => {
   const tables = new Map<string, Table>();
   for (const c of codes) { const t = await standings(c); if (t) tables.set(c, t); }
 
-  const picks = todo.map((m: any) => {
+  const foot = todo.map((m: any) => {
     const t = tables.get(m.competition.code); if (!t) return null;
-    const a = analyse(m, t); return a ? { m, ...a } : null;
-  }).filter(Boolean).sort((a: any, b: any) => b.edge - a.edge).slice(0, MAX_NEW) as any[];
+    const a = analyse(m, t);
+    return a ? { ...a, sport: "futebol", league: LEAGUES[m.competition.code], start: m.utcDate, source: `fd:${m.id}` } : null;
+  }).filter(Boolean).sort((a: any, b: any) => b.edge - a.edge).slice(0, MAX_NEW) as Pick[];
 
-  // O melhor de cada dia é a "Tip do dia".
-  const topOfDay = new Set<string>();
-  for (const p of picks) { const d = p.m.utcDate.slice(0, 10); if (![...topOfDay].some((x) => x.startsWith(d))) topOfDay.add(`${d}|${p.m.id}`); }
+  let hockey: Pick[] = [];
+  try { hockey = await nhlPicks(now); } catch (e) { notes.push(`nhl: ${(e as Error).message}`); }
+
+  const picks = [...foot, ...hockey];
+  // O melhor de cada dia é a "Tip do dia" (só uma por dia).
+  const days = [...new Set(picks.map((p) => p.start.slice(0, 10)))];
+  const hasTop = new Set<string>();
+  for (const d of days) {
+    const { count } = await db.from("tips").select("id", { count: "exact", head: true }).eq("type", "dia")
+      .gte("starts_at", `${d}T00:00:00Z`).lt("starts_at", `${d}T23:59:59Z`);
+    if (count) hasTop.add(d);
+  }
+  for (const p of [...picks].sort((a, b) => b.edge - a.edge)) {
+    const d = p.start.slice(0, 10);
+    if (!hasTop.has(d)) { hasTop.add(d); p.top = true; }
+  }
 
   const made: string[] = [];
   for (const p of picks) {
-    const isTop = topOfDay.has(`${p.m.utcDate.slice(0, 10)}|${p.m.id}`);
     const { data: tip, error } = await db.from("tips").insert({
-      sport: "futebol", league: LEAGUES[p.m.competition.code], home: p.home, away: p.away,
-      starts_at: p.m.utcDate, type: isTop ? "dia" : "simples", conf: p.conf, published: false, source_id: `fd:${p.m.id}`,
+      sport: p.sport, league: p.league, home: p.home, away: p.away, starts_at: p.start,
+      type: p.top ? "dia" : "simples", conf: p.conf, published: true, source_id: p.source,
     }).select("id").single();
     if (error) { notes.push(`${p.home}-${p.away}: ${error.message}`); continue; }
     const r = await db.from("tip_secrets").insert({ tip_id: tip.id, pick: p.pick, why: p.why });
     if (r.error) { await db.from("tips").delete().eq("id", tip.id); notes.push(`${p.home}-${p.away}: ${r.error.message}`); continue; }
-    made.push(`${p.home}-${p.away}: ${p.pick}`);
+    made.push(`${p.home}-${p.away}: ${p.pick}${p.top ? " (Tip do dia)" : ""}`);
   }
   return new Response(JSON.stringify({ matches: matches.length, new: todo.length, leagues: [...tables.keys()], made, notes }),
     { headers: { "Content-Type": "application/json" } });
