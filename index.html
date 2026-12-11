@@ -151,7 +151,7 @@ footer b{color:var(--ink)}
 </section>
 
 <footer>
-<p><b>18+ | Joga com responsabilidade.</b> Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em Portugal: SICAD, linha 1414).</p>
+<p><b>18+ | Joga com responsabilidade.</b> Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).</p>
 <p>As moedas ficam guardadas na tua conta e não têm valor monetário. Os palpites publicados até 13/12/2026 são exemplos.</p>
 </footer>
 
@@ -175,6 +175,7 @@ const SPORTS={futebol:'Futebol',basquetebol:'Basquetebol',hoquei:'Hóquei no gel
 const TYPES={simples:{n:'Simples',c:1},combinada:{n:'Combinada',c:2},dia:{n:'Tip do dia',c:3}};
 const PACKS=[{id:'p20',coins:20,price:'1,99 €'},{id:'p50',coins:50,price:'4,99 €',hot:1,label:'Mais escolhido'},{id:'p120',coins:120,price:'9,99 €',label:'+20% bónus'},{id:'vip',coins:0,price:'19,99 €/mês',vip:1,label:'VIP: tudo desbloqueado'}];
 // Links de pagamento do Stripe (criados no painel do Stripe). Vazio = botão mostra "em breve".
+const PORTAL='https://billing.stripe.com/p/login/bJe4gAff65V123L0qx87K00';
 const PAY_LINKS={p20:'https://buy.stripe.com/5kQcN6ff6erx4bTflr87K08',p50:'https://buy.stripe.com/14A5kEaYQbfl5fXgpv87K09',p120:'https://buy.stripe.com/14A14ogjagzF5fXehn87K0a',vip:'https://buy.stripe.com/7sYdRa7MEerx5fX6OV87K0b'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
@@ -239,6 +240,7 @@ moedas(){if(!S.user)return `<div class="head"><h1>Moedas</h1></div>`+loginBox('C
  <div class="num">${p.vip?'VIP':`<svg class="coin" style="width:36px;height:36px"><use href="#coin"/></svg>${p.coins}`}</div>
  <div class="price">${p.price}</div><span class="note">${p.vip?'Todos os prognósticos abertos durante 30 dias.':`Desbloqueia até ${p.coins} prognósticos simples.`}</span>
  <button data-buy="${p.id}" ${p.vip&&isVip()?'disabled':''}>${p.vip&&isVip()?'Ativo':'Comprar'}</button></div>`).join('')}</div>
+ <p class="note" style="margin-top:14px">${isVip()?'<b>Tens o VIP ativo.</b> ':'Já tens VIP? '}<a href="${PORTAL}" target="_blank" rel="noopener" style="color:inherit;font-weight:600">Gerir ou cancelar o VIP</a> (entra com o email que usaste no pagamento; o VIP fica ativo até ao fim do mês já pago).</p>
  <h2 style="font-size:32px;margin-top:32px">Moedas grátis</h2>
  <div class="free"><div><span><b>Bónus diário</b><br><span class="note">+2 moedas por dia</span></span><button id="bonus" ${bonusDone?'disabled':''}>${bonusDone?'Volta amanhã':'Receber'}</button></div>
  <div><span><b>Convidar amigos</b><br><span class="note">Partilha o TipsPro com quem gosta de desporto</span></span><button id="invite">Copiar convite</button></div></div>
