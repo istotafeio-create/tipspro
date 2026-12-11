@@ -23,6 +23,9 @@
 <meta name="theme-color" content="#060a13">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -153,6 +156,26 @@ main{max-width:1240px;margin:auto;padding:28px max(4vw,16px) 40px}
 .steps p{margin:6px 0 0;color:var(--mute);font-size:14.5px}
 .trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;color:var(--mute);font-size:13.5px}
 .trust span::before{content:"✓ ";color:var(--acc);font-weight:700}
+
+/* App */
+.app{position:relative;overflow:hidden;margin-top:48px;border-radius:26px;border:1px solid var(--line2);padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1.3fr .7fr;gap:24px;align-items:center;
+ background:radial-gradient(600px 300px at 100% 100%,rgba(46,232,143,.18),transparent 70%),linear-gradient(135deg,var(--card2),var(--card));box-shadow:var(--sh)}
+.app h2{font-size:clamp(32px,4.5vw,48px);text-transform:uppercase;font-weight:800;margin:14px 0 10px}
+.app p{color:var(--mute);margin:0 0 20px;max-width:46ch}
+.app .row{align-items:center;gap:12px}
+.store{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:6px 16px;border-radius:14px;background:#000;border:1px solid var(--line2);color:var(--ink)}
+.store svg{width:24px;height:24px}
+.store small{display:block;font-size:10.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.5px;line-height:1.1}
+.store b{display:block;font:700 17px/1.1 Inter}
+.phone{justify-self:center;width:190px;height:360px;border-radius:34px;padding:12px;background:#02040a;border:2px solid rgba(255,255,255,.16);box-shadow:0 30px 60px -20px rgba(0,0,0,.9),0 0 0 6px rgba(255,255,255,.03);transform:rotate(6deg);display:flex;flex-direction:column;gap:8px}
+.phone .ph-top{display:flex;align-items:center;gap:6px;font:800 15px/1 "Barlow Condensed"}.phone .ph-top i{color:var(--acc);font-style:normal}
+.phone .mark{width:24px;height:24px;border-radius:7px;font-size:11px}
+.phone .mini{border-radius:12px;background:var(--card2);border:1px solid var(--line);padding:9px;display:grid;gap:6px}
+.phone .mini.g{border-color:rgba(255,201,64,.5)}
+.phone .mini span{height:7px;border-radius:4px;background:rgba(255,255,255,.12)}.phone .mini span:first-child{width:60%}
+.phone .mini em{height:22px;border-radius:7px;background:linear-gradient(135deg,var(--acc),var(--acc2));width:55%;justify-self:end}
+.phone .mini.g em{background:linear-gradient(135deg,var(--gold),var(--gold2))}
+@media(max-width:760px){.app{grid-template-columns:1fr}.phone{display:none}}
 
 /* Estatísticas e tabelas */
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-bottom:22px}
@@ -354,7 +377,12 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  <div><i>1</i><b>Cria conta grátis</b><p>Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.</p></div>
  <div><i>2</i><b>Abre os prognósticos</b><p>Simples por 1 moeda, Combinada por 2, Tip do dia por 3. Ou VIP com tudo aberto.</p></div>
  <div><i>3</i><b>Acompanha os resultados</b><p>Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.</p></div></div>
- <div class="trust"><span>Prognósticos novos todos os dias</span><span>Histórico público e verificado</span><span>Pagamento seguro com Stripe</span><span>Cancelas o VIP quando quiseres</span></div></section>`},
+ <div class="trust"><span>Prognósticos novos todos os dias</span><span>Histórico público e verificado</span><span>Pagamento seguro com Stripe</span><span>Cancelas o VIP quando quiseres</span></div></section>
+ ${isApp?'':`<section class="app"><div><span class="kicker">App grátis</span><h2>Leva o TipsPro no bolso</h2>
+ <p>Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.</p>
+ <div class="row"><button class="btn big" data-install>Instalar a app</button>
+ <span class="store" title="A app na Google Play está a caminho"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l10.4-9.2L5 2.3c-.5-.3-1 0-1 .5z" fill="#2ee88f"/><path d="M15.3 12.6l3.4 1.9c.8.4.8 1.6 0 2l-3.4 1.9-2.5-2.9z" fill="#ffc940" transform="translate(0 -3.4)"/><path d="M5 21.7l10.3-9.1 2.6 2.6L6 22c-.4.2-.8 0-1-.3z" fill="#ff5a62"/><path d="M5 2.3l10.3 9.1 2.6-2.6L6 2c-.4-.2-.8 0-1 .3z" fill="#3b82f6"/></svg><span><small>Em breve na</small><b>Google Play</b></span></span></div></div>
+ <div class="phone" aria-hidden="true"><div class="ph-top"><span class="mark">TP</span>Tips<i>Pro</i></div><div class="mini g"><span></span><span></span><em></em></div><div class="mini"><span></span><span></span><em></em></div><div class="mini"><span></span><span></span><em></em></div><div class="mini"><span></span><span></span><em></em></div></div></section>`}`},
 historico(){if(S.loading)return '<div class="empty">A carregar…</div>';
  const done=S.tips.filter(t=>t.status!=='pendente').sort((a,b)=>b.date.localeCompare(a.date)),all=calc(S.tips);
  const by=Object.keys(SPORTS).map(k=>({k,...calc(S.tips.filter(t=>t.sport===k))})).filter(x=>x.n);
@@ -430,8 +458,16 @@ const buy=id=>{const p=PACKS.find(x=>x.id===id),link=PAY_LINKS[id];
 // Depois de pagar, o Stripe devolve a pessoa a /?pago=1. As moedas chegam pelo aviso do Stripe, por isso verificamos algumas vezes.
 const afterPay=()=>{if(!/[?&]pago=1/.test(location.search))return;history.replaceState(null,'',location.pathname+'#moedas');toast('Pagamento recebido! A atualizar a tua conta…');
  const c0=coins(),v0=isVip();let n=0;const tick=async()=>{await loadMe();showCoins(true);route();if((coins()!==c0||isVip()!==v0)){toast('Já está na tua conta!');return}if(++n<10)setTimeout(tick,3000)};setTimeout(tick,1500)};
+// Instalar a app (PWA): no Android/computador usa o pedido do navegador; no iPhone explica os passos.
+let installEvt=null;const isApp=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e});
+window.addEventListener('appinstalled',()=>{installEvt=null;toast('App instalada!')});
+const installApp=async()=>{if(installEvt){installEvt.prompt();await installEvt.userChoice.catch(()=>{});installEvt=null;return}
+ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+ dialog(`<h2>Instalar a app</h2>${ios?'<p>No iPhone, abre o site no <b>Safari</b>, carrega em <b>Partilhar</b> (o quadrado com a seta para cima) e depois em <b>Adicionar ao ecrã principal</b>.</p>':'<p><b>Android:</b> abre o site no Chrome, carrega nos <b>3 pontos</b> em cima à direita e escolhe <b>Instalar app</b> ou <b>Adicionar ao ecrã principal</b>.</p><p><b>Computador:</b> carrega no ícone de instalar, à direita da barra de endereço.</p>'}<div class="row"><button class="ghost" data-close>Fechar</button></div>`)};
 const busy=(b,on)=>{if(b){b.disabled=on}};
 document.addEventListener('click',async e=>{const b=e.target.closest('button,[data-close]');if(!b)return;const d=b.dataset;
+ if('install' in d){installApp();return}
  if(d.un){busy(b,true);await unlock(d.un);busy(b,false)}
  else if(d.f){filter=d.f;route()}
  else if(d.buy)buy(d.buy);
