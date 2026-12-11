@@ -226,7 +226,7 @@ prognosticos(){if(S.loading)return '<div class="empty">A carregar prognósticos�
  const up=S.tips.filter(t=>t.status==='pendente'&&localDay(new Date(t.date))>=day0&&(filter==='todos'||t.sport===filter)).sort((a,b)=>a.date.localeCompare(b.date));
  const r=calc(S.tips);
  return `<div class="head"><h1>Jogos de hoje e de amanhã</h1><div class="chips">${['todos',...Object.keys(SPORTS)].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${k==='todos'?'Todos':SPORTS[k]}</button>`).join('')}</div></div>
- <p class="note" style="margin:-6px 0 16px">${r.p}% de acertos em ${r.n} prognósticos fechados · Simples 1 moeda, Combinada 2, Tip do dia 3 · Horas de Portugal · Prognósticos de modelo estatístico revistos pela equipa, sem garantia de ganhos</p>
+ <p class="note" style="margin:-6px 0 16px">${r.n?`${r.p}% de acertos em ${r.n} prognósticos fechados · `:''}Simples 1 moeda, Combinada 2, Tip do dia 3 · Horas de Portugal · Prognósticos escolhidos todos os dias às 8h por um modelo estatístico, sem garantia de ganhos</p>
  ${up.length?`<div class="grid">${up.map(ticket).join('')}</div>`:`<div class="empty">${filter==='tenis'?'O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.':'Ainda não há prognósticos para este desporto. Volta mais logo.'}</div>`}`},
 historico(){if(S.loading)return '<div class="empty">A carregar…</div>';
  const done=S.tips.filter(t=>t.status!=='pendente').sort((a,b)=>b.date.localeCompare(a.date)),all=calc(S.tips);
