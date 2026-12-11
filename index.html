@@ -358,11 +358,11 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
 historico(){if(S.loading)return '<div class="empty">A carregar…</div>';
  const done=S.tips.filter(t=>t.status!=='pendente').sort((a,b)=>b.date.localeCompare(a.date)),all=calc(S.tips);
  const by=Object.keys(SPORTS).map(k=>({k,...calc(S.tips.filter(t=>t.sport===k))})).filter(x=>x.n);
- return `<div class="head"><h1>${all.p}% de acertos</h1><span class="note">Todos os prognósticos fechados ficam públicos e gratuitos.</span></div>
+ return `<div class="head"><h1>${all.n?all.p+'% de acertos':'Histórico de resultados'}</h1><span class="note">Todos os prognósticos fechados ficam públicos e gratuitos.</span></div>
  <div class="stats"><div class="stat"><div class="num">${all.w}/${all.n}</div><small>Acertos no total</small><div class="meter"><i style="width:${all.p}%"></i></div></div>
  ${by.map(x=>`<div class="stat"><div class="num">${x.p}%</div><small>${SPORTS[x.k]} · ${x.w} de ${x.n}</small><div class="meter"><i style="width:${x.p}%"></i></div></div>`).join('')}</div>
  <table class="stack"><thead><tr><th>Data</th><th>Jogo</th><th>Prognóstico</th><th>Resultado</th></tr></thead><tbody>
- ${done.map(t=>`<tr><td style="white-space:nowrap">${esc(fmt(t.date))}</td><td>${esc(gname(t))}<br><span class="note">${esc(t.legs?.length?'Combinada do dia':SPORTS[t.sport]+' · '+t.league)}</span></td><td>${esc(t.pick)}</td><td><span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}${t.score?' · '+esc(t.score):''}</span></td></tr>`).join('')||'<tr><td colspan="4">Ainda sem resultados.</td></tr>'}
+ ${done.map(t=>`<tr><td style="white-space:nowrap">${esc(fmt(t.date))}</td><td>${esc(gname(t))}<br><span class="note">${esc(t.legs?.length?'Combinada do dia':SPORTS[t.sport]+' · '+t.league)}</span></td><td>${esc(t.pick)}</td><td><span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}${t.score?' · '+esc(t.score):''}</span></td></tr>`).join('')||'<tr><td colspan="4">Ainda sem resultados. Os jogos de hoje e de amanhã aparecem aqui sozinhos quando acabarem.</td></tr>'}
  </tbody></table>`},
 moedas(){if(!S.user)return `<div class="head"><h1>Moedas</h1></div>`+loginBox('Cria uma conta grátis e recebe 5 moedas para desbloquear prognósticos.');
  const bonusDone=S.profile?.bonus_day===lisbonDay();
