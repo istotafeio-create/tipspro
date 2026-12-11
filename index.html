@@ -175,7 +175,7 @@ const SPORTS={futebol:'Futebol',basquetebol:'Basquetebol',hoquei:'Hóquei no gel
 const TYPES={simples:{n:'Simples',c:1},combinada:{n:'Combinada',c:2},dia:{n:'Tip do dia',c:3}};
 const PACKS=[{id:'p20',coins:20,price:'1,99 €'},{id:'p50',coins:50,price:'4,99 €',hot:1,label:'Mais escolhido'},{id:'p120',coins:120,price:'9,99 €',label:'+20% bónus'},{id:'vip',coins:0,price:'19,99 €/mês',vip:1,label:'VIP: tudo desbloqueado'}];
 // Links de pagamento do Stripe (criados no painel do Stripe). Vazio = botão mostra "em breve".
-const PAY_LINKS={p20:'',p50:'',p120:'',vip:''};
+const PAY_LINKS={p20:'https://buy.stripe.com/test_5kQ5kD74LfVM2pz1AmdZ600',p50:'https://buy.stripe.com/test_cNi28r88P24Wggp92OdZ601',p120:'https://buy.stripe.com/test_8x228r74L8tkggp0widZ602',vip:'https://buy.stripe.com/test_8x228r88P7pge8h7YKdZ603'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 const localDay=(d=new Date())=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
