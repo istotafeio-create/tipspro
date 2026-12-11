@@ -197,7 +197,8 @@ const fmt=s=>{const d=new Date(s);const today=localDay(),tom=localDay(new Date(D
 const secretOf=t=>Array.isArray(t.tip_secrets)?t.tip_secrets[0]:t.tip_secrets;
 const loadTips=async()=>{const {data,error}=await sb.from('tips').select('*, tip_secrets(pick,why)').order('starts_at');
  if(error){toast('Não foi possível carregar os prognósticos');return}
- S.tips=data.map(t=>{const s=secretOf(t);return{...t,date:t.starts_at,pick:s?.pick,why:s?.why,open:!!s}})};
+ const all=data.map(t=>{const s=secretOf(t);return{...t,date:t.starts_at,pick:s?.pick,why:s?.why,open:!!s}});
+ S.tips=all.filter(t=>t.published!==false);S.drafts=all.filter(t=>t.published===false)};
 const loadMe=async()=>{if(!S.user){S.profile=null;S.log=[];return}
  const [p,l]=await Promise.all([sb.from('profiles').select('*').eq('id',S.user.id).maybeSingle(),
   sb.from('coin_ledger').select('delta,reason,created_at').order('created_at',{ascending:false}).limit(10)]);
@@ -222,7 +223,7 @@ prognosticos(){if(S.loading)return '<div class="empty">A carregar prognósticos�
  const up=S.tips.filter(t=>t.status==='pendente'&&(filter==='todos'||t.sport===filter)).sort((a,b)=>a.date.localeCompare(b.date));
  const r=calc(S.tips);
  return `<div class="head"><h1>Jogos de hoje e do fim de semana</h1><div class="chips">${['todos',...Object.keys(SPORTS)].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${k==='todos'?'Todos':SPORTS[k]}</button>`).join('')}</div></div>
- <p class="note" style="margin:-6px 0 16px">${r.p}% de acertos em ${r.n} prognósticos fechados · Simples 1 moeda, Combinada 2, Tip do dia 3 · Horas de Portugal</p>
+ <p class="note" style="margin:-6px 0 16px">${r.p}% de acertos em ${r.n} prognósticos fechados · Simples 1 moeda, Combinada 2, Tip do dia 3 · Horas de Portugal · Prognósticos de modelo estatístico revistos pela equipa, sem garantia de ganhos</p>
  ${up.length?`<div class="grid">${up.map(ticket).join('')}</div>`:`<div class="empty">${filter==='tenis'?'O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.':'Ainda não há prognósticos para este desporto. Volta mais logo.'}</div>`}`},
 historico(){if(S.loading)return '<div class="empty">A carregar…</div>';
  const done=S.tips.filter(t=>t.status!=='pendente').sort((a,b)=>b.date.localeCompare(a.date)),all=calc(S.tips);
@@ -249,7 +250,15 @@ moedas(){if(!S.user)return `<div class="head"><h1>Moedas</h1></div>`+loginBox('C
 admin(){if(!S.user)return `<div class="head"><h1>Painel de administração</h1></div>`+loginBox('Entra com a tua conta de administrador.');
  if(!S.profile?.is_admin)return `<div class="head"><h1>Painel de administração</h1></div><div class="empty">Esta conta não é de administrador.</div>`;
  const pend=S.tips.filter(t=>t.status==='pendente').sort((a,b)=>a.date.localeCompare(b.date));
+ const dr=(S.drafts||[]).sort((a,b)=>a.date.localeCompare(b.date));
  return `<div class="head"><h1>Painel de administração</h1></div>
+ <h2 style="font-size:32px;margin-bottom:6px">Rascunhos automáticos</h2>
+ <p class="note" style="margin-top:0">Criados todos os dias às 8h10 (hora de França) pelo modelo estatístico. Só aparecem no site depois de publicares.</p>
+ ${dr.length?`<div class="row" style="margin-bottom:10px"><button class="ok" data-pub="all">Publicar todos (${dr.length})</button></div>`:''}
+ <table class="stack" style="margin-bottom:32px"><thead><tr><th>Jogo</th><th>Prognóstico</th><th>Ações</th></tr></thead><tbody>
+ ${dr.map(t=>`<tr><td>${esc(t.home)} vs ${esc(t.away)}<br><span class="note">${esc(fmt(t.date))} · ${esc(t.league)} · ${esc(TYPES[t.type]?.n)} · ${stars(+t.conf||3)}</span></td><td><b>${esc(t.pick)}</b><br><span class="note">${esc(t.why)}</span></td><td><div class="row"><button class="ok" data-pub="${esc(t.id)}">Publicar</button><button class="ghost" data-del="${esc(t.id)}">Apagar</button></div></td></tr>`).join('')||'<tr><td colspan="3">Sem rascunhos. Os próximos chegam amanhã de manhã.</td></tr>'}
+ </tbody></table>
+ <h2 style="font-size:32px;margin-bottom:12px">Novo prognóstico</h2>
  <form class="admin" id="addF">
  <label>Desporto<select name="sport">${Object.entries(SPORTS).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></label>
  <label>Liga<input name="league" required placeholder="Liga Portugal"></label>
@@ -308,6 +317,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button,[da
  else if(b.id==='invite'){const txt='Junta-te ao TipsPro: prognósticos de futebol, basquetebol e hóquei, com 5 moedas grátis para começar. https://www.tipsprobet.com';
   (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast('Convite copiado'),()=>dialog(`<h2>Convite</h2><p>${esc(txt)}</p><button class="ghost" data-close>Fechar</button>`))}
  else if(d.set){busy(b,true);const {error}=await sb.from('tips').update({status:d.set}).eq('id',d.id);if(error){toast('Erro ao guardar');busy(b,false);return}await loadTips();route();toast('Resultado guardado')}
+ else if(d.pub){busy(b,true);const q=sb.from('tips').update({published:true});const {error}=await (d.pub==='all'?q.eq('published',false):q.eq('id',d.pub));if(error){toast('Erro ao publicar');busy(b,false);return}await loadTips();route();toast(d.pub==='all'?'Rascunhos publicados':'Prognóstico publicado')}
  else if(d.del){if(!confirm('Apagar este prognóstico?'))return;const {error}=await sb.from('tips').delete().eq('id',d.del);if(error){toast('Erro ao apagar');return}await loadTips();route();toast('Prognóstico apagado')}
 });
 document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,btn=f.querySelector('button');
