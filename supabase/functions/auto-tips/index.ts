@@ -105,7 +105,11 @@ Deno.serve(async () => {
   await db.from("tips").delete().eq("published", false).lt("starts_at", new Date(now).toISOString());
 
   const day = (o: number) => new Date(now + o * 86400000).toISOString().slice(0, 10);
-  const j = await api(`matches?dateFrom=${day(0)}&dateTo=${day(1)}`);
+  // dateTo não inclui o próprio dia, por isso vai até depois de amanhã.
+  const j = await api(`matches?dateFrom=${day(0)}&dateTo=${day(2)}`);
+  const st: Record<string, number> = {};
+  for (const m of j?.matches ?? []) st[m.status] = (st[m.status] ?? 0) + 1;
+  notes.push(`football-data ${day(0)}..${day(2)}: ${JSON.stringify(st)}`);
   const matches = (j?.matches ?? []).filter((m: any) =>
     (m.status === "SCHEDULED" || m.status === "TIMED") && LEAGUES[m.competition?.code] &&
     new Date(m.utcDate).getTime() > now + 3600000);
