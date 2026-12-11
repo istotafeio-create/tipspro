@@ -174,6 +174,8 @@ const sb=window.supabase.createClient(SB_URL,SB_KEY);
 const SPORTS={futebol:'Futebol',basquetebol:'Basquetebol',hoquei:'Hóquei no gelo',tenis:'Ténis'};
 const TYPES={simples:{n:'Simples',c:1},combinada:{n:'Combinada',c:2},dia:{n:'Tip do dia',c:3}};
 const PACKS=[{id:'p20',coins:20,price:'1,99 €'},{id:'p50',coins:50,price:'4,99 €',hot:1,label:'Mais escolhido'},{id:'p120',coins:120,price:'9,99 €',label:'+20% bónus'},{id:'vip',coins:0,price:'19,99 €/mês',vip:1,label:'VIP: tudo desbloqueado'}];
+// Links de pagamento do Stripe (criados no painel do Stripe). Vazio = botão mostra "em breve".
+const PAY_LINKS={p20:'',p50:'',p120:'',vip:''};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 const localDay=(d=new Date())=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
@@ -199,7 +201,7 @@ const loadMe=async()=>{if(!S.user){S.profile=null;S.log=[];return}
  const [p,l]=await Promise.all([sb.from('profiles').select('*').eq('id',S.user.id).maybeSingle(),
   sb.from('coin_ledger').select('delta,reason,created_at').order('created_at',{ascending:false}).limit(10)]);
  S.profile=p.data;S.log=l.data||[]};
-const refresh=async()=>{await Promise.all([loadTips(),loadMe()]);S.loading=false;showCoins();route()};
+const refresh=async()=>{await Promise.all([loadTips(),loadMe()]);S.loading=false;showCoins();route();if(!refresh.done&&S.user){refresh.done=1;afterPay()}};
 const stars=n=>'★'.repeat(n)+'<span style="opacity:.25">'+'★'.repeat(5-n)+'</span>';
 const ticket=t=>{const ty=TYPES[t.type]||TYPES.simples,open=t.open;
  return `<article class="tk"><div class="main">
@@ -281,8 +283,12 @@ const unlock=async id=>{if(!S.user){loginDlg('signup');return}
  if(error){toast(/not_enough/.test(error.message)?'Não tens moedas suficientes':'Não foi possível desbloquear');return}
  Object.assign(t,{pick:data.pick,why:data.why,open:true});S.profile.coins=data.coins;
  loadMe().then(()=>showCoins());showCoins(true);route();toast(`Desbloqueado por ${c} moeda${c>1?'s':''}`)};
-const buy=id=>{const p=PACKS.find(x=>x.id===id);
- dialog(`<h2>${p.vip?'Assinar VIP':`Comprar ${p.coins} moedas`}</h2><p>Total: <b>${p.price}</b></p><p class="note">Os pagamentos com cartão e MB WAY estão a ser ativados e chegam muito em breve. Até lá, usa o bónus diário para ganhar moedas grátis.</p><div class="row"><button class="ghost" data-close>Fechar</button></div>`)};
+const buy=id=>{const p=PACKS.find(x=>x.id===id),link=PAY_LINKS[id];
+ if(!link){dialog(`<h2>${p.vip?'Assinar VIP':`Comprar ${p.coins} moedas`}</h2><p>Total: <b>${p.price}</b></p><p class="note">Os pagamentos estão a ser ativados e chegam muito em breve. Até lá, usa o bónus diário para ganhar moedas grátis.</p><div class="row"><button class="ghost" data-close>Fechar</button></div>`);return}
+ dialog(`<h2>${p.vip?'Assinar VIP':`Comprar ${p.coins} moedas`}</h2><p>Total: <b>${p.price}</b>${p.vip?' por mês, cancelas quando quiseres':''}</p><p class="note">O pagamento é feito na página segura do Stripe. No fim voltas ao TipsPro e ${p.vip?'o VIP fica':'as moedas ficam'} logo na tua conta.</p><div class="row"><a class="btn" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;font-weight:600;text-decoration:none" href="${esc(link+'?client_reference_id='+encodeURIComponent(S.user.id))}">Pagar ${p.price}</a><button class="ghost" data-close>Cancelar</button></div>`)};
+// Depois de pagar, o Stripe devolve a pessoa a /?pago=1. As moedas chegam pelo aviso do Stripe, por isso verificamos algumas vezes.
+const afterPay=()=>{if(!/[?&]pago=1/.test(location.search))return;history.replaceState(null,'',location.pathname+'#moedas');toast('Pagamento recebido! A atualizar a tua conta…');
+ const c0=coins(),v0=isVip();let n=0;const tick=async()=>{await loadMe();showCoins(true);route();if((coins()!==c0||isVip()!==v0)){toast('Já está na tua conta!');return}if(++n<10)setTimeout(tick,3000)};setTimeout(tick,1500)};
 const busy=(b,on)=>{if(b){b.disabled=on}};
 document.addEventListener('click',async e=>{const b=e.target.closest('button,[data-close]');if(!b)return;const d=b.dataset;
  if(d.un){busy(b,true);await unlock(d.un);busy(b,false)}
