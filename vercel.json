@@ -45,6 +45,11 @@
       "source": "/videos/quiz-1.mp4",
       "destination": "/videos/quiz-futebol-1.mp4",
       "permanent": false
+    },
+    {
+      "source": "/direto",
+      "destination": "/#direto",
+      "permanent": false
     }
   ]
 }
