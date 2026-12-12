@@ -158,6 +158,11 @@ main{max-width:1240px;margin:auto;padding:28px max(4vw,16px) 40px}
 .trust span::before{content:"✓ ";color:var(--acc);font-weight:700}
 
 /* App */
+.getapp{display:flex;align-items:center;justify-content:center;gap:14px;padding:8px 14px;background:linear-gradient(90deg,rgba(46,232,143,.2),rgba(22,194,163,.1));border-bottom:1px solid var(--line2);font-size:14px;font-weight:600}
+.getapp button,.dl{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+.getapp button{min-height:40px;padding:0 16px;border:0;border-radius:12px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#04130b;font:700 14px/1 Inter;cursor:pointer}
+@media (display-mode:standalone){.getapp{display:none}}
+@media(max-width:420px){.top .wallet{padding-left:8px;gap:5px;flex:none}.top .wallet button{padding:0 9px;font-size:13px}}
 .app{position:relative;overflow:hidden;margin-top:48px;border-radius:26px;border:1px solid var(--line2);padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1.3fr .7fr;gap:24px;align-items:center;
  background:radial-gradient(600px 300px at 100% 100%,rgba(46,232,143,.18),transparent 70%),linear-gradient(135deg,var(--card2),var(--card));box-shadow:var(--sh)}
 .app h2{font-size:clamp(32px,4.5vw,48px);text-transform:uppercase;font-weight:800;margin:14px 0 10px}
@@ -255,6 +260,7 @@ footer b{color:var(--ink)}
 <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
 </defs></svg>
 
+<div class="getapp" id="getapp"><span>App TipsPro grátis</span><button type="button" data-install><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Descarregar a app</button></div>
 <header class="top">
 <div class="bar">
 <a class="logo" href="#prognosticos" aria-label="TipsPro, início"><span class="mark">TP</span><span><b>Tips<i>Pro</i></b><small>Prognósticos de Futebol e Hóquei</small></span></a>
@@ -366,7 +372,7 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  <div><span class="kicker">Atualizado todos os dias às 8h</span>
  <h1>Prognósticos para <span class="hl">hoje e amanhã</span></h1>
  <p>Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.</p>
- <div class="hero-cta">${S.user?'':'<button class="btn big" data-login>Criar conta grátis · 5 moedas</button>'}<a class="ghost big" href="#historico">Ver histórico de acertos</a></div></div>
+ <div class="hero-cta">${S.user?'':'<button class="btn big" data-login>Criar conta grátis · 5 moedas</button>'}${isApp?'':'<button class="ghost big dl" data-install><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Descarregar a app</button>'}<a class="ghost big" href="#historico">Ver histórico de acertos</a></div></div>
  <div class="kpis"><div><b>${live.length}</b><small>prognósticos ativos</small></div><div><b>${r.n?r.p+'%':'Novo'}</b><small>${r.n?`acertos em ${r.n} fechados`:'histórico a começar'}</small></div><div><b>${new Set(live.filter(t=>!t.legs?.length).map(t=>t.league)).size}</b><small>ligas hoje</small></div></div>
  </section>
  ${top||combo?`<h2 class="sec">Destaques do dia</h2><div class="feat">${[top,combo].filter(Boolean).map(ticket).join('')}</div>`:''}
@@ -380,7 +386,7 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  <div class="trust"><span>Prognósticos novos todos os dias</span><span>Histórico público e verificado</span><span>Pagamento seguro com Stripe</span><span>Cancelas o VIP quando quiseres</span></div></section>
  ${isApp?'':`<section class="app"><div><span class="kicker">App grátis</span><h2>Leva o TipsPro no bolso</h2>
  <p>Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.</p>
- <div class="row"><button class="btn big" data-install>Instalar a app</button>
+ <div class="row"><button class="btn big dl" data-install><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Descarregar a app</button>
  <span class="store" title="A app na Google Play está a caminho"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8.9.6l10.4-9.2L5 2.3c-.5-.3-1 0-1 .5z" fill="#2ee88f"/><path d="M15.3 12.6l3.4 1.9c.8.4.8 1.6 0 2l-3.4 1.9-2.5-2.9z" fill="#ffc940" transform="translate(0 -3.4)"/><path d="M5 21.7l10.3-9.1 2.6 2.6L6 22c-.4.2-.8 0-1-.3z" fill="#ff5a62"/><path d="M5 2.3l10.3 9.1 2.6-2.6L6 2c-.4-.2-.8 0-1 .3z" fill="#3b82f6"/></svg><span><small>Em breve na</small><b>Google Play</b></span></span></div></div>
  <div class="phone" aria-hidden="true"><div class="ph-top"><span class="mark">TP</span>Tips<i>Pro</i></div><div class="mini g"><span></span><span></span><em></em></div><div class="mini"><span></span><span></span><em></em></div><div class="mini"><span></span><span></span><em></em></div><div class="mini"><span></span><span></span><em></em></div></div></section>`}`},
 historico(){if(S.loading)return '<div class="empty">A carregar…</div>';
@@ -459,12 +465,12 @@ const buy=id=>{const p=PACKS.find(x=>x.id===id),link=PAY_LINKS[id];
 const afterPay=()=>{if(!/[?&]pago=1/.test(location.search))return;history.replaceState(null,'',location.pathname+'#moedas');toast('Pagamento recebido! A atualizar a tua conta…');
  const c0=coins(),v0=isVip();let n=0;const tick=async()=>{await loadMe();showCoins(true);route();if((coins()!==c0||isVip()!==v0)){toast('Já está na tua conta!');return}if(++n<10)setTimeout(tick,3000)};setTimeout(tick,1500)};
 // Instalar a app (PWA): no Android/computador usa o pedido do navegador; no iPhone explica os passos.
-let installEvt=null;const isApp=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+let installEvt=null;const isApp=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;if(isApp)document.getElementById('getapp').remove();
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e});
 window.addEventListener('appinstalled',()=>{installEvt=null;toast('App instalada!')});
 const installApp=async()=>{if(installEvt){installEvt.prompt();await installEvt.userChoice.catch(()=>{});installEvt=null;return}
  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
- dialog(`<h2>Instalar a app</h2>${ios?'<p>No iPhone, abre o site no <b>Safari</b>, carrega em <b>Partilhar</b> (o quadrado com a seta para cima) e depois em <b>Adicionar ao ecrã principal</b>.</p>':'<p><b>Android:</b> abre o site no Chrome, carrega nos <b>3 pontos</b> em cima à direita e escolhe <b>Instalar app</b> ou <b>Adicionar ao ecrã principal</b>.</p><p><b>Computador:</b> carrega no ícone de instalar, à direita da barra de endereço.</p>'}<div class="row"><button class="ghost" data-close>Fechar</button></div>`)};
+ dialog(`<h2>Descarregar a app</h2>${ios?'<p>No iPhone, abre o site no <b>Safari</b>, carrega em <b>Partilhar</b> (o quadrado com a seta para cima) e depois em <b>Adicionar ao ecrã principal</b>.</p>':'<p><b>Android:</b> abre o site no Chrome, carrega nos <b>3 pontos</b> em cima à direita e escolhe <b>Instalar app</b> ou <b>Adicionar ao ecrã principal</b>.</p><p><b>Computador:</b> carrega no ícone de instalar, à direita da barra de endereço.</p>'}<div class="row"><button class="ghost" data-close>Fechar</button></div>`)};
 const busy=(b,on)=>{if(b){b.disabled=on}};
 document.addEventListener('click',async e=>{const b=e.target.closest('button,[data-close]');if(!b)return;const d=b.dataset;
  if('install' in d){installApp();return}
