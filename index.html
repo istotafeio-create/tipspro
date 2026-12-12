@@ -135,6 +135,7 @@ button.lgh{display:flex;width:100%;align-items:center;gap:10px;background:var(--
 .lg .jg{background:none;border:0;border-top:1px solid var(--line);border-radius:0}.lg .jg.gol{background:#12352b}.dias{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -2px 8px;padding:2px}.dias .chip{flex:none}.dias small{display:block;font-size:11.5px;font-weight:500;opacity:.8}.dias .chip{line-height:1.2;padding:6px 14px;min-height:48px}
 nav a{white-space:nowrap}nav a svg{flex:none}nav a[hidden]{display:none}@media(min-width:761px){.logo small{display:none}.wallet,.acct{flex:none}}@media(min-width:761px) and (max-width:1320px){nav a{padding:9px 10px}nav a svg{display:none}.wallet .lbl{display:none}}@media(min-width:761px) and (max-width:960px){nav{gap:0}nav a{padding:9px 6px;font-size:13.5px}.wallet .coin,.wallet .num{display:none}.wallet{padding:0;border:0;background:none}}
 @media(max-width:760px){nav:has(#navAdmin:not([hidden])) a{font-size:9.6px;padding-inline:0}}
+.vipbar{display:flex;align-items:center;justify-content:space-between;gap:14px 20px;flex-wrap:wrap;margin:18px 0 8px;padding:16px 18px;border:1px solid rgba(255,201,64,.4);border-radius:16px;background:linear-gradient(100deg,rgba(255,201,64,.13),rgba(255,201,64,.03))}.vipbar>div{flex:1 1 240px;min-width:0}.vipbar b{display:block;font-size:18px}.vipbar small{display:block;margin-top:3px;font-size:14px;line-height:1.45;color:var(--mute)}.vipbar .btn{flex:none;min-height:46px}
 .lgn{margin:0;padding:10px 14px 8px;font-size:13px;font-weight:600;color:var(--mute);border-top:1px solid var(--line)}#mundo{margin-top:30px}#paBusca{width:100%;max-width:440px;min-height:46px;font-size:16px}
 .jg{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-height:66px}
 .jg:has(small) .st{grid-row:1/span 2}.jg .st{font-size:13px;font-weight:600;color:var(--mute);line-height:1.3}.jg.on{border-color:rgba(255,90,98,.45)}.jg.on .st{color:#ff8087}.jg.on .st::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--loss);margin-right:6px;animation:pulseR 1.6s infinite}
@@ -333,10 +334,10 @@ try{if(isPlay)sessionStorage.setItem('tp-play','1');else isPlay=sessionStorage.g
 const SHOP_ON=true,noShop=isPlay||!SHOP_ON;
 const SPORTS={futebol:'Futebol',basquetebol:'Basquetebol',hoquei:'Hóquei no gelo',tenis:'Ténis'};
 const TYPES={simples:{n:'Simples',c:1},combinada:{n:'Combinada',c:2},dia:{n:'Tip do dia',c:3}};
-const PACKS=[{id:'p20',coins:20,price:'1,99 €'},{id:'p50',coins:50,price:'4,99 €',hot:1,label:'Mais escolhido'},{id:'p120',coins:120,price:'9,99 €',label:'+20% bónus'},{id:'vip',coins:0,price:'19,99 €/mês',vip:1,label:'VIP: tudo desbloqueado'}];
+const PACKS=[{id:'p20',coins:20,price:'1,99 €'},{id:'p50',coins:50,price:'4,99 €',hot:1,label:'Mais escolhido'},{id:'p120',coins:120,price:'9,99 €',label:'+20% bónus'},{id:'vip',coins:0,price:'9,99 €/mês',vip:1,label:'VIP: tudo desbloqueado'}];
 // Links de pagamento do Stripe (criados no painel do Stripe). Vazio = botão mostra "em breve".
 const PORTAL='https://billing.stripe.com/p/login/bJe4gAff65V123L0qx87K00';
-const PAY_LINKS={p20:'https://buy.stripe.com/5kQcN6ff6erx4bTflr87K08',p50:'https://buy.stripe.com/14A5kEaYQbfl5fXgpv87K09',p120:'https://buy.stripe.com/14A14ogjagzF5fXehn87K0a',vip:'https://buy.stripe.com/7sYdRa7MEerx5fX6OV87K0b'};
+const PAY_LINKS={p20:'https://buy.stripe.com/5kQcN6ff6erx4bTflr87K08',p50:'https://buy.stripe.com/14A5kEaYQbfl5fXgpv87K09',p120:'https://buy.stripe.com/14A14ogjagzF5fXehn87K0a',vip:'https://buy.stripe.com/cNibJ24As839fUB1uB87K0c'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 const localDay=(d=new Date())=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
@@ -394,6 +395,7 @@ const ticket=t=>{const ty=TYPES[t.type]||TYPES.simples,open=t.open,combo=t.legs?
  </div>
  ${open&&t.why?`<p class="why">${esc(t.why)}</p>`:''}
  </article>`};
+const vipBar=()=>{if(noShop||isVip()||S.loading)return '';const n=S.tips.filter(t=>t.status==='pendente'&&!t.open).length;return n<5?'':`<div class="vipbar"><div><b>VIP: abre tudo por ${PACKS.find(p=>p.vip).price}</b><small>${n} prognósticos por abrir agora e os novos de todos os dias, sem gastar moedas. Cancelas quando quiseres.</small></div><button class="btn" data-buy="vip">Quero o VIP</button></div>`};
 const dayLabel=k=>{const today=localDay(),tom=localDay(new Date(Date.now()+864e5));
  const w=new Date(k+'T12:00').toLocaleDateString('pt-PT',{weekday:'long',day:'numeric',month:'long'});
  return k===today?`Hoje · ${w}`:k===tom?`Amanhã · ${w}`:w};
@@ -447,7 +449,7 @@ const loadGames=async()=>{if(document.hidden)return;try{const r=await fetch('/ap
 document.addEventListener('input',e=>{if(e.target.id==='paBusca'){pbusca=e.target.value;drawMundo()}});
 loadGames();setInterval(loadGames,3e4);document.addEventListener('visibilitychange',loadGames);
 const views={
-golopro(){setTimeout(()=>{drawMundo();loadMundo()});return `<section class="live" id="livePage" aria-label="GoloPro, resultados em direto">${directoBox()}</section><section class="live" id="mundo" aria-label="Todos os países" hidden><h2 class="sec">Todos os países</h2><input type="search" id="paBusca" placeholder="Procurar país, liga ou equipa" aria-label="Procurar país, liga ou equipa" value="${esc(pbusca)}" autocomplete="off"><div class="lgs" id="mundoL"></div></section>`},
+golopro(){setTimeout(()=>{drawMundo();loadMundo()});return `<section class="live" id="livePage" aria-label="GoloPro, resultados em direto">${directoBox()}</section><section class="live" id="mundo" aria-label="Todos os países" hidden><h2 class="sec">Todos os países</h2><input type="search" id="paBusca" placeholder="Procurar país, liga ou equipa" aria-label="Procurar país, liga ou equipa" value="${esc(pbusca)}" autocomplete="off"><div class="lgs" id="mundoL"></div></section>${vipBar()}`},
 noticias(){return `<section class="news" id="newsPage" aria-label="Notícias de futebol">${newsPage()}</section>`},
 prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar prognósticos">'+'<div class="skel"></div>'.repeat(6)+'</div>';
  const day0=localDay(new Date(Date.now()-8*3600e3));
@@ -468,6 +470,7 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  <section class="news" id="news" aria-label="Notícias de futebol"${news.length?'':' hidden'}>${newsBox()}</section>
  <div class="toolbar"><h2 class="sec">Todos os prognósticos</h2><div class="chips">${['todos',...Object.keys(SPORTS)].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${k==='todos'?'Todos':(ICON[k]+' '+SPORTS[k])}</button>`).join('')}</div></div>
  <p class="note" style="margin:0 0 6px">Simples 1 moeda · Tip do dia 3 · Combinada: o preço depende dos jogos · Horas de Portugal · Modelo estatístico, sem garantia de ganhos · Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.</p>
+ ${vipBar()}
  ${groups.length?groups.map(g=>`<h3 class="day">${esc(dayLabel(g.k))} <span>${g.items.length}</span></h3><div class="grid">${g.items.map(ticket).join('')}</div>`).join(''):`<div class="empty">${filter==='tenis'?'O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.':filter==='basquetebol'?'O basquetebol chega em breve.':'Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.'}</div>`}
  <section class="how"><h2 class="sec">Como funciona</h2><div class="steps">
  <div><i>1</i><b>Cria conta grátis</b><p>Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.</p></div>
@@ -551,7 +554,7 @@ const unlock=async id=>{if(!S.user){loginDlg('signup');return}
  if(error){toast(/not_enough/.test(error.message)?'Não tens moedas suficientes':'Não foi possível desbloquear');return}
  Object.assign(t,{pick:data.pick,why:data.why,open:true});S.profile.coins=data.coins;
  loadMe().then(()=>showCoins());showCoins(true);route();toast(`Desbloqueado por ${c} moeda${c>1?'s':''}`)};
-const buy=id=>{if(noShop)return;const p=PACKS.find(x=>x.id===id),link=PAY_LINKS[id];
+const buy=id=>{if(noShop)return;if(!S.user){loginDlg('signup');return}const p=PACKS.find(x=>x.id===id),link=PAY_LINKS[id];
  if(!link){dialog(`<h2>${p.vip?'Assinar VIP':`Comprar ${p.coins} moedas`}</h2><p>Total: <b>${p.price}</b></p><p class="note">Os pagamentos estão a ser ativados e chegam muito em breve. Até lá, usa o bónus diário para ganhar moedas grátis.</p><div class="row"><button class="ghost" data-close>Fechar</button></div>`);return}
  dialog(`<h2>${p.vip?'Assinar VIP':`Comprar ${p.coins} moedas`}</h2><p>Total: <b>${p.price}</b>${p.vip?' por mês, cancelas quando quiseres':''}</p><p class="note">O pagamento é feito na página segura do Stripe. No fim voltas ao TipsPro e ${p.vip?'o VIP fica':'as moedas ficam'} logo na tua conta.</p><div class="row"><a class="btn" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;font-weight:600;text-decoration:none" href="${esc(link+'?client_reference_id='+encodeURIComponent(S.user.id))}">Pagar ${p.price}</a><button class="ghost" data-close>Cancelar</button></div>`)};
 // Depois de pagar, o Stripe devolve a pessoa a /?pago=1. As moedas chegam pelo aviso do Stripe, por isso verificamos algumas vezes.
