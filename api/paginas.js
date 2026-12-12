@@ -134,16 +134,22 @@ const bloco = b => {
   if (b.t === 'resultados') return `<table><thead><tr><th class="e">Casa</th><th>Resultado</th><th class="e">Fora</th></tr></thead><tbody>${b.itens.map(j => `<tr><td class="e">${esc(j.c)}</td><td style="white-space:nowrap"><b>${+j.g[0]} - ${+j.g[1]}</b>${j.p ? ` <span class="m">(${+j.p[0]}-${+j.p[1]} pen.)</span>` : ''}</td><td class="e">${esc(j.f)}</td></tr>`).join('')}</tbody></table>`;
   return '';
 };
+// Resumo oficial do jogo, no leitor do YouTube. Só contacta o YouTube quando a pessoa carrega no botão.
+const videoDe = async id => {
+  try { const r = await fetch(`${DB}videos?select=v,canal&jogo=eq.${id}&limit=1`, { headers: { apikey: KEY }, signal: AbortSignal.timeout(4000) }); const [x] = r.ok ? await r.json() : []; return x && /^[\w-]{11}$/.test(x.v) ? x : null; } catch { return null; }
+};
+const blocoVideo = x => /^(sport tv|LALIGA)$/.test(x.canal) ? `<p style="margin:18px 0"><a class="btn" href="https://www.youtube.com/watch?v=${x.v}" target="_blank" rel="noopener">▶ Ver o resumo do jogo no YouTube</a></p><p class="leg">Vídeo oficial de ${esc(x.canal)}.</p>` : `<div style="margin:18px 0"><button class="btn" type="button" style="border:0;cursor:pointer;font:inherit;font-weight:700" onclick="var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/${x.v}?autoplay=1&amp;playsinline=1&amp;rel=0&amp;hl=pt';f.title='Resumo em vídeo';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.style.cssText='display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000';this.replaceWith(f)">▶ Ver o resumo do jogo em vídeo</button><p class="leg">Vídeo oficial de ${esc(x.canal)}, no YouTube.</p></div>`;
 const noticia = async s => {
   if (!/^[a-z0-9-]{3,120}$/.test(s)) return naoHa();
   const [n] = await lerNoticias(`select=*&slug=eq.${s}&limit=1`);
   if (!n) return naoHa();
   const mais = await lerNoticias(`select=slug,title,league,image,published_at&slug=neq.${s}&order=published_at.desc&limit=6`);
+  const jid = (String(n.source_id).match(/^jogo:(\d+)$/) || [])[1], vid = jid ? await videoDe(jid) : null;
   const ls = slugDe[n.league], u = `/noticia/${s}`, m = migalhas([['TipsPro', '/'], ['Notícias', '/noticias'], [n.title, u]]);
   return { html: pagina({
     titulo: `${n.title} | TipsPro`, desc: n.summary, caminho: u, indexar: n.kind === 'cronica',
     ld: [m.ld, { '@type': 'NewsArticle', headline: n.title.slice(0, 110), description: n.summary, datePublished: n.published_at, inLanguage: 'pt-PT', image: [SITE + img(n.image)], mainEntityOfPage: SITE + u, author: { '@type': 'Organization', name: 'TipsPro', url: SITE }, publisher: { '@type': 'Organization', name: 'TipsPro', logo: { '@type': 'ImageObject', url: `${SITE}/icon-512.png` } } }],
-    corpo: `${m.html}<article><h1>${esc(n.title)}</h1><p class="m">${esc(n.league)} · ${esc(diaHora(n.published_at))} (hora de Portugal) · TipsPro</p><img class="foto" src="${img(n.image)}" alt="" width="720" height="405"><p class="leg">Fotografia ilustrativa. <a href="/creditos-fotos.html">Créditos</a></p>${(n.body || []).map(bloco).join('')}<p class="leg">Notícia escrita automaticamente pelo TipsPro com dados dos jogos.${n.kind === 'resumo' ? '' : ' Classificação à hora da notícia. Football data provided by the Football-Data.org API.'}</p></article>${ls ? `<p><a class="btn" href="/prognosticos/${ls}">Prognósticos ${esc(n.league)}</a></p>` : ''}${mais.length ? `<h2>Mais notícias</h2><div class="ns">${mais.map(cartaoN).join('')}</div>` : ''}`,
+    corpo: `${m.html}<article><h1>${esc(n.title)}</h1><p class="m">${esc(n.league)} · ${esc(diaHora(n.published_at))} (hora de Portugal) · TipsPro</p><img class="foto" src="${img(n.image)}" alt="" width="720" height="405"><p class="leg">Fotografia ilustrativa. <a href="/creditos-fotos.html">Créditos</a></p>${vid ? blocoVideo(vid) : ''}${(n.body || []).map(bloco).join('')}<p class="leg">Notícia escrita automaticamente pelo TipsPro com dados dos jogos.${n.kind === 'resumo' ? '' : ' Classificação à hora da notícia. Football data provided by the Football-Data.org API.'}</p></article>${ls ? `<p><a class="btn" href="/prognosticos/${ls}">Prognósticos ${esc(n.league)}</a></p>` : ''}${mais.length ? `<h2>Mais notícias</h2><div class="ns">${mais.map(cartaoN).join('')}</div>` : ''}`,
   }) };
 };
 const noticias = async () => {
