@@ -303,8 +303,8 @@ const sb=window.supabase.createClient(SB_URL,SB_KEY);
 // App da Google Play: as regras da loja não deixam vender moedas ou VIP com outro pagamento, por isso lá as compras ficam escondidas.
 let isPlay=/[?&]app=android/.test(location.search)||document.referrer.startsWith('android-app://com.tipsprobet.app');
 try{if(isPlay)sessionStorage.setItem('tp-play','1');else isPlay=sessionStorage.getItem('tp-play')==='1'}catch(e){}
-// Compras desligadas até haver SIRET. Para voltar a ligar: SHOP_ON=true.
-const SHOP_ON=false,noShop=isPlay||!SHOP_ON;
+// Interruptor das compras no site: SHOP_ON=false põe-nas em pausa.
+const SHOP_ON=true,noShop=isPlay||!SHOP_ON;
 const SPORTS={futebol:'Futebol',basquetebol:'Basquetebol',hoquei:'Hóquei no gelo',tenis:'Ténis'};
 const TYPES={simples:{n:'Simples',c:1},combinada:{n:'Combinada',c:2},dia:{n:'Tip do dia',c:3}};
 const PACKS=[{id:'p20',coins:20,price:'1,99 €'},{id:'p50',coins:50,price:'4,99 €',hot:1,label:'Mais escolhido'},{id:'p120',coins:120,price:'9,99 €',label:'+20% bónus'},{id:'vip',coins:0,price:'19,99 €/mês',vip:1,label:'VIP: tudo desbloqueado'}];
