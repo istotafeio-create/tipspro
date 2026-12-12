@@ -36,7 +36,7 @@ const ler = async q => {
   return r.json();
 };
 
-const CSS = `:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#060a13;color:#eef4ff;font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#2ee88f}header{border-bottom:1px solid #1d2a44}header div,main,footer div{max-width:860px;margin:auto;padding:16px max(4vw,16px)}header div{display:flex;justify-content:space-between;align-items:center;gap:12px}.logo{font-weight:800;font-size:22px;color:#eef4ff;text-decoration:none}.logo b{color:#2ee88f}.btn{display:inline-block;background:linear-gradient(135deg,#2ee88f,#16c2a3);color:#04130b;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px}nav.mig{font-size:14px;color:#9fb0cc;margin:8px 0}h1{font-size:clamp(27px,5vw,40px);line-height:1.15;margin:10px 0 12px}h2{font-size:23px;margin:34px 0 10px}.m{color:#9fb0cc}.c{display:block;background:#0f1930;border:1px solid #1d2a44;border-radius:16px;padding:16px 18px;margin:0 0 12px}a.c{color:inherit;text-decoration:none}a.c:hover{border-color:#2ee88f}.c b{font-size:18px}.ok{color:#2ee88f;font-weight:700}.ko{color:#ff7a80;font-weight:700}.ligas{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.ligas a{display:block;padding:9px 14px;border:1px solid #1d2a44;border-radius:999px;text-decoration:none;background:#0f1930}footer{border-top:1px solid #1d2a44;margin-top:40px;font-size:14px;color:#9fb0cc}`;
+const CSS = `:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#060a13;color:#eef4ff;font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#2ee88f}header{border-bottom:1px solid #1d2a44}header div,main,footer div{max-width:860px;margin:auto;padding:16px max(4vw,16px)}header div{display:flex;justify-content:space-between;align-items:center;gap:12px}.logo{font-weight:800;font-size:22px;color:#eef4ff;text-decoration:none}.logo b{color:#2ee88f}.btn{display:inline-block;background:linear-gradient(135deg,#2ee88f,#16c2a3);color:#04130b;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px}nav.mig{font-size:14px;color:#9fb0cc;margin:8px 0}h1{font-size:clamp(27px,5vw,40px);line-height:1.15;margin:10px 0 12px}h2{font-size:23px;margin:34px 0 10px}.m{color:#9fb0cc}.c{display:block;background:#0f1930;border:1px solid #1d2a44;border-radius:16px;padding:16px 18px;margin:0 0 12px}a.c{color:inherit;text-decoration:none}a.c:hover{border-color:#2ee88f}.c b{font-size:18px}.ok{color:#2ee88f;font-weight:700}.ko{color:#ff7a80;font-weight:700}.ligas{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.ligas a{display:block;padding:9px 14px;border:1px solid #1d2a44;border-radius:999px;text-decoration:none;background:#0f1930}.foto{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin:14px 0 4px;background:#0f1930}.leg{font-size:13px;color:#9fb0cc;margin:0 0 18px}.placar{display:flex;align-items:center;justify-content:center;gap:14px;text-align:center;background:#0f1930;border:1px solid #1d2a44;border-radius:16px;padding:18px 14px;margin:20px 0}.placar span{flex:1;font-weight:700;font-size:18px}.placar b{font-size:38px;color:#2ee88f;white-space:nowrap;line-height:1.1}.placar small{display:block;font-size:13px;color:#9fb0cc;font-weight:400}table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 18px}th,td{padding:9px 8px;border-bottom:1px solid #1d2a44;text-align:right}th{color:#9fb0cc;font-weight:500;font-size:13px}th.e,td.e{text-align:left}tr.on td{background:#12243a;font-weight:700}.ns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px}a.n{display:flex;background:#0f1930;border:1px solid #1d2a44;border-radius:14px;overflow:hidden;color:inherit;text-decoration:none;min-height:104px}a.n:hover{border-color:#2ee88f}a.n img{width:118px;height:auto;align-self:stretch;object-fit:cover;flex:none}a.n span{padding:12px 14px;font-weight:600;line-height:1.35}a.n small{display:block;color:#9fb0cc;font-weight:400;margin-top:6px}footer{border-top:1px solid #1d2a44;margin-top:40px;font-size:14px;color:#9fb0cc}`;
 
 const pagina = ({ titulo, desc, caminho, corpo, ld = [], indexar = true }) => `<!DOCTYPE html>
 <html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -46,7 +46,7 @@ const pagina = ({ titulo, desc, caminho, corpo, ld = [], indexar = true }) => `<
 <link rel="icon" href="/icon.svg" type="image/svg+xml"><meta name="theme-color" content="#060a13"><style>${CSS}</style>
 ${ld.map(o => `<script type="application/ld+json">${json({ '@context': 'https://schema.org', ...o })}</script>`).join('')}</head>
 <body><header><div><a class="logo" href="/">Tips<b>Pro</b></a><a class="btn" href="/">Ver prognósticos</a></div></header><main>${corpo}</main>
-<footer><div><p><b>18+ | Joga com responsabilidade.</b> Os prognósticos são opiniões baseadas em estatística e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Ajuda: em França, Joueurs Info Service, 09 74 75 13 13; em Portugal, SICAD, linha 1414.</p><p><a href="/prognosticos">Prognósticos por liga</a> · <a href="/#historico">Histórico</a> · <a href="/privacidade.html">Privacidade</a></p></div></footer></body></html>`;
+<footer><div><p><b>18+ | Joga com responsabilidade.</b> Os prognósticos são opiniões baseadas em estatística e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Ajuda: em França, Joueurs Info Service, 09 74 75 13 13; em Portugal, SICAD, linha 1414.</p><p><a href="/noticias">Notícias</a> · <a href="/prognosticos">Prognósticos por liga</a> · <a href="/#historico">Histórico</a> · <a href="/privacidade.html">Privacidade</a></p></div></footer></body></html>`;
 
 const migalhas = itens => ({
   html: `<nav class="mig" aria-label="Caminho">${itens.map(([n, u], i) => i < itens.length - 1 ? `<a href="${u}">${esc(n)}</a> › ` : esc(n)).join('')}</nav>`,
@@ -107,10 +107,48 @@ ${outros.length ? `<h2>Mais jogos: ${esc(t.league)}</h2>${outros.map(cartao).joi
   }) };
 };
 
+// ---------- Notícias ----------
+const lerNoticias = async q => {
+  const r = await fetch(`${DB}noticias?${q}`, { headers: { apikey: KEY } });
+  if (!r.ok) throw new Error(`base de dados: ${r.status}`);
+  return r.json();
+};
+const img = i => (/^[a-z0-9]+$/.test(i || '') ? `/noticias/${i}.webp` : '/noticias/geral1.webp');
+const cartaoN = n => `<a class="n" href="/noticia/${esc(n.slug)}"><img src="${img(n.image)}" alt="" width="720" height="405" loading="lazy"><span>${esc(n.title)}<small>${esc(n.league)} · ${esc(data(n.published_at, { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }))}</small></span></a>`;
+const bloco = b => {
+  if (b.t === 'p') return `<p>${esc(b.x)}</p>`;
+  if (b.t === 'h') return `<h2>${esc(b.x)}</h2>`;
+  if (b.t === 'placar') return `<div class="placar"><span>${esc(b.casa)}</span><b>${+b.g[0]} - ${+b.g[1]}<small>${b.int ? `Intervalo: ${+b.int[0]}-${+b.int[1]}` : ''}${b.pen ? `Penáltis: ${+b.pen[0]}-${+b.pen[1]}` : ''}</small></b><span>${esc(b.fora)}</span></div>`;
+  if (b.t === 'tabela') return `<h2>${esc(b.titulo)}</h2><table><thead><tr><th>#</th><th class="e">Equipa</th><th>Jogos</th><th>Golos +/-</th><th>Pontos</th></tr></thead><tbody>${b.linhas.map(l => `<tr${l.on ? ' class="on"' : ''}><td>${+l.p}</td><td class="e">${esc(l.n)}</td><td>${+l.j}</td><td>${+l.dg > 0 ? '+' : ''}${+l.dg}</td><td>${+l.pts}</td></tr>`).join('')}</tbody></table>`;
+  if (b.t === 'jogos') return `<table><thead><tr><th class="e">Hora</th><th class="e">Jogo</th></tr></thead><tbody>${b.itens.map(j => `<tr><td class="e">${esc(j.h)}</td><td class="e">${esc(j.c)}${j.pc ? ` <span class="m">(${+j.pc}.º)</span>` : ''} x ${esc(j.f)}${j.pf ? ` <span class="m">(${+j.pf}.º)</span>` : ''}</td></tr>`).join('')}</tbody></table>`;
+  if (b.t === 'marcadores') return `<table><thead><tr><th class="e">Jogador</th><th class="e">Equipa</th><th>Golos</th></tr></thead><tbody>${b.itens.map(x => `<tr><td class="e">${esc(x.n)}</td><td class="e">${esc(x.e)}</td><td>${+x.g}</td></tr>`).join('')}</tbody></table>`;
+  return '';
+};
+const noticia = async s => {
+  if (!/^[a-z0-9-]{3,120}$/.test(s)) return naoHa();
+  const [n] = await lerNoticias(`select=*&slug=eq.${s}&limit=1`);
+  if (!n) return naoHa();
+  const mais = await lerNoticias(`select=slug,title,league,image,published_at&slug=neq.${s}&order=published_at.desc&limit=6`);
+  const ls = slugDe[n.league], u = `/noticia/${s}`, m = migalhas([['TipsPro', '/'], ['Notícias', '/noticias'], [n.title, u]]);
+  return { html: pagina({
+    titulo: `${n.title} | TipsPro`, desc: n.summary, caminho: u, indexar: n.kind === 'cronica',
+    ld: [m.ld, { '@type': 'NewsArticle', headline: n.title.slice(0, 110), description: n.summary, datePublished: n.published_at, inLanguage: 'pt-PT', image: [SITE + img(n.image)], mainEntityOfPage: SITE + u, author: { '@type': 'Organization', name: 'TipsPro', url: SITE }, publisher: { '@type': 'Organization', name: 'TipsPro', logo: { '@type': 'ImageObject', url: `${SITE}/icon-512.png` } } }],
+    corpo: `${m.html}<article><h1>${esc(n.title)}</h1><p class="m">${esc(n.league)} · ${esc(diaHora(n.published_at))} (hora de Portugal) · TipsPro</p><img class="foto" src="${img(n.image)}" alt="" width="720" height="405"><p class="leg">Fotografia ilustrativa. <a href="/creditos-fotos.html">Créditos</a></p>${(n.body || []).map(bloco).join('')}<p class="leg">Notícia escrita automaticamente pelo TipsPro com dados dos jogos. Classificação à hora da notícia. Football data provided by the Football-Data.org API.</p></article>${ls ? `<p><a class="btn" href="/prognosticos/${ls}">Prognósticos ${esc(n.league)}</a></p>` : ''}${mais.length ? `<h2>Mais notícias</h2><div class="ns">${mais.map(cartaoN).join('')}</div>` : ''}`,
+  }) };
+};
+const noticias = async () => {
+  const l = await lerNoticias('select=slug,title,league,image,published_at&order=published_at.desc&limit=60'), m = migalhas([['TipsPro', '/'], ['Notícias', '/noticias']]);
+  return { html: pagina({
+    titulo: 'Notícias de futebol: resultados, classificações e jogos de hoje | TipsPro', desc: 'Notícias de futebol do TipsPro: crónicas dos jogos, classificações, jogos do dia e melhores marcadores das principais ligas.', caminho: '/noticias', ld: [m.ld],
+    corpo: `${m.html}<h1>Notícias de futebol</h1><p>Resultados, classificações, jogos do dia e marcadores das principais ligas.</p>${l.length ? `<div class="ns">${l.map(cartaoN).join('')}</div>` : '<p>As próximas notícias saem quando acabarem os jogos.</p>'}<p class="leg" style="margin-top:22px">Fotografias ilustrativas. <a href="/creditos-fotos.html">Créditos</a></p>`,
+  }) };
+};
+
 const sitemap = async () => {
+  const cron = await lerNoticias('select=slug,published_at&kind=eq.cronica&order=published_at.desc&limit=800').catch(() => []);
   const jogos = await ler(`preview=not.is.null&starts_at=gt.${new Date(Date.now() - 29 * 86400000).toISOString()}&order=starts_at.desc&limit=1000`);
   const hoje = ymd(Date.now());
-  const l = [['/', hoje], ['/prognosticos', hoje], ...Object.keys(LIGAS).map(s => [`/prognosticos/${s}`, hoje]),
+  const l = [['/', hoje], ['/prognosticos', hoje], ['/noticias', hoje], ...cron.map(n => [`/noticia/${n.slug}`, ymd(n.published_at)]), ...Object.keys(LIGAS).map(s => [`/prognosticos/${s}`, hoje]),
     ...jogos.map(t => [urlJogo(t), ymd(t.status === 'pendente' ? t.created_at : t.starts_at)]), ['/privacidade.html', '2026-12-12']];
   return { tipo: 'application/xml; charset=utf-8', html: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${l.map(([u, d]) => `<url><loc>${SITE}${esc(u)}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>` };
 };
@@ -118,7 +156,7 @@ const sitemap = async () => {
 module.exports = async (req, res) => {
   const q = new URL(req.url, SITE).searchParams, p = q.get('p'), s = q.get('s') || '';
   try {
-    const r = p === 'sitemap' ? await sitemap() : p === 'ligas' ? await ligas() : p === 'liga' ? await liga(s) : p === 'jogo' ? await jogo(s) : naoHa();
+    const r = p === 'sitemap' ? await sitemap() : p === 'ligas' ? await ligas() : p === 'liga' ? await liga(s) : p === 'jogo' ? await jogo(s) : p === 'noticia' ? await noticia(s) : p === 'noticias' ? await noticias() : naoHa();
     if (r.para) { res.statusCode = 301; res.setHeader('Location', r.para); return res.end(); }
     res.statusCode = r.codigo || 200;
     res.setHeader('Content-Type', r.tipo || 'text/html; charset=utf-8');

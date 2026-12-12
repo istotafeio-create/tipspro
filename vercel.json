@@ -15,6 +15,14 @@
     {
       "source": "/prognostico/:jogo",
       "destination": "/api/paginas?p=jogo&s=:jogo"
+    },
+    {
+      "source": "/noticias",
+      "destination": "/api/paginas?p=noticias"
+    },
+    {
+      "source": "/noticia/:slug",
+      "destination": "/api/paginas?p=noticia&s=:slug"
     }
   ],
   "headers": [

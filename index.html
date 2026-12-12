@@ -386,12 +386,12 @@ const dayLabel=k=>{const today=localDay(),tom=localDay(new Date(Date.now()+864e5
  return k===today?`Hoje · ${w}`:k===tom?`Amanhã · ${w}`:w};
 const calc=list=>{const s=list.filter(t=>t.status!=='pendente'),w=s.filter(t=>t.status==='ganhou').length;return{n:s.length,w,p:s.length?Math.round(w/s.length*100):0}};
 const loginBox=msg=>`<div class="empty"><p style="margin-top:0">${msg}</p><button class="btn" data-login>Entrar ou criar conta</button></div>`;
-// Notícias: título e link para o jornal, vindos de /api/noticias. Atualizam sozinhas.
+// Notícias escritas pelo TipsPro (função "noticias"), lidas em /api/noticias. Abrem sempre dentro do site.
 let news=[],newsAt=0,newsAll=false;
 const ago=d=>{const m=Math.max(1,Math.round((Date.now()-new Date(d))/6e4));return m<60?`há ${m} min`:m<1440?`há ${Math.round(m/60)} h`:m<2880?'há 1 dia':`há ${Math.floor(m/1440)} dias`};
-const newsBox=()=>news.length?`<div class="nh"><h2 class="sec">Notícias de futebol</h2><p class="note">Atualizam sozinhas ao longo do dia</p></div><ul>${news.slice(0,newsAll?24:7).map(n=>`<li><a href="${esc(n.u)}" target="_blank" rel="noopener nofollow">${/^[a-z0-9]+$/.test(n.i||'')?`<img src="/noticias/${n.i}.webp" alt="" width="720" height="405" loading="lazy" decoding="async">`:''}<div><span>${esc(n.t)}</span><small>${esc(n.f)} · ${ago(n.d)}</small></div></a></li>`).join('')}</ul>${news.length>7?`<button class="ghost" data-news>${newsAll?'Ver menos':'Ver mais notícias'}</button>`:''}<p class="note cred">Fotografias ilustrativas · <a href="/creditos-fotos.html">Créditos</a></p>`:'';
+const newsBox=()=>news.length?`<div class="nh"><h2 class="sec">Notícias de futebol</h2><p class="note">Atualizam sozinhas ao longo do dia</p></div><ul>${news.slice(0,newsAll?24:7).map(n=>`<li><a href="${esc(n.u)}">${/^[a-z0-9]+$/.test(n.i||'')?`<img src="/noticias/${n.i}.webp" alt="" width="720" height="405" loading="lazy" decoding="async">`:''}<div><span>${esc(n.t)}</span><small>${esc(n.f)} · ${ago(n.d)}</small></div></a></li>`).join('')}</ul>${news.length>7?`<button class="ghost" data-news>${newsAll?'Ver menos':'Ver mais notícias'}</button>`:''}<p class="note cred"><a href="/noticias">Todas as notícias</a> · Fotografias ilustrativas, <a href="/creditos-fotos.html">créditos</a></p>`:'';
 const drawNews=()=>{const el=$('news');if(el){el.innerHTML=newsBox();el.hidden=!news.length}};
-const loadNews=async()=>{if(document.hidden||Date.now()-newsAt<3e5)return;newsAt=Date.now();try{const r=await fetch('/api/noticias');if(!r.ok)throw 0;const j=await r.json();news=(j.itens||[]).filter(n=>/^https:\/\//.test(n.u));drawNews()}catch{newsAt=Date.now()-24e4}};
+const loadNews=async()=>{if(document.hidden||Date.now()-newsAt<3e5)return;newsAt=Date.now();try{const r=await fetch('/api/noticias');if(!r.ok)throw 0;const j=await r.json();news=(j.itens||[]).filter(n=>/^\/noticia\/[a-z0-9-]+$/.test(n.u));drawNews()}catch{newsAt=Date.now()-24e4}};
 loadNews();setInterval(loadNews,6e5);document.addEventListener('visibilitychange',loadNews);
 const views={
 prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar prognósticos">'+'<div class="skel"></div>'.repeat(6)+'</div>';
