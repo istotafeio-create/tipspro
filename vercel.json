@@ -48,7 +48,12 @@
     },
     {
       "source": "/direto",
-      "destination": "/#direto",
+      "destination": "/#golopro",
+      "permanent": false
+    },
+    {
+      "source": "/golopro",
+      "destination": "/#golopro",
       "permanent": false
     }
   ]
