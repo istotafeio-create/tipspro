@@ -1,5 +1,5 @@
 // TipsPro: guarda os jogos de ontem, hoje e dos próximos dois dias, com os resultados que forem chegando.
-// O pg_cron chama esta função todos os minutos (ver supabase/direto.sql). Só pede dados à fonte quando há
+// O pg_cron chama esta função de 20 em 20 segundos (ver supabase/direto.sql). Só pede dados à fonte quando há
 // jogos a decorrer ou prestes a começar; fora disso basta de 20 em 20 minutos.
 // Fonte: football-data.org. No plano grátis os resultados chegam com atraso; no plano "Livescores" chegam na hora.
 import { createClient } from "npm:@supabase/supabase-js@2";
@@ -35,7 +35,7 @@ Deno.serve(async () => {
   const idade = a ? now - Date.parse(a.em) : Infinity;
   // Um jogo conta como "a decorrer" desde 2 minutos antes da hora até a fonte o dar como acabado (no máximo 4 horas).
   const ativo = ((a?.jogos ?? []) as any[]).some((j) => VIVO.has(j.s) || (/TIMED|SCHEDULED/.test(j.s) && now > Date.parse(j.d) - 120000 && now < Date.parse(j.d) + 4 * 3600000));
-  if (idade < 50000 || (!ativo && idade < 20 * 60000)) return json({ saltou: true, ativo });
+  if (idade < 15000 || (!ativo && idade < 20 * 60000)) return json({ saltou: true, ativo });
 
   const d = (n: number) => new Date(now + n * 86400000).toISOString().slice(0, 10);
   const r = await fetch(`https://api.football-data.org/v4/matches?dateFrom=${d(-1)}&dateTo=${d(3)}`, { headers: { "X-Auth-Token": Deno.env.get("FOOTBALL_DATA_KEY") ?? "" } });

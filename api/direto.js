@@ -8,7 +8,7 @@ module.exports = async (req, res) => {
     if (!r.ok) throw new Error(`base de dados: ${r.status}`);
     const [d] = await r.json();
     if (!d) throw new Error('sem dados');
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=20, stale-while-revalidate=20, stale-if-error=600');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=8, stale-if-error=600');
     res.status(200).json(d);
   } catch (e) {
     console.error('direto', e); res.setHeader('Cache-Control', 'no-store'); res.status(502).json({ erro: 'sem jogos' });
