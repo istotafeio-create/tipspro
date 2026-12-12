@@ -239,6 +239,8 @@ Deno.serve(async () => {
   const d = (n: number) => new Date(now + n * 86400000).toISOString().slice(0, 10);
   const j = await api(`matches?dateFrom=${d(-2)}&dateTo=${d(1)}`);
   const ms = ((j?.matches ?? []) as any[]).filter((m) => LIGAS[m.competition?.code]);
+  const est: Record<string, number> = {}; for (const m of ms) est[m.status] = (est[m.status] ?? 0) + 1;
+  notes.push(`jogos: ${JSON.stringify(est)}`);
   const novos = ms.filter((m) => acabado(m) && !tem.has(`jogo:${m.id}`));
   const agendas = h >= 7 ? ms.filter((m) => /TIMED|SCHEDULED/.test(m.status) && ymd(m.utcDate) === hoje) : [];
   const ordem = Object.keys(LIGAS);
@@ -248,7 +250,9 @@ Deno.serve(async () => {
   for (const c of [...ligas.slice(ini), ...ligas.slice(0, ini)]) {
     if (usados + 2 > PEDIDOS || parar) break;
     const t = await api(`competitions/${c}/matches`), st = await api(`competitions/${c}/standings`);
-    const todos = (t?.matches ?? []) as any[]; if (!todos.length) continue;
+    const todos = (t?.matches ?? []) as any[];
+    notes.push(`${c}: ${todos.length} jogos na época, ${novos.filter((x) => x.competition.code === c).length} por escrever, ${agendas.filter((x) => x.competition.code === c).length} hoje`);
+    if (!todos.length) continue;
     const tab = (st?.standings ?? []).find((s: any) => s.type === "TOTAL" && s.table?.length)?.table ?? null;
     for (const m of novos.filter((x) => x.competition.code === c).sort((x, y) => x.utcDate.localeCompare(y.utcDate))) {
       // A classificação só serve se já contar este jogo. Espera por ela até 4 horas depois do apito inicial.
