@@ -16,7 +16,6 @@ const LIGAS: Record<string, L> = {
   BL1: { nome: "Bundesliga", em: "na Bundesliga", de: "da Bundesliga", a: "a Bundesliga" },
   FL1: { nome: "Ligue 1", em: "na Ligue 1", de: "da Ligue 1", a: "a Ligue 1" },
   DED: { nome: "Eredivisie", em: "na Eredivisie", de: "da Eredivisie", a: "a Eredivisie" },
-  ELC: { nome: "Championship", em: "no Championship", de: "do Championship", a: "o Championship" },
 };
 const NOMES: Record<string, string> = {
   "Barça": "Barcelona", "Atleti": "Atlético de Madrid", "Athletic": "Athletic Bilbao", "Sevilla FC": "Sevilha", "Sevilla": "Sevilha", "Valencia": "Valência",
@@ -24,7 +23,7 @@ const NOMES: Record<string, string> = {
   "Bayern": "Bayern Munique", "Dortmund": "Borussia Dortmund", "Leverkusen": "Bayer Leverkusen", "M'gladbach": "Borussia Mönchengladbach", "Frankfurt": "Eintracht Frankfurt", "Bremen": "Werder Bremen", "1. FC Köln": "Colónia", "Köln": "Colónia", "Freiburg": "Friburgo", "Augsburg": "Augsburgo", "Stuttgart": "Estugarda", "Union Berlin": "Union Berlim", "HSV": "Hamburgo",
   "Milan": "AC Milan", "Inter": "Inter de Milão", "Napoli": "Nápoles", "Bologna": "Bolonha", "Torino": "Torino", "Genoa": "Génova",
   "PSG": "PSG", "Marseille": "Marselha", "Olympique Lyon": "Lyon", "Monaco": "Mónaco", "Lille": "Lille", "Stade Rennais": "Rennes", "Strasbourg": "Estrasburgo",
-  "Porto": "FC Porto", "Braga": "SC Braga", "SC Braga": "SC Braga", "Sporting CP": "Sporting", "Sporting Braga": "SC Braga", "AVS": "AVS",
+  "Porto": "FC Porto", "Braga": "SC Braga", "SC Braga": "SC Braga", "Sporting CP": "Sporting", "Sporting Braga": "SC Braga", "AVS": "AVS", "Estoril Praia": "Estoril", "Gil Vicente": "Gil Vicente", "Preston NE": "Preston", "Sheffield Utd": "Sheffield United", "Leeds United": "Leeds", "Rayo Vallecano": "Rayo Vallecano", "RC Lens": "Lens", "Real Betis": "Betis", "Racing": "Racing Santander",
   "Ajax": "Ajax", "PSV": "PSV",
 };
 const FEM = new Set(["Roma", "Juventus", "Lazio", "Fiorentina", "Atalanta", "Udinese", "Cremonese", "Real Sociedad", "Sampdoria", "Salernitana", "Académica"]);
@@ -142,7 +141,7 @@ export const cronica = (m: any, c: string, todos: any[], tab: any[] | null): Art
       else if (inv >= 4) p.push(`${r ? "Não perde" : `${O(n)} não perde`} há ${num(inv)} jogos ${l.em}.`);
       else if (d >= 2) p.push(`${r ? "Perdeu" : `${O(n)} perdeu`} os últimos ${num(d)} jogos ${l.em}.`);
       else if (jej >= 4) p.push(`${r ? "Não ganha" : `${O(n)} não ganha`} há ${num(jej)} jogos ${l.em}.`);
-      if (ult.length === 5) p.push(`Nos últimos cinco jogos da prova tem ${contas(ult)}.`);
+      if (ult.length === 5) p.push(p.length ? `Nos últimos cinco jogos da prova tem ${contas(ult)}.` : `Nos últimos cinco jogos da prova, ${o(n)} tem ${contas(ult)}.`);
     }
     if (r) p.push(`No campeonato já marcou ${g(r.goalsFor)} e sofreu ${r.goalsAgainst}.`.replace("No campeonato", c === "CL" ? "Na competição" : "No campeonato"));
     return p.join(" ");
@@ -252,7 +251,7 @@ Deno.serve(async () => {
     const t = await api(`competitions/${c}/matches`), st = await api(`competitions/${c}/standings`);
     const todos = (t?.matches ?? []) as any[];
     notes.push(`${c}: ${todos.length} jogos na época, ${novos.filter((x) => x.competition.code === c).length} por escrever, ${agendas.filter((x) => x.competition.code === c).length} hoje`);
-    if (!todos.length) continue;
+    if (!todos.length || !st) continue; // sem dados completos, tenta outra vez na próxima corrida
     const tab = (st?.standings ?? []).find((s: any) => s.type === "TOTAL" && s.table?.length)?.table ?? null;
     for (const m of novos.filter((x) => x.competition.code === c).sort((x, y) => x.utcDate.localeCompare(y.utcDate))) {
       // A classificação só serve se já contar este jogo. Espera por ela até 4 horas depois do apito inicial.
