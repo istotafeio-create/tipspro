@@ -413,7 +413,10 @@ moedas(){if(!S.user)return `<div class="head"><h1>Moedas</h1></div>`+loginBox('C
  <div class="free"><div><span><b>Bónus diário</b><br><span class="note">+2 moedas por dia</span></span><button id="bonus" ${bonusDone?'disabled':''}>${bonusDone?'Volta amanhã':'Receber'}</button></div>
  <div><span><b>Convidar amigos</b><br><span class="note">Partilha o TipsPro com quem gosta de desporto</span></span><button id="invite">Copiar convite</button></div></div>
  <h2 style="font-size:32px;margin-top:32px">Movimentos</h2>
- <table><tbody>${S.log.map(l=>`<tr><td>${esc(new Date(l.created_at).toLocaleString('pt-PT',{dateStyle:'short',timeStyle:'short'}))}</td><td>${esc(l.reason)}</td><td style="text-align:right;white-space:nowrap;font-weight:600;color:${l.delta<0?'var(--loss)':'var(--win)'}">${l.delta>0?'+':''}${l.delta}</td></tr>`).join('')||'<tr><td>Sem movimentos.</td></tr>'}</tbody></table>`},
+ <table><tbody>${S.log.map(l=>`<tr><td>${esc(new Date(l.created_at).toLocaleString('pt-PT',{dateStyle:'short',timeStyle:'short'}))}</td><td>${esc(l.reason)}</td><td style="text-align:right;white-space:nowrap;font-weight:600;color:${l.delta<0?'var(--loss)':'var(--win)'}">${l.delta>0?'+':''}${l.delta}</td></tr>`).join('')||'<tr><td>Sem movimentos.</td></tr>'}</tbody></table>
+ <h2 style="font-size:32px;margin-top:32px">A minha conta</h2>
+ <p class="note">Podes apagar a conta quando quiseres. As moedas, os movimentos e os prognósticos abertos são apagados para sempre.</p>
+ <button class="ghost" id="delAcct">Apagar a minha conta</button>`},
 admin(){if(!S.user)return `<div class="head"><h1>Painel de administração</h1></div>`+loginBox('Entra com a tua conta de administrador.');
  if(!S.profile?.is_admin)return `<div class="head"><h1>Painel de administração</h1></div><div class="empty">Esta conta não é de administrador.</div>`;
  const pend=S.tips.filter(t=>t.status==='pendente').sort((a,b)=>a.date.localeCompare(b.date));
@@ -484,6 +487,10 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button,[da
  else if('login' in d)loginDlg('signup');
  else if(d.modeSw)loginDlg(d.modeSw);
  else if('close' in d)closeDlg();
+ else if(b.id==='delAcct'){dialog('<h2>Apagar a conta?</h2><p>Perdes todas as moedas e o acesso. <b>Não dá para voltar atrás.</b></p><div class="row"><button class="btn" id="delYes">Sim, apagar</button><button class="ghost" data-close>Cancelar</button></div>')}
+ else if(b.id==='delYes'){busy(b,true);const {error}=await sb.rpc('delete_my_account');
+  if(error){closeDlg();toast(/vip_active/.test(error.message)?'Tens o VIP ativo. Cancela-o primeiro e apaga a conta quando terminar.':/is_admin/.test(error.message)?'A conta de administrador não pode ser apagada aqui.':'Não foi possível apagar a conta');return}
+  await sb.auth.signOut({scope:'local'});closeDlg();go('prognosticos');toast('Conta apagada')}
  else if(b.id==='buyBtn'){S.user?go('moedas'):loginDlg('signup')}
  else if(b.id==='acctBtn'){if(S.user){await sb.auth.signOut();toast('Sessão terminada')}else loginDlg('login')}
  else if(b.id==='bonus'){busy(b,true);const {data,error}=await sb.rpc('claim_daily_bonus');
