@@ -59,7 +59,7 @@ const sideOf = (name: string, g: Game): Side | null => {
 };
 
 const leg = (raw: string, g: Game): boolean | null => {
-  const s = norm(raw).replace(/\(incl[^)]*\)/g, "").replace(/\((1x|x2|12)\)/g, "").trim();
+  const s = norm(raw.replace(/\((incl|1x|x2|12)[^)]*\)/gi, ""));
   const total = g.hs + g.as;
   const num = (x: string) => parseFloat(x.replace(",", "."));
   let m: RegExpMatchArray | null;
