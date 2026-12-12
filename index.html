@@ -136,6 +136,7 @@ button.lgh{display:flex;width:100%;align-items:center;gap:10px;background:var(--
 .lg .jg{background:none;border:0;border-top:1px solid var(--line);border-radius:0}.lg .jg.gol{background:#12352b}.dias{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -2px 8px;padding:2px}.dias .chip{flex:none}.dias small{display:block;font-size:11.5px;font-weight:500;opacity:.8}.dias .chip{line-height:1.2;padding:6px 14px;min-height:48px}
 nav a{white-space:nowrap}nav a svg{flex:none}nav a[hidden]{display:none}@media(min-width:761px){.logo small{display:none}.wallet,.acct{flex:none}}@media(min-width:761px) and (max-width:1320px){nav a{padding:9px 10px}nav a svg{display:none}.wallet .lbl{display:none}}@media(min-width:761px) and (max-width:960px){nav{gap:0}nav a{padding:9px 6px;font-size:13.5px}.wallet .coin,.wallet .num{display:none}.wallet{padding:0;border:0;background:none}}
 @media(max-width:760px){nav:has(#navAdmin:not([hidden])) a{font-size:9.6px;padding-inline:0}}
+.onl{margin:8px 0 10px;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--ink,#eef4ff);border:1px solid var(--line);background:rgba(255,255,255,.04);padding:5px 12px;border-radius:999px}.onl[hidden]{display:none}.onl i{width:8px;height:8px;border-radius:50%;background:var(--acc);animation:onl 2s infinite}@keyframes onl{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.onl i{animation:none}}
 .vipbar{display:flex;align-items:center;justify-content:space-between;gap:14px 20px;flex-wrap:wrap;margin:18px 0 8px;padding:16px 18px;border:1px solid rgba(255,201,64,.4);border-radius:16px;background:linear-gradient(100deg,rgba(255,201,64,.13),rgba(255,201,64,.03))}.vipbar>div{flex:1 1 240px;min-width:0}.vipbar b{display:block;font-size:18px}.vipbar small{display:block;margin-top:3px;font-size:14px;line-height:1.45;color:var(--mute)}.vipbar .btn{flex:none;min-height:46px}
 .lgn{margin:0;padding:10px 14px 8px;font-size:13px;font-weight:600;color:var(--mute);border-top:1px solid var(--line)}#mundo{margin-top:30px}#paBusca{width:100%;max-width:440px;min-height:46px;font-size:16px}
 .jg{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-height:66px}
@@ -396,6 +397,14 @@ const ticket=t=>{const ty=TYPES[t.type]||TYPES.simples,open=t.open,combo=t.legs?
  </div>
  ${open&&t.why?`<p class="why">${esc(t.why)}</p>`:''}
  </article>`};
+// Pessoas com o site aberto agora: número real, sem guardar dados. Só aparece a partir de 2.
+let onN=0;
+const onTxt=()=>`<i></i>${onN} pessoas online agora`;
+const onBox=()=>`<span class="onl" data-onl${onN>1?'':' hidden'}>${onTxt()}</span>`;
+const startOnline=()=>{const ch=sb.channel('online',{config:{presence:{key:Math.random().toString(36).slice(2)}}});let ok=false;
+ const me=()=>{if(ok)(document.hidden?ch.untrack():ch.track({v:1})).catch(()=>{})};
+ ch.on('presence',{event:'sync'},()=>{onN=Object.keys(ch.presenceState()).length;document.querySelectorAll('[data-onl]').forEach(e=>{e.hidden=onN<2;e.innerHTML=onTxt()})}).subscribe(st=>{ok=st==='SUBSCRIBED';me()});
+ document.addEventListener('visibilitychange',me)};
 const vipBar=()=>{if(noShop||isVip()||S.loading)return '';const n=S.tips.filter(t=>t.status==='pendente'&&!t.open).length;return n<5?'':`<div class="vipbar"><div><b>VIP: abre tudo por ${PACKS.find(p=>p.vip).price}</b><small>${n} prognósticos por abrir agora e os novos de todos os dias, sem gastar moedas. Cancelas quando quiseres.</small></div><button class="btn" data-buy="vip">Quero o VIP</button></div>`};
 const dayLabel=k=>{const today=localDay(),tom=localDay(new Date(Date.now()+864e5));
  const w=new Date(k+'T12:00').toLocaleDateString('pt-PT',{weekday:'long',day:'numeric',month:'long'});
@@ -436,7 +445,7 @@ const drawMundo=()=>{const el=$('mundo');if(!el)return;const tem=Object.values(m
 const directoBox=()=>{const vivos=games.filter(emJogo),hoje=localDay();
  const dias=[-1,0,1,2].map(n=>{const d=new Date(Date.now()+n*864e5);return{k:localDay(d),t:n<0?'Ontem':n===0?'Hoje':n===1?'Amanhã':d.toLocaleDateString('pt-PT',{weekday:'long'}).replace('-feira','').replace(/^./,c=>c.toUpperCase()),s:d.toLocaleDateString('pt-PT',{day:'numeric',month:'short'}).replace('.','').replace(' de ',' ')}});
  const sel=gday||(vivos.length?'vivo':hoje),dia=sel==='vivo'?vivos:games.filter(j=>diaJ(j)===sel),lg=ligasDe(dia),fl=lg.includes(gliga)?gliga:'',l=fl?dia.filter(j=>j.l===fl):dia;
- return `<div class="gpt"><h1>Golo<i>Pro</i></h1></div><p class="gps">Os resultados de futebol em direto do TipsPro.</p>
+ return `<div class="gpt"><h1>Golo<i>Pro</i></h1></div><p class="gps">Os resultados de futebol em direto do TipsPro.</p>${onBox()}
  <div class="dias" role="group" aria-label="Dia"><button class="chip" data-gd="vivo" aria-pressed="${sel==='vivo'}">Em direto<small><b>${vivos.length}</b> ${vivos.length===1?'jogo':'jogos'}</small></button>${dias.map(x=>`<button class="chip" data-gd="${x.k}" aria-pressed="${sel===x.k}">${esc(x.t)}<small>${esc(x.s)}</small></button>`).join('')}</div>
  ${lg.length>1?`<div class="dias" role="group" aria-label="Liga">${[['','Todas as ligas'],...lg.map(c=>[c,dia.find(j=>j.l===c).n])].map(([c,n])=>`<button class="chip" style="min-height:40px" data-gl="${esc(c)}" aria-pressed="${fl===c}">${esc(n)}</button>`).join('')}</div>`:''}
  ${!gamesAt?`<div class="empty">${gamesErr?'Não consegui carregar os jogos. Vou tentar outra vez daqui a pouco.':'A carregar os jogos…'}</div>`:l.length?porLiga(l):`<div class="empty" style="margin-top:12px">${sel==='vivo'?'Não há jogos a decorrer agora. Vê os jogos de hoje e de amanhã.':'Não há jogos das principais ligas neste dia.'}</div>`}${notaJ()}`};
@@ -460,7 +469,7 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  const groups=[];for(const t of up){const k=localDay(new Date(t.date));let g=groups.find(x=>x.k===k);if(!g)groups.push(g={k,items:[]});g.items.push(t)}
  return `<a class="tgbar" href="https://t.me/tipsprobet_app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M21.9 4.3 18.7 19.6c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.3l-4.8-1.5c-1-.3-1-1 .2-1.5l18.9-7.3c.9-.3 1.6.2 1.4 1.3z" fill="#fff"/></svg><span>Canal grátis no Telegram<small>Os jogos do dia no teu telemóvel</small></span><b>Entrar</b></a>
  <section class="hero">
- <div><span class="kicker">Atualizado todos os dias às 8h</span>
+ <div><span class="kicker">Atualizado todos os dias às 8h</span> ${onBox()}
  <h1>Prognósticos para <span class="hl">hoje e amanhã</span></h1>
  <p>Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.</p>
  <div class="hero-cta">${S.user?'':'<button class="btn big" data-login>Criar conta grátis · 5 moedas</button>'}${isApp?'':'<button class="ghost big dl" data-install><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Descarregar a app</button>'}<a class="ghost big" href="#historico">Ver histórico de acertos</a></div></div>
@@ -617,6 +626,7 @@ $('ageNo').onclick=()=>{$('age').querySelector('.dlg').innerHTML='<h2>Até breve
 window.addEventListener('hashchange',route);
 sb.auth.onAuthStateChange((ev,session)=>{if(ev==='TOKEN_REFRESHED')return;S.user=session?.user||null;setTimeout(refresh,0)});
 route();
+try{startOnline()}catch(e){}
 if(!S.age){$('age').hidden=false;$('ageYes').focus()}
 try{if('serviceWorker' in navigator&&window.top===window&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 }
