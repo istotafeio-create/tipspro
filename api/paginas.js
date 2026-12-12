@@ -49,12 +49,12 @@ const ABAS = [
 const pagina = ({ titulo, desc, caminho, corpo, ld = [], indexar = true }) => `<!DOCTYPE html>
 <html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-1038089328883522">
-<title>${esc(titulo)}</title><meta name="description" content="${esc(desc)}">
+<script src="/idioma.js?v=1"></script><title>${esc(titulo)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE}${esc(caminho)}"><meta name="robots" content="${indexar ? 'index, follow, max-image-preview:large' : 'noindex, follow'}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="TipsPro"><meta property="og:locale" content="pt_PT"><meta property="og:url" content="${SITE}${esc(caminho)}"><meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.svg" type="image/svg+xml"><meta name="theme-color" content="#060a13"><style>${CSS}</style>
 ${ld.map(o => `<script type="application/ld+json">${json({ '@context': 'https://schema.org', ...o })}</script>`).join('')}</head>
-<body><header><div><a class="logo" href="/">Tips<b>Pro</b></a><nav class="abas" aria-label="Secções">${ABAS.map(([u, t, i]) => `<a href="${u}"${/^\/notici/.test(caminho) && t === 'Notícias' || /^\/prognostico/.test(caminho) && t === 'Prognósticos' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${i}"/></svg>${t}</a>`).join('')}</nav></div></header><main>${corpo}</main>
+<body><header><div><a class="logo" href="/">Tips<b>Pro</b></a><nav class="abas" aria-label="Secções">${ABAS.map(([u, t, i]) => `<a href="${u}"${/^\/notici/.test(caminho) && t === 'Notícias' || /^\/prognostico/.test(caminho) && t === 'Prognósticos' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${i}"/></svg>${t}</a>`).join('')}</nav><span data-lingua></span></div></header><main>${corpo}</main>
 <footer><div><p><b>18+ | Joga com responsabilidade.</b> Os prognósticos são opiniões baseadas em estatística e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Ajuda: em França, Joueurs Info Service, 09 74 75 13 13; em Portugal, SICAD, linha 1414.</p><p><a href="/noticias">Notícias</a> · <a href="/prognosticos">Prognósticos por liga</a> · <a href="/#historico">Histórico</a> · <a href="/privacidade.html">Privacidade</a></p></div></footer></body></html>`;
 
 const migalhas = itens => ({
@@ -138,7 +138,7 @@ const bloco = b => {
 const videoDe = async id => {
   try { const r = await fetch(`${DB}videos?select=v,canal&jogo=eq.${id}&canal=not.in.(%22sport%20tv%22,LALIGA)&limit=1`, { headers: { apikey: KEY }, signal: AbortSignal.timeout(4000) }); const [x] = r.ok ? await r.json() : []; return x && /^[\w-]{11}$/.test(x.v) ? x : null; } catch { return null; }
 };
-const blocoVideo = x => `<div style="margin:18px 0"><button class="btn" type="button" style="border:0;cursor:pointer;font:inherit;font-weight:700" onclick="var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/${x.v}?autoplay=1&amp;playsinline=1&amp;rel=0&amp;hl=pt';f.title='Resumo em vídeo';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.style.cssText='display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000';this.replaceWith(f)">▶ Ver o resumo do jogo em vídeo</button><p class="leg">Vídeo oficial de ${esc(x.canal)}, no YouTube.</p></div>`;
+const blocoVideo = x => `<div style="margin:18px 0"><button class="btn" type="button" style="border:0;cursor:pointer;font:inherit;font-weight:700" onclick="var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/${x.v}?autoplay=1&amp;playsinline=1&amp;rel=0&amp;hl='+(window.LANG||'pt');f.title='Resumo em vídeo';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.style.cssText='display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000';this.replaceWith(f)">▶ Ver o resumo do jogo em vídeo</button><p class="leg">Vídeo oficial de ${esc(x.canal)}, no YouTube.</p></div>`;
 const noticia = async s => {
   if (!/^[a-z0-9-]{3,120}$/.test(s)) return naoHa();
   const [n] = await lerNoticias(`select=*&slug=eq.${s}&limit=1`);
