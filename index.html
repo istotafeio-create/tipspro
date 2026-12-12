@@ -345,6 +345,8 @@ const loadMe=async()=>{if(!S.user){S.profile=null;S.log=[];return}
  S.profile=p.data;S.log=l.data||[]};
 const refresh=async()=>{await Promise.all([loadTips(),loadMe()]);S.loading=false;showCoins();route();if(!refresh.done&&S.user){refresh.done=1;afterPay()}};
 const gname=t=>t.legs?.length?`Combinada de ${t.legs.length} jogos`:`${t.home} vs ${t.away}`;
+// Combinada: soma do preço de cada jogo menos 20%, arredondado para cima (igual a tip_price em supabase/precos.sql).
+const custo=t=>{const c=x=>(TYPES[x?.type]||TYPES.simples).c;return t.legs?.length?Math.max(2,Math.ceil(t.legs.reduce((s,id)=>s+c(S.tips.find(x=>x.id===id)),0)*8/10)):c(t)};
 const legsOf=t=>(t.legs||[]).map(id=>S.tips.find(x=>x.id===id)).filter(Boolean);
 const stars=n=>'★'.repeat(n)+'<span style="opacity:.25">'+'★'.repeat(5-n)+'</span>';
 const ICON={futebol:'⚽',basquetebol:'🏀',hoquei:'🏒',tenis:'🎾'};
@@ -368,7 +370,7 @@ const ticket=t=>{const ty=TYPES[t.type]||TYPES.simples,open=t.open,combo=t.legs?
  <div class="stub">
  <div class="pick">${open?`<small>Prognóstico</small><b>${combo?esc(t.pick).split(' + ').join('<br>'):esc(t.pick)}</b>`:`<small>Prognóstico bloqueado</small><b class="blur" aria-hidden="true">Equipa vence e golos</b>`}</div>
  ${t.status!=='pendente'?`<span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}${t.score?' · '+esc(t.score):''}</span>`:open?`<span class="res pendente">Desbloqueado</span>`:
- `<button class="unlock" data-un="${esc(t.id)}"><svg width="16" height="16"><use href="#lock"/></svg>Abrir · ${ty.c} <svg class="coin" width="18" height="18" style="width:18px;height:18px"><use href="#coin"/></svg></button>`}
+ `<button class="unlock" data-un="${esc(t.id)}"><svg width="16" height="16"><use href="#lock"/></svg>Abrir · ${custo(t)} <svg class="coin" width="18" height="18" style="width:18px;height:18px"><use href="#coin"/></svg></button>`}
  </div>
  ${open&&t.why?`<p class="why">${esc(t.why)}</p>`:''}
  </article>`};
@@ -393,11 +395,11 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  </section>
  ${top||combo||c50?`<h2 class="sec">Destaques do dia</h2><div class="feat">${[top,combo,c50].filter(Boolean).map(ticket).join('')}</div>`:''}
  <div class="toolbar"><h2 class="sec">Todos os prognósticos</h2><div class="chips">${['todos',...Object.keys(SPORTS)].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${k==='todos'?'Todos':(ICON[k]+' '+SPORTS[k])}</button>`).join('')}</div></div>
- <p class="note" style="margin:0 0 6px">Simples 1 moeda · Combinada 2 · Tip do dia 3 · Horas de Portugal · Modelo estatístico, sem garantia de ganhos · Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.</p>
+ <p class="note" style="margin:0 0 6px">Simples 1 moeda · Tip do dia 3 · Combinada: soma dos jogos com 20% de desconto · Horas de Portugal · Modelo estatístico, sem garantia de ganhos · Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.</p>
  ${groups.length?groups.map(g=>`<h3 class="day">${esc(dayLabel(g.k))} <span>${g.items.length}</span></h3><div class="grid">${g.items.map(ticket).join('')}</div>`).join(''):`<div class="empty">${filter==='tenis'?'O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.':filter==='basquetebol'?'O basquetebol chega em breve.':'Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.'}</div>`}
  <section class="how"><h2 class="sec">Como funciona</h2><div class="steps">
  <div><i>1</i><b>Cria conta grátis</b><p>Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.</p></div>
- <div><i>2</i><b>Abre os prognósticos</b><p>Simples por 1 moeda, Combinada por 2, Tip do dia por 3.${noShop?'':' Ou VIP com tudo aberto.'}</p></div>
+ <div><i>2</i><b>Abre os prognósticos</b><p>Simples por 1 moeda, Tip do dia por 3. A combinada custa a soma dos jogos com 20% de desconto.${noShop?'':' Ou VIP com tudo aberto.'}</p></div>
  <div><i>3</i><b>Acompanha os resultados</b><p>Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.</p></div></div>
  <div class="trust"><span>Prognósticos novos todos os dias</span><span>Histórico público e verificado</span>${noShop?'':'<span>Pagamento seguro com Stripe</span><span>Cancelas o VIP quando quiseres</span>'}</div></section>
  ${isApp?'':`<section class="app"><div><span class="kicker">App grátis</span><h2>Leva o TipsPro no bolso</h2>
@@ -471,7 +473,7 @@ const loginDlg=(mode='login')=>dialog(`<h2>${mode==='login'?'Entrar':'Criar cont
  <div class="row" style="margin-top:12px"><button class="ghost" data-mode-sw="${mode==='login'?'signup':'login'}">${mode==='login'?'Não tenho conta':'Já tenho conta'}</button><button class="ghost" data-close>Fechar</button></div>`);
 const errPt=m=>/Invalid login/i.test(m)?'Email ou palavra-passe errados.':/already registered/i.test(m)?'Já existe uma conta com este email.':/Email not confirmed/i.test(m)?'Confirma primeiro o teu email (vê a caixa de correio).':/rate limit/i.test(m)?'Demasiadas tentativas. Tenta daqui a pouco.':/Password/i.test(m)?'A palavra-passe tem de ter pelo menos 6 caracteres.':'Algo correu mal. Tenta outra vez.';
 const unlock=async id=>{if(!S.user){loginDlg('signup');return}
- const t=S.tips.find(x=>x.id===id);if(!t)return;const c=(TYPES[t.type]||TYPES.simples).c;
+ const t=S.tips.find(x=>x.id===id);if(!t)return;const c=custo(t);
  if(coins()<c&&!isVip()){dialog(`<h2>Faltam moedas</h2><p>Este prognóstico custa ${c} moeda${c>1?'s':''} e tens ${coins()}. ${noShop?'Recebe moedas grátis com o bónus diário.':'Compra um pacote ou recebe moedas grátis.'}</p><div class="row"><button class="btn" data-go="moedas">Ver moedas</button><button class="ghost" data-close>Fechar</button></div>`);return}
  const {data,error}=await sb.rpc('unlock_tip',{p_tip:id});
  if(error){toast(/not_enough/.test(error.message)?'Não tens moedas suficientes':'Não foi possível desbloquear');return}
