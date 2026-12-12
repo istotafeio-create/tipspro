@@ -14,8 +14,8 @@ select cron.unschedule(jobid) from cron.job where jobname = 'tipspro-direto';
 select cron.schedule('tipspro-direto', '* * * * *',
   replace(command, '/auto-results', '/direto'))
 from cron.job where jobname = 'tipspro-auto-results';
--- O registo das tarefas cresceria sem fim: guarda só 3 dias.
+-- Esta tarefa deixa uma linha de registo por minuto: guarda só 3 dias (só desta tarefa).
 select cron.unschedule(jobid) from cron.job where jobname = 'tipspro-limpa-registo';
 select cron.schedule('tipspro-limpa-registo', '20 4 * * *',
-  $$ delete from cron.job_run_details where end_time < now() - interval '3 days' $$);
+  $$ delete from cron.job_run_details where end_time < now() - interval '3 days' and jobid in (select jobid from cron.job where jobname = 'tipspro-direto') $$);
 select jobname, schedule, active, command like '%/v1/direto%' as direto from cron.job;
