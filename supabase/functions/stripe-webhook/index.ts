@@ -26,7 +26,8 @@ const BY_LINK: Record<string, Pack> = {
   plink_1UlZzvK5pyWyPLyWRuGmcDYJ: P20, // real
   plink_1Ula0nK5pyWyPLyW5NzFNuUw: P50, // real
   plink_1Ula1UK5pyWyPLyWPjpiGU4z: P120, // real
-  plink_1Ula2yK5pyWyPLyWIgXPafRg: VIP, // real
+  plink_1Ula2yK5pyWyPLyWIgXPafRg: VIP, // real, 19,99 (antigo)
+  plink_1Ulx1HK5pyWyPLyWc1BVkeHr: VIP, // real, 9,99 desde 12/12/2026
 };
 // Plano B: preço pago em euros (cêntimos).
 const BY_AMOUNT: Record<number, Pack> = { 199: P20, 499: P50, 999: P120, 1999: VIP };
@@ -57,7 +58,8 @@ Deno.serve(async (req) => {
     if (s.payment_status === "paid") {
       const customer = typeof s.customer === "string" ? s.customer : s.customer?.id ?? null;
       const link = typeof s.payment_link === "string" ? s.payment_link : s.payment_link?.id ?? "";
-      const pack = BY_LINK[link] ?? (s.currency === "eur" ? BY_AMOUNT[s.amount_total ?? 0] : undefined);
+      // As subscrições são sempre VIP (9,99 é também o preço de 120 moedas).
+      const pack = BY_LINK[link] ?? (s.mode === "subscription" ? VIP : s.currency === "eur" ? BY_AMOUNT[s.amount_total ?? 0] : undefined);
       const r = await credit(ev, s.client_reference_id, customer, s.amount_total ?? 0, pack);
       if (r?.error) return new Response(r.error.message, { status: 500 });
     }
