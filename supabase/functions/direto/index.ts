@@ -50,6 +50,12 @@ Deno.serve(async () => {
       p: p ? [p.home, p.away] : null, m: m.minute ?? null, u: m.lastUpdated ?? null,
     };
   });
+  // Às vezes a fonte volta atrás por uns minutos e dá como "por começar" um jogo que já decorria: fica o que tínhamos.
+  const antes = new Map(((a?.jogos ?? []) as any[]).map((j) => [j.id, j]));
+  for (let k = 0; k < jogos.length; k++) {
+    const j = jogos[k], p = antes.get(j.id);
+    if (p && /TIMED|SCHEDULED/.test(j.s) && (VIVO.has(p.s) || p.s === "FINISHED") && j.d === p.d && now > Date.parse(j.d) && now < Date.parse(j.d) + 4 * 3600000) jogos[k] = p;
+  }
   const { error: e } = await db.from("direto").upsert({ id: 1, em: new Date(now).toISOString(), jogos });
   return json({ jogos: jogos.length, aDecorrer: jogos.filter((j) => VIVO.has(j.s)).length, erro: e?.message });
 });
