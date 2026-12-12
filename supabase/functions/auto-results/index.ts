@@ -148,7 +148,7 @@ const findGame = async (src: Source, starts: Date, home: string, away: string): 
 Deno.serve(async () => {
   const now = Date.now();
   const { data: tips, error } = await db.from("tips").select("id,sport,league,home,away,starts_at,legs,tip_secrets(pick)")
-    .eq("status", "pendente").lt("starts_at", new Date(now - 2.5 * 3600000).toISOString())
+    .eq("status", "pendente").or("source_id.is.null,source_id.not.like.hl:*").lt("starts_at", new Date(now - 2.5 * 3600000).toISOString())
     .gt("starts_at", new Date(now - 4 * 86400000).toISOString()).limit(100);
   if (error) return new Response(error.message, { status: 500 });
   const done: string[] = [], skipped: string[] = [];

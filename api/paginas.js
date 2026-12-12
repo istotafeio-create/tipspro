@@ -130,6 +130,7 @@ const bloco = b => {
   if (b.t === 'tabela') return `<h2>${esc(b.titulo)}</h2><table><thead><tr><th>#</th><th class="e">Equipa</th><th>Jogos</th><th>Golos +/-</th><th>Pontos</th></tr></thead><tbody>${b.linhas.map(l => `<tr${l.on ? ' class="on"' : ''}><td>${+l.p}</td><td class="e">${esc(l.n)}</td><td>${+l.j}</td><td>${+l.dg > 0 ? '+' : ''}${+l.dg}</td><td>${+l.pts}</td></tr>`).join('')}</tbody></table>`;
   if (b.t === 'jogos') return `<table><thead><tr><th class="e">Hora</th><th class="e">Jogo</th></tr></thead><tbody>${b.itens.map(j => `<tr><td class="e">${esc(j.h)}</td><td class="e">${esc(j.c)}${j.pc ? ` <span class="m">(${+j.pc}.º)</span>` : ''} x ${esc(j.f)}${j.pf ? ` <span class="m">(${+j.pf}.º)</span>` : ''}</td></tr>`).join('')}</tbody></table>`;
   if (b.t === 'marcadores') return `<table><thead><tr><th class="e">Jogador</th><th class="e">Equipa</th><th>Golos</th></tr></thead><tbody>${b.itens.map(x => `<tr><td class="e">${esc(x.n)}</td><td class="e">${esc(x.e)}</td><td>${+x.g}</td></tr>`).join('')}</tbody></table>`;
+  if (b.t === 'resultados') return `<table><thead><tr><th class="e">Casa</th><th>Resultado</th><th class="e">Fora</th></tr></thead><tbody>${b.itens.map(j => `<tr><td class="e">${esc(j.c)}</td><td style="white-space:nowrap"><b>${+j.g[0]} - ${+j.g[1]}</b>${j.p ? ` <span class="m">(${+j.p[0]}-${+j.p[1]} pen.)</span>` : ''}</td><td class="e">${esc(j.f)}</td></tr>`).join('')}</tbody></table>`;
   return '';
 };
 const noticia = async s => {
@@ -141,14 +142,14 @@ const noticia = async s => {
   return { html: pagina({
     titulo: `${n.title} | TipsPro`, desc: n.summary, caminho: u, indexar: n.kind === 'cronica',
     ld: [m.ld, { '@type': 'NewsArticle', headline: n.title.slice(0, 110), description: n.summary, datePublished: n.published_at, inLanguage: 'pt-PT', image: [SITE + img(n.image)], mainEntityOfPage: SITE + u, author: { '@type': 'Organization', name: 'TipsPro', url: SITE }, publisher: { '@type': 'Organization', name: 'TipsPro', logo: { '@type': 'ImageObject', url: `${SITE}/icon-512.png` } } }],
-    corpo: `${m.html}<article><h1>${esc(n.title)}</h1><p class="m">${esc(n.league)} · ${esc(diaHora(n.published_at))} (hora de Portugal) · TipsPro</p><img class="foto" src="${img(n.image)}" alt="" width="720" height="405"><p class="leg">Fotografia ilustrativa. <a href="/creditos-fotos.html">Créditos</a></p>${(n.body || []).map(bloco).join('')}<p class="leg">Notícia escrita automaticamente pelo TipsPro com dados dos jogos. Classificação à hora da notícia. Football data provided by the Football-Data.org API.</p></article>${ls ? `<p><a class="btn" href="/prognosticos/${ls}">Prognósticos ${esc(n.league)}</a></p>` : ''}${mais.length ? `<h2>Mais notícias</h2><div class="ns">${mais.map(cartaoN).join('')}</div>` : ''}`,
+    corpo: `${m.html}<article><h1>${esc(n.title)}</h1><p class="m">${esc(n.league)} · ${esc(diaHora(n.published_at))} (hora de Portugal) · TipsPro</p><img class="foto" src="${img(n.image)}" alt="" width="720" height="405"><p class="leg">Fotografia ilustrativa. <a href="/creditos-fotos.html">Créditos</a></p>${(n.body || []).map(bloco).join('')}<p class="leg">Notícia escrita automaticamente pelo TipsPro com dados dos jogos.${n.kind === 'resumo' ? '' : ' Classificação à hora da notícia. Football data provided by the Football-Data.org API.'}</p></article>${ls ? `<p><a class="btn" href="/prognosticos/${ls}">Prognósticos ${esc(n.league)}</a></p>` : ''}${mais.length ? `<h2>Mais notícias</h2><div class="ns">${mais.map(cartaoN).join('')}</div>` : ''}`,
   }) };
 };
 const noticias = async () => {
   const l = await lerNoticias('select=slug,title,league,image,published_at&order=published_at.desc&limit=60'), m = migalhas([['TipsPro', '/'], ['Notícias', '/noticias']]);
   return { html: pagina({
     titulo: 'Notícias de futebol: resultados, classificações e jogos de hoje | TipsPro', desc: 'Notícias de futebol do TipsPro: crónicas dos jogos, classificações, jogos do dia e melhores marcadores das principais ligas.', caminho: '/noticias', ld: [m.ld],
-    corpo: `${m.html}<h1>Notícias de futebol</h1><p>Resultados, classificações, jogos do dia e marcadores das principais ligas.</p>${l.length ? `<div class="ns">${l.map(cartaoN).join('')}</div>` : '<p>As próximas notícias saem quando acabarem os jogos.</p>'}<p class="leg" style="margin-top:22px">Fotografias ilustrativas. <a href="/creditos-fotos.html">Créditos</a></p>`,
+    corpo: `${m.html}<h1>Notícias de futebol</h1><p>Resultados, classificações, jogos do dia e marcadores e resumos de todos os países.</p>${l.length ? `<div class="ns">${l.map(cartaoN).join('')}</div>` : '<p>As próximas notícias saem quando acabarem os jogos.</p>'}<p class="leg" style="margin-top:22px">Fotografias ilustrativas. <a href="/creditos-fotos.html">Créditos</a></p>`,
   }) };
 };
 

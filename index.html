@@ -135,6 +135,7 @@ button.lgh{display:flex;width:100%;align-items:center;gap:10px;background:var(--
 .lg .jg{background:none;border:0;border-top:1px solid var(--line);border-radius:0}.lg .jg.gol{background:#12352b}.dias{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -2px 8px;padding:2px}.dias .chip{flex:none}.dias small{display:block;font-size:11.5px;font-weight:500;opacity:.8}.dias .chip{line-height:1.2;padding:6px 14px;min-height:48px}
 nav a{white-space:nowrap}nav a svg{flex:none}nav a[hidden]{display:none}@media(min-width:761px){.logo small{display:none}.wallet,.acct{flex:none}}@media(min-width:761px) and (max-width:1320px){nav a{padding:9px 10px}nav a svg{display:none}.wallet .lbl{display:none}}@media(min-width:761px) and (max-width:960px){nav{gap:0}nav a{padding:9px 6px;font-size:13.5px}.wallet .coin,.wallet .num{display:none}.wallet{padding:0;border:0;background:none}}
 @media(max-width:760px){nav:has(#navAdmin:not([hidden])) a{font-size:9.6px;padding-inline:0}}
+.lgn{margin:0;padding:10px 14px 8px;font-size:13px;font-weight:600;color:var(--mute);border-top:1px solid var(--line)}#mundo{margin-top:30px}#paBusca{width:100%;max-width:440px;min-height:46px;font-size:16px}
 .jg{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-height:66px}
 .jg:has(small) .st{grid-row:1/span 2}.jg .st{font-size:13px;font-weight:600;color:var(--mute);line-height:1.3}.jg.on{border-color:rgba(255,90,98,.45)}.jg.on .st{color:#ff8087}.jg.on .st::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--loss);margin-right:6px;animation:pulseR 1.6s infinite}
 .jg .eq{display:grid;gap:5px;font-weight:600;font-size:15px;line-height:1.25;min-width:0}.jg .eq .pe{color:var(--mute)}.jg .gl{display:grid;gap:5px;text-align:right;font-weight:800;font-size:16px;line-height:1.17;font-variant-numeric:tabular-nums}.jg.on .gl{color:#ff8087}.jg small{grid-column:2/-1;color:var(--mute);font-size:12.5px;margin-top:-6px}
@@ -403,7 +404,7 @@ let news=[],newsAt=0;
 const ago=d=>{const m=Math.max(1,Math.round((Date.now()-new Date(d))/6e4));return m<60?`há ${m} min`:m<1440?`há ${Math.round(m/60)} h`:m<2880?'há 1 dia':`há ${Math.floor(m/1440)} dias`};
 let nliga='';
 const newsLi=l=>`<ul>${l.map(n=>`<li><a href="${esc(n.u)}">${/^[a-z0-9]+$/.test(n.i||'')?`<img src="/noticias/${n.i}.webp" alt="" width="720" height="405" loading="lazy" decoding="async">`:''}<div><span>${esc(n.t)}</span><small>${esc(n.f)} · ${ago(n.d)}</small></div></a></li>`).join('')}</ul>`;
-const newsBox=()=>news.length?`<div class="nh"><h2 class="sec">Últimas notícias</h2><a class="ghost" href="#noticias" style="text-decoration:none;padding:10px 16px;border-radius:12px;font-size:14px;font-weight:600;margin:0 0 12px">Ver todas as notícias</a></div>${newsLi(news.slice(0,5))}`:'';
+const newsBox=()=>news.length?`<div class="nh"><h2 class="sec">Últimas notícias</h2><a class="ghost" href="#noticias" style="text-decoration:none;padding:10px 16px;border-radius:12px;font-size:14px;font-weight:600;margin:0 0 12px">Ver todas as notícias</a></div>${newsLi(news.filter(n=>n.k!=='resumo').slice(0,5))}`:'';
 const newsPage=()=>{const lg=[...new Set(news.map(n=>n.f))].sort((a,b)=>(b==='Liga Portugal')-(a==='Liga Portugal')||a.localeCompare(b,'pt')),f=lg.includes(nliga)?nliga:'',l=f?news.filter(n=>n.f===f):news;
  return `<div class="gpt"><h1>Notícias</h1></div><p class="gps">Escritas pelo TipsPro ao longo do dia, logo depois dos jogos.</p>${lg.length>1?`<div class="dias" role="group" aria-label="Liga">${[['','Todas'],...lg.map(x=>[x,x])].map(([k,t])=>`<button class="chip" style="min-height:40px" data-nl="${esc(k)}" aria-pressed="${f===k}">${esc(t)}</button>`).join('')}</div>`:''}${l.length?newsLi(l):`<div class="empty">${newsAt?'As notícias aparecem aqui depois dos jogos.':'A carregar as notícias…'}</div>`}<p class="note cred">Fotografias ilustrativas, <a href="/creditos-fotos.html">créditos</a></p>`};
 const drawNews=()=>{const el=$('news');if(el){el.innerHTML=newsBox();el.hidden=!news.length}const p=$('newsPage');if(p){const k=p.contains(document.activeElement)?document.activeElement.dataset.nl:undefined,s=p.querySelector('.dias')?.scrollLeft||0;p.innerHTML=newsPage();const d=p.querySelector('.dias');if(d)d.scrollLeft=s;if(k!==undefined)p.querySelector(`[data-nl="${k}"]`)?.focus({preventScroll:true})}};
@@ -412,15 +413,23 @@ loadNews();setInterval(loadNews,6e5);document.addEventListener('visibilitychange
 // Jogos em direto: /api/direto (função "direto" do Supabase, atualizada todos os minutos quando há jogos).
 let games=[],gamesAt=null,gamesErr=false,gday='',gols={};
 const VIVO=['IN_PLAY','PAUSED','EXTRA_TIME','PENALTY_SHOOTOUT','SUSPENDED'],LIGA_ORD=['PPL','CL','PD','PL','SA','BL1','FL1','DED','BSA','ELC'];
-const emJogo=j=>VIVO.includes(j.s),diaJ=j=>localDay(new Date(j.d));
+const velho=j=>j.u&&j.k&&Date.now()-new Date(j.u)>9e5,emJogo=j=>VIVO.includes(j.s)&&!velho(j),diaJ=j=>localDay(new Date(j.d));
 const jogo=j=>{const on=emJogo(j),fim=j.s==='FINISHED'||j.s==='AWARDED',gol=gols[j.id]>Date.now(),g=j.g||[],h=new Date(j.d).toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Lisbon'});
- const st=gol?'Golo!':j.s==='PAUSED'?'Intervalo':j.s==='EXTRA_TIME'?'Prolong.':j.s==='PENALTY_SHOOTOUT'?'Penáltis':j.s==='SUSPENDED'?'Parado':on?(j.m?esc(j.m)+"'":'Em jogo'):fim?'Fim':j.s==='POSTPONED'?'Adiado':j.s==='CANCELLED'?'Cancelado':new Date(j.d)<Date.now()-144e5?'Adiado':h;
+ const st=j.k&&velho(j)&&!fim&&new Date(j.d)<Date.now()&&!/POSTPONED|CANCELLED/.test(j.s)?(VIVO.includes(j.s)?'Às '+new Date(j.u).toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Lisbon'}):'Começou às '+h):gol?'Golo!':j.s==='PAUSED'?'Intervalo':j.s==='EXTRA_TIME'?'Prolong.':j.s==='PENALTY_SHOOTOUT'?'Penáltis':j.s==='SUSPENDED'?'Parado':on?(j.m?esc(j.m)+"'":'Em jogo'):fim?'Fim':j.s==='POSTPONED'?'Adiado':j.s==='CANCELLED'?'Cancelado':new Date(j.d)<Date.now()-144e5?'Adiado':h;
  const w=fim&&j.g?(j.p||j.g)[0]-(j.p||j.g)[1]:0,ex=[on||fim?j.i&&!(on&&j.s==='PAUSED')?`Intervalo: ${+j.i[0]}-${+j.i[1]}`:'':'',j.p?`Penáltis: ${+j.p[0]}-${+j.p[1]}`:''].filter(Boolean).join(' · ');
- return `<li class="jg${on?' on':''}${gol?' gol':''}"><span class="st">${st}</span><span class="eq"><span${w<0?' class="pe"':''}>${esc(j.c)}</span><span${w>0?' class="pe"':''}>${esc(j.f)}</span></span><span class="gl">${(on||fim)&&j.g?`<span>${+g[0]}</span><span>${+g[1]}</span>`:''}</span>${ex?`<small>${ex}</small>`:''}</li>`};
+ return `<li class="jg${on?' on':''}${gol?' gol':''}"><span class="st">${st}</span><span class="eq"><span${w<0?' class="pe"':''}>${esc(j.c)}</span><span${w>0?' class="pe"':''}>${esc(j.f)}</span></span><span class="gl">${(on||fim||j.k)&&j.g?`<span>${+g[0]}</span><span>${+g[1]}</span>`:''}</span>${ex?`<small>${ex}</small>`:''}</li>`};
 const gfech=new Set();let gliga='';
 const ligasDe=l=>LIGA_ORD.concat([...new Set(l.map(j=>j.l))].filter(x=>!LIGA_ORD.includes(x))).filter(c=>l.some(j=>j.l===c));
 const porLiga=l=>`<div class="lgs">${ligasDe(l).map(c=>{const x=l.filter(j=>j.l===c).sort((a,b)=>emJogo(b)-emJogo(a)||a.d.localeCompare(b.d)),ab=!gfech.has(c),v=x.filter(emJogo).length;return `<section class="lg" aria-label="${esc(x[0].n)}"><button class="lgh" data-lg="${esc(c)}" aria-expanded="${ab}">${esc(x[0].n)}${v?` <b>${v} em direto</b>`:''}<span>${x.length} ${x.length>1?'jogos':'jogo'}</span></button>${ab?`<ul style="list-style:none;margin:0;padding:0">${x.map(jogo).join('')}</ul>`:''}</section>`}).join('')}</div>`;
 const notaJ=()=>{if(!gamesAt)return'';const s=Math.max(0,Math.round((Date.now()-new Date(gamesAt))/6e4));return`<p class="note" style="margin:14px 0 0">${s>30&&games.some(emJogo)||gamesErr?'A atualização está atrasada. ':''}Atualizado às ${new Date(gamesAt).toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Lisbon'})}, hora de Portugal. Atualiza sozinho. Os golos podem aparecer com alguns minutos de atraso.</p>`};
+let mundo={},mundoAt={},pabre=new Set(),pbusca='';
+const semAc=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const diaSel=()=>gday||(games.some(emJogo)?'vivo':localDay());
+const loadMundo=async()=>{if(document.hidden||!$('livePage'))return;const k=diaSel();if(Date.now()-(mundoAt[k]||0)<55e3)return;mundoAt[k]=Date.now();try{const r=await fetch('/api/mundo?dia='+k);if(!r.ok)throw 0;mundo[k]=(await r.json()).jogos;drawMundo()}catch{mundoAt[k]=Date.now()-3e4}};
+const mundoLista=()=>{const k=diaSel(),q=semAc(pbusca.trim()),t=(mundo[k]||[]).filter(j=>k==='vivo'?emJogo(j):diaJ(j)===k),l=q?t.filter(j=>semAc([j.k,j.n,j.c,j.f].join(' ')).includes(q)):t,m={};for(const j of l)(m[j.k]??=[]).push(j);
+ const ps=Object.keys(m).sort((a,b)=>a.localeCompare(b,'pt')),tudo=q&&ps.length<6;
+ return ps.length?ps.map(p=>{const x=m[p],ab=tudo||pabre.has(p),v=x.filter(emJogo).length,lg=ab?[...new Set(x.map(j=>j.l))].map(c=>x.filter(j=>j.l===c)):[];return `<section class="lg" aria-label="${esc(p)}"><button class="lgh" data-pa="${esc(p)}" aria-expanded="${ab}">${esc(p)}${v?` <b>${v} em direto</b>`:''}<span>${x.length} ${x.length>1?'jogos':'jogo'}</span></button>${lg.map(y=>`<h3 class="lgn">${esc(y[0].n)}</h3><ul style="list-style:none;margin:0;padding:0">${y.map(jogo).join('')}</ul>`).join('')}</section>`}).join(''):`<div class="empty">${q?'Nenhum jogo encontrado com esse nome.':k==='vivo'?'Não há jogos a decorrer noutros países agora.':'Não há jogos de outros países neste dia.'}</div>`};
+const drawMundo=()=>{const el=$('mundo');if(!el)return;const tem=Object.values(mundo).some(l=>l.length);el.hidden=!tem;if(!tem)return;const x=mundoLista(),b=$('mundoL');if(b._x!==x){const a=b.contains(document.activeElement)?document.activeElement.dataset.pa:'';b.innerHTML=b._x=x;if(a)b.querySelector(`[data-pa="${CSS.escape(a)}"]`)?.focus({preventScroll:true})}};
 const directoBox=()=>{const vivos=games.filter(emJogo),hoje=localDay();
  const dias=[-1,0,1,2].map(n=>{const d=new Date(Date.now()+n*864e5);return{k:localDay(d),t:n<0?'Ontem':n===0?'Hoje':n===1?'Amanhã':d.toLocaleDateString('pt-PT',{weekday:'long'}).replace('-feira','').replace(/^./,c=>c.toUpperCase()),s:d.toLocaleDateString('pt-PT',{day:'numeric',month:'short'}).replace('.','').replace(' de ',' ')}});
  const sel=gday||(vivos.length?'vivo':hoje),dia=sel==='vivo'?vivos:games.filter(j=>diaJ(j)===sel),lg=ligasDe(dia),fl=lg.includes(gliga)?gliga:'',l=fl?dia.filter(j=>j.l===fl):dia;
@@ -434,10 +443,11 @@ const homeLive=()=>{const v=games.filter(emJogo),pr=games.filter(j=>!emJogo(j)&&
 const drawGames=()=>{for(const [id,f] of [['liveHome',homeLive],['livePage',directoBox]]){const el=$(id);if(!el)continue;const x=f();if(el._x!==x){const a=el.contains(document.activeElement)?document.activeElement.dataset:{},k=['gd','gl','lg'].find(q=>q in a),sc=[...el.querySelectorAll('.dias')].map(d=>d.scrollLeft);el.innerHTML=el._x=x;el.querySelectorAll('.dias').forEach((d,i)=>d.scrollLeft=sc[i]||0);if(k)el.querySelector(`[data-${k}="${a[k]}"]`)?.focus({preventScroll:true})}el.hidden=!x}};
 const loadGames=async()=>{if(document.hidden)return;try{const r=await fetch('/api/direto');if(!r.ok)throw 0;const j=await r.json();if(!Array.isArray(j.jogos))throw 0;
  for(const n of j.jogos){const a=games.find(x=>x.id===n.id);if(a&&a.g&&n.g&&emJogo(n)&&n.g[0]+n.g[1]>a.g[0]+a.g[1])gols[n.id]=Date.now()+9e4}
- games=j.jogos;gamesAt=j.em;gamesErr=false}catch{gamesErr=true}drawGames()};
+ games=j.jogos;gamesAt=j.em;gamesErr=false}catch{gamesErr=true}drawGames();drawMundo();loadMundo()};
+document.addEventListener('input',e=>{if(e.target.id==='paBusca'){pbusca=e.target.value;drawMundo()}});
 loadGames();setInterval(loadGames,3e4);document.addEventListener('visibilitychange',loadGames);
 const views={
-golopro(){return `<section class="live" id="livePage" aria-label="GoloPro, resultados em direto">${directoBox()}</section>`},
+golopro(){setTimeout(()=>{drawMundo();loadMundo()});return `<section class="live" id="livePage" aria-label="GoloPro, resultados em direto">${directoBox()}</section><section class="live" id="mundo" aria-label="Todos os países" hidden><h2 class="sec">Todos os países</h2><input type="search" id="paBusca" placeholder="Procurar país, liga ou equipa" aria-label="Procurar país, liga ou equipa" value="${esc(pbusca)}" autocomplete="off"><div class="lgs" id="mundoL"></div></section>`},
 noticias(){return `<section class="news" id="newsPage" aria-label="Notícias de futebol">${newsPage()}</section>`},
 prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar prognósticos">'+'<div class="skel"></div>'.repeat(6)+'</div>';
  const day0=localDay(new Date(Date.now()-8*3600e3));
@@ -559,7 +569,8 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button,[da
  if('install' in d){installApp();return}
  if(d.un){busy(b,true);await unlock(d.un);busy(b,false)}
  else if(d.f){filter=d.f;route()}
- else if(d.gd){gday=d.gd;drawGames()}
+ else if(d.gd){gday=d.gd;drawGames();drawMundo();loadMundo()}
+ else if(d.pa){pabre.has(d.pa)?pabre.delete(d.pa):pabre.add(d.pa);drawMundo()}
  else if('gl' in d){gliga=d.gl;drawGames()}
  else if(d.lg){gfech.has(d.lg)?gfech.delete(d.lg):gfech.add(d.lg);drawGames()}
  else if('nl' in d){nliga=d.nl;drawNews()}

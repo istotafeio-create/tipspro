@@ -127,6 +127,8 @@ const secretKey = (() => {
 const db = createClient(Deno.env.get("SUPABASE_URL")!, secretKey, { auth: { persistSession: false } });
 const MAX_TIPS = 24, MAX_POR_LIGA = 3;
 const GERAIS = ["geral1", "geral2", "geral3", "geral4", "geral5", "geral6", "geral7"];
+// A base de dados devolve no máximo 1000 linhas por pedido.
+const todos = async (q: () => any) => { let l: any[] = []; for (let o = 0; o < 8000; o += 1000) { const { data, error } = await q().order("id").range(o, o + 999); if (error) throw error; l = l.concat(data); if (data.length < 1000) break; } return l; };
 const ymd = (t: number) => new Date(t).toISOString().slice(0, 10);
 
 Deno.serve(async () => {
@@ -175,9 +177,9 @@ Deno.serve(async () => {
 
     // Prognósticos: uma vez por dia, a partir das 7h30 UTC (depois da função auto-tips).
     if (e.amanha === hoje && e.tips !== hoje && (h > 7 || (h === 7 && new Date(now).getUTCMinutes() >= 30))) {
-      const { data: prox } = await db.from("mundo_jogos").select("*").eq("s", "TIMED").gt("d", new Date(now + 3600000).toISOString()).lt("d", new Date(now + 40 * 3600000).toISOString()).limit(3000);
+      const prox = await todos(() => db.from("mundo_jogos").select("*").eq("s", "TIMED").gt("d", new Date(now + 3600000).toISOString()).lt("d", new Date(now + 40 * 3600000).toISOString()));
       const porLiga = new Map<string, any[]>();
-      for (const x of prox ?? []) if (x.epoca && /regular|round|jornada|^\D*\d+$/i.test(x.ronda ?? "regular") && !/friendl|women|u\d\d|youth|reserve/i.test(`${x.liga} ${x.ronda ?? ""}`)) { const k = `${x.liga_id}|${x.epoca}`; porLiga.set(k, [...(porLiga.get(k) ?? []), x]); }
+      for (const x of prox) if (x.epoca && /regular|round|jornada|^\D*\d+$/i.test(x.ronda ?? "regular") && !/friendl|women|u\d\d|youth|reserve/i.test(`${x.liga} ${x.ronda ?? ""}`)) { const k = `${x.liga_id}|${x.epoca}`; porLiga.set(k, [...(porLiga.get(k) ?? []), x]); }
       const max = Math.min(grande ? 120 : 20, Math.max(0, (e.rest ?? 0) - 8)), ligas = [...porLiga].filter(([, l]) => l.length >= 2).sort((a, b) => b[1].length - a[1].length);
       // Um país de cada vez, para haver variedade.
       const vistos = new Map<string, number>(); ligas.forEach((l: any) => { const n = vistos.get(l[1][0].pais) ?? 0; vistos.set(l[1][0].pais, n + 1); l.v = n; }); ligas.sort((a: any, b: any) => a.v - b.v || b[1].length - a[1].length);
@@ -211,8 +213,8 @@ Deno.serve(async () => {
 
     // Resumos: ligas cujos jogos do dia já acabaram todos (no máximo 12 por corrida, as maiores primeiro).
     if (feito.hoje || feito.ontem) for (const dia of feito.ontem ? [ymd(now - 86400000), hoje] : [hoje]) {
-      const { data: js } = await db.from("mundo_jogos").select("*").gte("d", `${dia}T00:00:00Z`).lte("d", `${dia}T23:59:59Z`).limit(3000);
-      const g = new Map<number, any[]>(); for (const x of js ?? []) g.set(x.liga_id, [...(g.get(x.liga_id) ?? []), x]);
+      const js = await todos(() => db.from("mundo_jogos").select("*").gte("d", `${dia}T00:00:00Z`).lte("d", `${dia}T23:59:59Z`));
+      const g = new Map<number, any[]>(); for (const x of js) g.set(x.liga_id, [...(g.get(x.liga_id) ?? []), x]);
       const prontos = [...g.values()].filter((l) => l.every((x) => /FINISHED|POSTPONED|CANCELLED|AWARDED/.test(x.s)) && !/friendl|u\d\d|youth|reserve/i.test(l[0].liga)).map((l) => resumo(l, dia)).filter(Boolean) as any[];
       if (!prontos.length) continue;
       const { data: ja } = await db.from("noticias").select("source_id").like("source_id", `resumo:%:${dia}`).limit(1000), tem = new Set((ja ?? []).map((x: any) => x.source_id));
