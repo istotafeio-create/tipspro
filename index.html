@@ -372,6 +372,7 @@ const ticket=t=>{const ty=TYPES[t.type]||TYPES.simples,open=t.open,combo=t.legs?
  ${t.status!=='pendente'?`<span class="res ${t.status}">${t.status==='ganhou'?'Acertou':'Falhou'}${t.score?' · '+esc(t.score):''}</span>`:open?`<span class="res pendente">Desbloqueado</span>`:
  `<button class="unlock" data-un="${esc(t.id)}"><svg width="16" height="16"><use href="#lock"/></svg>Abrir · ${custo(t)} <svg class="coin" width="18" height="18" style="width:18px;height:18px"><use href="#coin"/></svg></button>`}
  </div>
+ ${open&&t.why?`<p class="why">${esc(t.why)}</p>`:''}
  </article>`};
 const dayLabel=k=>{const today=localDay(),tom=localDay(new Date(Date.now()+864e5));
  const w=new Date(k+'T12:00').toLocaleDateString('pt-PT',{weekday:'long',day:'numeric',month:'long'});
