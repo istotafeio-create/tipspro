@@ -300,6 +300,9 @@ footer b{color:var(--ink)}
 const SB_URL='https://ueulmxornbtwnyhtaafk.supabase.co';
 const SB_KEY='sb_publishable_ZEFZ6XbFauZp4NYFf9gnow_bU0KgWB1';
 const sb=window.supabase.createClient(SB_URL,SB_KEY);
+// App da Google Play: as regras da loja não deixam vender moedas ou VIP com outro pagamento, por isso lá as compras ficam escondidas.
+let isPlay=/[?&]app=android/.test(location.search)||document.referrer.startsWith('android-app://com.tipsprobet.app');
+try{if(isPlay)sessionStorage.setItem('tp-play','1');else isPlay=sessionStorage.getItem('tp-play')==='1'}catch(e){}
 const SPORTS={futebol:'Futebol',basquetebol:'Basquetebol',hoquei:'Hóquei no gelo',tenis:'Ténis'};
 const TYPES={simples:{n:'Simples',c:1},combinada:{n:'Combinada',c:2},dia:{n:'Tip do dia',c:3}};
 const PACKS=[{id:'p20',coins:20,price:'1,99 €'},{id:'p50',coins:50,price:'4,99 €',hot:1,label:'Mais escolhido'},{id:'p120',coins:120,price:'9,99 €',label:'+20% bónus'},{id:'vip',coins:0,price:'19,99 €/mês',vip:1,label:'VIP: tudo desbloqueado'}];
@@ -381,9 +384,9 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  ${groups.length?groups.map(g=>`<h3 class="day">${esc(dayLabel(g.k))} <span>${g.items.length}</span></h3><div class="grid">${g.items.map(ticket).join('')}</div>`).join(''):`<div class="empty">${filter==='tenis'?'O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.':filter==='basquetebol'?'O basquetebol chega em breve.':'Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.'}</div>`}
  <section class="how"><h2 class="sec">Como funciona</h2><div class="steps">
  <div><i>1</i><b>Cria conta grátis</b><p>Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.</p></div>
- <div><i>2</i><b>Abre os prognósticos</b><p>Simples por 1 moeda, Combinada por 2, Tip do dia por 3. Ou VIP com tudo aberto.</p></div>
+ <div><i>2</i><b>Abre os prognósticos</b><p>Simples por 1 moeda, Combinada por 2, Tip do dia por 3.${isPlay?'':' Ou VIP com tudo aberto.'}</p></div>
  <div><i>3</i><b>Acompanha os resultados</b><p>Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.</p></div></div>
- <div class="trust"><span>Prognósticos novos todos os dias</span><span>Histórico público e verificado</span><span>Pagamento seguro com Stripe</span><span>Cancelas o VIP quando quiseres</span></div></section>
+ <div class="trust"><span>Prognósticos novos todos os dias</span><span>Histórico público e verificado</span>${isPlay?'':'<span>Pagamento seguro com Stripe</span><span>Cancelas o VIP quando quiseres</span>'}</div></section>
  ${isApp?'':`<section class="app"><div><span class="kicker">App grátis</span><h2>Leva o TipsPro no bolso</h2>
  <p>Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.</p>
  <div class="row"><button class="btn big dl" data-install><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Descarregar a app</button>
@@ -401,11 +404,11 @@ historico(){if(S.loading)return '<div class="empty">A carregar…</div>';
 moedas(){if(!S.user)return `<div class="head"><h1>Moedas</h1></div>`+loginBox('Cria uma conta grátis e recebe 5 moedas para desbloquear prognósticos.');
  const bonusDone=S.profile?.bonus_day===lisbonDay();
  return `<div class="head"><h1>Moedas</h1><span class="note">Tens ${coins()} moedas${isVip()?' e acesso VIP ativo':''}.</span></div>
- <div class="packs">${PACKS.map(p=>`<div class="pack ${p.hot?'hot':''}">${p.label?`<span class="tag ${p.hot?'dia':''}">${p.label}</span>`:''}
+ ${isPlay?'':`<div class="packs">${PACKS.map(p=>`<div class="pack ${p.hot?'hot':''}">${p.label?`<span class="tag ${p.hot?'dia':''}">${p.label}</span>`:''}
  <div class="num">${p.vip?'VIP':`<svg class="coin" style="width:36px;height:36px"><use href="#coin"/></svg>${p.coins}`}</div>
  <div class="price">${p.price}</div><span class="note">${p.vip?'Todos os prognósticos abertos durante 30 dias.':`Desbloqueia até ${p.coins} prognósticos simples.`}</span>
  <button data-buy="${p.id}" ${p.vip&&isVip()?'disabled':''}>${p.vip&&isVip()?'Ativo':'Comprar'}</button></div>`).join('')}</div>
- <p class="note" style="margin-top:14px">${isVip()?'<b>Tens o VIP ativo.</b> ':'Já tens VIP? '}<a href="${PORTAL}" target="_blank" rel="noopener" style="color:inherit;font-weight:600">Gerir ou cancelar o VIP</a> (entra com o email que usaste no pagamento; o VIP fica ativo até ao fim do mês já pago).</p>
+ <p class="note" style="margin-top:14px">${isVip()?'<b>Tens o VIP ativo.</b> ':'Já tens VIP? '}<a href="${PORTAL}" target="_blank" rel="noopener" style="color:inherit;font-weight:600">Gerir ou cancelar o VIP</a> (entra com o email que usaste no pagamento; o VIP fica ativo até ao fim do mês já pago).</p>`}
  <h2 style="font-size:32px;margin-top:32px">Moedas grátis</h2>
  <div class="free"><div><span><b>Bónus diário</b><br><span class="note">+2 moedas por dia</span></span><button id="bonus" ${bonusDone?'disabled':''}>${bonusDone?'Volta amanhã':'Receber'}</button></div>
  <div><span><b>Convidar amigos</b><br><span class="note">Partilha o TipsPro com quem gosta de desporto</span></span><button id="invite">Copiar convite</button></div></div>
@@ -453,7 +456,7 @@ const loginDlg=(mode='login')=>dialog(`<h2>${mode==='login'?'Entrar':'Criar cont
 const errPt=m=>/Invalid login/i.test(m)?'Email ou palavra-passe errados.':/already registered/i.test(m)?'Já existe uma conta com este email.':/Email not confirmed/i.test(m)?'Confirma primeiro o teu email (vê a caixa de correio).':/rate limit/i.test(m)?'Demasiadas tentativas. Tenta daqui a pouco.':/Password/i.test(m)?'A palavra-passe tem de ter pelo menos 6 caracteres.':'Algo correu mal. Tenta outra vez.';
 const unlock=async id=>{if(!S.user){loginDlg('signup');return}
  const t=S.tips.find(x=>x.id===id);if(!t)return;const c=(TYPES[t.type]||TYPES.simples).c;
- if(coins()<c&&!isVip()){dialog(`<h2>Faltam moedas</h2><p>Este prognóstico custa ${c} moeda${c>1?'s':''} e tens ${coins()}. Compra um pacote ou recebe moedas grátis.</p><div class="row"><button class="btn" data-go="moedas">Ver moedas</button><button class="ghost" data-close>Fechar</button></div>`);return}
+ if(coins()<c&&!isVip()){dialog(`<h2>Faltam moedas</h2><p>Este prognóstico custa ${c} moeda${c>1?'s':''} e tens ${coins()}. ${isPlay?'Recebe moedas grátis com o bónus diário.':'Compra um pacote ou recebe moedas grátis.'}</p><div class="row"><button class="btn" data-go="moedas">Ver moedas</button><button class="ghost" data-close>Fechar</button></div>`);return}
  const {data,error}=await sb.rpc('unlock_tip',{p_tip:id});
  if(error){toast(/not_enough/.test(error.message)?'Não tens moedas suficientes':'Não foi possível desbloquear');return}
  Object.assign(t,{pick:data.pick,why:data.why,open:true});S.profile.coins=data.coins;
@@ -465,7 +468,7 @@ const buy=id=>{const p=PACKS.find(x=>x.id===id),link=PAY_LINKS[id];
 const afterPay=()=>{if(!/[?&]pago=1/.test(location.search))return;history.replaceState(null,'',location.pathname+'#moedas');toast('Pagamento recebido! A atualizar a tua conta…');
  const c0=coins(),v0=isVip();let n=0;const tick=async()=>{await loadMe();showCoins(true);route();if((coins()!==c0||isVip()!==v0)){toast('Já está na tua conta!');return}if(++n<10)setTimeout(tick,3000)};setTimeout(tick,1500)};
 // Instalar a app (PWA): no Android/computador usa o pedido do navegador; no iPhone explica os passos.
-let installEvt=null;const isApp=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;if(isApp)document.getElementById('getapp').remove();
+let installEvt=null;const isApp=isPlay||matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;if(isPlay)document.getElementById('buyBtn').remove();if(isApp)document.getElementById('getapp').remove();
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e});
 window.addEventListener('appinstalled',()=>{installEvt=null;toast('App instalada!')});
 const installApp=async()=>{if(installEvt){installEvt.prompt();await installEvt.userChoice.catch(()=>{});installEvt=null;return}
