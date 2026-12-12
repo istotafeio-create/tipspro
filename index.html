@@ -395,11 +395,11 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  </section>
  ${top||combo||c50?`<h2 class="sec">Destaques do dia</h2><div class="feat">${[top,combo,c50].filter(Boolean).map(ticket).join('')}</div>`:''}
  <div class="toolbar"><h2 class="sec">Todos os prognósticos</h2><div class="chips">${['todos',...Object.keys(SPORTS)].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${k==='todos'?'Todos':(ICON[k]+' '+SPORTS[k])}</button>`).join('')}</div></div>
- <p class="note" style="margin:0 0 6px">Simples 1 moeda · Tip do dia 3 · Combinada: soma dos jogos com 20% de desconto · Horas de Portugal · Modelo estatístico, sem garantia de ganhos · Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.</p>
+ <p class="note" style="margin:0 0 6px">Simples 1 moeda · Tip do dia 3 · Combinada: o preço depende dos jogos · Horas de Portugal · Modelo estatístico, sem garantia de ganhos · Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.</p>
  ${groups.length?groups.map(g=>`<h3 class="day">${esc(dayLabel(g.k))} <span>${g.items.length}</span></h3><div class="grid">${g.items.map(ticket).join('')}</div>`).join(''):`<div class="empty">${filter==='tenis'?'O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.':filter==='basquetebol'?'O basquetebol chega em breve.':'Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.'}</div>`}
  <section class="how"><h2 class="sec">Como funciona</h2><div class="steps">
  <div><i>1</i><b>Cria conta grátis</b><p>Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.</p></div>
- <div><i>2</i><b>Abre os prognósticos</b><p>Simples por 1 moeda, Tip do dia por 3. A combinada custa a soma dos jogos com 20% de desconto.${noShop?'':' Ou VIP com tudo aberto.'}</p></div>
+ <div><i>2</i><b>Abre os prognósticos</b><p>Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.${noShop?'':' Ou VIP com tudo aberto.'}</p></div>
  <div><i>3</i><b>Acompanha os resultados</b><p>Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.</p></div></div>
  <div class="trust"><span>Prognósticos novos todos os dias</span><span>Histórico público e verificado</span>${noShop?'':'<span>Pagamento seguro com Stripe</span><span>Cancelas o VIP quando quiseres</span>'}</div></section>
  ${isApp?'':`<section class="app"><div><span class="kicker">App grátis</span><h2>Leva o TipsPro no bolso</h2>
