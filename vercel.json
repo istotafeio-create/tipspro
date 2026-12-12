@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/sitemap.xml", "destination": "/api/paginas?p=sitemap" },
+    { "source": "/prognosticos", "destination": "/api/paginas?p=ligas" },
+    { "source": "/prognosticos/:liga", "destination": "/api/paginas?p=liga&s=:liga" },
+    { "source": "/prognostico/:jogo", "destination": "/api/paginas?p=jogo&s=:jogo" }
+  ]
+}
