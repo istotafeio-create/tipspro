@@ -142,7 +142,12 @@ Horas do teu país¦التوقيت حسب بلدك
 Modelo estatístico, sem garantia de ganhos¦نموذج إحصائي دون ضمان للربح
 Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.¦الاحتمالات: متوسط عدة شركات، للاسترشاد فقط، وتتغير حتى المباراة. لا علاقة لنا بشركات المراهنة.
 O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.¦التنس في فترة توقف. تعود التوقعات في يناير.
-O basquetebol chega em breve.¦كرة السلة قريبًا.
+Futebol americano¦كرة القدم الأمريكية
+Andebol¦كرة اليد
+Basebol¦البيسبول
+Râguebi¦الرغبي
+No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦في كرة السلة والرياضات الأخرى نختار المرشحين للفوز حسب متوسط معاملات عدة مكاتب.
+Prognóstico baseado nas cotas, não garante ganhos.¦توقع مبني على المعاملات، ولا يضمن الربح.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦لا توجد توقعات لهذه الرياضة بعد. التالية صباح الغد.
 Como funciona¦كيف يعمل
 Cria conta grátis¦أنشئ حسابًا مجانيًا
@@ -381,6 +386,8 @@ Prognósticos {l}¦توقعات: {l}
 {t1} x {t2}: {n}%¦{t1} - {t2}: {n}%
 {t1} x {t2}: {x}¦{t1} - {t2}: {x}
 {t} vence (incl. prolongamento)¦فوز {t} (مع الوقت الإضافي)
+Cota média de {n} casas: {n1}¦متوسط معامل {n} مكتبًا: {n1}
+Sem a margem das casas, o mercado dá {n}% de probabilidade a {x}¦من دون هامش المكاتب، الاحتمال {n}%: {x}
 {t} não perde¦{t} لا يخسر
 {t} ({n}.º da NHL) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} (المركز {n} في NHL)، على أرضه لكل مباراة: سجل {n1}، استقبل {n2}
 {t} ({n}.º) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} (المركز {n})، على أرضه لكل مباراة: سجل {n1}، استقبل {n2}
@@ -576,7 +583,7 @@ var modelo=function(s){for(var i=0;i<MD.length;i++){var q=MD[i],m=q.r.exec(s);if
 var um=function(s){var r=FX.get(s);if(r!=null)return r;if((r=NM.get(s)||PAIS.get(s)||data(s)))return r;
  var m=/^(\S+ )?(.+) \((.+)\)$/u.exec(s);if(m&&(r=pais(m[3])))return (m[1]||'')+nome(m[2])+' ('+r+')';
  // Emblema do desporto antes do nome da liga.
- if((m=/^([⚽🏀🏒🎾]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
+ if((m=/^([⚽🏀🏒🎾🏈🤾⚾🏉]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
  return modelo(s)};
 var guarda=new Map();
 var tr=function(s){if(!/[A-Za-z\u00c0-\u017f]/.test(s))return s;var k=lim(s),r=guarda.get(k);if(r!=null)return r;

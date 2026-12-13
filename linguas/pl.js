@@ -142,7 +142,12 @@ Horas do teu país¦Godziny w twojej strefie
 Modelo estatístico, sem garantia de ganhos¦Model statystyczny, bez gwarancji wygranej
 Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.¦Kursy: średnia kilku bukmacherów, orientacyjnie, zmieniają się do meczu. Nie mamy związku z bukmacherami.
 O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.¦Tenis ma przerwę. Typy wrócą w styczniu.
-O basquetebol chega em breve.¦Koszykówka już wkrótce.
+Futebol americano¦Futbol amerykański
+Andebol¦Piłka ręczna
+Basebol¦Baseball
+Râguebi¦Rugby
+No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦W koszykówce i innych sportach wybieramy faworytów według średniego kursu kilku bukmacherów.
+Prognóstico baseado nas cotas, não garante ganhos.¦Typ oparty na kursach, bez gwarancji wygranej.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Brak typów dla tego sportu. Następne jutro rano.
 Como funciona¦Jak to działa
 Cria conta grátis¦Załóż darmowe konto
@@ -381,6 +386,8 @@ Prognósticos {l}¦Typy: {l}
 {t1} x {t2}: {n}%¦{t1} - {t2}: {n}%
 {t1} x {t2}: {x}¦{t1} - {t2}: {x}
 {t} vence (incl. prolongamento)¦Wygra {t} (z dogrywką)
+Cota média de {n} casas: {n1}¦Średni kurs {n} bukmacherów: {n1}
+Sem a margem das casas, o mercado dá {n}% de probabilidade a {x}¦Bez marży bukmacherów prawdopodobieństwo {n}%: {x}
 {t} não perde¦{t} nie przegra
 {t} ({n}.º da NHL) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} (NHL: {n}.), u siebie, na mecz: strzelone {n1}, stracone {n2}
 {t} ({n}.º) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} ({n}.), u siebie, na mecz: strzelone {n1}, stracone {n2}
@@ -576,7 +583,7 @@ var modelo=function(s){for(var i=0;i<MD.length;i++){var q=MD[i],m=q.r.exec(s);if
 var um=function(s){var r=FX.get(s);if(r!=null)return r;if((r=NM.get(s)||PAIS.get(s)||data(s)))return r;
  var m=/^(\S+ )?(.+) \((.+)\)$/u.exec(s);if(m&&(r=pais(m[3])))return (m[1]||'')+nome(m[2])+' ('+r+')';
  // Emblema do desporto antes do nome da liga.
- if((m=/^([⚽🏀🏒🎾]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
+ if((m=/^([⚽🏀🏒🎾🏈🤾⚾🏉]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
  return modelo(s)};
 var guarda=new Map();
 var tr=function(s){if(!/[A-Za-z\u00c0-\u017f]/.test(s))return s;var k=lim(s),r=guarda.get(k);if(r!=null)return r;

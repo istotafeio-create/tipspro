@@ -147,7 +147,12 @@ Horas do teu país¦Horas de tu país¦Heures de ton pays¦Times in your time zo
 Modelo estatístico, sem garantia de ganhos¦Modelo estadístico, sin garantía de ganancias¦Modèle statistique, sans garantie de gain¦Statistical model, no guaranteed winnings
 Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.¦Cuotas: media de varias casas, solo como referencia, cambian hasta el partido. No tenemos relación con casas de apuestas.¦Cotes : moyenne de plusieurs bookmakers, à titre indicatif, elles changent jusqu'au match. Nous n'avons aucun lien avec les bookmakers.¦Odds: average of several bookmakers, for reference only, they change until kick-off. We have no link to any bookmaker.
 O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.¦El tenis está en pausa de final de temporada. Los pronósticos vuelven en enero, con el inicio de la temporada en Australia.¦Le tennis est en pause de fin de saison. Les pronostics reviennent en janvier, avec la reprise en Australie.¦Tennis is on its end-of-season break. Tips return in January, when the season starts in Australia.
-O basquetebol chega em breve.¦El baloncesto llega pronto.¦Le basket arrive bientôt.¦Basketball is coming soon.
+Futebol americano¦Fútbol americano¦Football américain¦American football
+Andebol¦Balonmano¦Handball¦Handball
+Basebol¦Béisbol¦Baseball¦Baseball
+Râguebi¦Rugby¦Rugby¦Rugby
+No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦En baloncesto y en los demás deportes elegimos a los favoritos según la cuota media de varias casas.¦Pour le basket et les autres sports, nous choisissons les favoris selon la cote moyenne de plusieurs bookmakers.¦In basketball and the other sports we pick favourites from the average odds of several bookmakers.
+Prognóstico baseado nas cotas, não garante ganhos.¦Pronóstico basado en las cuotas, no garantiza ganancias.¦Pronostic basé sur les cotes, sans garantie de gain.¦Tip based on the odds, winnings not guaranteed.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Todavía no hay pronósticos para este deporte. Los próximos salen mañana a las 8 h.¦Pas encore de pronostics pour ce sport. Les prochains sortent demain à 8 h.¦No tips for this sport yet. The next ones are out tomorrow morning.
 Como funciona¦Cómo funciona¦Comment ça marche¦How it works
 Cria conta grátis¦Crea una cuenta gratis¦Crée un compte gratuit¦Create a free account
@@ -387,6 +392,8 @@ Prognósticos {l}¦Pronósticos {l}¦Pronostics {l}¦{l:s} tips
 {t1} x {t2}: {n}%¦{t1} - {t2}: {n}%¦{t1} - {t2} : {n} %¦{t1} v {t2}: {n}%
 {t1} x {t2}: {x}¦{t1} - {t2}: {x}¦{t1} - {t2} : {x}¦{t1} v {t2}: {x}
 {t} vence (incl. prolongamento)¦Gana {t} (incl. prórroga)¦Victoire de {t} (prolongation incluse)¦{t} to win (incl. overtime)
+Cota média de {n} casas: {n1}¦Cuota media de {n} casas: {n1}¦Cote moyenne de {n} bookmakers : {n1}¦Average odds from {n} bookmakers: {n1}
+Sem a margem das casas, o mercado dá {n}% de probabilidade a {x}¦Sin el margen de las casas, el mercado da un {n}% de probabilidad a {x}¦Hors marge des bookmakers, le marché donne {n} % de probabilité à {x}¦Without the bookmakers' margin, the market gives a {n}% chance to {x}
 {t} não perde¦{t} no pierde¦{t} ne perd pas¦{t} to win or draw
 {t} ({n}.º da NHL) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} ({n}.º de la NHL) en casa: marca {n1} y encaja {n2} goles por partido¦{t} ({n}e de NHL) à domicile : marque {n1} et encaisse {n2} buts par match¦{t} ({n:o} in the NHL) at home: score {n1} and concede {n2} goals per game
 {t} ({n}.º) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} ({n}.º) en casa: marca {n1} y encaja {n2} goles por partido¦{t} ({n}e) à domicile : marque {n1} et encaisse {n2} buts par match¦{t} ({n:o}) at home: score {n1} and concede {n2} goals per game
@@ -584,7 +591,7 @@ var modelo=function(s){for(var i=0;i<MD.length;i++){var q=MD[i],m=q.r.exec(s);if
 var um=function(s){var r=FX.get(s);if(r!=null)return r;if((r=NM.get(s)||PAIS.get(s)||data(s)))return r;
  var m=/^(\S+ )?(.+) \((.+)\)$/u.exec(s);if(m&&(r=pais(m[3])))return (m[1]||'')+nome(m[2])+' ('+r+')';
  // Emblema do desporto antes do nome da liga.
- if((m=/^([⚽🏀🏒🎾]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
+ if((m=/^([⚽🏀🏒🎾🏈🤾⚾🏉]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
  return modelo(s)};
 var guarda=new Map();
 var tr=function(s){if(!/[A-Za-z\u00c0-\u017f]/.test(s))return s;var k=lim(s),r=guarda.get(k);if(r!=null)return r;

@@ -49,7 +49,7 @@ const ABAS = [
 const pagina = ({ titulo, desc, caminho, corpo, ld = [], indexar = true }) => `<!DOCTYPE html>
 <html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-1038089328883522">
-<script src="/idioma.js?v=3"></script><title>${esc(titulo)}</title><meta name="description" content="${esc(desc)}">
+<script src="/idioma.js?v=4"></script><title>${esc(titulo)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE}${esc(caminho)}"><meta name="robots" content="${indexar ? 'index, follow, max-image-preview:large' : 'noindex, follow'}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="TipsPro"><meta property="og:locale" content="pt_PT"><meta property="og:url" content="${SITE}${esc(caminho)}"><meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.svg" type="image/svg+xml"><meta name="theme-color" content="#060a13"><style>${CSS}</style>
@@ -107,7 +107,7 @@ const jogo = async s => {
     titulo: fim ? `${n}: resultado ${t.score || ''} e prognóstico | TipsPro` : `Prognóstico ${n} (${data(t.starts_at, { day: 'numeric', month: 'long' })}) | TipsPro`,
     desc: fim ? `${n}, ${t.league}, ${dia(t.starts_at)}: resultado, prognóstico do TipsPro e análise estatística.` : `Prognóstico ${n} para ${t.league}, ${diaHora(t.starts_at)}. Golos marcados e sofridos, posição na tabela e nível de confiança.`,
     caminho: u, indexar: !!t.preview && recente,
-    ld: [m.ld, { '@type': 'SportsEvent', name: n, startDate: t.starts_at, sport: t.sport === 'hoquei' ? 'Ice hockey' : 'Soccer', homeTeam: { '@type': 'SportsTeam', name: t.home }, awayTeam: { '@type': 'SportsTeam', name: t.away } }],
+    ld: [m.ld, { '@type': 'SportsEvent', name: n, startDate: t.starts_at, sport: ({ hoquei: 'Ice hockey', basquetebol: 'Basketball', tenis: 'Tennis', andebol: 'Handball', americano: 'American football', basebol: 'Baseball', raguebi: 'Rugby' })[t.sport] || 'Soccer', homeTeam: { '@type': 'SportsTeam', name: t.home }, awayTeam: { '@type': 'SportsTeam', name: t.away } }],
     corpo: `${m.html}<h1>${fim ? `${esc(n)}: resultado e prognóstico` : `Prognóstico ${esc(n)}`}</h1><p class="m">${esc(t.league)} · ${esc(diaHora(t.starts_at))} (hora de Portugal)</p>
 ${fim ? `<div class="c"><b>Resultado: ${esc(t.score || 'por confirmar')}</b><br>${sec ? `Prognóstico: ${esc(sec.pick)} · ` : ''}<span class="${t.status === 'ganhou' ? 'ok' : 'ko'}">${t.status === 'ganhou' ? 'Acertou' : 'Falhou'}</span></div>` : ''}
 <h2>Estatísticas das equipas</h2><p>${esc(t.preview || 'A análise deste jogo está na app.')}</p>${sec && sec.why ? `<h2>O que dizia o modelo</h2><p>${esc(t.preview ? sec.why.replace(t.preview, '').trim() : sec.why)}</p>` : ''}

@@ -142,7 +142,12 @@ Horas do teu país¦时间为您当地时间
 Modelo estatístico, sem garantia de ganhos¦统计模型，不保证盈利
 Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.¦赔率：多家公司的平均值，仅供参考，开赛前会变动。我们与博彩公司无关联。
 O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.¦网球处于休赛期，预测将于一月恢复。
-O basquetebol chega em breve.¦篮球即将上线。
+Futebol americano¦美式橄榄球
+Andebol¦手球
+Basebol¦棒球
+Râguebi¦橄榄球
+No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦篮球及其他项目根据多家公司的平均赔率选出热门球队。
+Prognóstico baseado nas cotas, não garante ganhos.¦基于赔率的预测，不保证盈利。
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦该运动暂无预测，明早更新。
 Como funciona¦使用方法
 Cria conta grátis¦免费注册
@@ -381,6 +386,8 @@ Prognósticos {l}¦预测：{l}
 {t1} x {t2}: {n}%¦{t1} - {t2}：{n}%
 {t1} x {t2}: {x}¦{t1} - {t2}：{x}
 {t} vence (incl. prolongamento)¦{t} 胜（含加时）
+Cota média de {n} casas: {n1}¦{n} 家公司平均赔率：{n1}
+Sem a margem das casas, o mercado dá {n}% de probabilidade a {x}¦扣除公司抽水后，概率 {n}%：{x}
 {t} não perde¦{t} 不败
 {t} ({n}.º da NHL) em casa: marca {n1} e sofre {n2} golos por jogo¦{t}（NHL 第 {n}），主场场均：进 {n1}，失 {n2}
 {t} ({n}.º) em casa: marca {n1} e sofre {n2} golos por jogo¦{t}（第 {n}），主场场均：进 {n1}，失 {n2}
@@ -576,7 +583,7 @@ var modelo=function(s){for(var i=0;i<MD.length;i++){var q=MD[i],m=q.r.exec(s);if
 var um=function(s){var r=FX.get(s);if(r!=null)return r;if((r=NM.get(s)||PAIS.get(s)||data(s)))return r;
  var m=/^(\S+ )?(.+) \((.+)\)$/u.exec(s);if(m&&(r=pais(m[3])))return (m[1]||'')+nome(m[2])+' ('+r+')';
  // Emblema do desporto antes do nome da liga.
- if((m=/^([⚽🏀🏒🎾]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
+ if((m=/^([⚽🏀🏒🎾🏈🤾⚾🏉]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
  return modelo(s)};
 var guarda=new Map();
 var tr=function(s){if(!/[A-Za-z\u00c0-\u017f]/.test(s))return s;var k=lim(s),r=guarda.get(k);if(r!=null)return r;

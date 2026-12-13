@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-1038089328883522">
-<script src="/idioma.js?v=3"></script>
+<script src="/idioma.js?v=4"></script>
 <title>Prognósticos de futebol para hoje e amanhã | TipsPro</title>
 <meta name="claude:search" content="TipsPro é uma aplicação web de prognósticos desportivos para futebol, basquetebol, hóquei no gelo e ténis. O utilizador começa com 5 moedas grátis e gasta moedas para desbloquear cada prognóstico, compra pacotes de moedas e consulta o histórico de acertos. Tem um painel de administração para publicar prognósticos e marcar resultados, com visual de bilhete de jogo sobre verde de relvado.">
 <meta name="description" content="Prognósticos de futebol para hoje e amanhã: Liga Portugal, Premier League, LaLiga, Ligue 1 e mais, além da NHL. Novos todos os dias às 8h, com histórico público de resultados.">
@@ -344,7 +344,7 @@ let isPlay=/[?&]app=android/.test(location.search)||document.referrer.startsWith
 try{if(isPlay)sessionStorage.setItem('tp-play','1');else isPlay=sessionStorage.getItem('tp-play')==='1'}catch(e){}
 // Interruptor das compras no site: SHOP_ON=false põe-nas em pausa.
 const SHOP_ON=true,noShop=isPlay||!SHOP_ON;
-const SPORTS={futebol:'Futebol',basquetebol:'Basquetebol',hoquei:'Hóquei no gelo',tenis:'Ténis'};
+const SPORTS={futebol:'Futebol',basquetebol:'Basquetebol',hoquei:'Hóquei no gelo',tenis:'Ténis',americano:'Futebol americano',andebol:'Andebol',basebol:'Basebol',raguebi:'Râguebi'};
 const TYPES={simples:{n:'Simples',c:1},combinada:{n:'Combinada',c:2},dia:{n:'Tip do dia',c:3}};
 const PACKS=[{id:'p20',coins:20,price:'1,99 €'},{id:'p50',coins:50,price:'4,99 €',hot:1,label:'Mais escolhido'},{id:'p120',coins:120,price:'9,99 €',label:'+20% bónus'},{id:'vip',coins:0,price:'9,99 €/mês',vip:1,label:'VIP: tudo desbloqueado'}];
 // Links de pagamento do Stripe (criados no painel do Stripe). Vazio = botão mostra "em breve".
@@ -382,7 +382,7 @@ const gname=t=>t.legs?.length?`Combinada de ${t.legs.length} jogos`:`${t.home} v
 const custo=t=>{const c=x=>(TYPES[x?.type]||TYPES.simples).c;return t.legs?.length?Math.max(2,Math.ceil(t.legs.reduce((s,id)=>s+c(S.tips.find(x=>x.id===id)),0)*8/10)):c(t)};
 const legsOf=t=>(t.legs||[]).map(id=>S.tips.find(x=>x.id===id)).filter(Boolean);
 const stars=n=>'★'.repeat(n)+'<span style="opacity:.25">'+'★'.repeat(5-n)+'</span>';
-const ICON={futebol:'⚽',basquetebol:'🏀',hoquei:'🏒',tenis:'🎾'};
+const ICON={futebol:'⚽',basquetebol:'🏀',hoquei:'🏒',tenis:'🎾',americano:'🏈',andebol:'🤾',basebol:'⚾',raguebi:'🏉'};
 const crest=n=>{const s=String(n||'?');let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;
  const w=s.replace(/[^\p{L}\p{N} ]/gu,' ').split(/\s+/).filter(x=>x&&!/^(fc|cf|sc|ac|afc|sv|de|da|do|1|1907)$/i.test(x));
  const ini=(w.length>1?w[0][0]+w[1][0]:(w[0]||s).slice(0,2)).toUpperCase();
@@ -493,6 +493,7 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  <div><span class="kicker">Atualizado todos os dias às 8h</span> ${onBox()}
  <h1>Prognósticos para <span class="hl">hoje e amanhã</span></h1>
  <p>Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.</p>
+ <p>No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.</p>
  <div class="hero-cta">${S.user?'':'<button class="btn big" data-login>Criar conta grátis · 5 moedas</button>'}${isApp?'':'<button class="ghost big dl" data-install><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Descarregar a app</button>'}<a class="ghost big" href="#historico">Ver histórico de acertos</a></div></div>
  <div class="kpis"><div><b>${live.length}</b><small>prognósticos ativos</small></div><div><b>${r.n?r.p+'%':'Novo'}</b><small>${r.n?`acertos em ${r.n} fechados`:'histórico a começar'}</small></div><div><b>${new Set(live.filter(t=>!t.legs?.length).map(t=>t.league)).size}</b><small>ligas hoje</small></div></div>
  </section>
@@ -500,10 +501,10 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  <section class="live" id="vidHome" aria-label="Resumos em vídeo"${vids.length?'':' hidden'}>${homeVids()}</section>
  ${top||combo||altas.length?`<h2 class="sec">Destaques do dia</h2><div class="feat">${[top,combo,...altas].filter(Boolean).map(ticket).join('')}</div>`:''}
  <section class="news" id="news" aria-label="Notícias de futebol"${news.length?'':' hidden'}>${newsBox()}</section>
- <div class="toolbar"><h2 class="sec">Todos os prognósticos</h2><div class="chips">${['todos',...Object.keys(SPORTS)].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${k==='todos'?'Todos':(ICON[k]+' '+SPORTS[k])}</button>`).join('')}</div></div>
+ <div class="toolbar"><h2 class="sec">Todos os prognósticos</h2><div class="chips">${['todos',...Object.keys(SPORTS).filter(k=>k===filter||['futebol','basquetebol','hoquei','tenis'].includes(k)||live.some(t=>t.sport===k))].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${k==='todos'?'Todos':(ICON[k]+' '+SPORTS[k])}</button>`).join('')}</div></div>
  <p class="note" style="margin:0 0 6px">Simples 1 moeda · Tip do dia 3 · Combinada: o preço depende dos jogos · Horas do teu país · Modelo estatístico, sem garantia de ganhos · Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.</p>
  ${vipBar()}
- ${groups.length?groups.map(g=>`<h3 class="day">${esc(dayLabel(g.k))} <span>${g.items.length}</span></h3><div class="grid">${g.items.map(ticket).join('')}</div>`).join(''):`<div class="empty">${filter==='tenis'?'O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.':filter==='basquetebol'?'O basquetebol chega em breve.':'Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.'}</div>`}
+ ${groups.length?groups.map(g=>`<h3 class="day">${esc(dayLabel(g.k))} <span>${g.items.length}</span></h3><div class="grid">${g.items.map(ticket).join('')}</div>`).join(''):`<div class="empty">${filter==='tenis'?'O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.':'Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.'}</div>`}
  <section class="how"><h2 class="sec">Como funciona</h2><div class="steps">
  <div><i>1</i><b>Cria conta grátis</b><p>Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.</p></div>
  <div><i>2</i><b>Abre os prognósticos</b><p>Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.${noShop?'':' Ou VIP com tudo aberto.'}</p></div>

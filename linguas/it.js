@@ -142,7 +142,12 @@ Horas do teu país¦Orari del tuo paese
 Modelo estatístico, sem garantia de ganhos¦Modello statistico, nessuna garanzia di vincita
 Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.¦Quote: media di vari bookmaker, solo indicative, cambiano fino alla partita. Nessun legame con i bookmaker.
 O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.¦Il tennis è in pausa. I pronostici tornano a gennaio.
-O basquetebol chega em breve.¦Il basket arriva presto.
+Futebol americano¦Football americano
+Andebol¦Pallamano
+Basebol¦Baseball
+Râguebi¦Rugby
+No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦Nel basket e negli altri sport scegliamo i favoriti in base alla quota media di più bookmaker.
+Prognóstico baseado nas cotas, não garante ganhos.¦Pronostico basato sulle quote, non garantisce vincite.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Ancora nessun pronostico per questo sport. I prossimi domani mattina.
 Como funciona¦Come funziona
 Cria conta grátis¦Crea un account gratis
@@ -381,6 +386,8 @@ Prognósticos {l}¦Pronostici: {l}
 {t1} x {t2}: {n}%¦{t1} - {t2}: {n}%
 {t1} x {t2}: {x}¦{t1} - {t2}: {x}
 {t} vence (incl. prolongamento)¦Vince {t} (suppl. inclusi)
+Cota média de {n} casas: {n1}¦Quota media di {n} bookmaker: {n1}
+Sem a margem das casas, o mercado dá {n}% de probabilidade a {x}¦Senza il margine dei bookmaker, probabilità {n}%: {x}
 {t} não perde¦{t} non perde
 {t} ({n}.º da NHL) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} (NHL: {n}°), in casa, a partita: gol fatti {n1}, subiti {n2}
 {t} ({n}.º) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} ({n}°), in casa, a partita: gol fatti {n1}, subiti {n2}
@@ -576,7 +583,7 @@ var modelo=function(s){for(var i=0;i<MD.length;i++){var q=MD[i],m=q.r.exec(s);if
 var um=function(s){var r=FX.get(s);if(r!=null)return r;if((r=NM.get(s)||PAIS.get(s)||data(s)))return r;
  var m=/^(\S+ )?(.+) \((.+)\)$/u.exec(s);if(m&&(r=pais(m[3])))return (m[1]||'')+nome(m[2])+' ('+r+')';
  // Emblema do desporto antes do nome da liga.
- if((m=/^([⚽🏀🏒🎾]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
+ if((m=/^([⚽🏀🏒🎾🏈🤾⚾🏉]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
  return modelo(s)};
 var guarda=new Map();
 var tr=function(s){if(!/[A-Za-z\u00c0-\u017f]/.test(s))return s;var k=lim(s),r=guarda.get(k);if(r!=null)return r;
