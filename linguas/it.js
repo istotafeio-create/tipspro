@@ -391,6 +391,64 @@ Escolhas guardadas¦Scelte salvate
 Não foi possível guardar as escolhas¦Impossibile salvare le scelte
 Podes escolher até 30 equipas¦Puoi scegliere fino a 30 squadre
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Giochi di sport, avventura, carte e tavolo da giocare qui sul sito. Ogni partita costa 1 moneta e l'allenamento è gratis.
+Jogos em 3D¦Giochi in 3D
+Jogos da moda¦Giochi di tendenza
+Livres diretos 3D¦Punizioni 3D
+Passa a barreira e mete a bola ao ângulo.¦Supera la barriera e metti la palla all'incrocio.
+Desliza o dedo da bola até ao sítio da baliza onde queres marcar. Se fizeres uma curva, a bola também faz.¦Scorri il dito dalla palla al punto della porta dove vuoi segnare. Se fai una curva, la fa anche la palla.
+Um golo vale 1 ponto, junto ao poste ou à barra vale 2 e ao ângulo vale 3.¦Un gol vale 1 punto, vicino al palo o alla traversa 2 e all'incrocio 3.
+Guarda-redes 3D¦Portiere 3D
+Tu és o guarda-redes. Defende com as luvas.¦Il portiere sei tu. Para con i guanti.
+Arrasta as luvas para o sítio por onde a bola vai entrar.¦Trascina i guanti dove sta per entrare la palla.
+Cada defesa vale 1 ponto e agarrar a bola vale 2. Os remates ficam cada vez mais rápidos.¦Ogni parata vale 1 punto e bloccare la palla 2. I tiri sono sempre più veloci.
+Basquetebol 3D¦Pallacanestro 3D
+Lança com força certa, com tabela e aro a sério.¦Tira con la forza giusta, con tabellone e ferro veri.
+Desliza para cima e larga. Quanto mais longo, mais força. A zona verde da barra mostra a força certa.¦Scorri verso l'alto e lascia. Più è lungo, più è forte. La zona verde della barra indica la forza giusta.
+Um cesto vale 2 pontos. Se entrar sem tocar em nada, vale 3.¦Un canestro vale 2 punti. Se entra senza toccare nulla, ne vale 3.
+Corrida no estádio 3D¦Corsa allo stadio 3D
+Corre, salta e escorrega sem parar.¦Corri, salta e scivola senza fermarti.
+Desliza para os lados para mudar de faixa, para cima para saltar e para baixo para escorregar.¦Scorri di lato per cambiare corsia, in alto per saltare e in basso per scivolare.
+Cada obstáculo passado vale 1 ponto e cada bola dourada também. À terceira queda o jogo acaba.¦Ogni ostacolo superato vale 1 punto e anche ogni palla d'oro. Alla terza caduta il gioco finisce.
+Corrida de carros 3D¦Corsa di auto 3D
+Ultrapassa todos no meio do trânsito.¦Sorpassa tutti in mezzo al traffico.
+Arrasta o dedo para os lados para guiar. O carro acelera sozinho.¦Trascina il dito di lato per guidare. L'auto accelera da sola.
+Cada ultrapassagem vale 1 ponto e, se passares mesmo ao lado, vale 2. Ao terceiro choque o jogo acaba.¦Ogni sorpasso vale 1 punto e, se passi vicinissimo, 2. Al terzo urto il gioco finisce.
+Torre 3D¦Torre 3D
+Empilha os blocos o mais alto que conseguires.¦Impila i blocchi più in alto che puoi.
+Toca quando o bloco estiver mesmo por cima da torre. O que ficar de fora cai.¦Tocca quando il blocco è proprio sopra la torre. Quello che sporge cade.
+Cada bloco vale 1 ponto e um perfeito vale 2. Quatro perfeitos seguidos fazem a torre crescer.¦Ogni blocco vale 1 punto e uno perfetto 2. Quattro perfetti di fila allargano la torre.
+Junta as bolas¦Unisci le palle
+Duas bolas iguais fazem uma maior.¦Due palle uguali ne fanno una più grande.
+Arrasta para escolher o sítio e larga a bola. Quando duas iguais se tocam, juntam-se numa maior.¦Trascina per scegliere il punto e lascia cadere la palla. Quando due uguali si toccano, si uniscono in una più grande.
+Quanto maior a bola nova, mais pontos. O jogo acaba quando as bolas passam a linha de cima.¦Più grande è la palla nuova, più punti fai. Il gioco finisce quando le palle superano la linea in alto.
+Blocos¦Blocchi
+Encaixa as peças e limpa linhas.¦Incastra i pezzi ed elimina le linee.
+Arrasta uma peça para o campo. Uma linha ou uma coluna cheia desaparece.¦Trascina un pezzo sul campo. Una riga o una colonna piena sparisce.
+Cada peça vale 1 ponto e cada linha vale 5. Várias linhas de uma vez ou seguidas valem mais.¦Ogni pezzo vale 1 punto e ogni linea 5. Più linee insieme o di seguito valgono di più.
+Junta números iguais até chegares a 2048.¦Unisci i numeri uguali fino ad arrivare a 2048.
+Desliza para um dos lados e todas as peças andam. Duas iguais juntam-se numa só.¦Scorri in una direzione e tutte le caselle si muovono. Due uguali diventano una sola.
+Quanto maior o número que fazes, mais pontos. O jogo acaba quando não há mais jogadas.¦Più grande è il numero che fai, più punti ottieni. Il gioco finisce quando non ci sono più mosse.
+Cobra¦Serpente
+Come as bolas e cresce sem bater.¦Mangia le palle e cresci senza sbattere.
+Desliza o dedo para virar a cobra. Não batas nas paredes nem em ti.¦Scorri il dito per girare il serpente. Non sbattere contro i muri o contro te stesso.
+Cada bola vale 1 ponto e a dourada vale 3, mas desaparece depressa. À terceira batida o jogo acaba.¦Ogni palla vale 1 punto e quella d'oro 3, ma sparisce in fretta. Al terzo urto il gioco finisce.
+Este aparelho não mostra jogos em 3D¦Questo dispositivo non mostra giochi in 3D
+Na barreira!¦Sulla barriera!
+Desliza da bola até à baliza¦Scorri dalla palla alla porta
+Agarrou!¦Bloccata!
+Desliza para cima para lançar¦Scorri in alto per tirare
+Choque!¦Botto!
+Desliza para os lados, para cima e para baixo¦Scorri di lato, in alto e in basso
+Por pouco! +2¦Per un pelo! +2
+Arrasta para guiar¦Trascina per guidare
+Toca para largar¦Tocca per lasciare
+Nova bola!¦Palla nuova!
+A seguir¦Prossima
+Cheio!¦Pieno!
+Combo!¦Combo!
+Sem espaço!¦Niente spazio!
+Chegaste a 2048!¦Sei arrivato a 2048!
+Bateste!¦Hai sbattuto!
 Acerta no cesto antes de falhares três vezes.¦Fai canestro prima di sbagliare tre volte.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Tieni premuto per dare forza. Lascia quando la linea punta al canestro. Ogni canestro vale 2 punti e uno perfetto 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Rimanda tutte le palle. La velocità aumenta sempre.

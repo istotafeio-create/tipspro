@@ -396,6 +396,64 @@ Escolhas guardadas¦Cambios guardados¦Choix enregistrés¦Choices saved
 Não foi possível guardar as escolhas¦No se han podido guardar los cambios¦Impossible d'enregistrer les choix¦Couldn't save your choices
 Podes escolher até 30 equipas¦Puedes elegir hasta 30 equipos¦Tu peux choisir jusqu'à 30 équipes¦You can choose up to 30 teams
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Juegos de deporte, aventura, cartas y tablero para jugar aquí en la web. Cada partida cuesta 1 moneda y entrenar es gratis.¦Des jeux de sport, d'aventure, de cartes et de plateau à jouer ici sur le site. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Sports, adventure, card and board games to play right here on the site. Each game costs 1 coin and practice is free.
+Jogos em 3D¦Juegos en 3D¦Jeux en 3D¦3D games
+Jogos da moda¦Juegos de moda¦Jeux à la mode¦Trending games
+Livres diretos 3D¦Tiros libres 3D¦Coups francs 3D¦3D free kicks
+Passa a barreira e mete a bola ao ângulo.¦Supera la barrera y pon el balón en la escuadra.¦Passe le mur et mets le ballon dans la lucarne.¦Beat the wall and put the ball in the top corner.
+Desliza o dedo da bola até ao sítio da baliza onde queres marcar. Se fizeres uma curva, a bola também faz.¦Desliza el dedo desde el balón hasta el punto de la portería donde quieres marcar. Si haces una curva, el balón también.¦Glisse le doigt du ballon jusqu'à l'endroit du but que tu vises. Si tu fais une courbe, le ballon aussi.¦Swipe from the ball to the spot in the goal you are aiming for. If you draw a curve, the ball curves too.
+Um golo vale 1 ponto, junto ao poste ou à barra vale 2 e ao ângulo vale 3.¦Un gol vale 1 punto, junto al poste o al larguero vale 2 y en la escuadra vale 3.¦Un but vaut 1 point, près du poteau ou de la barre 2 et dans la lucarne 3.¦A goal is worth 1 point, close to the post or bar 2, and in the top corner 3.
+Guarda-redes 3D¦Portero 3D¦Gardien de but 3D¦3D goalkeeper
+Tu és o guarda-redes. Defende com as luvas.¦Tú eres el portero. Para con los guantes.¦Tu es le gardien. Arrête les tirs avec les gants.¦You are the goalkeeper. Save with your gloves.
+Arrasta as luvas para o sítio por onde a bola vai entrar.¦Arrastra los guantes hasta donde va a entrar el balón.¦Fais glisser les gants là où le ballon va entrer.¦Drag the gloves to where the ball is going in.
+Cada defesa vale 1 ponto e agarrar a bola vale 2. Os remates ficam cada vez mais rápidos.¦Cada parada vale 1 punto y atrapar el balón vale 2. Los tiros son cada vez más rápidos.¦Chaque arrêt vaut 1 point et capter le ballon 2. Les tirs sont de plus en plus rapides.¦Each save is worth 1 point and catching the ball 2. The shots get faster and faster.
+Basquetebol 3D¦Baloncesto 3D¦Basket 3D¦3D basketball
+Lança com força certa, com tabela e aro a sério.¦Lanza con la fuerza justa, con tablero y aro de verdad.¦Tire avec la bonne force, avec un vrai panneau et un vrai cercle.¦Shoot with the right power, with a real backboard and rim.
+Desliza para cima e larga. Quanto mais longo, mais força. A zona verde da barra mostra a força certa.¦Desliza hacia arriba y suelta. Cuanto más largo, más fuerza. La zona verde de la barra marca la fuerza justa.¦Glisse vers le haut et relâche. Plus c'est long, plus c'est fort. La zone verte de la barre montre la bonne force.¦Swipe up and let go. The longer the swipe, the more power. The green zone on the bar shows the right power.
+Um cesto vale 2 pontos. Se entrar sem tocar em nada, vale 3.¦Una canasta vale 2 puntos. Si entra sin tocar nada, vale 3.¦Un panier vaut 2 points. S'il rentre sans rien toucher, il en vaut 3.¦A basket is worth 2 points. If it goes in without touching anything, 3.
+Corrida no estádio 3D¦Carrera en el estadio 3D¦Course au stade 3D¦3D stadium run
+Corre, salta e escorrega sem parar.¦Corre, salta y deslízate sin parar.¦Cours, saute et glisse sans t'arrêter.¦Run, jump and slide without stopping.
+Desliza para os lados para mudar de faixa, para cima para saltar e para baixo para escorregar.¦Desliza a los lados para cambiar de carril, hacia arriba para saltar y hacia abajo para deslizarte.¦Glisse sur les côtés pour changer de couloir, vers le haut pour sauter et vers le bas pour glisser.¦Swipe sideways to change lanes, up to jump and down to slide.
+Cada obstáculo passado vale 1 ponto e cada bola dourada também. À terceira queda o jogo acaba.¦Cada obstáculo superado vale 1 punto y cada balón dorado también. A la tercera caída se acaba el juego.¦Chaque obstacle passé vaut 1 point et chaque ballon doré aussi. À la troisième chute, la partie est finie.¦Each obstacle passed is worth 1 point and so is each golden ball. The third crash ends the game.
+Corrida de carros 3D¦Carrera de coches 3D¦Course de voitures 3D¦3D car racing
+Ultrapassa todos no meio do trânsito.¦Adelanta a todos en medio del tráfico.¦Double tout le monde dans la circulation.¦Overtake everyone in the traffic.
+Arrasta o dedo para os lados para guiar. O carro acelera sozinho.¦Arrastra el dedo a los lados para conducir. El coche acelera solo.¦Glisse le doigt sur les côtés pour conduire. La voiture accélère toute seule.¦Drag your finger sideways to steer. The car speeds up by itself.
+Cada ultrapassagem vale 1 ponto e, se passares mesmo ao lado, vale 2. Ao terceiro choque o jogo acaba.¦Cada adelantamiento vale 1 punto y, si pasas muy cerca, vale 2. Al tercer choque se acaba el juego.¦Chaque dépassement vaut 1 point et 2 si tu passes tout près. Au troisième choc, la partie est finie.¦Each overtake is worth 1 point, or 2 if you pass really close. The third crash ends the game.
+Torre 3D¦Torre 3D¦Tour 3D¦3D tower
+Empilha os blocos o mais alto que conseguires.¦Apila los bloques lo más alto que puedas.¦Empile les blocs le plus haut possible.¦Stack the blocks as high as you can.
+Toca quando o bloco estiver mesmo por cima da torre. O que ficar de fora cai.¦Toca cuando el bloque esté justo encima de la torre. Lo que sobresale se cae.¦Touche quand le bloc est juste au-dessus de la tour. Ce qui dépasse tombe.¦Tap when the block is right above the tower. Whatever sticks out falls off.
+Cada bloco vale 1 ponto e um perfeito vale 2. Quatro perfeitos seguidos fazem a torre crescer.¦Cada bloque vale 1 punto y uno perfecto vale 2. Cuatro perfectos seguidos hacen crecer la torre.¦Chaque bloc vaut 1 point et un parfait 2. Quatre parfaits de suite élargissent la tour.¦Each block is worth 1 point and a perfect one 2. Four perfects in a row make the tower wider.
+Junta as bolas¦Junta las bolas¦Fusion de balles¦Merge the balls
+Duas bolas iguais fazem uma maior.¦Dos bolas iguales forman una más grande.¦Deux balles identiques en font une plus grande.¦Two matching balls make a bigger one.
+Arrasta para escolher o sítio e larga a bola. Quando duas iguais se tocam, juntam-se numa maior.¦Arrastra para elegir el sitio y suelta la bola. Cuando dos iguales se tocan, se unen en una más grande.¦Glisse pour choisir l'endroit et lâche la balle. Quand deux identiques se touchent, elles en forment une plus grande.¦Drag to choose the spot and drop the ball. When two matching balls touch, they merge into a bigger one.
+Quanto maior a bola nova, mais pontos. O jogo acaba quando as bolas passam a linha de cima.¦Cuanto más grande la bola nueva, más puntos. El juego acaba cuando las bolas pasan la línea de arriba.¦Plus la nouvelle balle est grande, plus tu marques. La partie finit quand les balles dépassent la ligne du haut.¦The bigger the new ball, the more points. The game ends when the balls go over the top line.
+Blocos¦Bloques¦Blocs¦Blocks
+Encaixa as peças e limpa linhas.¦Encaja las piezas y limpia líneas.¦Place les pièces et efface des lignes.¦Fit the pieces and clear lines.
+Arrasta uma peça para o campo. Uma linha ou uma coluna cheia desaparece.¦Arrastra una pieza al campo. Una fila o una columna llena desaparece.¦Fais glisser une pièce sur le terrain. Une ligne ou une colonne pleine disparaît.¦Drag a piece onto the board. A full row or column disappears.
+Cada peça vale 1 ponto e cada linha vale 5. Várias linhas de uma vez ou seguidas valem mais.¦Cada pieza vale 1 punto y cada línea vale 5. Varias líneas a la vez o seguidas valen más.¦Chaque pièce vaut 1 point et chaque ligne 5. Plusieurs lignes d'un coup ou à la suite valent plus.¦Each piece is worth 1 point and each line 5. Several lines at once or in a row are worth more.
+Junta números iguais até chegares a 2048.¦Junta números iguales hasta llegar a 2048.¦Assemble les nombres identiques jusqu'à 2048.¦Join matching numbers until you reach 2048.
+Desliza para um dos lados e todas as peças andam. Duas iguais juntam-se numa só.¦Desliza hacia un lado y todas las piezas se mueven. Dos iguales se unen en una sola.¦Glisse dans une direction et toutes les cases bougent. Deux identiques n'en font plus qu'une.¦Swipe in any direction and all the tiles move. Two matching ones become one.
+Quanto maior o número que fazes, mais pontos. O jogo acaba quando não há mais jogadas.¦Cuanto mayor el número que formas, más puntos. El juego acaba cuando no quedan jugadas.¦Plus le nombre obtenu est grand, plus tu marques. La partie finit quand il n'y a plus de coup possible.¦The bigger the number you make, the more points. The game ends when there are no moves left.
+Cobra¦Serpiente¦Serpent¦Snake
+Come as bolas e cresce sem bater.¦Come los balones y crece sin chocar.¦Mange les ballons et grandis sans te cogner.¦Eat the balls and grow without crashing.
+Desliza o dedo para virar a cobra. Não batas nas paredes nem em ti.¦Desliza el dedo para girar la serpiente. No choques con las paredes ni contigo.¦Glisse le doigt pour faire tourner le serpent. Ne touche ni les murs ni toi-même.¦Swipe to turn the snake. Don't hit the walls or yourself.
+Cada bola vale 1 ponto e a dourada vale 3, mas desaparece depressa. À terceira batida o jogo acaba.¦Cada balón vale 1 punto y el dorado vale 3, pero desaparece rápido. Al tercer choque se acaba el juego.¦Chaque ballon vaut 1 point et le doré 3, mais il disparaît vite. Au troisième choc, la partie est finie.¦Each ball is worth 1 point and the golden one 3, but it disappears quickly. The third crash ends the game.
+Este aparelho não mostra jogos em 3D¦Este dispositivo no muestra juegos en 3D¦Cet appareil n'affiche pas les jeux en 3D¦This device can't show 3D games
+Na barreira!¦¡En la barrera!¦Dans le mur !¦Into the wall!
+Desliza da bola até à baliza¦Desliza del balón a la portería¦Glisse du ballon vers le but¦Swipe from the ball to the goal
+Agarrou!¦¡Atrapada!¦Capté !¦Caught!
+Desliza para cima para lançar¦Desliza hacia arriba para lanzar¦Glisse vers le haut pour tirer¦Swipe up to shoot
+Choque!¦¡Choque!¦Choc !¦Crash!
+Desliza para os lados, para cima e para baixo¦Desliza a los lados, arriba y abajo¦Glisse sur les côtés, en haut et en bas¦Swipe sideways, up and down
+Por pouco! +2¦¡Por poco! +2¦De justesse ! +2¦Close one! +2
+Arrasta para guiar¦Arrastra para conducir¦Glisse pour conduire¦Drag to steer
+Toca para largar¦Toca para soltar¦Touche pour lâcher¦Tap to drop
+Nova bola!¦¡Bola nueva!¦Nouvelle balle !¦New ball!
+A seguir¦Siguiente¦Suivant¦Next
+Cheio!¦¡Lleno!¦Plein !¦Full!
+Combo!¦¡Combo!¦Combo !¦Combo!
+Sem espaço!¦¡Sin espacio!¦Plus de place !¦No space!
+Chegaste a 2048!¦¡Has llegado a 2048!¦Tu as atteint 2048 !¦You reached 2048!
+Bateste!¦¡Has chocado!¦Tu t'es cogné !¦You crashed!
 Acerta no cesto antes de falhares três vezes.¦Encesta antes de fallar tres veces.¦Marque des paniers avant de rater trois fois.¦Score baskets before you miss three times.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Mantén pulsado para dar fuerza. Suelta cuando la línea apunte al aro. Cada canasta vale 2 puntos y una perfecta vale 3.¦Reste appuyé pour doser la force. Relâche quand la ligne vise le panier. Chaque panier vaut 2 points et un parfait en vaut 3.¦Press and hold to build power. Release when the line points at the hoop. Each basket is worth 2 points and a perfect one 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Devuelve todas las pelotas. La velocidad aumenta siempre.¦Renvoie toutes les balles. La vitesse augmente toujours.¦Return every ball. It keeps getting faster.

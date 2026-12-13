@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-1038089328883522">
-<script src="/idioma.js?v=13"></script>
+<script src="/idioma.js?v=14"></script>
 <title>Prognósticos de futebol para hoje e amanhã | TipsPro</title>
 <meta name="claude:search" content="TipsPro é uma aplicação web de prognósticos desportivos para futebol, basquetebol, hóquei no gelo e ténis. O utilizador começa com 5 moedas grátis e gasta moedas para desbloquear cada prognóstico, compra pacotes de moedas e consulta o histórico de acertos. Tem um painel de administração para publicar prognósticos e marcar resultados, com visual de bilhete de jogo sobre verde de relvado.">
 <meta name="description" content="Prognósticos de futebol para hoje e amanhã: Liga Portugal, Premier League, LaLiga, Ligue 1 e mais, além da NHL. Novos todos os dias às 8h, com histórico público de resultados.">
@@ -499,7 +499,7 @@ const qualJogo=()=>location.hash.slice(6);
 const abreJogo=()=>{const el=$('jogoPage');if(!el)return;const x={S,sb,T,toast,moedas:coins,login:()=>loginDlg('signup'),gasta:n=>{S.profile.coins=n;showCoins(true);loadMe().then(()=>showCoins())},
  semMoedas:()=>dialog('<h2>Faltam moedas</h2><p>Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.</p><div class="row"><button class="btn" data-go="moedas">Ver moedas</button><button class="ghost" data-close>Fechar</button></div>')};
  if(window.Jogo){Jogo.montar(el,x,qualJogo());return}
- const s=document.createElement('script');s.src='/jogo.js?v=5';s.onload=()=>{const e=$('jogoPage');if(e)Jogo.montar(e,x,qualJogo())};s.onerror=()=>{s.remove();toast('Não foi possível começar o jogo')};document.head.append(s)};
+ const s=document.createElement('script');s.src='/jogo.js?v=6';s.onload=()=>{const e=$('jogoPage');if(e)Jogo.montar(e,x,qualJogo())};s.onerror=()=>{s.remove();toast('Não foi possível começar o jogo')};document.head.append(s)};
 // Liga de palpites (#palpites): o código está em palpites.js e só é carregado quando se abre a página.
 const abrePalpites=()=>{const el=$('palPage');if(!el)return;const x={S,sb,esc,toast,localDay,dayLabel,ordem:LIGA_ORD,games:()=>games,carregado:()=>!!gamesAt,login:()=>loginDlg('signup')};
  if(window.Palpites){Palpites.montar(el,x);return}

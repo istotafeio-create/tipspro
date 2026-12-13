@@ -1,4 +1,4 @@
-// Minijogos (separador #jogo): jogos de desporto (mais em jogos2.js e jogos3.js). Carregado só quando se abre a página.
+// Minijogos (separador #jogo): jogos de desporto (mais em jogos2.js, jogos3.js, jogos3d.js e jogos4.js). Carregado só quando se abre a página.
 // O index.html passa as ferramentas em Jogo.montar(caixa, x, qual). Sem "qual" mostra a lista dos jogos.
 // Cada jogo é uma função cria(k) que devolve {comeca, passo(dt), pinta, toca(x,y), move(x,y), larga(), tecla(codigo)}.
 // k: {g,W,H,T,s:{pts,f,rem},ponto(n),falha(),fim()}. Todos acabam à terceira falha. Limites iguais em supabase/jogo.sql (tabela jogo_regras).
@@ -430,7 +430,7 @@ const pagina=q=>`<a class="jgv" href="#jogo">Todos os minijogos</a><div class="h
 <aside><h2 class="sec">Os melhores da semana</h2><ol class="jgt" id="jgT"></ol>
 <h2 class="sec">Como se joga</h2>${q.como.map(t=>`<p class="note">${t}</p>`).join('')}<p class="note">O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.</p></aside></div>`;
 // Ficheiros com mais jogos: cada um junta os seus com JogoKit.junta. Se algum falhar, ficam os outros.
-const MAIS=['/jogos2.js?v=1','/jogos3.js?v=1'],GRUPOS=['Aventura e gestão','Cartas e tabuleiro','Futebol','Outros desportos com bola','Outros desportos'];let grupo='Todos',mais=null;
+const MAIS=['/jogos2.js?v=1','/jogos3.js?v=1','/jogos3d.js?v=1','/jogos4.js?v=1'],GRUPOS=['Jogos em 3D','Jogos da moda','Aventura e gestão','Cartas e tabuleiro','Futebol','Outros desportos com bola','Outros desportos'];let grupo='Todos',mais=null;
 const junta=o=>Object.assign(JOGOS,o);
 const carrega=()=>mais||=Promise.all(MAIS.map(u=>new Promise(r=>{const s=document.createElement('script');s.src=u;s.onload=s.onerror=r;document.head.append(s)})));
 const lista=()=>`<div class="head"><h1>Minijogos</h1><span class="note">Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.</span></div>

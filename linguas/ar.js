@@ -391,6 +391,64 @@ Escolhas guardadas¦تم حفظ الاختيارات
 Não foi possível guardar as escolhas¦تعذر حفظ الاختيارات
 Podes escolher até 30 equipas¦يمكنك اختيار 30 فريقًا كحد أقصى
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦ألعاب رياضية ومغامرات وورق وألواح تلعبها هنا في الموقع. كل لعبة بعملة واحدة والتدريب مجاني.
+Jogos em 3D¦ألعاب ثلاثية الأبعاد
+Jogos da moda¦ألعاب رائجة
+Livres diretos 3D¦ركلات حرة ثلاثية الأبعاد
+Passa a barreira e mete a bola ao ângulo.¦تجاوز الحائط وضع الكرة في الزاوية العليا.
+Desliza o dedo da bola até ao sítio da baliza onde queres marcar. Se fizeres uma curva, a bola também faz.¦مرر إصبعك من الكرة إلى المكان الذي تريد التسجيل فيه. إذا رسمت منحنى فستنحني الكرة أيضًا.
+Um golo vale 1 ponto, junto ao poste ou à barra vale 2 e ao ângulo vale 3.¦الهدف بنقطة واحدة، وقرب القائم أو العارضة بنقطتين، وفي الزاوية العليا بثلاث نقاط.
+Guarda-redes 3D¦حارس مرمى ثلاثي الأبعاد
+Tu és o guarda-redes. Defende com as luvas.¦أنت الحارس. تصدَّ للكرات بالقفازين.
+Arrasta as luvas para o sítio por onde a bola vai entrar.¦اسحب القفازين إلى المكان الذي ستدخل منه الكرة.
+Cada defesa vale 1 ponto e agarrar a bola vale 2. Os remates ficam cada vez mais rápidos.¦كل تصدٍّ بنقطة والإمساك بالكرة بنقطتين. التسديدات تزداد سرعة.
+Basquetebol 3D¦كرة سلة ثلاثية الأبعاد
+Lança com força certa, com tabela e aro a sério.¦سدد بالقوة المناسبة، مع لوحة وحلقة واقعيتين.
+Desliza para cima e larga. Quanto mais longo, mais força. A zona verde da barra mostra a força certa.¦مرر لأعلى ثم اترك. كلما طالت الحركة زادت القوة. المنطقة الخضراء في الشريط تبيّن القوة المناسبة.
+Um cesto vale 2 pontos. Se entrar sem tocar em nada, vale 3.¦السلة بنقطتين. وإذا دخلت دون أن تلمس شيئًا فبثلاث.
+Corrida no estádio 3D¦الجري في الملعب ثلاثي الأبعاد
+Corre, salta e escorrega sem parar.¦اركض واقفز وانزلق دون توقف.
+Desliza para os lados para mudar de faixa, para cima para saltar e para baixo para escorregar.¦مرر جانبًا لتغيير المسار، ولأعلى للقفز، ولأسفل للانزلاق.
+Cada obstáculo passado vale 1 ponto e cada bola dourada também. À terceira queda o jogo acaba.¦كل عقبة تتجاوزها بنقطة وكل كرة ذهبية كذلك. عند السقوط الثالث تنتهي اللعبة.
+Corrida de carros 3D¦سباق سيارات ثلاثي الأبعاد
+Ultrapassa todos no meio do trânsito.¦تجاوز الجميع وسط الزحام.
+Arrasta o dedo para os lados para guiar. O carro acelera sozinho.¦اسحب إصبعك جانبًا للقيادة. السيارة تتسارع وحدها.
+Cada ultrapassagem vale 1 ponto e, se passares mesmo ao lado, vale 2. Ao terceiro choque o jogo acaba.¦كل تجاوز بنقطة، وإذا مررت قريبًا جدًا فبنقطتين. عند الاصطدام الثالث تنتهي اللعبة.
+Torre 3D¦برج ثلاثي الأبعاد
+Empilha os blocos o mais alto que conseguires.¦كدّس المكعبات لأعلى ارتفاع ممكن.
+Toca quando o bloco estiver mesmo por cima da torre. O que ficar de fora cai.¦انقر عندما يكون المكعب فوق البرج تمامًا. ما يبرز منه يسقط.
+Cada bloco vale 1 ponto e um perfeito vale 2. Quatro perfeitos seguidos fazem a torre crescer.¦كل مكعب بنقطة والمثالي بنقطتين. أربعة مثالية متتالية توسّع البرج.
+Junta as bolas¦ادمج الكرات
+Duas bolas iguais fazem uma maior.¦كرتان متشابهتان تصنعان كرة أكبر.
+Arrasta para escolher o sítio e larga a bola. Quando duas iguais se tocam, juntam-se numa maior.¦اسحب لاختيار المكان ثم أسقط الكرة. عندما تتلامس كرتان متشابهتان تندمجان في كرة أكبر.
+Quanto maior a bola nova, mais pontos. O jogo acaba quando as bolas passam a linha de cima.¦كلما كبرت الكرة الجديدة زادت النقاط. تنتهي اللعبة عندما تتجاوز الكرات الخط العلوي.
+Blocos¦مكعبات
+Encaixa as peças e limpa linhas.¦ضع القطع وامسح الخطوط.
+Arrasta uma peça para o campo. Uma linha ou uma coluna cheia desaparece.¦اسحب قطعة إلى الملعب. يختفي أي صف أو عمود ممتلئ.
+Cada peça vale 1 ponto e cada linha vale 5. Várias linhas de uma vez ou seguidas valem mais.¦كل قطعة بنقطة وكل خط بخمس نقاط. عدة خطوط معًا أو متتالية تمنح نقاطًا أكثر.
+Junta números iguais até chegares a 2048.¦ادمج الأرقام المتشابهة حتى تصل إلى 2048.
+Desliza para um dos lados e todas as peças andam. Duas iguais juntam-se numa só.¦مرر في أي اتجاه فتتحرك كل القطع. القطعتان المتشابهتان تصبحان واحدة.
+Quanto maior o número que fazes, mais pontos. O jogo acaba quando não há mais jogadas.¦كلما كبر الرقم الذي تصنعه زادت النقاط. تنتهي اللعبة عندما لا تبقى حركات.
+Cobra¦الثعبان
+Come as bolas e cresce sem bater.¦كُل الكرات واكبر دون أن تصطدم.
+Desliza o dedo para virar a cobra. Não batas nas paredes nem em ti.¦مرر إصبعك لتوجيه الثعبان. لا تصطدم بالجدران ولا بنفسك.
+Cada bola vale 1 ponto e a dourada vale 3, mas desaparece depressa. À terceira batida o jogo acaba.¦كل كرة بنقطة والذهبية بثلاث لكنها تختفي بسرعة. عند الاصطدام الثالث تنتهي اللعبة.
+Este aparelho não mostra jogos em 3D¦هذا الجهاز لا يعرض الألعاب ثلاثية الأبعاد
+Na barreira!¦في الحائط!
+Desliza da bola até à baliza¦مرر من الكرة إلى المرمى
+Agarrou!¦أمسكها!
+Desliza para cima para lançar¦مرر لأعلى للتسديد
+Choque!¦اصطدام!
+Desliza para os lados, para cima e para baixo¦مرر جانبًا ولأعلى ولأسفل
+Por pouco! +2¦بفارق شعرة! +2
+Arrasta para guiar¦اسحب للقيادة
+Toca para largar¦انقر للإفلات
+Nova bola!¦كرة جديدة!
+A seguir¦التالي
+Cheio!¦امتلأ!
+Combo!¦كومبو!
+Sem espaço!¦لا مساحة!
+Chegaste a 2048!¦وصلت إلى 2048!
+Bateste!¦اصطدمت!
 Acerta no cesto antes de falhares três vezes.¦سجّل في السلة قبل أن تخطئ ثلاث مرات.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦اضغط مطولًا لزيادة القوة. اترك عندما يشير الخط إلى السلة. كل سلة بنقطتين والمثالية بثلاث نقاط.
 Devolve todas as bolas. A velocidade aumenta sempre.¦أعد كل الكرات. السرعة تزداد دائمًا.

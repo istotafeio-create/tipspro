@@ -391,6 +391,64 @@ Escolhas guardadas¦Выбор сохранён
 Não foi possível guardar as escolhas¦Не удалось сохранить выбор
 Podes escolher até 30 equipas¦Можно выбрать до 30 команд
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Спортивные, приключенческие, карточные и настольные игры прямо на сайте. Каждая игра стоит 1 монету, тренировка бесплатна.
+Jogos em 3D¦3D-игры
+Jogos da moda¦Модные игры
+Livres diretos 3D¦Штрафные удары 3D
+Passa a barreira e mete a bola ao ângulo.¦Обойди стенку и забей в девятку.
+Desliza o dedo da bola até ao sítio da baliza onde queres marcar. Se fizeres uma curva, a bola também faz.¦Проведи пальцем от мяча к нужной точке ворот. Если провести дугой, мяч тоже полетит по дуге.
+Um golo vale 1 ponto, junto ao poste ou à barra vale 2 e ao ângulo vale 3.¦Гол даёт 1 очко, рядом со штангой или перекладиной 2, в девятку 3.
+Guarda-redes 3D¦Вратарь 3D
+Tu és o guarda-redes. Defende com as luvas.¦Ты вратарь. Отбивай мячи перчатками.
+Arrasta as luvas para o sítio por onde a bola vai entrar.¦Перетащи перчатки туда, куда летит мяч.
+Cada defesa vale 1 ponto e agarrar a bola vale 2. Os remates ficam cada vez mais rápidos.¦Каждый сейв даёт 1 очко, пойманный мяч 2. Удары становятся всё быстрее.
+Basquetebol 3D¦Баскетбол 3D
+Lança com força certa, com tabela e aro a sério.¦Бросай с нужной силой: щит и кольцо как настоящие.
+Desliza para cima e larga. Quanto mais longo, mais força. A zona verde da barra mostra a força certa.¦Проведи вверх и отпусти. Чем длиннее, тем сильнее. Зелёная зона на шкале показывает нужную силу.
+Um cesto vale 2 pontos. Se entrar sem tocar em nada, vale 3.¦Попадание даёт 2 очка. Если мяч ничего не задел, 3.
+Corrida no estádio 3D¦Забег по стадиону 3D
+Corre, salta e escorrega sem parar.¦Беги, прыгай и скользи без остановки.
+Desliza para os lados para mudar de faixa, para cima para saltar e para baixo para escorregar.¦Проведи в сторону, чтобы сменить дорожку, вверх для прыжка и вниз для подката.
+Cada obstáculo passado vale 1 ponto e cada bola dourada também. À terceira queda o jogo acaba.¦Каждое препятствие даёт 1 очко, золотой мяч тоже. После третьего падения игра окончена.
+Corrida de carros 3D¦Автогонки 3D
+Ultrapassa todos no meio do trânsito.¦Обгоняй всех в потоке машин.
+Arrasta o dedo para os lados para guiar. O carro acelera sozinho.¦Веди пальцем в стороны, чтобы рулить. Машина разгоняется сама.
+Cada ultrapassagem vale 1 ponto e, se passares mesmo ao lado, vale 2. Ao terceiro choque o jogo acaba.¦Каждый обгон даёт 1 очко, а впритирку 2. После третьей аварии игра окончена.
+Torre 3D¦Башня 3D
+Empilha os blocos o mais alto que conseguires.¦Складывай блоки как можно выше.
+Toca quando o bloco estiver mesmo por cima da torre. O que ficar de fora cai.¦Нажми, когда блок точно над башней. Всё лишнее упадёт.
+Cada bloco vale 1 ponto e um perfeito vale 2. Quatro perfeitos seguidos fazem a torre crescer.¦Каждый блок даёт 1 очко, идеальный 2. Четыре идеальных подряд расширяют башню.
+Junta as bolas¦Соедини мячи
+Duas bolas iguais fazem uma maior.¦Два одинаковых мяча превращаются в больший.
+Arrasta para escolher o sítio e larga a bola. Quando duas iguais se tocam, juntam-se numa maior.¦Выбери место, двигая пальцем, и отпусти мяч. Два одинаковых при касании превращаются в больший.
+Quanto maior a bola nova, mais pontos. O jogo acaba quando as bolas passam a linha de cima.¦Чем больше новый мяч, тем больше очков. Игра заканчивается, когда мячи выше верхней линии.
+Blocos¦Блоки
+Encaixa as peças e limpa linhas.¦Ставь фигуры и очищай линии.
+Arrasta uma peça para o campo. Uma linha ou uma coluna cheia desaparece.¦Перетащи фигуру на поле. Заполненный ряд или столбец исчезает.
+Cada peça vale 1 ponto e cada linha vale 5. Várias linhas de uma vez ou seguidas valem mais.¦Каждая фигура даёт 1 очко, линия 5. Несколько линий сразу или подряд дают больше.
+Junta números iguais até chegares a 2048.¦Соединяй одинаковые числа, пока не дойдёшь до 2048.
+Desliza para um dos lados e todas as peças andam. Duas iguais juntam-se numa só.¦Проведи в любую сторону, и все плитки сдвинутся. Две одинаковые станут одной.
+Quanto maior o número que fazes, mais pontos. O jogo acaba quando não há mais jogadas.¦Чем больше число, тем больше очков. Игра заканчивается, когда ходов не осталось.
+Cobra¦Змейка
+Come as bolas e cresce sem bater.¦Ешь мячи и расти, не врезаясь.
+Desliza o dedo para virar a cobra. Não batas nas paredes nem em ti.¦Проводи пальцем, чтобы поворачивать змейку. Не врезайся в стены и в себя.
+Cada bola vale 1 ponto e a dourada vale 3, mas desaparece depressa. À terceira batida o jogo acaba.¦Каждый мяч даёт 1 очко, золотой 3, но он быстро исчезает. После третьего столкновения игра окончена.
+Este aparelho não mostra jogos em 3D¦Это устройство не показывает 3D-игры
+Na barreira!¦В стенку!
+Desliza da bola até à baliza¦Проведи от мяча к воротам
+Agarrou!¦Поймал!
+Desliza para cima para lançar¦Проведи вверх, чтобы бросить
+Choque!¦Авария!
+Desliza para os lados, para cima e para baixo¦Проводи вбок, вверх и вниз
+Por pouco! +2¦Впритирку! +2
+Arrasta para guiar¦Веди пальцем, чтобы рулить
+Toca para largar¦Нажми, чтобы отпустить
+Nova bola!¦Новый мяч!
+A seguir¦Далее
+Cheio!¦Полно!
+Combo!¦Комбо!
+Sem espaço!¦Нет места!
+Chegaste a 2048!¦Ты дошёл до 2048!
+Bateste!¦Врезался!
 Acerta no cesto antes de falhares três vezes.¦Забивай в кольцо, пока не промахнёшься три раза.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Удерживай, чтобы набрать силу. Отпусти, когда линия укажет на кольцо. Каждый бросок — 2 очка, идеальный — 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Отбивай все мячи. Скорость всё время растёт.

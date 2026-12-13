@@ -391,6 +391,64 @@ Escolhas guardadas¦已保存选择
 Não foi possível guardar as escolhas¦无法保存选择
 Podes escolher até 30 equipas¦最多可选 30 支球队
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦体育、冒险、纸牌和棋盘游戏，就在本站畅玩。每局 1 枚金币，练习免费。
+Jogos em 3D¦3D游戏
+Jogos da moda¦热门游戏
+Livres diretos 3D¦3D任意球
+Passa a barreira e mete a bola ao ângulo.¦绕过人墙，把球踢进死角。
+Desliza o dedo da bola até ao sítio da baliza onde queres marcar. Se fizeres uma curva, a bola também faz.¦从球滑向球门里你想射中的位置。手指划出弧线，球也会走弧线。
+Um golo vale 1 ponto, junto ao poste ou à barra vale 2 e ao ângulo vale 3.¦进球得1分，贴近门柱或横梁得2分，死角得3分。
+Guarda-redes 3D¦3D守门员
+Tu és o guarda-redes. Defende com as luvas.¦你就是守门员，用手套扑救。
+Arrasta as luvas para o sítio por onde a bola vai entrar.¦把手套拖到球要进门的位置。
+Cada defesa vale 1 ponto e agarrar a bola vale 2. Os remates ficam cada vez mais rápidos.¦每次扑救得1分，抱住球得2分。射门会越来越快。
+Basquetebol 3D¦3D篮球
+Lança com força certa, com tabela e aro a sério.¦用合适的力度投篮，篮板和篮筐都很真实。
+Desliza para cima e larga. Quanto mais longo, mais força. A zona verde da barra mostra a força certa.¦向上滑动再松手，滑得越长力度越大。力度条的绿色区域就是合适的力度。
+Um cesto vale 2 pontos. Se entrar sem tocar em nada, vale 3.¦投进得2分，空心入网得3分。
+Corrida no estádio 3D¦3D球场跑酷
+Corre, salta e escorrega sem parar.¦不停地奔跑、跳跃、滑铲。
+Desliza para os lados para mudar de faixa, para cima para saltar e para baixo para escorregar.¦左右滑动换道，向上滑跳跃，向下滑铲。
+Cada obstáculo passado vale 1 ponto e cada bola dourada também. À terceira queda o jogo acaba.¦每越过一个障碍得1分，每个金球也得1分。摔倒三次游戏结束。
+Corrida de carros 3D¦3D赛车
+Ultrapassa todos no meio do trânsito.¦在车流中超越所有人。
+Arrasta o dedo para os lados para guiar. O carro acelera sozinho.¦左右拖动手指来驾驶，车会自动加速。
+Cada ultrapassagem vale 1 ponto e, se passares mesmo ao lado, vale 2. Ao terceiro choque o jogo acaba.¦每次超车得1分，贴身超车得2分。撞车三次游戏结束。
+Torre 3D¦3D高塔
+Empilha os blocos o mais alto que conseguires.¦把方块堆得越高越好。
+Toca quando o bloco estiver mesmo por cima da torre. O que ficar de fora cai.¦方块正好在塔顶上方时点击，多出来的部分会掉下去。
+Cada bloco vale 1 ponto e um perfeito vale 2. Quatro perfeitos seguidos fazem a torre crescer.¦每块得1分，完美放置得2分。连续四次完美会让塔变宽。
+Junta as bolas¦合成球球
+Duas bolas iguais fazem uma maior.¦两个相同的球会变成更大的球。
+Arrasta para escolher o sítio e larga a bola. Quando duas iguais se tocam, juntam-se numa maior.¦拖动选择位置，松手让球落下。两个相同的球碰到一起就会合成更大的球。
+Quanto maior a bola nova, mais pontos. O jogo acaba quando as bolas passam a linha de cima.¦合成的球越大，得分越多。球超过上方的线时游戏结束。
+Blocos¦方块
+Encaixa as peças e limpa linhas.¦放入方块，消除整行整列。
+Arrasta uma peça para o campo. Uma linha ou uma coluna cheia desaparece.¦把方块拖到棋盘上，填满的行或列会消失。
+Cada peça vale 1 ponto e cada linha vale 5. Várias linhas de uma vez ou seguidas valem mais.¦每块得1分，每条线得5分。一次或连续消除多条得分更多。
+Junta números iguais até chegares a 2048.¦合并相同的数字，直到得到2048。
+Desliza para um dos lados e todas as peças andam. Duas iguais juntam-se numa só.¦向任意方向滑动，所有方块都会移动。两个相同的会合成一个。
+Quanto maior o número que fazes, mais pontos. O jogo acaba quando não há mais jogadas.¦合成的数字越大，得分越多。无法再移动时游戏结束。
+Cobra¦贪吃蛇
+Come as bolas e cresce sem bater.¦吃掉球，不断变长，别撞上。
+Desliza o dedo para virar a cobra. Não batas nas paredes nem em ti.¦滑动手指让蛇转弯。不要撞墙，也不要撞到自己。
+Cada bola vale 1 ponto e a dourada vale 3, mas desaparece depressa. À terceira batida o jogo acaba.¦每个球得1分，金球得3分，但很快会消失。撞到三次游戏结束。
+Este aparelho não mostra jogos em 3D¦此设备无法显示3D游戏
+Na barreira!¦打中人墙！
+Desliza da bola até à baliza¦从球滑向球门
+Agarrou!¦抱住了！
+Desliza para cima para lançar¦向上滑动投篮
+Choque!¦撞上了！
+Desliza para os lados, para cima e para baixo¦左右、上下滑动
+Por pouco! +2¦好险！+2
+Arrasta para guiar¦拖动来驾驶
+Toca para largar¦点击放下
+Nova bola!¦新球！
+A seguir¦下一个
+Cheio!¦满了！
+Combo!¦连消！
+Sem espaço!¦没有空间了！
+Chegaste a 2048!¦你达到了2048！
+Bateste!¦撞到了！
 Acerta no cesto antes de falhares três vezes.¦在失误三次之前投篮命中。
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦按住蓄力，当线条对准篮筐时松开。每次命中得 2 分，完美命中得 3 分。
 Devolve todas as bolas. A velocidade aumenta sempre.¦把每个球都打回去。速度会越来越快。

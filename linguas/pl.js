@@ -391,6 +391,64 @@ Escolhas guardadas¦Zapisano wybór
 Não foi possível guardar as escolhas¦Nie udało się zapisać wyboru
 Podes escolher até 30 equipas¦Możesz wybrać do 30 drużyn
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Gry sportowe, przygodowe, karciane i planszowe tutaj na stronie. Każda gra kosztuje 1 monetę, a trening jest darmowy.
+Jogos em 3D¦Gry 3D
+Jogos da moda¦Modne gry
+Livres diretos 3D¦Rzuty wolne 3D
+Passa a barreira e mete a bola ao ângulo.¦Pokonaj mur i traf w okienko.
+Desliza o dedo da bola até ao sítio da baliza onde queres marcar. Se fizeres uma curva, a bola também faz.¦Przesuń palcem od piłki do miejsca w bramce, w które celujesz. Jeśli zrobisz łuk, piłka też poleci łukiem.
+Um golo vale 1 ponto, junto ao poste ou à barra vale 2 e ao ângulo vale 3.¦Gol to 1 punkt, przy słupku lub poprzeczce 2, a w okienko 3.
+Guarda-redes 3D¦Bramkarz 3D
+Tu és o guarda-redes. Defende com as luvas.¦Jesteś bramkarzem. Broń rękawicami.
+Arrasta as luvas para o sítio por onde a bola vai entrar.¦Przeciągnij rękawice tam, gdzie wpadnie piłka.
+Cada defesa vale 1 ponto e agarrar a bola vale 2. Os remates ficam cada vez mais rápidos.¦Każda obrona to 1 punkt, a złapanie piłki 2. Strzały są coraz szybsze.
+Basquetebol 3D¦Koszykówka 3D
+Lança com força certa, com tabela e aro a sério.¦Rzucaj z odpowiednią siłą, z prawdziwą tablicą i obręczą.
+Desliza para cima e larga. Quanto mais longo, mais força. A zona verde da barra mostra a força certa.¦Przesuń w górę i puść. Im dłużej, tym mocniej. Zielone pole na pasku pokazuje właściwą siłę.
+Um cesto vale 2 pontos. Se entrar sem tocar em nada, vale 3.¦Kosz to 2 punkty. Jeśli piłka wpadnie bez dotknięcia obręczy, 3.
+Corrida no estádio 3D¦Bieg na stadionie 3D
+Corre, salta e escorrega sem parar.¦Biegnij, skacz i ślizgaj się bez przerwy.
+Desliza para os lados para mudar de faixa, para cima para saltar e para baixo para escorregar.¦Przesuń w bok, by zmienić tor, w górę, by skoczyć, i w dół, by się ślizgać.
+Cada obstáculo passado vale 1 ponto e cada bola dourada também. À terceira queda o jogo acaba.¦Każda miniona przeszkoda to 1 punkt, każda złota piłka też. Trzeci upadek kończy grę.
+Corrida de carros 3D¦Wyścig samochodowy 3D
+Ultrapassa todos no meio do trânsito.¦Wyprzedź wszystkich w ruchu ulicznym.
+Arrasta o dedo para os lados para guiar. O carro acelera sozinho.¦Przeciągaj palcem na boki, aby kierować. Auto samo przyspiesza.
+Cada ultrapassagem vale 1 ponto e, se passares mesmo ao lado, vale 2. Ao terceiro choque o jogo acaba.¦Każde wyprzedzenie to 1 punkt, a tuż obok 2. Trzecie zderzenie kończy grę.
+Torre 3D¦Wieża 3D
+Empilha os blocos o mais alto que conseguires.¦Układaj klocki tak wysoko, jak potrafisz.
+Toca quando o bloco estiver mesmo por cima da torre. O que ficar de fora cai.¦Dotknij, gdy klocek jest dokładnie nad wieżą. To, co wystaje, spada.
+Cada bloco vale 1 ponto e um perfeito vale 2. Quatro perfeitos seguidos fazem a torre crescer.¦Każdy klocek to 1 punkt, a idealny 2. Cztery idealne z rzędu poszerzają wieżę.
+Junta as bolas¦Połącz piłki
+Duas bolas iguais fazem uma maior.¦Dwie takie same piłki tworzą większą.
+Arrasta para escolher o sítio e larga a bola. Quando duas iguais se tocam, juntam-se numa maior.¦Przeciągnij, aby wybrać miejsce, i upuść piłkę. Gdy dwie takie same się zetkną, połączą się w większą.
+Quanto maior a bola nova, mais pontos. O jogo acaba quando as bolas passam a linha de cima.¦Im większa nowa piłka, tym więcej punktów. Gra kończy się, gdy piłki przekroczą górną linię.
+Blocos¦Klocki
+Encaixa as peças e limpa linhas.¦Dopasuj elementy i czyść linie.
+Arrasta uma peça para o campo. Uma linha ou uma coluna cheia desaparece.¦Przeciągnij element na pole. Pełny wiersz lub kolumna znika.
+Cada peça vale 1 ponto e cada linha vale 5. Várias linhas de uma vez ou seguidas valem mais.¦Każdy element to 1 punkt, a każda linia 5. Kilka linii naraz lub z rzędu daje więcej.
+Junta números iguais até chegares a 2048.¦Łącz takie same liczby, aż dojdziesz do 2048.
+Desliza para um dos lados e todas as peças andam. Duas iguais juntam-se numa só.¦Przesuń w dowolną stronę, a wszystkie płytki się ruszą. Dwie takie same połączą się w jedną.
+Quanto maior o número que fazes, mais pontos. O jogo acaba quando não há mais jogadas.¦Im większa liczba, tym więcej punktów. Gra kończy się, gdy nie ma już ruchów.
+Cobra¦Wąż
+Come as bolas e cresce sem bater.¦Zjadaj piłki i rośnij bez zderzeń.
+Desliza o dedo para virar a cobra. Não batas nas paredes nem em ti.¦Przesuwaj palcem, aby skręcać. Nie uderz w ściany ani w siebie.
+Cada bola vale 1 ponto e a dourada vale 3, mas desaparece depressa. À terceira batida o jogo acaba.¦Każda piłka to 1 punkt, a złota 3, ale szybko znika. Trzecie zderzenie kończy grę.
+Este aparelho não mostra jogos em 3D¦To urządzenie nie pokazuje gier 3D
+Na barreira!¦W mur!
+Desliza da bola até à baliza¦Przesuń od piłki do bramki
+Agarrou!¦Złapana!
+Desliza para cima para lançar¦Przesuń w górę, aby rzucić
+Choque!¦Zderzenie!
+Desliza para os lados, para cima e para baixo¦Przesuwaj w bok, w górę i w dół
+Por pouco! +2¦O włos! +2
+Arrasta para guiar¦Przeciągnij, aby kierować
+Toca para largar¦Dotknij, aby upuścić
+Nova bola!¦Nowa piłka!
+A seguir¦Następna
+Cheio!¦Pełno!
+Combo!¦Combo!
+Sem espaço!¦Brak miejsca!
+Chegaste a 2048!¦Masz 2048!
+Bateste!¦Uderzenie!
 Acerta no cesto antes de falhares três vezes.¦Trafiaj do kosza, zanim spudłujesz trzy razy.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Przytrzymaj, aby nabrać siły. Puść, gdy linia wskazuje kosz. Każdy kosz to 2 punkty, a idealny 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Odbijaj każdą piłkę. Tempo ciągle rośnie.

@@ -391,6 +391,64 @@ Escolhas guardadas¦Keuzes opgeslagen
 Não foi possível guardar as escolhas¦Keuzes opslaan is niet gelukt
 Podes escolher até 30 equipas¦Je kunt maximaal 30 teams kiezen
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sport-, avonturen-, kaart- en bordspellen om hier op de site te spelen. Elk spel kost 1 munt en oefenen is gratis.
+Jogos em 3D¦3D-spellen
+Jogos da moda¦Populaire spellen
+Livres diretos 3D¦Vrije trappen 3D
+Passa a barreira e mete a bola ao ângulo.¦Speel over de muur en schiet de bal in de kruising.
+Desliza o dedo da bola até ao sítio da baliza onde queres marcar. Se fizeres uma curva, a bola também faz.¦Veeg van de bal naar de plek in het doel waar je wilt scoren. Maak je een bocht, dan doet de bal dat ook.
+Um golo vale 1 ponto, junto ao poste ou à barra vale 2 e ao ângulo vale 3.¦Een doelpunt is 1 punt waard, vlak bij de paal of lat 2 en in de kruising 3.
+Guarda-redes 3D¦Keeper 3D
+Tu és o guarda-redes. Defende com as luvas.¦Jij bent de keeper. Stop de bal met je handschoenen.
+Arrasta as luvas para o sítio por onde a bola vai entrar.¦Sleep de handschoenen naar de plek waar de bal binnenkomt.
+Cada defesa vale 1 ponto e agarrar a bola vale 2. Os remates ficam cada vez mais rápidos.¦Elke redding is 1 punt waard en de bal vangen 2. De schoten worden steeds sneller.
+Basquetebol 3D¦Basketbal 3D
+Lança com força certa, com tabela e aro a sério.¦Gooi met de juiste kracht, met een echt bord en een echte ring.
+Desliza para cima e larga. Quanto mais longo, mais força. A zona verde da barra mostra a força certa.¦Veeg omhoog en laat los. Hoe langer, hoe meer kracht. De groene zone op de balk toont de juiste kracht.
+Um cesto vale 2 pontos. Se entrar sem tocar em nada, vale 3.¦Een score is 2 punten waard. Gaat de bal erin zonder iets te raken, dan 3.
+Corrida no estádio 3D¦Stadionrun 3D
+Corre, salta e escorrega sem parar.¦Ren, spring en glijd zonder te stoppen.
+Desliza para os lados para mudar de faixa, para cima para saltar e para baixo para escorregar.¦Veeg opzij om van baan te wisselen, omhoog om te springen en omlaag om te glijden.
+Cada obstáculo passado vale 1 ponto e cada bola dourada também. À terceira queda o jogo acaba.¦Elk gepasseerd obstakel is 1 punt waard en elke gouden bal ook. Bij de derde val is het spel voorbij.
+Corrida de carros 3D¦Autorace 3D
+Ultrapassa todos no meio do trânsito.¦Haal iedereen in tussen het verkeer.
+Arrasta o dedo para os lados para guiar. O carro acelera sozinho.¦Sleep je vinger opzij om te sturen. De auto versnelt vanzelf.
+Cada ultrapassagem vale 1 ponto e, se passares mesmo ao lado, vale 2. Ao terceiro choque o jogo acaba.¦Elke inhaalactie is 1 punt waard en vlak erlangs 2. Bij de derde botsing is het spel voorbij.
+Torre 3D¦Toren 3D
+Empilha os blocos o mais alto que conseguires.¦Stapel de blokken zo hoog als je kunt.
+Toca quando o bloco estiver mesmo por cima da torre. O que ficar de fora cai.¦Tik als het blok precies boven de toren is. Wat uitsteekt, valt eraf.
+Cada bloco vale 1 ponto e um perfeito vale 2. Quatro perfeitos seguidos fazem a torre crescer.¦Elk blok is 1 punt waard en een perfect blok 2. Vier perfecte op rij maken de toren breder.
+Junta as bolas¦Ballen samenvoegen
+Duas bolas iguais fazem uma maior.¦Twee gelijke ballen worden één grotere.
+Arrasta para escolher o sítio e larga a bola. Quando duas iguais se tocam, juntam-se numa maior.¦Sleep om de plek te kiezen en laat de bal vallen. Raken twee gelijke elkaar, dan worden ze één grotere.
+Quanto maior a bola nova, mais pontos. O jogo acaba quando as bolas passam a linha de cima.¦Hoe groter de nieuwe bal, hoe meer punten. Het spel is voorbij als de ballen boven de bovenste lijn komen.
+Blocos¦Blokken
+Encaixa as peças e limpa linhas.¦Pas de stukken in elkaar en ruim lijnen op.
+Arrasta uma peça para o campo. Uma linha ou uma coluna cheia desaparece.¦Sleep een stuk naar het veld. Een volle rij of kolom verdwijnt.
+Cada peça vale 1 ponto e cada linha vale 5. Várias linhas de uma vez ou seguidas valem mais.¦Elk stuk is 1 punt waard en elke lijn 5. Meerdere lijnen tegelijk of achter elkaar zijn meer waard.
+Junta números iguais até chegares a 2048.¦Voeg gelijke getallen samen tot je 2048 haalt.
+Desliza para um dos lados e todas as peças andam. Duas iguais juntam-se numa só.¦Veeg in een richting en alle tegels bewegen. Twee gelijke worden er één.
+Quanto maior o número que fazes, mais pontos. O jogo acaba quando não há mais jogadas.¦Hoe groter het getal dat je maakt, hoe meer punten. Het spel is voorbij als er geen zetten meer zijn.
+Cobra¦Slang
+Come as bolas e cresce sem bater.¦Eet de ballen en groei zonder te botsen.
+Desliza o dedo para virar a cobra. Não batas nas paredes nem em ti.¦Veeg om de slang te laten draaien. Raak de muren en jezelf niet.
+Cada bola vale 1 ponto e a dourada vale 3, mas desaparece depressa. À terceira batida o jogo acaba.¦Elke bal is 1 punt waard en de gouden 3, maar die verdwijnt snel. Bij de derde botsing is het spel voorbij.
+Este aparelho não mostra jogos em 3D¦Dit toestel toont geen 3D-spellen
+Na barreira!¦In de muur!
+Desliza da bola até à baliza¦Veeg van de bal naar het doel
+Agarrou!¦Gevangen!
+Desliza para cima para lançar¦Veeg omhoog om te gooien
+Choque!¦Botsing!
+Desliza para os lados, para cima e para baixo¦Veeg opzij, omhoog en omlaag
+Por pouco! +2¦Net aan! +2
+Arrasta para guiar¦Sleep om te sturen
+Toca para largar¦Tik om te laten vallen
+Nova bola!¦Nieuwe bal!
+A seguir¦Volgende
+Cheio!¦Vol!
+Combo!¦Combo!
+Sem espaço!¦Geen plek!
+Chegaste a 2048!¦Je haalde 2048!
+Bateste!¦Gebotst!
 Acerta no cesto antes de falhares três vezes.¦Scoor voordat je drie keer mist.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Houd ingedrukt voor meer kracht. Laat los als de lijn naar de ring wijst. Elke score is 2 punten waard en een perfecte 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Sla elke bal terug. Het gaat steeds sneller.

@@ -391,6 +391,64 @@ Escolhas guardadas¦Seçimler kaydedildi
 Não foi possível guardar as escolhas¦Seçimler kaydedilemedi
 Podes escolher até 30 equipas¦En fazla 30 takım seçebilirsin
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sitede oynayabileceğin spor, macera, kart ve masa oyunları. Her oyun 1 jeton, antrenman ücretsiz.
+Jogos em 3D¦3D oyunlar
+Jogos da moda¦Popüler oyunlar
+Livres diretos 3D¦3D serbest vuruş
+Passa a barreira e mete a bola ao ângulo.¦Barajı aş ve topu doksana tak.
+Desliza o dedo da bola até ao sítio da baliza onde queres marcar. Se fizeres uma curva, a bola também faz.¦Parmağını toptan kalede vurmak istediğin yere kaydır. Kavis çizersen top da kavis alır.
+Um golo vale 1 ponto, junto ao poste ou à barra vale 2 e ao ângulo vale 3.¦Gol 1 puan, direğe yakın olursa 2, doksana giderse 3 puan.
+Guarda-redes 3D¦3D kaleci
+Tu és o guarda-redes. Defende com as luvas.¦Kaleci sensin. Eldivenlerinle kurtar.
+Arrasta as luvas para o sítio por onde a bola vai entrar.¦Eldivenleri topun gireceği yere sürükle.
+Cada defesa vale 1 ponto e agarrar a bola vale 2. Os remates ficam cada vez mais rápidos.¦Her kurtarış 1 puan, topu tutmak 2 puan. Şutlar gittikçe hızlanır.
+Basquetebol 3D¦3D basketbol
+Lança com força certa, com tabela e aro a sério.¦Doğru güçle at, gerçek pota ve çemberle.
+Desliza para cima e larga. Quanto mais longo, mais força. A zona verde da barra mostra a força certa.¦Yukarı kaydır ve bırak. Ne kadar uzunsa o kadar güçlü. Çubuktaki yeşil bölge doğru gücü gösterir.
+Um cesto vale 2 pontos. Se entrar sem tocar em nada, vale 3.¦Basket 2 puan. Hiçbir yere değmeden girerse 3 puan.
+Corrida no estádio 3D¦3D stadyum koşusu
+Corre, salta e escorrega sem parar.¦Durmadan koş, zıpla ve kay.
+Desliza para os lados para mudar de faixa, para cima para saltar e para baixo para escorregar.¦Şerit değiştirmek için yana, zıplamak için yukarı, kaymak için aşağı kaydır.
+Cada obstáculo passado vale 1 ponto e cada bola dourada também. À terceira queda o jogo acaba.¦Geçilen her engel 1 puan, her altın top da 1 puan. Üçüncü düşüşte oyun biter.
+Corrida de carros 3D¦3D araba yarışı
+Ultrapassa todos no meio do trânsito.¦Trafikte herkesi solla.
+Arrasta o dedo para os lados para guiar. O carro acelera sozinho.¦Sürmek için parmağını yana kaydır. Araba kendiliğinden hızlanır.
+Cada ultrapassagem vale 1 ponto e, se passares mesmo ao lado, vale 2. Ao terceiro choque o jogo acaba.¦Her sollama 1 puan, çok yakından geçersen 2 puan. Üçüncü kazada oyun biter.
+Torre 3D¦3D kule
+Empilha os blocos o mais alto que conseguires.¦Blokları olabildiğince yükseğe diz.
+Toca quando o bloco estiver mesmo por cima da torre. O que ficar de fora cai.¦Blok tam kulenin üstündeyken dokun. Dışarıda kalan kısım düşer.
+Cada bloco vale 1 ponto e um perfeito vale 2. Quatro perfeitos seguidos fazem a torre crescer.¦Her blok 1 puan, kusursuz olan 2 puan. Arka arkaya dört kusursuz kuleyi genişletir.
+Junta as bolas¦Topları birleştir
+Duas bolas iguais fazem uma maior.¦İki aynı top daha büyük bir top yapar.
+Arrasta para escolher o sítio e larga a bola. Quando duas iguais se tocam, juntam-se numa maior.¦Yeri seçmek için sürükle ve topu bırak. İki aynı top değince daha büyük bir topa dönüşür.
+Quanto maior a bola nova, mais pontos. O jogo acaba quando as bolas passam a linha de cima.¦Yeni top ne kadar büyükse o kadar çok puan. Toplar üst çizgiyi geçince oyun biter.
+Blocos¦Bloklar
+Encaixa as peças e limpa linhas.¦Parçaları yerleştir, satırları temizle.
+Arrasta uma peça para o campo. Uma linha ou uma coluna cheia desaparece.¦Bir parçayı alana sürükle. Dolan satır veya sütun kaybolur.
+Cada peça vale 1 ponto e cada linha vale 5. Várias linhas de uma vez ou seguidas valem mais.¦Her parça 1 puan, her çizgi 5 puan. Aynı anda veya art arda birkaç çizgi daha çok puan getirir.
+Junta números iguais até chegares a 2048.¦2048'e ulaşana kadar aynı sayıları birleştir.
+Desliza para um dos lados e todas as peças andam. Duas iguais juntam-se numa só.¦Bir yöne kaydır, tüm taşlar hareket eder. İki aynı taş tek taş olur.
+Quanto maior o número que fazes, mais pontos. O jogo acaba quando não há mais jogadas.¦Yaptığın sayı ne kadar büyükse o kadar çok puan. Hamle kalmayınca oyun biter.
+Cobra¦Yılan
+Come as bolas e cresce sem bater.¦Topları ye, çarpmadan büyü.
+Desliza o dedo para virar a cobra. Não batas nas paredes nem em ti.¦Yılanı döndürmek için parmağını kaydır. Duvarlara ve kendine çarpma.
+Cada bola vale 1 ponto e a dourada vale 3, mas desaparece depressa. À terceira batida o jogo acaba.¦Her top 1 puan, altın top 3 puan ama çabuk kaybolur. Üçüncü çarpmada oyun biter.
+Este aparelho não mostra jogos em 3D¦Bu cihaz 3D oyunları gösteremiyor
+Na barreira!¦Baraja çarptı!
+Desliza da bola até à baliza¦Toptan kaleye kaydır
+Agarrou!¦Tuttu!
+Desliza para cima para lançar¦Atmak için yukarı kaydır
+Choque!¦Çarptın!
+Desliza para os lados, para cima e para baixo¦Yana, yukarı ve aşağı kaydır
+Por pouco! +2¦Kıl payı! +2
+Arrasta para guiar¦Sürmek için kaydır
+Toca para largar¦Bırakmak için dokun
+Nova bola!¦Yeni top!
+A seguir¦Sıradaki
+Cheio!¦Doldu!
+Combo!¦Kombo!
+Sem espaço!¦Yer kalmadı!
+Chegaste a 2048!¦2048'e ulaştın!
+Bateste!¦Çarptın!
 Acerta no cesto antes de falhares três vezes.¦Üç kez kaçırmadan basket at.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Güç için basılı tut. Çizgi potayı gösterince bırak. Her basket 2 puan, mükemmel atış 3 puan.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Her topu geri gönder. Hız sürekli artar.

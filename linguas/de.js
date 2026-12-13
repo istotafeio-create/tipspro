@@ -391,6 +391,64 @@ Escolhas guardadas¦Auswahl gespeichert
 Não foi possível guardar as escolhas¦Auswahl konnte nicht gespeichert werden
 Podes escolher até 30 equipas¦Du kannst bis zu 30 Teams wählen
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sport-, Abenteuer-, Karten- und Brettspiele direkt hier auf der Seite. Jedes Spiel kostet 1 Münze, Üben ist kostenlos.
+Jogos em 3D¦3D-Spiele
+Jogos da moda¦Angesagte Spiele
+Livres diretos 3D¦Freistöße 3D
+Passa a barreira e mete a bola ao ângulo.¦Überwinde die Mauer und triff in den Winkel.
+Desliza o dedo da bola até ao sítio da baliza onde queres marcar. Se fizeres uma curva, a bola também faz.¦Wische vom Ball zu der Stelle im Tor, die du treffen willst. Wischst du im Bogen, fliegt auch der Ball im Bogen.
+Um golo vale 1 ponto, junto ao poste ou à barra vale 2 e ao ângulo vale 3.¦Ein Tor zählt 1 Punkt, nahe an Pfosten oder Latte 2 und im Winkel 3.
+Guarda-redes 3D¦Torwart 3D
+Tu és o guarda-redes. Defende com as luvas.¦Du bist der Torwart. Halte mit den Handschuhen.
+Arrasta as luvas para o sítio por onde a bola vai entrar.¦Ziehe die Handschuhe dorthin, wo der Ball ankommt.
+Cada defesa vale 1 ponto e agarrar a bola vale 2. Os remates ficam cada vez mais rápidos.¦Jede Parade zählt 1 Punkt, gefangene Bälle 2. Die Schüsse werden immer schneller.
+Basquetebol 3D¦Basketball 3D
+Lança com força certa, com tabela e aro a sério.¦Wirf mit der richtigen Kraft, mit echtem Brett und Ring.
+Desliza para cima e larga. Quanto mais longo, mais força. A zona verde da barra mostra a força certa.¦Wische nach oben und lass los. Je länger, desto kräftiger. Der grüne Bereich zeigt die richtige Kraft.
+Um cesto vale 2 pontos. Se entrar sem tocar em nada, vale 3.¦Ein Korb zählt 2 Punkte. Geht er ohne Berührung rein, zählt er 3.
+Corrida no estádio 3D¦Stadionlauf 3D
+Corre, salta e escorrega sem parar.¦Laufe, springe und rutsche ohne Pause.
+Desliza para os lados para mudar de faixa, para cima para saltar e para baixo para escorregar.¦Wische zur Seite, um die Bahn zu wechseln, nach oben zum Springen und nach unten zum Rutschen.
+Cada obstáculo passado vale 1 ponto e cada bola dourada também. À terceira queda o jogo acaba.¦Jedes überwundene Hindernis zählt 1 Punkt, jeder goldene Ball auch. Beim dritten Sturz ist Schluss.
+Corrida de carros 3D¦Autorennen 3D
+Ultrapassa todos no meio do trânsito.¦Überhole alle im dichten Verkehr.
+Arrasta o dedo para os lados para guiar. O carro acelera sozinho.¦Ziehe den Finger zur Seite, um zu lenken. Das Auto beschleunigt von selbst.
+Cada ultrapassagem vale 1 ponto e, se passares mesmo ao lado, vale 2. Ao terceiro choque o jogo acaba.¦Jedes Überholen zählt 1 Punkt, ganz knapp vorbei zählt 2. Beim dritten Unfall ist Schluss.
+Torre 3D¦Turm 3D
+Empilha os blocos o mais alto que conseguires.¦Staple die Blöcke so hoch du kannst.
+Toca quando o bloco estiver mesmo por cima da torre. O que ficar de fora cai.¦Tippe, wenn der Block genau über dem Turm ist. Was übersteht, fällt herunter.
+Cada bloco vale 1 ponto e um perfeito vale 2. Quatro perfeitos seguidos fazem a torre crescer.¦Jeder Block zählt 1 Punkt, ein perfekter 2. Vier perfekte in Folge machen den Turm breiter.
+Junta as bolas¦Bälle verschmelzen
+Duas bolas iguais fazem uma maior.¦Zwei gleiche Bälle ergeben einen größeren.
+Arrasta para escolher o sítio e larga a bola. Quando duas iguais se tocam, juntam-se numa maior.¦Ziehe, um die Stelle zu wählen, und lass den Ball fallen. Berühren sich zwei gleiche, werden sie zu einem größeren.
+Quanto maior a bola nova, mais pontos. O jogo acaba quando as bolas passam a linha de cima.¦Je größer der neue Ball, desto mehr Punkte. Das Spiel endet, wenn die Bälle über die obere Linie ragen.
+Blocos¦Blöcke
+Encaixa as peças e limpa linhas.¦Setze die Teile ein und räume Reihen ab.
+Arrasta uma peça para o campo. Uma linha ou uma coluna cheia desaparece.¦Ziehe ein Teil auf das Feld. Eine volle Reihe oder Spalte verschwindet.
+Cada peça vale 1 ponto e cada linha vale 5. Várias linhas de uma vez ou seguidas valem mais.¦Jedes Teil zählt 1 Punkt, jede Reihe 5. Mehrere Reihen auf einmal oder nacheinander zählen mehr.
+Junta números iguais até chegares a 2048.¦Verbinde gleiche Zahlen, bis du 2048 erreichst.
+Desliza para um dos lados e todas as peças andam. Duas iguais juntam-se numa só.¦Wische in eine Richtung und alle Felder bewegen sich. Zwei gleiche werden zu einem.
+Quanto maior o número que fazes, mais pontos. O jogo acaba quando não há mais jogadas.¦Je größer die Zahl, desto mehr Punkte. Das Spiel endet, wenn kein Zug mehr möglich ist.
+Cobra¦Snake
+Come as bolas e cresce sem bater.¦Friss die Bälle und wachse, ohne anzustoßen.
+Desliza o dedo para virar a cobra. Não batas nas paredes nem em ti.¦Wische, um die Schlange zu lenken. Stoße nicht gegen die Wände oder dich selbst.
+Cada bola vale 1 ponto e a dourada vale 3, mas desaparece depressa. À terceira batida o jogo acaba.¦Jeder Ball zählt 1 Punkt, der goldene 3, aber er verschwindet schnell. Beim dritten Zusammenstoß ist Schluss.
+Este aparelho não mostra jogos em 3D¦Dieses Gerät zeigt keine 3D-Spiele
+Na barreira!¦In die Mauer!
+Desliza da bola até à baliza¦Wische vom Ball zum Tor
+Agarrou!¦Gefangen!
+Desliza para cima para lançar¦Nach oben wischen zum Werfen
+Choque!¦Crash!
+Desliza para os lados, para cima e para baixo¦Wische zur Seite, nach oben und unten
+Por pouco! +2¦Knapp! +2
+Arrasta para guiar¦Ziehen zum Lenken
+Toca para largar¦Tippen zum Ablegen
+Nova bola!¦Neuer Ball!
+A seguir¦Nächster
+Cheio!¦Voll!
+Combo!¦Combo!
+Sem espaço!¦Kein Platz!
+Chegaste a 2048!¦2048 erreicht!
+Bateste!¦Angestoßen!
 Acerta no cesto antes de falhares três vezes.¦Triff den Korb, bevor du dreimal danebenwirfst.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Halte gedrückt, um Kraft aufzubauen. Lass los, wenn die Linie zum Korb zeigt. Jeder Korb zählt 2 Punkte, ein perfekter 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Schlage jeden Ball zurück. Es wird immer schneller.

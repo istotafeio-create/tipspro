@@ -45,7 +45,17 @@ insert into public.jogo_regras (jogo, nome, pontos_max, seg_min) values
   ('quatro', 'Quatro em linha', 1, 0.4),
   ('tresbolas', 'Três bolas', 30, 0.5),
   ('bilhar', 'Bilhar', 4, 0.2),
-  ('botoes', 'Futebol de botões', 3, 0.35)
+  ('botoes', 'Futebol de botões', 3, 0.35),
+  ('livres', 'Livres diretos 3D', 3, 1.2),
+  ('guarda', 'Guarda-redes 3D', 2, 1.0),
+  ('basket', 'Basquetebol 3D', 3, 0.7),
+  ('corrida', 'Corrida no estádio 3D', 1, 0.08),
+  ('carros', 'Corrida de carros 3D', 2, 0.15),
+  ('torre', 'Torre 3D', 2, 0.1),
+  ('fusao', 'Junta as bolas', 10, 0.12),
+  ('blocos', 'Blocos', 48, 0.25),
+  ('doismil', '2048', 30, 0.05),
+  ('cobra', 'Cobra', 3, 0.12)
 on conflict (jogo) do update set nome = excluded.nome, pontos_max = excluded.pontos_max, seg_min = excluded.seg_min;
 alter table public.jogo_regras enable row level security;
 revoke all on public.jogo_regras from anon, authenticated;

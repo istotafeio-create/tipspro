@@ -391,6 +391,64 @@ Escolhas guardadas¦Alegeri salvate
 Não foi possível guardar as escolhas¦Alegerile nu au putut fi salvate
 Podes escolher até 30 equipas¦Poți alege până la 30 de echipe
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Jocuri de sport, aventură, cărți și tablă chiar aici pe site. Fiecare joc costă 1 monedă, iar antrenamentul este gratuit.
+Jogos em 3D¦Jocuri 3D
+Jogos da moda¦Jocuri la modă
+Livres diretos 3D¦Lovituri libere 3D
+Passa a barreira e mete a bola ao ângulo.¦Treci de zid și trimite mingea la vinclu.
+Desliza o dedo da bola até ao sítio da baliza onde queres marcar. Se fizeres uma curva, a bola também faz.¦Glisează degetul de la minge până în locul din poartă unde vrei să marchezi. Dacă faci o curbă, face și mingea.
+Um golo vale 1 ponto, junto ao poste ou à barra vale 2 e ao ângulo vale 3.¦Un gol valorează 1 punct, lângă bară sau transversală 2, iar la vinclu 3.
+Guarda-redes 3D¦Portar 3D
+Tu és o guarda-redes. Defende com as luvas.¦Tu ești portarul. Apără cu mănușile.
+Arrasta as luvas para o sítio por onde a bola vai entrar.¦Trage mănușile în locul pe unde va intra mingea.
+Cada defesa vale 1 ponto e agarrar a bola vale 2. Os remates ficam cada vez mais rápidos.¦Fiecare paradă valorează 1 punct, iar prinderea mingii 2. Șuturile sunt tot mai rapide.
+Basquetebol 3D¦Baschet 3D
+Lança com força certa, com tabela e aro a sério.¦Aruncă cu forța potrivită, cu panou și inel adevărate.
+Desliza para cima e larga. Quanto mais longo, mais força. A zona verde da barra mostra a força certa.¦Glisează în sus și eliberează. Cu cât e mai lung, cu atât e mai puternic. Zona verde arată forța potrivită.
+Um cesto vale 2 pontos. Se entrar sem tocar em nada, vale 3.¦Un coș valorează 2 puncte. Dacă intră fără să atingă nimic, 3.
+Corrida no estádio 3D¦Cursă pe stadion 3D
+Corre, salta e escorrega sem parar.¦Aleargă, sari și alunecă fără oprire.
+Desliza para os lados para mudar de faixa, para cima para saltar e para baixo para escorregar.¦Glisează lateral ca să schimbi culoarul, în sus ca să sari și în jos ca să aluneci.
+Cada obstáculo passado vale 1 ponto e cada bola dourada também. À terceira queda o jogo acaba.¦Fiecare obstacol trecut valorează 1 punct, la fel și fiecare minge aurie. La a treia cădere jocul se termină.
+Corrida de carros 3D¦Curse de mașini 3D
+Ultrapassa todos no meio do trânsito.¦Depășește-i pe toți în trafic.
+Arrasta o dedo para os lados para guiar. O carro acelera sozinho.¦Trage degetul lateral ca să conduci. Mașina accelerează singură.
+Cada ultrapassagem vale 1 ponto e, se passares mesmo ao lado, vale 2. Ao terceiro choque o jogo acaba.¦Fiecare depășire valorează 1 punct, iar dacă treci foarte aproape, 2. La a treia ciocnire jocul se termină.
+Torre 3D¦Turn 3D
+Empilha os blocos o mais alto que conseguires.¦Stivuiește blocurile cât mai sus.
+Toca quando o bloco estiver mesmo por cima da torre. O que ficar de fora cai.¦Atinge când blocul e exact deasupra turnului. Ce rămâne în afară cade.
+Cada bloco vale 1 ponto e um perfeito vale 2. Quatro perfeitos seguidos fazem a torre crescer.¦Fiecare bloc valorează 1 punct, iar unul perfect 2. Patru perfecte la rând lărgesc turnul.
+Junta as bolas¦Unește mingile
+Duas bolas iguais fazem uma maior.¦Două mingi identice fac una mai mare.
+Arrasta para escolher o sítio e larga a bola. Quando duas iguais se tocam, juntam-se numa maior.¦Trage ca să alegi locul și lasă mingea. Când două identice se ating, se unesc într-una mai mare.
+Quanto maior a bola nova, mais pontos. O jogo acaba quando as bolas passam a linha de cima.¦Cu cât mingea nouă e mai mare, cu atât mai multe puncte. Jocul se termină când mingile trec de linia de sus.
+Blocos¦Blocuri
+Encaixa as peças e limpa linhas.¦Potrivește piesele și eliberează linii.
+Arrasta uma peça para o campo. Uma linha ou uma coluna cheia desaparece.¦Trage o piesă pe teren. Un rând sau o coloană plină dispare.
+Cada peça vale 1 ponto e cada linha vale 5. Várias linhas de uma vez ou seguidas valem mais.¦Fiecare piesă valorează 1 punct și fiecare linie 5. Mai multe linii odată sau la rând valorează mai mult.
+Junta números iguais até chegares a 2048.¦Unește numere identice până ajungi la 2048.
+Desliza para um dos lados e todas as peças andam. Duas iguais juntam-se numa só.¦Glisează într-o direcție și toate piesele se mișcă. Două identice devin una singură.
+Quanto maior o número que fazes, mais pontos. O jogo acaba quando não há mais jogadas.¦Cu cât numărul obținut e mai mare, cu atât mai multe puncte. Jocul se termină când nu mai sunt mutări.
+Cobra¦Șarpele
+Come as bolas e cresce sem bater.¦Mănâncă mingile și crește fără să te lovești.
+Desliza o dedo para virar a cobra. Não batas nas paredes nem em ti.¦Glisează degetul ca să întorci șarpele. Nu lovi pereții și nici pe tine.
+Cada bola vale 1 ponto e a dourada vale 3, mas desaparece depressa. À terceira batida o jogo acaba.¦Fiecare minge valorează 1 punct, iar cea aurie 3, dar dispare repede. La a treia lovitură jocul se termină.
+Este aparelho não mostra jogos em 3D¦Acest dispozitiv nu afișează jocuri 3D
+Na barreira!¦În zid!
+Desliza da bola até à baliza¦Glisează de la minge la poartă
+Agarrou!¦Prinsă!
+Desliza para cima para lançar¦Glisează în sus ca să arunci
+Choque!¦Ciocnire!
+Desliza para os lados, para cima e para baixo¦Glisează lateral, în sus și în jos
+Por pouco! +2¦La limită! +2
+Arrasta para guiar¦Trage ca să conduci
+Toca para largar¦Atinge ca să lași
+Nova bola!¦Minge nouă!
+A seguir¦Urmează
+Cheio!¦Plin!
+Combo!¦Combo!
+Sem espaço!¦Fără spațiu!
+Chegaste a 2048!¦Ai ajuns la 2048!
+Bateste!¦Te-ai lovit!
 Acerta no cesto antes de falhares três vezes.¦Înscrie la coș înainte să ratezi de trei ori.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Ține apăsat pentru forță. Eliberează când linia arată spre coș. Fiecare coș valorează 2 puncte, iar unul perfect 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Returnează toate mingile. Viteza crește mereu.
