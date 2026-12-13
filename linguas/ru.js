@@ -75,6 +75,9 @@ Fotografias ilustrativas.¦Фото для иллюстрации.
 Fotografia ilustrativa.¦Фото для иллюстрации.
 créditos¦авторы
 Créditos¦Авторы
+Ver em direto¦Смотреть онлайн
+Jogo em direto¦Матч онлайн
+Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Матчи целиком и бесплатно с официальных каналов лиг.
 Resumos em vídeo¦Видеообзоры
 Resumo em vídeo¦Видеообзор
 Ver todos os vídeos¦Все видео

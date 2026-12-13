@@ -75,6 +75,9 @@ Fotografias ilustrativas.¦图片仅供参考。
 Fotografia ilustrativa.¦图片仅供参考。
 créditos¦图片来源
 Créditos¦图片来源
+Ver em direto¦观看直播
+Jogo em direto¦比赛直播
+Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦各联赛官方频道免费直播完整比赛。
 Resumos em vídeo¦视频集锦
 Resumo em vídeo¦视频集锦
 Ver todos os vídeos¦查看全部视频

@@ -75,6 +75,9 @@ Fotografias ilustrativas.¦Zdjęcia poglądowe.
 Fotografia ilustrativa.¦Zdjęcie poglądowe.
 créditos¦autorzy
 Créditos¦Autorzy
+Ver em direto¦Oglądaj na żywo
+Jogo em direto¦Mecz na żywo
+Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Całe mecze za darmo z oficjalnych kanałów lig.
 Resumos em vídeo¦Skróty wideo
 Resumo em vídeo¦Skrót wideo
 Ver todos os vídeos¦Wszystkie wideo

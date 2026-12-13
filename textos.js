@@ -80,6 +80,9 @@ Fotografias ilustrativas.¦Fotos ilustrativas.¦Photos d'illustration.¦Illustra
 Fotografia ilustrativa.¦Foto ilustrativa.¦Photo d'illustration.¦Illustrative photo.
 créditos¦créditos¦crédits¦credits
 Créditos¦Créditos¦Crédits¦Credits
+Ver em direto¦Ver en directo¦Regarder en direct¦Watch live
+Jogo em direto¦Partido en directo¦Match en direct¦Live match
+Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Partidos completos y gratis, emitidos por los canales oficiales de las ligas.¦Matchs complets et gratuits, diffusés par les chaînes officielles des ligues.¦Full matches, free, from the leagues' official channels.
 Resumos em vídeo¦Resúmenes en vídeo¦Résumés en vidéo¦Video highlights
 Resumo em vídeo¦Resumen en vídeo¦Résumé en vidéo¦Video highlights
 Ver todos os vídeos¦Ver todos los vídeos¦Voir toutes les vidéos¦See all videos

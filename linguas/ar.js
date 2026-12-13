@@ -75,6 +75,9 @@ Fotografias ilustrativas.¦صور توضيحية.
 Fotografia ilustrativa.¦صورة توضيحية.
 créditos¦المصادر
 Créditos¦المصادر
+Ver em direto¦شاهد مباشرة
+Jogo em direto¦مباراة مباشرة
+Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦مباريات كاملة ومجانية من القنوات الرسمية للدوريات.
 Resumos em vídeo¦ملخصات بالفيديو
 Resumo em vídeo¦ملخص بالفيديو
 Ver todos os vídeos¦كل الفيديوهات

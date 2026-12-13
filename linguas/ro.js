@@ -75,6 +75,9 @@ Fotografias ilustrativas.¦Fotografii ilustrative.
 Fotografia ilustrativa.¦Fotografie ilustrativă.
 créditos¦credite
 Créditos¦Credite
+Ver em direto¦Vezi live
+Jogo em direto¦Meci live
+Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Meciuri întregi, gratuite, de pe canalele oficiale ale ligilor.
 Resumos em vídeo¦Rezumate video
 Resumo em vídeo¦Rezumat video
 Ver todos os vídeos¦Toate videoclipurile

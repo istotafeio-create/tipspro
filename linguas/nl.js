@@ -75,6 +75,9 @@ Fotografias ilustrativas.¦Illustratieve foto's.
 Fotografia ilustrativa.¦Illustratieve foto.
 créditos¦credits
 Créditos¦Credits
+Ver em direto¦Live kijken
+Jogo em direto¦Livewedstrijd
+Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Volledige wedstrijden, gratis, via de officiële kanalen van de competities.
 Resumos em vídeo¦Videosamenvattingen
 Resumo em vídeo¦Videosamenvatting
 Ver todos os vídeos¦Alle video's

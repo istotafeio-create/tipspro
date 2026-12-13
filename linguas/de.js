@@ -75,6 +75,9 @@ Fotografias ilustrativas.¦Symbolfotos.
 Fotografia ilustrativa.¦Symbolfoto.
 créditos¦Bildnachweise
 Créditos¦Bildnachweise
+Ver em direto¦Live ansehen
+Jogo em direto¦Livespiel
+Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Ganze Spiele, kostenlos, von den offiziellen Kanälen der Ligen.
 Resumos em vídeo¦Video-Highlights
 Resumo em vídeo¦Video-Highlights
 Ver todos os vídeos¦Alle Videos

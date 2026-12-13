@@ -75,6 +75,9 @@ Fotografias ilustrativas.¦Temsili fotoğraflar.
 Fotografia ilustrativa.¦Temsili fotoğraf.
 créditos¦künye
 Créditos¦Künye
+Ver em direto¦Canlı izle
+Jogo em direto¦Canlı maç
+Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Liglerin resmî kanallarından ücretsiz tam maçlar.
 Resumos em vídeo¦Video özetler
 Resumo em vídeo¦Video özet
 Ver todos os vídeos¦Tüm videolar
