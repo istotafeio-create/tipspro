@@ -137,6 +137,7 @@ main{max-width:1240px;margin:auto;padding:28px max(4vw,16px) 40px}
 .lgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:12px;align-items:start;margin-top:14px}.lg{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 button.lgh{display:flex;width:100%;align-items:center;gap:10px;background:var(--card2);color:var(--ink);border:0;border-radius:0;min-height:46px;padding:0 14px;font-weight:700;font-size:15px;text-align:left}.lgh span{margin-left:auto;color:var(--mute);font-size:13px;font-weight:600}.lgh b{color:#ff8087;font-size:13px}.lgh::after{content:"";width:8px;height:8px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 2px 0 4px}.lgh[aria-expanded=true]::after{transform:rotate(225deg);margin-top:4px}
 .lg .jg{background:none;border:0;border-top:1px solid var(--line);border-radius:0}.lg .jg.gol{background:#12352b}.dias{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -2px 8px;padding:2px}.dias .chip{flex:none}.dias small{display:block;font-size:11.5px;font-weight:500;opacity:.8}.dias .chip{line-height:1.2;padding:6px 14px;min-height:48px}
+#menuP{position:fixed;z-index:20;display:grid;gap:4px;padding:8px;border-radius:16px;background:#0d1729;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.6);max-height:70vh;overflow:auto}#menuP[hidden]{display:none}#menuP.dois{grid-template-columns:1fr 1fr}#menuP button{display:flex;align-items:center;gap:8px;min-height:46px;padding:8px 12px;border:0;border-radius:10px;background:rgba(255,255,255,.04);color:var(--ink);font:600 14.5px/1.25 Inter,sans-serif;text-align:start}#menuP button:hover{background:rgba(255,255,255,.1)}#menuP button[aria-current=true]{background:rgba(46,232,143,.14);box-shadow:inset 0 0 0 1px rgba(46,232,143,.35)}#menuP b{font-weight:600}#menuP small{margin-inline-start:auto;color:var(--mute);font-size:12.5px}.seta{flex:none;width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 0 0 1px}#navP[aria-expanded=true] .seta{transform:rotate(225deg);margin-top:3px}@media(max-width:760px){.seta{position:absolute;top:12px;right:8px;transform:rotate(225deg);width:6px;height:6px;margin:0}#navP[aria-expanded=true] .seta{transform:rotate(45deg);margin:-3px 0 0}}
 #navOn{width:8px;height:8px;border-radius:50%;background:#ff4d4d;margin-left:-2px}.sep{margin:26px 0 34px}.sep .toolbar{margin:0 0 12px}.sep .sec span{unicode-bidi:isolate}#seps{scroll-margin-top:90px}h2.day{margin:26px 0 12px}
 @media(max-width:760px){nav a{position:relative}#navOn{position:absolute;top:5px;left:calc(50% + 10px);margin:0}}@media(max-width:430px){nav a[href]{flex:1 1 auto;font-size:10px;padding-inline:1px}}
 nav a{white-space:nowrap}nav a svg{flex:none}nav a[hidden]{display:none}@media(min-width:761px){.logo small{display:none}.wallet,.acct{flex:none}}@media(min-width:761px) and (max-width:1320px){nav a{padding:9px 10px}nav a svg{display:none}.wallet .lbl{display:none}}@media(min-width:761px) and (max-width:960px){nav{gap:0}nav a{padding:9px 6px;font-size:13.5px}.wallet .coin,.wallet .num{display:none}.wallet{padding:0;border:0;background:none}}
@@ -301,13 +302,14 @@ footer b{color:var(--ink)}
 <div class="bar">
 <a class="logo" href="#prognosticos" aria-label="TipsPro, início"><span class="mark">TP</span><span><b>Tips<i>Pro</i></b><small>Prognósticos de Futebol e Hóquei</small></span></a>
 <nav aria-label="Secções">
-<a href="#prognosticos"><svg aria-hidden="true"><use href="#i-ball"/></svg>Prognósticos</a><a href="#golopro"><svg aria-hidden="true"><use href="#i-live"/></svg>GoloPro</a><a href="#ver"><svg aria-hidden="true"><use href="#i-tv"/></svg>Em direto<i id="navOn" hidden></i></a><a href="#noticias"><svg aria-hidden="true"><use href="#i-news"/></svg>Notícias</a><a href="#historico"><svg aria-hidden="true"><use href="#i-chart"/></svg>Histórico</a><a href="#moedas"><svg aria-hidden="true"><use href="#i-wallet"/></svg>Moedas</a><a href="#admin" id="navAdmin" hidden><svg aria-hidden="true"><use href="#i-shield"/></svg>Admin</a>
+<a href="#prognosticos" id="navP" aria-haspopup="true" aria-expanded="false"><svg aria-hidden="true"><use href="#i-ball"/></svg>Prognósticos<i class="seta" aria-hidden="true"></i></a><a href="#golopro"><svg aria-hidden="true"><use href="#i-live"/></svg>GoloPro</a><a href="#ver"><svg aria-hidden="true"><use href="#i-tv"/></svg>Em direto<i id="navOn" hidden></i></a><a href="#noticias"><svg aria-hidden="true"><use href="#i-news"/></svg>Notícias</a><a href="#historico"><svg aria-hidden="true"><use href="#i-chart"/></svg>Histórico</a><a href="#moedas"><svg aria-hidden="true"><use href="#i-wallet"/></svg>Moedas</a><a href="#admin" id="navAdmin" hidden><svg aria-hidden="true"><use href="#i-shield"/></svg>Admin</a>
 </nav>
 <div class="wallet" aria-live="polite"><svg class="coin"><use href="#coin"/></svg><span class="num" id="coins">0</span><span class="lbl">moedas</span><button type="button" id="buyBtn">+ Moedas</button></div>
 <button type="button" id="acctBtn" class="acct">Entrar</button>
 </div>
 </header>
 
+<div id="menuP" aria-label="Desporto" role="group" hidden></div>
 <main id="view"></main>
 
 <section class="about" aria-labelledby="aboutT" style="max-width:1240px;margin:40px auto 0;padding:0 max(5vw,16px)">
@@ -495,10 +497,8 @@ ver(){setTimeout(loadTv);return `<section class="live" id="verPage" aria-label="
 golopro(){setTimeout(()=>{drawMundo();loadMundo()});return `<section class="live" id="livePage" aria-label="GoloPro, resultados em direto">${directoBox()}</section><section class="live" id="mundo" aria-label="Todos os países" hidden><h2 class="sec">Todos os países</h2><input type="search" id="paBusca" placeholder="Procurar país, liga ou equipa" aria-label="Procurar país, liga ou equipa" value="${esc(pbusca)}" autocomplete="off"><div class="lgs" id="mundoL"></div></section>${vipBar()}`},
 noticias(){return `<section class="news" id="newsPage" aria-label="Notícias de futebol">${newsPage()}</section>`},
 prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar prognósticos">'+'<div class="skel"></div>'.repeat(6)+'</div>';
- const day0=localDay(new Date(Date.now()-8*3600e3));
- const live=S.tips.filter(t=>t.status==='pendente'&&localDay(new Date(t.date))>=day0);
- const tp=t=>t.legs?.length?'combinadas':t.sport,ord=[...live].sort((a,b)=>a.date.localeCompare(b.date)),de=k=>ord.filter(t=>tp(t)===k);
- const nome=k=>k==='combinadas'?'🎯 <span>Combinadas</span>':ICON[k]+' <span>'+SPORTS[k]+'</span>',seps=['combinadas',...Object.keys(SPORTS)].filter(k=>k===filter||['futebol','basquetebol','hoquei','tenis'].includes(k)||de(k).length);seps.push(...seps.splice(seps.indexOf('combinadas'),seps.includes('combinadas')?1:0));
+ const {live,de,nome,seps}=separa();
+ 
  const r=calc(S.tips),top=live.find(t=>t.type==='dia'),combo=live.find(t=>t.legs?.length&&!t.odds?.total),comecou=t=>+(new Date(t.date)<Date.now()),altas=live.filter(t=>t.odds?.total).sort((a,b)=>comecou(a)-comecou(b)||new Date(a.date)-new Date(b.date)).filter((t,i,l)=>l.findIndex(x=>x.league===t.league)===i).sort((a,b)=>a.odds.total-b.odds.total);
  const porDia=l=>{const g=[];for(const t of l){const k=localDay(new Date(t.date));let x=g.find(y=>y.k===k);if(!x)g.push(x={k,i:[]});x.i.push(t)}return g.map(x=>`<h3 class="day">${esc(dayLabel(x.k))} <span>${x.i.length}</span></h3><div class="grid">${x.i.map(ticket).join('')}</div>`).join('')};
  return `<a class="tgbar" href="https://t.me/tipsprobet_app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M21.9 4.3 18.7 19.6c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.3l-4.8-1.5c-1-.3-1-1 .2-1.5l18.9-7.3c.9-.3 1.6.2 1.4 1.3z" fill="#fff"/></svg><span>Canal grátis no Telegram<small>Os jogos do dia no teu telemóvel</small></span><b>Juntar-me</b></a>
@@ -574,6 +574,21 @@ admin(){if(!S.user)return `<div class="head"><h1>Painel de administração</h1><
  <table class="stack"><thead><tr><th>Jogo</th><th>Prognóstico</th><th>Ações</th></tr></thead><tbody>
  ${pend.map(t=>`<tr><td>${esc(gname(t))}${t.score?` <b>(${esc(t.score)})</b>`:''}<br><span class="note">${esc(fmt(t.date))} · ${esc(TYPES[t.type]?.n)}</span></td><td>${esc(t.pick)}</td><td><div class="row"><button class="ok" data-set="ganhou" data-id="${esc(t.id)}">Acertou</button><button class="no" data-set="perdeu" data-id="${esc(t.id)}">Falhou</button><button class="ghost" data-del="${esc(t.id)}">Apagar</button></div></td></tr>`).join('')||'<tr><td colspan="3">Sem prognósticos pendentes.</td></tr>'}
  </tbody></table>`}};
+// Os prognósticos por desporto: serve a página e o menu que abre na barra ao carregar em Prognósticos.
+const separa=()=>{const day0=localDay(new Date(Date.now()-8*3600e3)),live=S.tips.filter(t=>t.status==='pendente'&&localDay(new Date(t.date))>=day0);
+ const foi=t=>new Date(t.date)<Date.now(),ord=[...live].sort((a,b)=>foi(a)-foi(b)||a.date.localeCompare(b.date)),de=k=>ord.filter(t=>(t.legs?.length?'combinadas':t.sport)===k);
+ const nome=k=>k==='combinadas'?'🎯 <span>Combinadas</span>':ICON[k]+' <span>'+SPORTS[k]+'</span>';
+ return{live,de,nome,seps:[...Object.keys(SPORTS),'combinadas'].filter(k=>k===filter||['futebol','basquetebol','hoquei','tenis'].includes(k)||de(k).length)}};
+const menuP=abre=>{const m=$('menuP'),n=$('navP');n.setAttribute('aria-expanded',abre);m.hidden=!abre;if(!abre)return;
+ const {live,de,nome,seps}=separa(),r=n.getBoundingClientRect(),baixo=r.top>innerHeight/2;
+ m.innerHTML=['todos',...seps].map(k=>`<button data-mp="${k}" aria-current="${route.cur==='prognosticos'&&filter===k}"><b>${k==='todos'?'📋 <span>Todos</span>':nome(k)}</b><small>${k==='todos'?live.length:de(k).length}</small></button>`).join('');
+ m.style.cssText=baixo?`left:8px;right:8px;bottom:${innerHeight-r.top+12}px`:`left:${Math.max(8,Math.min(r.left,innerWidth-268))}px;top:${r.bottom+10}px;width:256px`;m.classList.toggle('dois',baixo)};
+document.addEventListener('click',e=>{const n=e.target.closest('#navP'),b=e.target.closest('[data-mp]');
+ if(n){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();menuP($('menuP').hidden);return}
+ if(b){filter=b.dataset.mp;menuP(false);if(route.cur==='prognosticos')route();else location.hash='prognosticos';setTimeout(()=>{$('seps')?.scrollIntoView({block:'start'});const d=document.querySelector('.dias'),c=d?.querySelector(`[data-f="${filter}"]`);if(c){d.scrollLeft=c.offsetLeft-d.offsetLeft-12;c.focus({preventScroll:true})}},80);return}
+ if(!e.target.closest('#menuP'))menuP(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('menuP').hidden){menuP(false);$('navP').focus()}});
+addEventListener('resize',()=>$('menuP').hidden||menuP(false));addEventListener('hashchange',()=>menuP(false));
 const route=()=>{let h=location.hash.slice(1);if(h==='direto')h='golopro';if(!views[h])h='prognosticos';$('navAdmin').hidden=!S.profile?.is_admin&&h!=='admin';if(route.cur&&route.cur!==h)scrollTo({top:0,behavior:'instant'});
  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+h?'page':'false'));
  $('view').innerHTML=views[h]();showCoins();route.cur=h};
