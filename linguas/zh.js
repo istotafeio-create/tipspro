@@ -309,6 +309,7 @@ As cotas são a média de várias casas e mudam até ao jogo.¦赔率为多家�
 Odd combinada mais alta, risco maior.¦总赔率越高，风险越大。
 Combinada do dia¦今日串关
 Combinada cota 50¦50 倍串关
+Combinada cota 100¦100 倍串关
 Mais de 2,5¦大于 2.5 球
 Menos de 2,5¦小于 2.5 球
 Mais de 5,5¦大于 5.5 球

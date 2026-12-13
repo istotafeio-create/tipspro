@@ -309,6 +309,7 @@ As cotas são a média de várias casas e mudam até ao jogo.¦Коэффици�
 Odd combinada mais alta, risco maior.¦Выше коэффициент — выше риск.
 Combinada do dia¦Экспресс дня
 Combinada cota 50¦Экспресс коэф. 50
+Combinada cota 100¦Экспресс коэф. 100
 Mais de 2,5¦Больше 2,5
 Menos de 2,5¦Меньше 2,5
 Mais de 5,5¦Больше 5,5

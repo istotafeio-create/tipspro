@@ -309,6 +309,7 @@ As cotas são a média de várias casas e mudam até ao jogo.¦Cotele sunt media
 Odd combinada mais alta, risco maior.¦Cotă combinată mai mare, risc mai mare.
 Combinada do dia¦Combinatul zilei
 Combinada cota 50¦Combinat cotă 50
+Combinada cota 100¦Combinat cotă 100
 Mais de 2,5¦Peste 2,5
 Menos de 2,5¦Sub 2,5
 Mais de 5,5¦Peste 5,5

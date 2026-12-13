@@ -309,6 +309,7 @@ As cotas são a média de várias casas e mudam até ao jogo.¦Le quote sono la 
 Odd combinada mais alta, risco maior.¦Quota combinata più alta, rischio maggiore.
 Combinada do dia¦Multipla del giorno
 Combinada cota 50¦Multipla quota 50
+Combinada cota 100¦Multipla quota 100
 Mais de 2,5¦Over 2,5
 Menos de 2,5¦Under 2,5
 Mais de 5,5¦Over 5,5

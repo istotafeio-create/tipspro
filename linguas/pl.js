@@ -309,6 +309,7 @@ As cotas são a média de várias casas e mudam até ao jogo.¦Kursy to średnia
 Odd combinada mais alta, risco maior.¦Wyższy kurs łączny, większe ryzyko.
 Combinada do dia¦Kupon dnia
 Combinada cota 50¦Kupon kurs 50
+Combinada cota 100¦Kupon kurs 100
 Mais de 2,5¦Powyżej 2,5
 Menos de 2,5¦Poniżej 2,5
 Mais de 5,5¦Powyżej 5,5

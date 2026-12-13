@@ -309,6 +309,7 @@ As cotas são a média de várias casas e mudam até ao jogo.¦الاحتمال�
 Odd combinada mais alta, risco maior.¦معامل أعلى يعني مخاطرة أكبر.
 Combinada do dia¦مجمّع اليوم
 Combinada cota 50¦مجمّع معامل 50
+Combinada cota 100¦مجمّع معامل 100
 Mais de 2,5¦أكثر من 2.5
 Menos de 2,5¦أقل من 2.5
 Mais de 5,5¦أكثر من 5.5

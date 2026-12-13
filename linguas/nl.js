@@ -309,6 +309,7 @@ As cotas são a média de várias casas e mudam até ao jogo.¦Quoteringen zijn 
 Odd combinada mais alta, risco maior.¦Hogere quotering, meer risico.
 Combinada do dia¦Combi van de dag
 Combinada cota 50¦Combi quotering 50
+Combinada cota 100¦Combi quotering 100
 Mais de 2,5¦Meer dan 2,5
 Menos de 2,5¦Minder dan 2,5
 Mais de 5,5¦Meer dan 5,5

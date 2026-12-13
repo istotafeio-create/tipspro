@@ -309,6 +309,7 @@ As cotas são a média de várias casas e mudam até ao jogo.¦Die Quoten sind D
 Odd combinada mais alta, risco maior.¦Höhere Gesamtquote, höheres Risiko.
 Combinada do dia¦Kombi des Tages
 Combinada cota 50¦Kombi Quote 50
+Combinada cota 100¦Kombi Quote 100
 Mais de 2,5¦Über 2,5
 Menos de 2,5¦Unter 2,5
 Mais de 5,5¦Über 5,5

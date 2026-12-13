@@ -309,6 +309,7 @@ As cotas são a média de várias casas e mudam até ao jogo.¦Oranlar ortalamad
 Odd combinada mais alta, risco maior.¦Daha yüksek oran, daha yüksek risk.
 Combinada do dia¦Günün kombinesi
 Combinada cota 50¦50 oran kombine
+Combinada cota 100¦100 oran kombine
 Mais de 2,5¦2,5 üst
 Menos de 2,5¦2,5 alt
 Mais de 5,5¦5,5 üst

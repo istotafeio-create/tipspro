@@ -1,4 +1,4 @@
-// TipsPro: cotas de referência dos jogos e "Combinada cota 50".
+// TipsPro: cotas de referência dos jogos e combinadas do dia de cota 50 e de cota 100.
 // Fonte: The Odds API (segredo ODDS_API_KEY), que permite mostrar os dados em sites comerciais. Média de várias casas europeias.
 // Cada liga custa 2 créditos (1X2 e golos). O plano grátis dá 500 por mês: só pede ligas com prognósticos ainda sem cota
 // e nunca gasta num dia mais do que a parte do mês que lhe cabe.
@@ -18,7 +18,8 @@ const DIV: Record<string, string> = {
   "K League 1 (Coreia do Sul)": "korea_kleague1", "Super League (China)": "china_superleague", "A-League (Austrália)": "australia_aleague", "Major League Soccer (Estados Unidos)": "usa_mls",
   "Liga MX (México)": "mexico_ligamx", "Liga Profesional Argentina (Argentina)": "argentina_primera_division", "Primera División (Chile)": "chile_campeonato", "Serie B (Brasil)": "brazil_serie_b",
 };
-const TARGET = 50, MIN_TOTAL = 38, MAX_TOTAL = 65, MIN_LEGS = 4, MAX_LEGS = 10;
+// A cota total nunca fica abaixo do alvo.
+const ALVOS = [{ alvo: 50, max: 65 }, { alvo: 100, max: 130 }], MIN_LEGS = 4, MAX_LEGS = 12;
 
 // >>> lógica pura (testada fora do Supabase)
 type Odds = { h: number; d: number; a: number; o?: number; u?: number; s?: string };
@@ -75,15 +76,15 @@ const pickOdd = (t: any, pick: string, o?: Odds | null): number | null => {
   return null;
 };
 type Leg = { id: string; home: string; away: string; sport: string; starts_at: string; pick: string; odd: number; p: number };
-// Entre os conjuntos com cota total perto de 50, escolhe o que o modelo acha mais provável.
-const build = (all: Leg[]) => {
+// Entre os conjuntos com cota total igual ou pouco acima do alvo, escolhe o que o modelo acha mais provável.
+const build = (all: Leg[], alvo: number, max: number) => {
   const c = [...all].sort((a, b) => b.p - a.p).slice(0, 14);
   let best: { legs: Leg[]; total: number; prob: number; score: number } | null = null;
   for (let mask = 1; mask < 1 << c.length; mask++) {
     let total = 1, prob = 1, n = 0;
     for (let i = 0; i < c.length; i++) if (mask & (1 << i)) { total *= c[i].odd; prob *= c[i].p; n++; }
-    if (n < MIN_LEGS || n > MAX_LEGS || total < MIN_TOTAL || total > MAX_TOTAL) continue;
-    const score = Math.log(prob) - 4 * Math.abs(Math.log(total / TARGET));
+    if (n < MIN_LEGS || n > MAX_LEGS || total < alvo || total > max) continue;
+    const score = Math.log(prob) - 4 * Math.abs(Math.log(total / alvo));
     if (!best || score > best.score) best = { legs: c.filter((_, i) => mask & (1 << i)), total, prob, score };
   }
   return best;
@@ -146,15 +147,15 @@ Deno.serve(async () => {
   }
 
   const made: string[] = [];
-  for (const o of [0, 1]) {
-    const d = new Date(now + o * 86400000).toISOString().slice(0, 10), src = `combo50:${d}`;
+  for (const o of [0, 1]) for (const { alvo, max } of ALVOS) {
+    const d = new Date(now + o * 86400000).toISOString().slice(0, 10), src = `combo${alvo}:${d}`;
     const { count } = await db.from("tips").select("id", { count: "exact", head: true }).eq("source_id", src);
     if (count) continue;
-    const b = build(legs.filter((l) => l.starts_at.slice(0, 10) === d && new Date(l.starts_at).getTime() > now + 1800000));
-    if (!b) { notes.push(`${src}: sem jogos que cheguem a uma cota perto de ${TARGET}`); continue; }
+    const b = build(legs.filter((l) => l.starts_at.slice(0, 10) === d && new Date(l.starts_at).getTime() > now + 1800000), alvo, max);
+    if (!b) { notes.push(`${src}: sem jogos que cheguem a uma cota de ${alvo}`); continue; }
     b.legs.sort((x, y) => x.starts_at.localeCompare(y.starts_at));
     const { data: tip, error: e } = await db.from("tips").insert({
-      sport: "futebol", league: "Combinada cota 50", home: "Combinada", away: `${b.legs.length} jogos`, starts_at: b.legs[0].starts_at,
+      sport: "futebol", league: `Combinada cota ${alvo}`, home: "Combinada", away: `${b.legs.length} jogos`, starts_at: b.legs[0].starts_at,
       type: "combinada", conf: 1, published: true, source_id: src, legs: b.legs.map((l) => l.id), odds: { total: Math.round(b.total) },
     }).select("id").single();
     if (e) { notes.push(`${src}: ${e.message}`); continue; }

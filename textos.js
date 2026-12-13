@@ -314,6 +314,7 @@ As cotas são a média de várias casas e mudam até ao jogo.¦Las cuotas son la
 Odd combinada mais alta, risco maior.¦Cuota combinada más alta, más riesgo.¦Cote combinée plus élevée, risque plus grand.¦Higher combined odds, higher risk.
 Combinada do dia¦Combinada del día¦Combiné du jour¦Acca of the day
 Combinada cota 50¦Combinada cuota 50¦Combiné cote 50¦50-odds acca
+Combinada cota 100¦Combinada cuota 100¦Combiné cote 100¦100-odds acca
 Mais de 2,5¦Más de 2,5¦Plus de 2,5¦Over 2.5
 Menos de 2,5¦Menos de 2,5¦Moins de 2,5¦Under 2.5
 Mais de 5,5¦Más de 5,5¦Plus de 5,5¦Over 5.5

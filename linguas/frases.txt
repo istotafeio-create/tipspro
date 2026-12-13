@@ -250,6 +250,7 @@ As cotas são a média de várias casas e mudam até ao jogo.¦Die Quoten sind D
 Odd combinada mais alta, risco maior.¦Höhere Gesamtquote, höheres Risiko.¦Quota combinata più alta, rischio maggiore.¦Hogere quotering, meer risico.¦Wyższy kurs łączny, większe ryzyko.¦Cotă combinată mai mare, risc mai mare.¦Daha yüksek oran, daha yüksek risk.¦Выше коэффициент — выше риск.¦总赔率越高，风险越大。¦معامل أعلى يعني مخاطرة أكبر.
 Combinada do dia¦Kombi des Tages¦Multipla del giorno¦Combi van de dag¦Kupon dnia¦Combinatul zilei¦Günün kombinesi¦Экспресс дня¦今日串关¦مجمّع اليوم
 Combinada cota 50¦Kombi Quote 50¦Multipla quota 50¦Combi quotering 50¦Kupon kurs 50¦Combinat cotă 50¦50 oran kombine¦Экспресс коэф. 50¦50 倍串关¦مجمّع معامل 50
+Combinada cota 100¦Kombi Quote 100¦Multipla quota 100¦Combi quotering 100¦Kupon kurs 100¦Combinat cotă 100¦100 oran kombine¦Экспресс коэф. 100¦100 倍串关¦مجمّع معامل 100
 Mais de 2,5¦Über 2,5¦Over 2,5¦Meer dan 2,5¦Powyżej 2,5¦Peste 2,5¦2,5 üst¦Больше 2,5¦大于 2.5 球¦أكثر من 2.5
 Menos de 2,5¦Unter 2,5¦Under 2,5¦Minder dan 2,5¦Poniżej 2,5¦Sub 2,5¦2,5 alt¦Меньше 2,5¦小于 2.5 球¦أقل من 2.5
 Mais de 5,5¦Über 5,5¦Over 5,5¦Meer dan 5,5¦Powyżej 5,5¦Peste 5,5¦5,5 üst¦Больше 5,5¦大于 5.5 球¦أكثر من 5.5
