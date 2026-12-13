@@ -215,7 +215,59 @@ Certo!¦¡Bien!¦Bravo !¦Correct!
 Errado!¦¡Mal!¦Raté !¦Wrong!
 Caiu!¦¡Se cayó!¦Par terre !¦Dropped!
 Perdeste a bola!¦¡Perdiste el balón!¦Ballon perdu !¦Lost the ball!
-Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Cuatro juegos de fútbol para jugar aquí en la web. Cada partida cuesta 1 moneda y entrenar es gratis.¦Quatre jeux de foot à jouer ici sur le site. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Four football games to play right here on the site. Each game costs 1 coin and practice is free.
+Golfe¦Golf¦Golf¦Golf
+Bowling¦Bolos¦Bowling¦Bowling
+Voleibol¦Voleibol¦Volley¦Volleyball
+Bola diferente¦Balón diferente¦Balle différente¦Odd ball out
+Corrida de barreiras¦Carrera de vallas¦Course de haies¦Hurdles
+Natação¦Natación¦Natation¦Swimming
+Tiro com arco¦Tiro con arco¦Tir à l'arc¦Archery
+Boxe¦Boxeo¦Boxe¦Boxing
+Partida rápida¦Salida rápida¦Départ éclair¦Quick start
+Esqui¦Esquí¦Ski¦Skiing
+Halterofilia¦Halterofilia¦Haltérophilie¦Weightlifting
+Surf¦Surf¦Surf¦Surfing
+Outros desportos com bola¦Otros deportes con balón¦Autres sports de balle¦Other ball sports
+Outros desportos¦Otros deportes¦Autres sports¦Other sports
+Três falhas e o jogo acaba.¦Tres fallos y se acaba el juego.¦Trois échecs et la partie est finie.¦Three misses and the game is over.
+Boa!¦¡Bien hecho!¦Bien joué !¦Nice!
+Perfeito!¦¡Perfecto!¦Parfait !¦Perfect!
+Falhou!¦¡Fallo!¦Manqué !¦Missed!
+Cedo demais!¦¡Demasiado pronto!¦Trop tôt !¦Too early!
+Tarde demais!¦¡Demasiado tarde!¦Trop tard !¦Too late!
+Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Veinte juegos de deporte para jugar aquí en la web. Cada partida cuesta 1 moneda y entrenar es gratis.¦Vingt jeux de sport à jouer ici sur le site. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Twenty sports games to play right here on the site. Each game costs 1 coin and practice is free.
+Acerta no cesto antes de falhares três vezes.¦Encesta antes de fallar tres veces.¦Marque des paniers avant de rater trois fois.¦Score baskets before you miss three times.
+Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Mantén pulsado para dar fuerza. Suelta cuando la línea apunte al aro. Cada canasta vale 2 puntos y una perfecta vale 3.¦Reste appuyé pour doser la force. Relâche quand la ligne vise le panier. Chaque panier vaut 2 points et un parfait en vaut 3.¦Press and hold to build power. Release when the line points at the hoop. Each basket is worth 2 points and a perfect one 3.
+Devolve todas as bolas. A velocidade aumenta sempre.¦Devuelve todas las pelotas. La velocidad aumenta siempre.¦Renvoie toutes les balles. La vitesse augmente toujours.¦Return every ball. It keeps getting faster.
+Arrasta a raquete com o dedo, com o rato ou com as setas. Cada devolução vale 1 ponto.¦Mueve la raqueta con el dedo, el ratón o las flechas. Cada devolución vale 1 punto.¦Déplace la raquette avec le doigt, la souris ou les flèches. Chaque renvoi vaut 1 point.¦Move the racket with your finger, the mouse or the arrow keys. Each return is worth 1 point.
+Mete a bola no buraco à primeira tacada.¦Mete la bola en el hoyo al primer golpe.¦Mets la balle dans le trou du premier coup.¦Sink the ball with a single putt.
+Puxa para trás, aponta e larga. A areia trava a bola. Cada buraco vale 1 ponto e os difíceis valem 2.¦Tira hacia atrás, apunta y suelta. La arena frena la bola. Cada hoyo vale 1 punto y los difíciles valen 2.¦Tire en arrière, vise et relâche. Le sable freine la balle. Chaque trou vaut 1 point et les difficiles en valent 2.¦Pull back, aim and release. Sand slows the ball. Each hole is worth 1 point and the hard ones 2.
+Derruba pelo menos 6 pinos em cada lançamento.¦Derriba al menos 6 bolos en cada lanzamiento.¦Fais tomber au moins 6 quilles à chaque lancer.¦Knock down at least 6 pins with every throw.
+Toca uma vez para escolher o sítio e outra para a direção. De 6 a 7 pinos vale 1 ponto, 8 ou 9 vale 2 e um strike vale 3.¦Toca una vez para elegir el sitio y otra para la dirección. De 6 a 7 bolos vale 1 punto, 8 o 9 vale 2 y un strike vale 3.¦Touche une fois pour choisir la place et une autre pour la direction. De 6 à 7 quilles vaut 1 point, 8 ou 9 vaut 2 et un strike vaut 3.¦Tap once to choose the spot and again for the direction. 6 or 7 pins are worth 1 point, 8 or 9 are worth 2 and a strike 3.
+Bate na bola no momento certo.¦Golpea el balón en el momento justo.¦Frappe le ballon au bon moment.¦Hit the ball at the right moment.
+Toca na bola quando o aro lhe chega. Cada toque vale 1 ponto e um perfeito vale 2.¦Toca el balón cuando el aro llegue a él. Cada toque vale 1 punto y uno perfecto vale 2.¦Touche le ballon quand l'anneau l'atteint. Chaque touche vaut 1 point et une parfaite en vaut 2.¦Tap the ball when the ring reaches it. Each hit is worth 1 point and a perfect one 2.
+Chuta entre os postes e conta com o vento.¦Patea entre los postes y cuenta con el viento.¦Tire entre les poteaux en tenant compte du vent.¦Kick between the posts and allow for the wind.
+O vento desvia a bola para o lado da seta. Toca quando a mira estiver no sítio certo. Cada pontapé vale 2 pontos e ao centro vale 3.¦El viento desvía el balón hacia donde apunta la flecha. Toca cuando la mira esté en el sitio justo. Cada patada vale 2 puntos y al centro vale 3.¦Le vent dévie le ballon du côté de la flèche. Touche quand le viseur est au bon endroit. Chaque tir réussi vaut 2 points et au centre il en vaut 3.¦The wind pushes the ball the way the arrow points. Tap when the aim is in the right place. Each kick is worth 2 points and one down the middle 3.
+Encontra a bola que não é igual às outras.¦Encuentra el balón que no es igual a los demás.¦Trouve la balle qui n'est pas comme les autres.¦Find the ball that doesn't match the others.
+Toca na bola diferente antes de o tempo acabar. Cada uma vale 1 ponto e, se fores rápido, 2.¦Toca el balón diferente antes de que se acabe el tiempo. Cada uno vale 1 punto y, si eres rápido, 2.¦Touche la balle différente avant la fin du temps. Chacune vaut 1 point et, si tu es rapide, 2.¦Tap the odd ball before time runs out. Each one is worth 1 point, or 2 if you are quick.
+Defende a baliza de todos os remates.¦Defiende la portería de todos los tiros.¦Défends le but contre tous les tirs.¦Defend the goal from every shot.
+Toca na parte da baliza para onde vai o disco. Cada defesa vale 1 ponto e, se fores rápido, 2.¦Toca la parte de la portería a la que va el disco. Cada parada vale 1 punto y, si eres rápido, 2.¦Touche la partie du but où va le palet. Chaque arrêt vaut 1 point et, si tu es rapide, 2.¦Tap the part of the goal the puck is heading for. Each save is worth 1 point, or 2 if you are quick.
+Salta todas as barreiras sem tropeçar.¦Salta todas las vallas sin tropezar.¦Saute toutes les haies sans trébucher.¦Jump every hurdle without tripping.
+Toca no ecrã para saltar. Cada barreira vale 1 ponto e a corrida fica cada vez mais rápida.¦Toca la pantalla para saltar. Cada valla vale 1 punto y la carrera es cada vez más rápida.¦Touche l'écran pour sauter. Chaque haie vaut 1 point et la course va de plus en plus vite.¦Tap the screen to jump. Each hurdle is worth 1 point and the race keeps speeding up.
+Dá as braçadas no ritmo certo.¦Da las brazadas al ritmo justo.¦Nage en rythme.¦Swim to the right rhythm.
+Toca no lado esquerdo ou direito quando a seta passar na linha. Cada braçada vale 1 ponto e uma perfeita vale 2.¦Toca el lado izquierdo o derecho cuando la flecha pase por la línea. Cada brazada vale 1 punto y una perfecta vale 2.¦Touche le côté gauche ou droit quand la flèche passe sur la ligne. Chaque mouvement vaut 1 point et un parfait en vaut 2.¦Tap the left or right side as the arrow crosses the line. Each stroke is worth 1 point and a perfect one 2.
+Acerta no alvo com a mira sempre a mexer.¦Acierta en la diana con la mira siempre en movimiento.¦Touche la cible avec un viseur toujours en mouvement.¦Hit the target while your aim keeps moving.
+Toca para disparar. O amarelo vale 3 pontos, o vermelho 2 e o resto do alvo 1.¦Toca para disparar. El amarillo vale 3 puntos, el rojo 2 y el resto de la diana 1.¦Touche pour tirer. Le jaune vaut 3 points, le rouge 2 et le reste de la cible 1.¦Tap to shoot. Yellow is worth 3 points, red 2 and the rest of the target 1.
+Bate nas luvas amarelas e deixa as vermelhas.¦Golpea los guantes amarillos y deja los rojos.¦Frappe les gants jaunes et laisse les rouges.¦Hit the yellow gloves and leave the red ones.
+Toca na luva amarela antes de o círculo acabar. Cada uma vale 1 ponto. Tocar numa vermelha é falha.¦Toca el guante amarillo antes de que se acabe el círculo. Cada uno vale 1 punto. Tocar uno rojo es fallo.¦Touche le gant jaune avant la fin du cercle. Chacun vaut 1 point. Toucher un rouge est un échec.¦Tap the yellow glove before the circle runs out. Each one is worth 1 point. Tapping a red one is a miss.
+Arranca quando as luzes se apagarem.¦Arranca cuando se apaguen las luces.¦Démarre quand les feux s'éteignent.¦Go when the lights go out.
+Espera que as cinco luzes se apaguem e toca logo. Quanto mais rápido fores, mais pontos ganhas, até 3. Tocar antes é falha.¦Espera a que se apaguen las cinco luces y toca enseguida. Cuanto más rápido seas, más puntos ganas, hasta 3. Tocar antes es fallo.¦Attends que les cinq feux s'éteignent et touche aussitôt. Plus tu es rapide, plus tu gagnes de points, jusqu'à 3. Toucher avant est un échec.¦Wait for the five lights to go out, then tap at once. The faster you are, the more points you get, up to 3. Tapping early is a miss.
+Desce a montanha e passa entre as bandeiras.¦Baja la montaña y pasa entre las banderas.¦Descends la montagne et passe entre les drapeaux.¦Ski down the mountain and pass between the flags.
+Arrasta o dedo ou o rato, ou usa as setas, para guiar. Cada porta vale 1 ponto.¦Arrastra el dedo o el ratón, o usa las flechas, para guiar. Cada puerta vale 1 punto.¦Glisse le doigt ou la souris, ou utilise les flèches, pour te diriger. Chaque porte vaut 1 point.¦Drag your finger or the mouse, or use the arrow keys, to steer. Each gate is worth 1 point.
+Aguenta a barra direita o máximo de tempo.¦Mantén la barra recta todo el tiempo que puedas.¦Garde la barre droite le plus longtemps possible.¦Keep the bar level for as long as you can.
+Toca no lado que está mais alto para o baixar. Cada segundo vale 1 ponto.¦Toca el lado que está más alto para bajarlo. Cada segundo vale 1 punto.¦Touche le côté le plus haut pour le faire descendre. Chaque seconde vaut 1 point.¦Tap the higher side to bring it down. Each second is worth 1 point.
+Passa entre as rochas sem bater.¦Pasa entre las rocas sin chocar.¦Passe entre les rochers sans les toucher.¦Ride between the rocks without crashing.
+Carrega e mantém para subir, larga para descer. Cada passagem vale 1 ponto.¦Mantén pulsado para subir, suelta para bajar. Cada paso vale 1 punto.¦Reste appuyé pour monter, relâche pour descendre. Chaque passage vaut 1 point.¦Press and hold to go up, release to go down. Each gap is worth 1 point.
 Como funciona¦Cómo funciona¦Comment ça marche¦How it works
 Cria conta grátis¦Crea una cuenta gratis¦Crée un compte gratuit¦Create a free account
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Recibes 5 monedas para empezar y 2 más cada día con el bono diario.¦Tu reçois 5 pièces pour commencer et 2 de plus chaque jour avec le bonus quotidien.¦You get 5 coins to start and 2 more every day with the daily bonus.

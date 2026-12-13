@@ -164,7 +164,7 @@ Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Три прома�
 Treinar grátis¦Тренироваться бесплатно
 Jogar a sério · 1 moeda¦Играть всерьёз · 1 монета
 Rematar¦Удар
-Falhas¦Промахи
+Falhas¦Ошибки
 Treino¦Тренировка
 Escolhe o lado¦Выбери сторону
 Escolhe a altura¦Выбери высоту
@@ -210,7 +210,59 @@ Certo!¦Верно!
 Errado!¦Неверно!
 Caiu!¦Упал!
 Perdeste a bola!¦Потеря мяча!
-Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Четыре футбольные игры прямо на сайте. Каждая игра стоит 1 монету, тренировка бесплатна.
+Golfe¦Гольф
+Bowling¦Боулинг
+Voleibol¦Волейбол
+Bola diferente¦Лишний мяч
+Corrida de barreiras¦Бег с барьерами
+Natação¦Плавание
+Tiro com arco¦Стрельба из лука
+Boxe¦Бокс
+Partida rápida¦Быстрый старт
+Esqui¦Лыжи
+Halterofilia¦Тяжёлая атлетика
+Surf¦Сёрфинг
+Outros desportos com bola¦Другие игры с мячом
+Outros desportos¦Другие виды спорта
+Três falhas e o jogo acaba.¦Три ошибки — и игра окончена.
+Boa!¦Отлично!
+Perfeito!¦Идеально!
+Falhou!¦Мимо!
+Cedo demais!¦Слишком рано!
+Tarde demais!¦Слишком поздно!
+Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Двадцать спортивных игр прямо на сайте. Каждая игра стоит 1 монету, тренировка бесплатна.
+Acerta no cesto antes de falhares três vezes.¦Забивай в кольцо, пока не промахнёшься три раза.
+Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Удерживай, чтобы набрать силу. Отпусти, когда линия укажет на кольцо. Каждый бросок — 2 очка, идеальный — 3.
+Devolve todas as bolas. A velocidade aumenta sempre.¦Отбивай все мячи. Скорость всё время растёт.
+Arrasta a raquete com o dedo, com o rato ou com as setas. Cada devolução vale 1 ponto.¦Двигай ракетку пальцем, мышью или стрелками. Каждый возврат — 1 очко.
+Mete a bola no buraco à primeira tacada.¦Загони мяч в лунку с одного удара.
+Puxa para trás, aponta e larga. A areia trava a bola. Cada buraco vale 1 ponto e os difíceis valem 2.¦Оттяни назад, прицелься и отпусти. Песок тормозит мяч. Каждая лунка — 1 очко, сложная — 2.
+Derruba pelo menos 6 pinos em cada lançamento.¦Сбивай не меньше 6 кеглей каждым броском.
+Toca uma vez para escolher o sítio e outra para a direção. De 6 a 7 pinos vale 1 ponto, 8 ou 9 vale 2 e um strike vale 3.¦Нажми раз, чтобы выбрать место, и ещё раз — направление. 6–7 кеглей — 1 очко, 8–9 — 2, страйк — 3.
+Bate na bola no momento certo.¦Бей по мячу в нужный момент.
+Toca na bola quando o aro lhe chega. Cada toque vale 1 ponto e um perfeito vale 2.¦Нажми на мяч, когда кольцо дойдёт до него. Каждое касание — 1 очко, идеальное — 2.
+Chuta entre os postes e conta com o vento.¦Бей между стойками и учитывай ветер.
+O vento desvia a bola para o lado da seta. Toca quando a mira estiver no sítio certo. Cada pontapé vale 2 pontos e ao centro vale 3.¦Ветер сносит мяч в сторону стрелки. Нажми, когда прицел будет в нужном месте. Каждый удар — 2 очка, по центру — 3.
+Encontra a bola que não é igual às outras.¦Найди мяч, который не похож на остальные.
+Toca na bola diferente antes de o tempo acabar. Cada uma vale 1 ponto e, se fores rápido, 2.¦Нажми на лишний мяч, пока не вышло время. Каждый — 1 очко, а если быстро — 2.
+Defende a baliza de todos os remates.¦Защищай ворота от всех бросков.
+Toca na parte da baliza para onde vai o disco. Cada defesa vale 1 ponto e, se fores rápido, 2.¦Нажми на ту часть ворот, куда летит шайба. Каждый сейв — 1 очко, а если быстро — 2.
+Salta todas as barreiras sem tropeçar.¦Перепрыгивай все барьеры, не спотыкаясь.
+Toca no ecrã para saltar. Cada barreira vale 1 ponto e a corrida fica cada vez mais rápida.¦Нажми на экран, чтобы прыгнуть. Каждый барьер — 1 очко, а бег всё быстрее.
+Dá as braçadas no ritmo certo.¦Плыви в нужном ритме.
+Toca no lado esquerdo ou direito quando a seta passar na linha. Cada braçada vale 1 ponto e uma perfeita vale 2.¦Нажимай слева или справа, когда стрелка пересекает линию. Каждый гребок — 1 очко, идеальный — 2.
+Acerta no alvo com a mira sempre a mexer.¦Попади в мишень, пока прицел всё время движется.
+Toca para disparar. O amarelo vale 3 pontos, o vermelho 2 e o resto do alvo 1.¦Нажми, чтобы выстрелить. Жёлтое — 3 очка, красное — 2, остальная мишень — 1.
+Bate nas luvas amarelas e deixa as vermelhas.¦Бей по жёлтым перчаткам, а красные не трогай.
+Toca na luva amarela antes de o círculo acabar. Cada uma vale 1 ponto. Tocar numa vermelha é falha.¦Нажми на жёлтую перчатку, пока круг не закончился. Каждая — 1 очко. Красная — ошибка.
+Arranca quando as luzes se apagarem.¦Стартуй, когда погаснут огни.
+Espera que as cinco luzes se apaguem e toca logo. Quanto mais rápido fores, mais pontos ganhas, até 3. Tocar antes é falha.¦Дождись, когда погаснут пять огней, и сразу нажми. Чем быстрее, тем больше очков, до 3. Нажать раньше — ошибка.
+Desce a montanha e passa entre as bandeiras.¦Спускайся с горы и проезжай между флажками.
+Arrasta o dedo ou o rato, ou usa as setas, para guiar. Cada porta vale 1 ponto.¦Управляй пальцем, мышью или стрелками. Каждые ворота — 1 очко.
+Aguenta a barra direita o máximo de tempo.¦Держи штангу ровно как можно дольше.
+Toca no lado que está mais alto para o baixar. Cada segundo vale 1 ponto.¦Нажимай на ту сторону, что выше, чтобы опустить её. Каждая секунда — 1 очко.
+Passa entre as rochas sem bater.¦Проходи между скалами, не задевая их.
+Carrega e mantém para subir, larga para descer. Cada passagem vale 1 ponto.¦Удерживай, чтобы подниматься, отпусти, чтобы опускаться. Каждый проход — 1 очко.
 Como funciona¦Как это работает
 Cria conta grátis¦Создай бесплатный аккаунт
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Ты получаешь 5 монет на старте и ещё 2 каждый день.

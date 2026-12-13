@@ -210,7 +210,59 @@ Certo!¦正确！
 Errado!¦错误！
 Caiu!¦落地了！
 Perdeste a bola!¦丢球了！
-Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦四款足球小游戏，直接在本站玩。每场花费 1 枚金币，练习免费。
+Golfe¦高尔夫
+Bowling¦保龄球
+Voleibol¦排球
+Bola diferente¦不同的球
+Corrida de barreiras¦跨栏赛跑
+Natação¦游泳
+Tiro com arco¦射箭
+Boxe¦拳击
+Partida rápida¦极速起步
+Esqui¦滑雪
+Halterofilia¦举重
+Surf¦冲浪
+Outros desportos com bola¦其他球类运动
+Outros desportos¦其他运动
+Três falhas e o jogo acaba.¦失误三次，游戏结束。
+Boa!¦不错！
+Perfeito!¦完美！
+Falhou!¦失误！
+Cedo demais!¦太早了！
+Tarde demais!¦太晚了！
+Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦二十款体育小游戏，直接在本站玩。每场花费 1 枚金币，练习免费。
+Acerta no cesto antes de falhares três vezes.¦在失误三次之前投篮命中。
+Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦按住蓄力，当线条对准篮筐时松开。每次命中得 2 分，完美命中得 3 分。
+Devolve todas as bolas. A velocidade aumenta sempre.¦把每个球都打回去。速度会越来越快。
+Arrasta a raquete com o dedo, com o rato ou com as setas. Cada devolução vale 1 ponto.¦用手指、鼠标或方向键移动球拍。每次回球得 1 分。
+Mete a bola no buraco à primeira tacada.¦一杆把球打进洞。
+Puxa para trás, aponta e larga. A areia trava a bola. Cada buraco vale 1 ponto e os difíceis valem 2.¦向后拉、瞄准、松开。沙坑会让球减速。每洞得 1 分，难洞得 2 分。
+Derruba pelo menos 6 pinos em cada lançamento.¦每次投球至少击倒 6 个球瓶。
+Toca uma vez para escolher o sítio e outra para a direção. De 6 a 7 pinos vale 1 ponto, 8 ou 9 vale 2 e um strike vale 3.¦点一次选择位置，再点一次选择方向。6 至 7 瓶得 1 分，8 或 9 瓶得 2 分，全中得 3 分。
+Bate na bola no momento certo.¦在恰当的时机击球。
+Toca na bola quando o aro lhe chega. Cada toque vale 1 ponto e um perfeito vale 2.¦当圆环碰到球时点击球。每次击中得 1 分，完美击中得 2 分。
+Chuta entre os postes e conta com o vento.¦把球踢过两根门柱之间，并考虑风的影响。
+O vento desvia a bola para o lado da seta. Toca quando a mira estiver no sítio certo. Cada pontapé vale 2 pontos e ao centro vale 3.¦风会把球吹向箭头所指的方向。当瞄准位置合适时点击。每次踢中得 2 分，正中得 3 分。
+Encontra a bola que não é igual às outras.¦找出与众不同的那个球。
+Toca na bola diferente antes de o tempo acabar. Cada uma vale 1 ponto e, se fores rápido, 2.¦在时间结束前点击不同的球。每个得 1 分，动作快得 2 分。
+Defende a baliza de todos os remates.¦守住球门，挡下每一次射门。
+Toca na parte da baliza para onde vai o disco. Cada defesa vale 1 ponto e, se fores rápido, 2.¦点击冰球飞向的球门区域。每次扑救得 1 分，动作快得 2 分。
+Salta todas as barreiras sem tropeçar.¦跳过所有栏架，不要绊倒。
+Toca no ecrã para saltar. Cada barreira vale 1 ponto e a corrida fica cada vez mais rápida.¦点击屏幕起跳。每个栏架得 1 分，速度越来越快。
+Dá as braçadas no ritmo certo.¦按正确的节奏划水。
+Toca no lado esquerdo ou direito quando a seta passar na linha. Cada braçada vale 1 ponto e uma perfeita vale 2.¦箭头经过横线时点击左侧或右侧。每次划水得 1 分，完美得 2 分。
+Acerta no alvo com a mira sempre a mexer.¦在准星不停移动时射中靶子。
+Toca para disparar. O amarelo vale 3 pontos, o vermelho 2 e o resto do alvo 1.¦点击射箭。黄色得 3 分，红色得 2 分，靶子其余部分得 1 分。
+Bate nas luvas amarelas e deixa as vermelhas.¦击打黄色拳套，不要碰红色的。
+Toca na luva amarela antes de o círculo acabar. Cada uma vale 1 ponto. Tocar numa vermelha é falha.¦在圆圈消失前点击黄色拳套。每个得 1 分。点到红色算失误。
+Arranca quando as luzes se apagarem.¦灯光熄灭时起步。
+Espera que as cinco luzes se apaguem e toca logo. Quanto mais rápido fores, mais pontos ganhas, até 3. Tocar antes é falha.¦等五盏灯全部熄灭后立刻点击。越快得分越高，最多 3 分。提前点击算失误。
+Desce a montanha e passa entre as bandeiras.¦滑下山坡，从旗门之间穿过。
+Arrasta o dedo ou o rato, ou usa as setas, para guiar. Cada porta vale 1 ponto.¦拖动手指或鼠标，或使用方向键来控制方向。每个旗门得 1 分。
+Aguenta a barra direita o máximo de tempo.¦尽可能长时间保持杠铃水平。
+Toca no lado que está mais alto para o baixar. Cada segundo vale 1 ponto.¦点击较高的一侧使其下降。每秒得 1 分。
+Passa entre as rochas sem bater.¦从礁石之间穿过，不要撞上。
+Carrega e mantém para subir, larga para descer. Cada passagem vale 1 ponto.¦按住上升，松开下降。每次通过得 1 分。
 Como funciona¦使用方法
 Cria conta grátis¦免费注册
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦注册送 5 枚金币，每天再领 2 枚。

@@ -164,7 +164,7 @@ Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Üç kaçırışta
 Treinar grátis¦Ücretsiz antrenman
 Jogar a sério · 1 moeda¦Ciddi oyna · 1 jeton
 Rematar¦Şut çek
-Falhas¦Kaçan
+Falhas¦Hata
 Treino¦Antrenman
 Escolhe o lado¦Yönü seç
 Escolhe a altura¦Yüksekliği seç
@@ -210,7 +210,59 @@ Certo!¦Doğru!
 Errado!¦Yanlış!
 Caiu!¦Düştü!
 Perdeste a bola!¦Topu kaptırdın!
-Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sitede oynayabileceğin dört futbol oyunu. Her oyun 1 jeton, antrenman ücretsiz.
+Golfe¦Golf
+Bowling¦Bowling
+Voleibol¦Voleybol
+Bola diferente¦Farklı top
+Corrida de barreiras¦Engelli koşu
+Natação¦Yüzme
+Tiro com arco¦Okçuluk
+Boxe¦Boks
+Partida rápida¦Hızlı çıkış
+Esqui¦Kayak
+Halterofilia¦Halter
+Surf¦Sörf
+Outros desportos com bola¦Diğer top sporları
+Outros desportos¦Diğer sporlar
+Três falhas e o jogo acaba.¦Üç hatada oyun biter.
+Boa!¦Güzel!
+Perfeito!¦Mükemmel!
+Falhou!¦Kaçtı!
+Cedo demais!¦Çok erken!
+Tarde demais!¦Çok geç!
+Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sitede oynayabileceğin yirmi spor oyunu. Her oyun 1 jeton, antrenman ücretsiz.
+Acerta no cesto antes de falhares três vezes.¦Üç kez kaçırmadan basket at.
+Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Güç için basılı tut. Çizgi potayı gösterince bırak. Her basket 2 puan, mükemmel atış 3 puan.
+Devolve todas as bolas. A velocidade aumenta sempre.¦Her topu geri gönder. Hız sürekli artar.
+Arrasta a raquete com o dedo, com o rato ou com as setas. Cada devolução vale 1 ponto.¦Raketi parmağınla, fareyle veya oklarla hareket ettir. Her karşılama 1 puan.
+Mete a bola no buraco à primeira tacada.¦Topu tek vuruşta deliğe sok.
+Puxa para trás, aponta e larga. A areia trava a bola. Cada buraco vale 1 ponto e os difíceis valem 2.¦Geri çek, nişan al ve bırak. Kum topu yavaşlatır. Her delik 1 puan, zor olanlar 2 puan.
+Derruba pelo menos 6 pinos em cada lançamento.¦Her atışta en az 6 labut devir.
+Toca uma vez para escolher o sítio e outra para a direção. De 6 a 7 pinos vale 1 ponto, 8 ou 9 vale 2 e um strike vale 3.¦Yer için bir kez, yön için bir kez daha dokun. 6-7 labut 1 puan, 8-9 labut 2 puan, strike 3 puan.
+Bate na bola no momento certo.¦Topa tam zamanında vur.
+Toca na bola quando o aro lhe chega. Cada toque vale 1 ponto e um perfeito vale 2.¦Halka topa ulaştığında topa dokun. Her vuruş 1 puan, mükemmel vuruş 2 puan.
+Chuta entre os postes e conta com o vento.¦Direklerin arasına vur ve rüzgârı hesaba kat.
+O vento desvia a bola para o lado da seta. Toca quando a mira estiver no sítio certo. Cada pontapé vale 2 pontos e ao centro vale 3.¦Rüzgâr topu okun yönüne iter. Nişan doğru yerdeyken dokun. Her vuruş 2 puan, ortadan geçerse 3 puan.
+Encontra a bola que não é igual às outras.¦Diğerlerinden farklı olan topu bul.
+Toca na bola diferente antes de o tempo acabar. Cada uma vale 1 ponto e, se fores rápido, 2.¦Süre bitmeden farklı topa dokun. Her biri 1 puan, hızlıysan 2 puan.
+Defende a baliza de todos os remates.¦Kaleyi bütün şutlardan koru.
+Toca na parte da baliza para onde vai o disco. Cada defesa vale 1 ponto e, se fores rápido, 2.¦Pakın gittiği kale bölümüne dokun. Her kurtarış 1 puan, hızlıysan 2 puan.
+Salta todas as barreiras sem tropeçar.¦Takılmadan bütün engelleri atla.
+Toca no ecrã para saltar. Cada barreira vale 1 ponto e a corrida fica cada vez mais rápida.¦Zıplamak için ekrana dokun. Her engel 1 puan ve koşu giderek hızlanır.
+Dá as braçadas no ritmo certo.¦Doğru ritimde kulaç at.
+Toca no lado esquerdo ou direito quando a seta passar na linha. Cada braçada vale 1 ponto e uma perfeita vale 2.¦Ok çizgiden geçerken sol ya da sağ tarafa dokun. Her kulaç 1 puan, mükemmel kulaç 2 puan.
+Acerta no alvo com a mira sempre a mexer.¦Nişangâh sürekli hareket ederken hedefi vur.
+Toca para disparar. O amarelo vale 3 pontos, o vermelho 2 e o resto do alvo 1.¦Atış için dokun. Sarı 3, kırmızı 2, hedefin geri kalanı 1 puan.
+Bate nas luvas amarelas e deixa as vermelhas.¦Sarı eldivenlere vur, kırmızılara dokunma.
+Toca na luva amarela antes de o círculo acabar. Cada uma vale 1 ponto. Tocar numa vermelha é falha.¦Çember bitmeden sarı eldivene dokun. Her biri 1 puan. Kırmızıya dokunmak hatadır.
+Arranca quando as luzes se apagarem.¦Işıklar sönünce çıkış yap.
+Espera que as cinco luzes se apaguem e toca logo. Quanto mais rápido fores, mais pontos ganhas, até 3. Tocar antes é falha.¦Beş ışığın sönmesini bekle ve hemen dokun. Ne kadar hızlıysan o kadar çok puan alırsın, en fazla 3. Erken dokunmak hatadır.
+Desce a montanha e passa entre as bandeiras.¦Dağdan in ve bayrakların arasından geç.
+Arrasta o dedo ou o rato, ou usa as setas, para guiar. Cada porta vale 1 ponto.¦Yönlendirmek için parmağını veya fareyi sürükle ya da okları kullan. Her kapı 1 puan.
+Aguenta a barra direita o máximo de tempo.¦Halteri olabildiğince uzun süre düz tut.
+Toca no lado que está mais alto para o baixar. Cada segundo vale 1 ponto.¦Yüksek olan tarafa dokunarak onu indir. Her saniye 1 puan.
+Passa entre as rochas sem bater.¦Kayaların arasından çarpmadan geç.
+Carrega e mantém para subir, larga para descer. Cada passagem vale 1 ponto.¦Yükselmek için basılı tut, alçalmak için bırak. Her geçiş 1 puan.
 Como funciona¦Nasıl çalışır
 Cria conta grátis¦Ücretsiz hesap aç
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Başlangıçta 5, her gün 2 jeton daha alırsın.

@@ -210,7 +210,59 @@ Certo!¦Corect!
 Errado!¦Greșit!
 Caiu!¦A căzut!
 Perdeste a bola!¦Ai pierdut mingea!
-Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Patru jocuri de fotbal chiar aici pe site. Fiecare joc costă 1 monedă, iar antrenamentul este gratuit.
+Golfe¦Golf
+Bowling¦Bowling
+Voleibol¦Volei
+Bola diferente¦Mingea diferită
+Corrida de barreiras¦Cursa cu garduri
+Natação¦Înot
+Tiro com arco¦Tir cu arcul
+Boxe¦Box
+Partida rápida¦Start rapid
+Esqui¦Schi
+Halterofilia¦Haltere
+Surf¦Surf
+Outros desportos com bola¦Alte sporturi cu mingea
+Outros desportos¦Alte sporturi
+Três falhas e o jogo acaba.¦Trei greșeli și jocul s-a terminat.
+Boa!¦Bravo!
+Perfeito!¦Perfect!
+Falhou!¦Ratat!
+Cedo demais!¦Prea devreme!
+Tarde demais!¦Prea târziu!
+Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Douăzeci de jocuri sportive chiar aici pe site. Fiecare joc costă 1 monedă, iar antrenamentul este gratuit.
+Acerta no cesto antes de falhares três vezes.¦Înscrie la coș înainte să ratezi de trei ori.
+Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Ține apăsat pentru forță. Eliberează când linia arată spre coș. Fiecare coș valorează 2 puncte, iar unul perfect 3.
+Devolve todas as bolas. A velocidade aumenta sempre.¦Returnează toate mingile. Viteza crește mereu.
+Arrasta a raquete com o dedo, com o rato ou com as setas. Cada devolução vale 1 ponto.¦Mișcă racheta cu degetul, mouse-ul sau săgețile. Fiecare retur valorează 1 punct.
+Mete a bola no buraco à primeira tacada.¦Bagă mingea în gaură din prima lovitură.
+Puxa para trás, aponta e larga. A areia trava a bola. Cada buraco vale 1 ponto e os difíceis valem 2.¦Trage înapoi, țintește și eliberează. Nisipul frânează mingea. Fiecare gaură valorează 1 punct, iar cele grele 2.
+Derruba pelo menos 6 pinos em cada lançamento.¦Doboară cel puțin 6 popice la fiecare aruncare.
+Toca uma vez para escolher o sítio e outra para a direção. De 6 a 7 pinos vale 1 ponto, 8 ou 9 vale 2 e um strike vale 3.¦Atinge o dată pentru loc și încă o dată pentru direcție. 6 sau 7 popice valorează 1 punct, 8 sau 9 valorează 2, iar un strike 3.
+Bate na bola no momento certo.¦Lovește mingea la momentul potrivit.
+Toca na bola quando o aro lhe chega. Cada toque vale 1 ponto e um perfeito vale 2.¦Atinge mingea când inelul ajunge la ea. Fiecare atingere valorează 1 punct, iar una perfectă 2.
+Chuta entre os postes e conta com o vento.¦Șutează între bare și ține cont de vânt.
+O vento desvia a bola para o lado da seta. Toca quando a mira estiver no sítio certo. Cada pontapé vale 2 pontos e ao centro vale 3.¦Vântul deviază mingea în direcția săgeții. Atinge când ținta este la locul potrivit. Fiecare șut valorează 2 puncte, iar pe centru 3.
+Encontra a bola que não é igual às outras.¦Găsește mingea care nu este la fel ca celelalte.
+Toca na bola diferente antes de o tempo acabar. Cada uma vale 1 ponto e, se fores rápido, 2.¦Atinge mingea diferită înainte să se termine timpul. Fiecare valorează 1 punct, iar dacă ești rapid, 2.
+Defende a baliza de todos os remates.¦Apără poarta de toate șuturile.
+Toca na parte da baliza para onde vai o disco. Cada defesa vale 1 ponto e, se fores rápido, 2.¦Atinge partea porții spre care merge pucul. Fiecare apărare valorează 1 punct, iar dacă ești rapid, 2.
+Salta todas as barreiras sem tropeçar.¦Sari peste toate gardurile fără să te împiedici.
+Toca no ecrã para saltar. Cada barreira vale 1 ponto e a corrida fica cada vez mais rápida.¦Atinge ecranul ca să sari. Fiecare gard valorează 1 punct, iar cursa devine tot mai rapidă.
+Dá as braçadas no ritmo certo.¦Înoată în ritmul potrivit.
+Toca no lado esquerdo ou direito quando a seta passar na linha. Cada braçada vale 1 ponto e uma perfeita vale 2.¦Atinge partea stângă sau dreaptă când săgeata trece pe linie. Fiecare mișcare valorează 1 punct, iar una perfectă 2.
+Acerta no alvo com a mira sempre a mexer.¦Nimerește ținta cu vizorul mereu în mișcare.
+Toca para disparar. O amarelo vale 3 pontos, o vermelho 2 e o resto do alvo 1.¦Atinge ca să tragi. Galbenul valorează 3 puncte, roșul 2, iar restul țintei 1.
+Bate nas luvas amarelas e deixa as vermelhas.¦Lovește mănușile galbene și lasă-le pe cele roșii.
+Toca na luva amarela antes de o círculo acabar. Cada uma vale 1 ponto. Tocar numa vermelha é falha.¦Atinge mănușa galbenă înainte să se termine cercul. Fiecare valorează 1 punct. Dacă atingi una roșie, e greșeală.
+Arranca quando as luzes se apagarem.¦Pornește când se sting luminile.
+Espera que as cinco luzes se apaguem e toca logo. Quanto mais rápido fores, mais pontos ganhas, até 3. Tocar antes é falha.¦Așteaptă să se stingă cele cinci lumini și atinge imediat. Cu cât ești mai rapid, cu atât primești mai multe puncte, până la 3. Dacă atingi înainte, e greșeală.
+Desce a montanha e passa entre as bandeiras.¦Coboară muntele și treci printre steaguri.
+Arrasta o dedo ou o rato, ou usa as setas, para guiar. Cada porta vale 1 ponto.¦Condu cu degetul, mouse-ul sau săgețile. Fiecare poartă valorează 1 punct.
+Aguenta a barra direita o máximo de tempo.¦Ține bara dreaptă cât mai mult timp.
+Toca no lado que está mais alto para o baixar. Cada segundo vale 1 ponto.¦Atinge partea mai înaltă ca să o cobori. Fiecare secundă valorează 1 punct.
+Passa entre as rochas sem bater.¦Treci printre stânci fără să te lovești.
+Carrega e mantém para subir, larga para descer. Cada passagem vale 1 ponto.¦Ține apăsat ca să urci, eliberează ca să cobori. Fiecare trecere valorează 1 punct.
 Como funciona¦Cum funcționează
 Cria conta grátis¦Creează cont gratuit
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Primești 5 monede la început și încă 2 în fiecare zi.

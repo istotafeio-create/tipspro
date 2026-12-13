@@ -164,7 +164,7 @@ Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Trzy pudła i koni
 Treinar grátis¦Trenuj za darmo
 Jogar a sério · 1 moeda¦Graj na serio · 1 moneta
 Rematar¦Strzelaj
-Falhas¦Pudła
+Falhas¦Błędy
 Treino¦Trening
 Escolhe o lado¦Wybierz stronę
 Escolhe a altura¦Wybierz wysokość
@@ -210,7 +210,59 @@ Certo!¦Dobrze!
 Errado!¦Źle!
 Caiu!¦Spadła!
 Perdeste a bola!¦Strata piłki!
-Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Cztery gry piłkarskie tutaj na stronie. Każda gra kosztuje 1 monetę, a trening jest darmowy.
+Golfe¦Golf
+Bowling¦Kręgle
+Voleibol¦Siatkówka
+Bola diferente¦Inna piłka
+Corrida de barreiras¦Bieg przez płotki
+Natação¦Pływanie
+Tiro com arco¦Łucznictwo
+Boxe¦Boks
+Partida rápida¦Szybki start
+Esqui¦Narty
+Halterofilia¦Podnoszenie ciężarów
+Surf¦Surfing
+Outros desportos com bola¦Inne sporty z piłką
+Outros desportos¦Inne sporty
+Três falhas e o jogo acaba.¦Trzy błędy i gra się kończy.
+Boa!¦Nieźle!
+Perfeito!¦Idealnie!
+Falhou!¦Pudło!
+Cedo demais!¦Za wcześnie!
+Tarde demais!¦Za późno!
+Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Dwadzieścia gier sportowych tutaj na stronie. Każda gra kosztuje 1 monetę, a trening jest darmowy.
+Acerta no cesto antes de falhares três vezes.¦Trafiaj do kosza, zanim spudłujesz trzy razy.
+Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Przytrzymaj, aby nabrać siły. Puść, gdy linia wskazuje kosz. Każdy kosz to 2 punkty, a idealny 3.
+Devolve todas as bolas. A velocidade aumenta sempre.¦Odbijaj każdą piłkę. Tempo ciągle rośnie.
+Arrasta a raquete com o dedo, com o rato ou com as setas. Cada devolução vale 1 ponto.¦Przesuwaj rakietę palcem, myszą lub strzałkami. Każde odbicie to 1 punkt.
+Mete a bola no buraco à primeira tacada.¦Umieść piłkę w dołku jednym uderzeniem.
+Puxa para trás, aponta e larga. A areia trava a bola. Cada buraco vale 1 ponto e os difíceis valem 2.¦Pociągnij do tyłu, wyceluj i puść. Piasek hamuje piłkę. Każdy dołek to 1 punkt, a trudny 2.
+Derruba pelo menos 6 pinos em cada lançamento.¦Strąć co najmniej 6 kręgli w każdym rzucie.
+Toca uma vez para escolher o sítio e outra para a direção. De 6 a 7 pinos vale 1 ponto, 8 ou 9 vale 2 e um strike vale 3.¦Dotknij raz, by wybrać miejsce, i drugi raz, by wybrać kierunek. 6 lub 7 kręgli to 1 punkt, 8 lub 9 to 2, a strike to 3.
+Bate na bola no momento certo.¦Uderz piłkę w odpowiednim momencie.
+Toca na bola quando o aro lhe chega. Cada toque vale 1 ponto e um perfeito vale 2.¦Dotknij piłki, gdy dotrze do niej obręcz. Każde trafienie to 1 punkt, a idealne 2.
+Chuta entre os postes e conta com o vento.¦Kopnij między słupy i uwzględnij wiatr.
+O vento desvia a bola para o lado da seta. Toca quando a mira estiver no sítio certo. Cada pontapé vale 2 pontos e ao centro vale 3.¦Wiatr znosi piłkę w stronę strzałki. Dotknij, gdy celownik jest we właściwym miejscu. Każdy kop to 2 punkty, a przez środek 3.
+Encontra a bola que não é igual às outras.¦Znajdź piłkę inną niż pozostałe.
+Toca na bola diferente antes de o tempo acabar. Cada uma vale 1 ponto e, se fores rápido, 2.¦Dotknij innej piłki, zanim skończy się czas. Każda to 1 punkt, a jeśli się pospieszysz, 2.
+Defende a baliza de todos os remates.¦Broń bramki przed każdym strzałem.
+Toca na parte da baliza para onde vai o disco. Cada defesa vale 1 ponto e, se fores rápido, 2.¦Dotknij części bramki, do której leci krążek. Każda obrona to 1 punkt, a jeśli się pospieszysz, 2.
+Salta todas as barreiras sem tropeçar.¦Przeskakuj wszystkie płotki bez potknięcia.
+Toca no ecrã para saltar. Cada barreira vale 1 ponto e a corrida fica cada vez mais rápida.¦Dotknij ekranu, aby skoczyć. Każdy płotek to 1 punkt, a bieg jest coraz szybszy.
+Dá as braçadas no ritmo certo.¦Płyń w odpowiednim rytmie.
+Toca no lado esquerdo ou direito quando a seta passar na linha. Cada braçada vale 1 ponto e uma perfeita vale 2.¦Dotknij lewej lub prawej strony, gdy strzałka mija linię. Każdy ruch to 1 punkt, a idealny 2.
+Acerta no alvo com a mira sempre a mexer.¦Traf w tarczę, choć celownik ciągle się rusza.
+Toca para disparar. O amarelo vale 3 pontos, o vermelho 2 e o resto do alvo 1.¦Dotknij, aby strzelić. Żółte pole to 3 punkty, czerwone 2, a reszta tarczy 1.
+Bate nas luvas amarelas e deixa as vermelhas.¦Uderzaj w żółte rękawice, a czerwone zostaw.
+Toca na luva amarela antes de o círculo acabar. Cada uma vale 1 ponto. Tocar numa vermelha é falha.¦Dotknij żółtej rękawicy, zanim zniknie okrąg. Każda to 1 punkt. Dotknięcie czerwonej to błąd.
+Arranca quando as luzes se apagarem.¦Ruszaj, gdy zgasną światła.
+Espera que as cinco luzes se apaguem e toca logo. Quanto mais rápido fores, mais pontos ganhas, até 3. Tocar antes é falha.¦Poczekaj, aż zgaśnie pięć świateł, i od razu dotknij. Im szybciej, tym więcej punktów, maksymalnie 3. Za wczesne dotknięcie to błąd.
+Desce a montanha e passa entre as bandeiras.¦Zjedź z góry i przejeżdżaj między flagami.
+Arrasta o dedo ou o rato, ou usa as setas, para guiar. Cada porta vale 1 ponto.¦Steruj palcem, myszą lub strzałkami. Każda bramka to 1 punkt.
+Aguenta a barra direita o máximo de tempo.¦Utrzymaj sztangę prosto jak najdłużej.
+Toca no lado que está mais alto para o baixar. Cada segundo vale 1 ponto.¦Dotknij wyższej strony, aby ją obniżyć. Każda sekunda to 1 punkt.
+Passa entre as rochas sem bater.¦Przepłyń między skałami bez zderzenia.
+Carrega e mantém para subir, larga para descer. Cada passagem vale 1 ponto.¦Przytrzymaj, aby się wznieść, puść, aby opaść. Każde przejście to 1 punkt.
 Como funciona¦Jak to działa
 Cria conta grátis¦Załóż darmowe konto
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Dostajesz 5 monet na start i 2 kolejne każdego dnia.

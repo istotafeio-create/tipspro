@@ -210,7 +210,59 @@ Certo!¦Giusto!
 Errado!¦Sbagliato!
 Caiu!¦Caduta!
 Perdeste a bola!¦Palla persa!
-Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Quattro giochi di calcio da giocare qui sul sito. Ogni partita costa 1 moneta e l'allenamento è gratis.
+Golfe¦Golf
+Bowling¦Bowling
+Voleibol¦Pallavolo
+Bola diferente¦Palla diversa
+Corrida de barreiras¦Corsa a ostacoli
+Natação¦Nuoto
+Tiro com arco¦Tiro con l'arco
+Boxe¦Boxe
+Partida rápida¦Partenza lampo
+Esqui¦Sci
+Halterofilia¦Sollevamento pesi
+Surf¦Surf
+Outros desportos com bola¦Altri sport con la palla
+Outros desportos¦Altri sport
+Três falhas e o jogo acaba.¦Tre errori e la partita finisce.
+Boa!¦Bravo!
+Perfeito!¦Perfetto!
+Falhou!¦Mancato!
+Cedo demais!¦Troppo presto!
+Tarde demais!¦Troppo tardi!
+Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Venti giochi sportivi da giocare qui sul sito. Ogni partita costa 1 moneta e l'allenamento è gratis.
+Acerta no cesto antes de falhares três vezes.¦Fai canestro prima di sbagliare tre volte.
+Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Tieni premuto per dare forza. Lascia quando la linea punta al canestro. Ogni canestro vale 2 punti e uno perfetto 3.
+Devolve todas as bolas. A velocidade aumenta sempre.¦Rimanda tutte le palle. La velocità aumenta sempre.
+Arrasta a raquete com o dedo, com o rato ou com as setas. Cada devolução vale 1 ponto.¦Muovi la racchetta con il dito, il mouse o le frecce. Ogni risposta vale 1 punto.
+Mete a bola no buraco à primeira tacada.¦Manda la palla in buca al primo colpo.
+Puxa para trás, aponta e larga. A areia trava a bola. Cada buraco vale 1 ponto e os difíceis valem 2.¦Tira indietro, mira e lascia. La sabbia frena la palla. Ogni buca vale 1 punto e quelle difficili 2.
+Derruba pelo menos 6 pinos em cada lançamento.¦Abbatti almeno 6 birilli a ogni tiro.
+Toca uma vez para escolher o sítio e outra para a direção. De 6 a 7 pinos vale 1 ponto, 8 ou 9 vale 2 e um strike vale 3.¦Tocca una volta per scegliere il punto e un'altra per la direzione. Da 6 a 7 birilli vale 1 punto, 8 o 9 vale 2 e uno strike vale 3.
+Bate na bola no momento certo.¦Colpisci la palla al momento giusto.
+Toca na bola quando o aro lhe chega. Cada toque vale 1 ponto e um perfeito vale 2.¦Tocca la palla quando l'anello la raggiunge. Ogni tocco vale 1 punto e uno perfetto 2.
+Chuta entre os postes e conta com o vento.¦Calcia tra i pali e tieni conto del vento.
+O vento desvia a bola para o lado da seta. Toca quando a mira estiver no sítio certo. Cada pontapé vale 2 pontos e ao centro vale 3.¦Il vento sposta la palla dal lato della freccia. Tocca quando il mirino è nel punto giusto. Ogni calcio vale 2 punti e al centro vale 3.
+Encontra a bola que não é igual às outras.¦Trova la palla diversa dalle altre.
+Toca na bola diferente antes de o tempo acabar. Cada uma vale 1 ponto e, se fores rápido, 2.¦Tocca la palla diversa prima che finisca il tempo. Ognuna vale 1 punto e, se sei veloce, 2.
+Defende a baliza de todos os remates.¦Difendi la porta da tutti i tiri.
+Toca na parte da baliza para onde vai o disco. Cada defesa vale 1 ponto e, se fores rápido, 2.¦Tocca la parte della porta dove va il disco. Ogni parata vale 1 punto e, se sei veloce, 2.
+Salta todas as barreiras sem tropeçar.¦Salta tutti gli ostacoli senza inciampare.
+Toca no ecrã para saltar. Cada barreira vale 1 ponto e a corrida fica cada vez mais rápida.¦Tocca lo schermo per saltare. Ogni ostacolo vale 1 punto e la corsa diventa sempre più veloce.
+Dá as braçadas no ritmo certo.¦Nuota con il ritmo giusto.
+Toca no lado esquerdo ou direito quando a seta passar na linha. Cada braçada vale 1 ponto e uma perfeita vale 2.¦Tocca il lato sinistro o destro quando la freccia passa sulla linea. Ogni bracciata vale 1 punto e una perfetta 2.
+Acerta no alvo com a mira sempre a mexer.¦Colpisci il bersaglio con il mirino sempre in movimento.
+Toca para disparar. O amarelo vale 3 pontos, o vermelho 2 e o resto do alvo 1.¦Tocca per tirare. Il giallo vale 3 punti, il rosso 2 e il resto del bersaglio 1.
+Bate nas luvas amarelas e deixa as vermelhas.¦Colpisci i guantoni gialli e lascia quelli rossi.
+Toca na luva amarela antes de o círculo acabar. Cada uma vale 1 ponto. Tocar numa vermelha é falha.¦Tocca il guantone giallo prima che finisca il cerchio. Ognuno vale 1 punto. Toccarne uno rosso è un errore.
+Arranca quando as luzes se apagarem.¦Parti quando si spengono le luci.
+Espera que as cinco luzes se apaguem e toca logo. Quanto mais rápido fores, mais pontos ganhas, até 3. Tocar antes é falha.¦Aspetta che si spengano le cinque luci e tocca subito. Più sei veloce, più punti ottieni, fino a 3. Toccare prima è un errore.
+Desce a montanha e passa entre as bandeiras.¦Scendi dalla montagna e passa tra le bandiere.
+Arrasta o dedo ou o rato, ou usa as setas, para guiar. Cada porta vale 1 ponto.¦Trascina il dito o il mouse, o usa le frecce, per guidare. Ogni porta vale 1 punto.
+Aguenta a barra direita o máximo de tempo.¦Tieni dritta la barra il più a lungo possibile.
+Toca no lado que está mais alto para o baixar. Cada segundo vale 1 ponto.¦Tocca il lato più alto per abbassarlo. Ogni secondo vale 1 punto.
+Passa entre as rochas sem bater.¦Passa tra le rocce senza urtarle.
+Carrega e mantém para subir, larga para descer. Cada passagem vale 1 ponto.¦Tieni premuto per salire, lascia per scendere. Ogni passaggio vale 1 punto.
 Como funciona¦Come funziona
 Cria conta grátis¦Crea un account gratis
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Ricevi 5 monete per iniziare e altre 2 ogni giorno.

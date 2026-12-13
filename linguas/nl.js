@@ -210,7 +210,59 @@ Certo!¦Goed!
 Errado!¦Fout!
 Caiu!¦Gevallen!
 Perdeste a bola!¦Bal kwijt!
-Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Vier voetbalspellen om hier op de site te spelen. Elk spel kost 1 munt en oefenen is gratis.
+Golfe¦Golf
+Bowling¦Bowlen
+Voleibol¦Volleybal
+Bola diferente¦Andere bal
+Corrida de barreiras¦Hordelopen
+Natação¦Zwemmen
+Tiro com arco¦Boogschieten
+Boxe¦Boksen
+Partida rápida¦Snelle start
+Esqui¦Skiën
+Halterofilia¦Gewichtheffen
+Surf¦Surfen
+Outros desportos com bola¦Andere balsporten
+Outros desportos¦Andere sporten
+Três falhas e o jogo acaba.¦Na drie fouten is het spel voorbij.
+Boa!¦Mooi!
+Perfeito!¦Perfect!
+Falhou!¦Mis!
+Cedo demais!¦Te vroeg!
+Tarde demais!¦Te laat!
+Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Twintig sportspellen om hier op de site te spelen. Elk spel kost 1 munt en oefenen is gratis.
+Acerta no cesto antes de falhares três vezes.¦Scoor voordat je drie keer mist.
+Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Houd ingedrukt voor meer kracht. Laat los als de lijn naar de ring wijst. Elke score is 2 punten waard en een perfecte 3.
+Devolve todas as bolas. A velocidade aumenta sempre.¦Sla elke bal terug. Het gaat steeds sneller.
+Arrasta a raquete com o dedo, com o rato ou com as setas. Cada devolução vale 1 ponto.¦Beweeg het racket met je vinger, de muis of de pijltjes. Elke terugslag is 1 punt waard.
+Mete a bola no buraco à primeira tacada.¦Sla de bal in één keer in de hole.
+Puxa para trás, aponta e larga. A areia trava a bola. Cada buraco vale 1 ponto e os difíceis valem 2.¦Trek naar achteren, richt en laat los. Zand remt de bal af. Elke hole is 1 punt waard, moeilijke 2.
+Derruba pelo menos 6 pinos em cada lançamento.¦Gooi bij elke worp minstens 6 kegels om.
+Toca uma vez para escolher o sítio e outra para a direção. De 6 a 7 pinos vale 1 ponto, 8 ou 9 vale 2 e um strike vale 3.¦Tik één keer voor de plek en nog een keer voor de richting. 6 of 7 kegels is 1 punt, 8 of 9 is 2 en een strike is 3.
+Bate na bola no momento certo.¦Raak de bal op het juiste moment.
+Toca na bola quando o aro lhe chega. Cada toque vale 1 ponto e um perfeito vale 2.¦Tik op de bal als de ring hem bereikt. Elke aanraking is 1 punt waard en een perfecte 2.
+Chuta entre os postes e conta com o vento.¦Schop tussen de palen en houd rekening met de wind.
+O vento desvia a bola para o lado da seta. Toca quando a mira estiver no sítio certo. Cada pontapé vale 2 pontos e ao centro vale 3.¦De wind duwt de bal in de richting van de pijl. Tik als het vizier goed staat. Elke trap is 2 punten waard en door het midden 3.
+Encontra a bola que não é igual às outras.¦Vind de bal die anders is dan de rest.
+Toca na bola diferente antes de o tempo acabar. Cada uma vale 1 ponto e, se fores rápido, 2.¦Tik op de andere bal voordat de tijd om is. Elke is 1 punt waard en als je snel bent 2.
+Defende a baliza de todos os remates.¦Verdedig het doel tegen elk schot.
+Toca na parte da baliza para onde vai o disco. Cada defesa vale 1 ponto e, se fores rápido, 2.¦Tik op het deel van het doel waar de puck heen gaat. Elke redding is 1 punt waard en als je snel bent 2.
+Salta todas as barreiras sem tropeçar.¦Spring over alle horden zonder te struikelen.
+Toca no ecrã para saltar. Cada barreira vale 1 ponto e a corrida fica cada vez mais rápida.¦Tik op het scherm om te springen. Elke horde is 1 punt waard en de race gaat steeds sneller.
+Dá as braçadas no ritmo certo.¦Zwem in het juiste ritme.
+Toca no lado esquerdo ou direito quando a seta passar na linha. Cada braçada vale 1 ponto e uma perfeita vale 2.¦Tik links of rechts als de pijl over de lijn gaat. Elke slag is 1 punt waard en een perfecte 2.
+Acerta no alvo com a mira sempre a mexer.¦Raak het doelwit terwijl het vizier blijft bewegen.
+Toca para disparar. O amarelo vale 3 pontos, o vermelho 2 e o resto do alvo 1.¦Tik om te schieten. Geel is 3 punten waard, rood 2 en de rest van het doelwit 1.
+Bate nas luvas amarelas e deixa as vermelhas.¦Raak de gele handschoenen en laat de rode met rust.
+Toca na luva amarela antes de o círculo acabar. Cada uma vale 1 ponto. Tocar numa vermelha é falha.¦Tik op de gele handschoen voordat de cirkel op is. Elke is 1 punt waard. Een rode aanraken is een fout.
+Arranca quando as luzes se apagarem.¦Start als de lichten uitgaan.
+Espera que as cinco luzes se apaguem e toca logo. Quanto mais rápido fores, mais pontos ganhas, até 3. Tocar antes é falha.¦Wacht tot de vijf lichten uitgaan en tik meteen. Hoe sneller, hoe meer punten, tot 3. Te vroeg tikken is een fout.
+Desce a montanha e passa entre as bandeiras.¦Ski de berg af en ga tussen de vlaggen door.
+Arrasta o dedo ou o rato, ou usa as setas, para guiar. Cada porta vale 1 ponto.¦Stuur met je vinger, de muis of de pijltjes. Elk poortje is 1 punt waard.
+Aguenta a barra direita o máximo de tempo.¦Houd de stang zo lang mogelijk recht.
+Toca no lado que está mais alto para o baixar. Cada segundo vale 1 ponto.¦Tik op de hoogste kant om die te laten zakken. Elke seconde is 1 punt waard.
+Passa entre as rochas sem bater.¦Surf tussen de rotsen door zonder te botsen.
+Carrega e mantém para subir, larga para descer. Cada passagem vale 1 ponto.¦Houd ingedrukt om te stijgen, laat los om te dalen. Elke doorgang is 1 punt waard.
 Como funciona¦Hoe het werkt
 Cria conta grátis¦Maak een gratis account
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Je krijgt 5 munten om te starten en elke dag 2 extra.

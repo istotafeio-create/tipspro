@@ -164,7 +164,7 @@ Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦ثلاث محاو�
 Treinar grátis¦تدرّب مجانًا
 Jogar a sério · 1 moeda¦العب بجدية · عملة واحدة
 Rematar¦سدّد
-Falhas¦الإخفاقات
+Falhas¦الأخطاء
 Treino¦تدريب
 Escolhe o lado¦اختر الجهة
 Escolhe a altura¦اختر الارتفاع
@@ -210,7 +210,59 @@ Certo!¦صحيح!
 Errado!¦خطأ!
 Caiu!¦سقطت!
 Perdeste a bola!¦فقدت الكرة!
-Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦أربع ألعاب كرة قدم تلعبها هنا في الموقع. كل لعبة تكلف عملة واحدة والتدريب مجاني.
+Golfe¦الغولف
+Bowling¦البولينغ
+Voleibol¦الكرة الطائرة
+Bola diferente¦الكرة المختلفة
+Corrida de barreiras¦سباق الحواجز
+Natação¦السباحة
+Tiro com arco¦الرماية بالقوس
+Boxe¦الملاكمة
+Partida rápida¦انطلاقة سريعة
+Esqui¦التزلج
+Halterofilia¦رفع الأثقال
+Surf¦ركوب الأمواج
+Outros desportos com bola¦رياضات كرة أخرى
+Outros desportos¦رياضات أخرى
+Três falhas e o jogo acaba.¦ثلاثة أخطاء وتنتهي اللعبة.
+Boa!¦أحسنت!
+Perfeito!¦ممتاز!
+Falhou!¦أخطأت!
+Cedo demais!¦مبكر جدًا!
+Tarde demais!¦متأخر جدًا!
+Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦عشرون لعبة رياضية تلعبها هنا في الموقع. كل لعبة تكلف عملة واحدة والتدريب مجاني.
+Acerta no cesto antes de falhares três vezes.¦سجّل في السلة قبل أن تخطئ ثلاث مرات.
+Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦اضغط مطولًا لزيادة القوة. اترك عندما يشير الخط إلى السلة. كل سلة بنقطتين والمثالية بثلاث نقاط.
+Devolve todas as bolas. A velocidade aumenta sempre.¦أعد كل الكرات. السرعة تزداد دائمًا.
+Arrasta a raquete com o dedo, com o rato ou com as setas. Cada devolução vale 1 ponto.¦حرّك المضرب بإصبعك أو بالفأرة أو بالأسهم. كل إعادة بنقطة واحدة.
+Mete a bola no buraco à primeira tacada.¦أدخل الكرة في الحفرة من ضربة واحدة.
+Puxa para trás, aponta e larga. A areia trava a bola. Cada buraco vale 1 ponto e os difíceis valem 2.¦اسحب إلى الخلف وصوّب ثم اترك. الرمل يبطئ الكرة. كل حفرة بنقطة والصعبة بنقطتين.
+Derruba pelo menos 6 pinos em cada lançamento.¦أسقط 6 قوارير على الأقل في كل رمية.
+Toca uma vez para escolher o sítio e outra para a direção. De 6 a 7 pinos vale 1 ponto, 8 ou 9 vale 2 e um strike vale 3.¦المس مرة لاختيار المكان ومرة أخرى للاتجاه. من 6 إلى 7 قوارير بنقطة، و8 أو 9 بنقطتين، والسترايك بثلاث.
+Bate na bola no momento certo.¦اضرب الكرة في اللحظة المناسبة.
+Toca na bola quando o aro lhe chega. Cada toque vale 1 ponto e um perfeito vale 2.¦المس الكرة عندما تصل إليها الحلقة. كل لمسة بنقطة والمثالية بنقطتين.
+Chuta entre os postes e conta com o vento.¦اركل بين القائمين واحسب حساب الريح.
+O vento desvia a bola para o lado da seta. Toca quando a mira estiver no sítio certo. Cada pontapé vale 2 pontos e ao centro vale 3.¦تدفع الريح الكرة نحو جهة السهم. المس عندما يكون التصويب في المكان الصحيح. كل ركلة بنقطتين وفي الوسط بثلاث.
+Encontra a bola que não é igual às outras.¦اعثر على الكرة التي لا تشبه البقية.
+Toca na bola diferente antes de o tempo acabar. Cada uma vale 1 ponto e, se fores rápido, 2.¦المس الكرة المختلفة قبل انتهاء الوقت. كل واحدة بنقطة، وبنقطتين إن كنت سريعًا.
+Defende a baliza de todos os remates.¦احمِ المرمى من كل التسديدات.
+Toca na parte da baliza para onde vai o disco. Cada defesa vale 1 ponto e, se fores rápido, 2.¦المس جزء المرمى الذي يتجه إليه القرص. كل تصدٍّ بنقطة، وبنقطتين إن كنت سريعًا.
+Salta todas as barreiras sem tropeçar.¦اقفز فوق كل الحواجز دون أن تتعثر.
+Toca no ecrã para saltar. Cada barreira vale 1 ponto e a corrida fica cada vez mais rápida.¦المس الشاشة للقفز. كل حاجز بنقطة والسباق يزداد سرعة.
+Dá as braçadas no ritmo certo.¦اسبح بالإيقاع الصحيح.
+Toca no lado esquerdo ou direito quando a seta passar na linha. Cada braçada vale 1 ponto e uma perfeita vale 2.¦المس الجانب الأيسر أو الأيمن عندما يمر السهم على الخط. كل حركة بنقطة والمثالية بنقطتين.
+Acerta no alvo com a mira sempre a mexer.¦أصب الهدف بينما يتحرك التصويب باستمرار.
+Toca para disparar. O amarelo vale 3 pontos, o vermelho 2 e o resto do alvo 1.¦المس لإطلاق السهم. الأصفر بثلاث نقاط والأحمر بنقطتين وبقية الهدف بنقطة.
+Bate nas luvas amarelas e deixa as vermelhas.¦اضرب القفازات الصفراء واترك الحمراء.
+Toca na luva amarela antes de o círculo acabar. Cada uma vale 1 ponto. Tocar numa vermelha é falha.¦المس القفاز الأصفر قبل انتهاء الدائرة. كل واحد بنقطة. لمس الأحمر خطأ.
+Arranca quando as luzes se apagarem.¦انطلق عندما تنطفئ الأضواء.
+Espera que as cinco luzes se apaguem e toca logo. Quanto mais rápido fores, mais pontos ganhas, até 3. Tocar antes é falha.¦انتظر حتى تنطفئ الأضواء الخمسة والمس فورًا. كلما كنت أسرع زادت نقاطك حتى 3. اللمس قبل ذلك خطأ.
+Desce a montanha e passa entre as bandeiras.¦انزل الجبل ومر بين الأعلام.
+Arrasta o dedo ou o rato, ou usa as setas, para guiar. Cada porta vale 1 ponto.¦اسحب إصبعك أو الفأرة أو استخدم الأسهم للتوجيه. كل بوابة بنقطة.
+Aguenta a barra direita o máximo de tempo.¦حافظ على استقامة القضيب أطول وقت ممكن.
+Toca no lado que está mais alto para o baixar. Cada segundo vale 1 ponto.¦المس الجانب الأعلى لإنزاله. كل ثانية بنقطة.
+Passa entre as rochas sem bater.¦مر بين الصخور دون أن تصطدم.
+Carrega e mantém para subir, larga para descer. Cada passagem vale 1 ponto.¦اضغط مطولًا للصعود واترك للنزول. كل عبور بنقطة.
 Como funciona¦كيف يعمل
 Cria conta grátis¦أنشئ حسابًا مجانيًا
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦تحصل على 5 عملات للبدء وعملتين كل يوم.

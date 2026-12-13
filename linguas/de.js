@@ -164,7 +164,7 @@ Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Drei Fehlschüsse 
 Treinar grátis¦Kostenlos üben
 Jogar a sério · 1 moeda¦Richtig spielen · 1 Münze
 Rematar¦Schießen
-Falhas¦Fehlschüsse
+Falhas¦Fehler
 Treino¦Training
 Escolhe o lado¦Wähle die Seite
 Escolhe a altura¦Wähle die Höhe
@@ -210,7 +210,59 @@ Certo!¦Richtig!
 Errado!¦Falsch!
 Caiu!¦Am Boden!
 Perdeste a bola!¦Ball verloren!
-Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Vier Fußballspiele direkt hier auf der Seite. Jedes Spiel kostet 1 Münze, Üben ist kostenlos.
+Golfe¦Golf
+Bowling¦Bowling
+Voleibol¦Volleyball
+Bola diferente¦Falscher Ball
+Corrida de barreiras¦Hürdenlauf
+Natação¦Schwimmen
+Tiro com arco¦Bogenschießen
+Boxe¦Boxen
+Partida rápida¦Blitzstart
+Esqui¦Ski
+Halterofilia¦Gewichtheben
+Surf¦Surfen
+Outros desportos com bola¦Andere Ballsportarten
+Outros desportos¦Andere Sportarten
+Três falhas e o jogo acaba.¦Nach drei Fehlern ist das Spiel vorbei.
+Boa!¦Gut!
+Perfeito!¦Perfekt!
+Falhou!¦Daneben!
+Cedo demais!¦Zu früh!
+Tarde demais!¦Zu spät!
+Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Zwanzig Sportspiele direkt hier auf der Seite. Jedes Spiel kostet 1 Münze, Üben ist kostenlos.
+Acerta no cesto antes de falhares três vezes.¦Triff den Korb, bevor du dreimal danebenwirfst.
+Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Halte gedrückt, um Kraft aufzubauen. Lass los, wenn die Linie zum Korb zeigt. Jeder Korb zählt 2 Punkte, ein perfekter 3.
+Devolve todas as bolas. A velocidade aumenta sempre.¦Schlage jeden Ball zurück. Es wird immer schneller.
+Arrasta a raquete com o dedo, com o rato ou com as setas. Cada devolução vale 1 ponto.¦Bewege den Schläger mit dem Finger, der Maus oder den Pfeiltasten. Jeder Rückschlag zählt 1 Punkt.
+Mete a bola no buraco à primeira tacada.¦Loche den Ball mit einem einzigen Schlag ein.
+Puxa para trás, aponta e larga. A areia trava a bola. Cada buraco vale 1 ponto e os difíceis valem 2.¦Zieh zurück, ziele und lass los. Sand bremst den Ball. Jedes Loch zählt 1 Punkt, schwere zählen 2.
+Derruba pelo menos 6 pinos em cada lançamento.¦Wirf mit jedem Wurf mindestens 6 Pins um.
+Toca uma vez para escolher o sítio e outra para a direção. De 6 a 7 pinos vale 1 ponto, 8 ou 9 vale 2 e um strike vale 3.¦Tippe einmal für die Position und noch einmal für die Richtung. 6 bis 7 Pins zählen 1 Punkt, 8 oder 9 zählen 2 und ein Strike 3.
+Bate na bola no momento certo.¦Triff den Ball im richtigen Moment.
+Toca na bola quando o aro lhe chega. Cada toque vale 1 ponto e um perfeito vale 2.¦Tippe den Ball an, wenn der Ring ihn erreicht. Jeder Treffer zählt 1 Punkt, ein perfekter 2.
+Chuta entre os postes e conta com o vento.¦Schieß zwischen die Stangen und beachte den Wind.
+O vento desvia a bola para o lado da seta. Toca quando a mira estiver no sítio certo. Cada pontapé vale 2 pontos e ao centro vale 3.¦Der Wind lenkt den Ball in Pfeilrichtung ab. Tippe, wenn das Ziel richtig steht. Jeder Kick zählt 2 Punkte, in der Mitte 3.
+Encontra a bola que não é igual às outras.¦Finde den Ball, der nicht zu den anderen passt.
+Toca na bola diferente antes de o tempo acabar. Cada uma vale 1 ponto e, se fores rápido, 2.¦Tippe den anderen Ball an, bevor die Zeit abläuft. Jeder zählt 1 Punkt und, wenn du schnell bist, 2.
+Defende a baliza de todos os remates.¦Halte das Tor gegen jeden Schuss sauber.
+Toca na parte da baliza para onde vai o disco. Cada defesa vale 1 ponto e, se fores rápido, 2.¦Tippe auf den Teil des Tores, auf den der Puck zufliegt. Jede Parade zählt 1 Punkt und, wenn du schnell bist, 2.
+Salta todas as barreiras sem tropeçar.¦Überspringe alle Hürden, ohne zu stolpern.
+Toca no ecrã para saltar. Cada barreira vale 1 ponto e a corrida fica cada vez mais rápida.¦Tippe auf den Bildschirm, um zu springen. Jede Hürde zählt 1 Punkt und das Rennen wird immer schneller.
+Dá as braçadas no ritmo certo.¦Schwimme im richtigen Rhythmus.
+Toca no lado esquerdo ou direito quando a seta passar na linha. Cada braçada vale 1 ponto e uma perfeita vale 2.¦Tippe links oder rechts, wenn der Pfeil die Linie erreicht. Jeder Zug zählt 1 Punkt, ein perfekter 2.
+Acerta no alvo com a mira sempre a mexer.¦Triff die Scheibe, während sich das Visier ständig bewegt.
+Toca para disparar. O amarelo vale 3 pontos, o vermelho 2 e o resto do alvo 1.¦Tippe zum Schießen. Gelb zählt 3 Punkte, Rot 2 und der Rest der Scheibe 1.
+Bate nas luvas amarelas e deixa as vermelhas.¦Schlag die gelben Handschuhe und lass die roten.
+Toca na luva amarela antes de o círculo acabar. Cada uma vale 1 ponto. Tocar numa vermelha é falha.¦Tippe den gelben Handschuh an, bevor der Kreis abläuft. Jeder zählt 1 Punkt. Ein roter ist ein Fehler.
+Arranca quando as luzes se apagarem.¦Starte, wenn die Lichter ausgehen.
+Espera que as cinco luzes se apaguem e toca logo. Quanto mais rápido fores, mais pontos ganhas, até 3. Tocar antes é falha.¦Warte, bis die fünf Lichter ausgehen, und tippe sofort. Je schneller du bist, desto mehr Punkte bekommst du, bis zu 3. Zu frühes Tippen ist ein Fehler.
+Desce a montanha e passa entre as bandeiras.¦Fahre den Berg hinunter und zwischen den Fahnen hindurch.
+Arrasta o dedo ou o rato, ou usa as setas, para guiar. Cada porta vale 1 ponto.¦Lenke mit dem Finger, der Maus oder den Pfeiltasten. Jedes Tor zählt 1 Punkt.
+Aguenta a barra direita o máximo de tempo.¦Halte die Stange so lange wie möglich gerade.
+Toca no lado que está mais alto para o baixar. Cada segundo vale 1 ponto.¦Tippe auf die höhere Seite, um sie zu senken. Jede Sekunde zählt 1 Punkt.
+Passa entre as rochas sem bater.¦Surfe zwischen den Felsen hindurch, ohne anzustoßen.
+Carrega e mantém para subir, larga para descer. Cada passagem vale 1 ponto.¦Halte gedrückt, um aufzusteigen, lass los, um zu sinken. Jede Durchfahrt zählt 1 Punkt.
 Como funciona¦So funktioniert's
 Cria conta grátis¦Kostenlos registrieren
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Du bekommst 5 Münzen zum Start und täglich 2 weitere.
