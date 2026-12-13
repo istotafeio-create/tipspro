@@ -3,7 +3,6 @@
 var G="tr",I=1,X={"r":"#.","c":["galibiyet","beraberlik","yenilgi"],"u":" (uzatmada)"};window.LOCAL="tr";
 var FIXOS=`Prognósticos¦Tahminler
 Notícias¦Haberler
-Histórico¦Geçmiş
 Moedas¦Jetonlar
 moedas¦jeton
 + Moedas¦+ Jeton
@@ -19,7 +18,7 @@ Caminho¦Yol
 Prognósticos de Futebol e Hóquei¦Futbol ve hokey tahminleri
 Prognósticos de futebol para hoje e amanhã¦Bugün ve yarın için futbol tahminleri
 Sobre o TipsPro¦TipsPro hakkında
-O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança, e todos os resultados ficam no histórico público de acertos. Começa com 5 moedas grátis.¦TipsPro her sabah bugünün ve yarının maçları için futbol ve buz hokeyi tahminleri yayınlar. Her tahmin analizi, olasılığı ve güveni gösterir; tüm sonuçlar herkese açık geçmişte kalır. 5 ücretsiz jetonla başla.
+O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança. Começa com 5 moedas grátis.¦TipsPro her sabah bugünün ve yarının maçları için futbol ve buz hokeyi tahminleri yayınlar. Her tahmin analizi, olasılığı ve güveni gösterir. 5 ücretsiz jetonla başla.
 Prognósticos por liga¦Lige göre tahminler
 18+ | Joga com responsabilidade.¦18+ | Sorumlu oyna.
 Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).¦TipsPro tahminleri istatistiğe dayalı görüşlerdir ve sonuç garantisi vermez. TipsPro bahis kabul etmez ve bahis şirketleriyle bağlantısı yoktur. Oyun eğlence olmaktan çıktıysa ülkende yardım al.
@@ -136,12 +135,10 @@ Os jogos do dia no teu telemóvel¦Günün maçları telefonunda
 Atualizado todos os dias às 8h¦Her sabah güncellenir
 Prognósticos para¦Tahminler:
 hoje e amanhã¦bugün ve yarın
-Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.¦Goller, form ve puan durumuna göre istatistik modeliyle seçilir. Her sonuç otomatik doğrulanır.
+Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação.¦Goller, form ve puan durumuna göre istatistik modeliyle seçilir.
 Criar conta grátis · 5 moedas¦Ücretsiz hesap · 5 jeton
-Ver histórico de acertos¦Geçmişi gör
 prognósticos ativos¦aktif tahmin
 Novo¦Yeni
-histórico a começar¦geçmiş yeni başlıyor
 ligas hoje¦lig bugün
 Destaques do dia¦Günün öne çıkanları
 Todos os prognósticos¦Tüm tahminler
@@ -577,18 +574,15 @@ Abre os prognósticos¦Tahminleri aç
 Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.¦Tekli 1 jeton, günün tahmini 3. Kombine fiyatı düğmede yazar.
 Ou VIP com tudo aberto.¦Ya da her şeyin açık olduğu VIP.
 Acompanha os resultados¦Sonuçları takip et
-Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.¦Her maç otomatik olarak tuttu ya da tutmadı diye işaretlenir ve geçmişte kalır.
+Vê os resultados em direto no GoloPro, ao minuto e grátis.¦Canlı skorları GoloPro’da dakika dakika ve ücretsiz izle.
 Prognósticos novos todos os dias¦Her gün yeni tahminler
-Histórico público e verificado¦Açık ve doğrulanmış geçmiş
 Pagamento seguro com Stripe¦Stripe ile güvenli ödeme
 Cancelas o VIP quando quiseres¦VIP'i istediğin an iptal et
 Leva o TipsPro no bolso¦TipsPro cebinde
 Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.¦Uygulamayı yükle, günün tahminlerini tek dokunuşla aç. Hafif ve hep güncel.
 A app na Google Play está a caminho¦Google Play uygulaması yolda
 Em breve na¦Yakında
-Histórico de resultados¦Sonuç geçmişi
 Todos os prognósticos fechados ficam públicos e gratuitos.¦Sonuçlanan tüm tahminler açık ve ücretsizdir.
-Acertos no total¦Toplam tutan
 Data¦Tarih
 Jogo¦Maç
 Jogos¦Maç
@@ -680,7 +674,7 @@ Página não encontrada¦Sayfa bulunamadı
 Este prognóstico já não existe. Vê os jogos de cada liga:¦Bu tahmin artık yok. Liglere göre maçlar:
 Prognósticos de futebol por liga¦Lige göre futbol tahminleri
 Prognósticos de futebol por liga: hoje e amanhã¦Lige göre futbol tahminleri: bugün ve yarın
-O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora. Todos os resultados ficam num histórico público, com os acertos e as falhas.¦TipsPro her sabah bugünün ve yarının maçları için tahmin yayınlar. İstatistik modeli iç saha ve deplasman gollerini karşılaştırır. Tüm sonuçlar herkese açıktır.
+O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora.¦TipsPro her sabah bugünün ve yarının maçları için tahmin yayınlar. İstatistik modeli iç saha ve deplasman gollerini karşılaştırır.
 Os próximos prognósticos saem às 8h.¦Yeni tahminler sabah yayınlanır.
 Últimos resultados¦Son sonuçlar
 Como são feitos¦Nasıl hazırlanır

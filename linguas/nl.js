@@ -3,7 +3,6 @@
 var G="nl",I=1,X={"r":"#e","c":["zeges","gelijk","nederlagen"],"u":" (n.v.)"};window.LOCAL="nl";
 var FIXOS=`Prognósticos¦Tips
 Notícias¦Nieuws
-Histórico¦Historie
 Moedas¦Munten
 moedas¦munten
 + Moedas¦+ Munten
@@ -19,7 +18,7 @@ Caminho¦Pad
 Prognósticos de Futebol e Hóquei¦Voetbal- en ijshockeytips
 Prognósticos de futebol para hoje e amanhã¦Voetbaltips voor vandaag en morgen
 Sobre o TipsPro¦Over TipsPro
-O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança, e todos os resultados ficam no histórico público de acertos. Começa com 5 moedas grátis.¦TipsPro publiceert elke ochtend voetbal- en ijshockeytips voor de wedstrijden van vandaag en morgen. Elke tip toont de analyse, de kans en het vertrouwen, en alle uitslagen blijven in de openbare historie. Begin met 5 gratis munten.
+O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança. Começa com 5 moedas grátis.¦TipsPro publiceert elke ochtend voetbal- en ijshockeytips voor de wedstrijden van vandaag en morgen. Elke tip toont de analyse, de kans en het vertrouwen. Begin met 5 gratis munten.
 Prognósticos por liga¦Tips per competitie
 18+ | Joga com responsabilidade.¦18+ | Speel bewust.
 Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).¦De tips van TipsPro zijn meningen op basis van statistiek en garanderen geen resultaat. TipsPro neemt geen weddenschappen aan en heeft geen band met bookmakers. Is gokken niet leuk meer? Zoek hulp in jouw land.
@@ -136,12 +135,10 @@ Os jogos do dia no teu telemóvel¦De wedstrijden van de dag op je telefoon
 Atualizado todos os dias às 8h¦Elke ochtend bijgewerkt
 Prognósticos para¦Tips voor
 hoje e amanhã¦vandaag en morgen
-Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.¦Gekozen door een statistisch model op basis van doelpunten, vorm en stand. Elke uitslag wordt automatisch gecontroleerd.
+Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação.¦Gekozen door een statistisch model op basis van doelpunten, vorm en stand.
 Criar conta grátis · 5 moedas¦Gratis account · 5 munten
-Ver histórico de acertos¦Bekijk de historie
 prognósticos ativos¦actieve tips
 Novo¦Nieuw
-histórico a começar¦historie begint net
 ligas hoje¦competities vandaag
 Destaques do dia¦Uitgelicht vandaag
 Todos os prognósticos¦Alle tips
@@ -577,18 +574,15 @@ Abre os prognósticos¦Open de tips
 Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.¦Enkel voor 1 munt, Tip van de dag voor 3. De prijs van de combi staat op de knop.
 Ou VIP com tudo aberto.¦Of VIP met alles open.
 Acompanha os resultados¦Volg de uitslagen
-Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.¦Elke wedstrijd wordt vanzelf goed of fout gemarkeerd en blijft openbaar.
+Vê os resultados em direto no GoloPro, ao minuto e grátis.¦Bekijk de live uitslagen op GoloPro, minuut per minuut en gratis.
 Prognósticos novos todos os dias¦Elke dag nieuwe tips
-Histórico público e verificado¦Openbare, gecontroleerde historie
 Pagamento seguro com Stripe¦Veilig betalen met Stripe
 Cancelas o VIP quando quiseres¦VIP altijd opzegbaar
 Leva o TipsPro no bolso¦TipsPro op zak
 Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.¦Installeer de app en open de tips van de dag met één tik. Licht en altijd actueel.
 A app na Google Play está a caminho¦De Google Play-app komt eraan
 Em breve na¦Binnenkort op
-Histórico de resultados¦Uitslagenhistorie
 Todos os prognósticos fechados ficam públicos e gratuitos.¦Alle afgesloten tips zijn openbaar en gratis.
-Acertos no total¦Totaal goed
 Data¦Datum
 Jogo¦Wedstrijd
 Jogos¦Gespeeld
@@ -680,7 +674,7 @@ Página não encontrada¦Pagina niet gevonden
 Este prognóstico já não existe. Vê os jogos de cada liga:¦Deze tip bestaat niet meer. Wedstrijden per competitie:
 Prognósticos de futebol por liga¦Voetbaltips per competitie
 Prognósticos de futebol por liga: hoje e amanhã¦Voetbaltips per competitie: vandaag en morgen
-O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora. Todos os resultados ficam num histórico público, com os acertos e as falhas.¦TipsPro publiceert elke ochtend tips voor de wedstrijden van vandaag en morgen. Een statistisch model vergelijkt doelpunten thuis en uit. Alle uitslagen blijven openbaar.
+O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora.¦TipsPro publiceert elke ochtend tips voor de wedstrijden van vandaag en morgen. Een statistisch model vergelijkt doelpunten thuis en uit.
 Os próximos prognósticos saem às 8h.¦De volgende tips komen in de ochtend.
 Últimos resultados¦Laatste uitslagen
 Como são feitos¦Hoe ze worden gemaakt

@@ -3,7 +3,6 @@
 var G="ro",I=1,X={"r":"a #-a","c":["victorii","egaluri","înfrângeri"],"u":" (după prelungiri)"};window.LOCAL="ro";
 var FIXOS=`Prognósticos¦Ponturi
 Notícias¦Știri
-Histórico¦Istoric
 Moedas¦Monede
 moedas¦monede
 + Moedas¦+ Monede
@@ -19,7 +18,7 @@ Caminho¦Cale
 Prognósticos de Futebol e Hóquei¦Ponturi fotbal și hochei
 Prognósticos de futebol para hoje e amanhã¦Ponturi de fotbal pentru azi și mâine
 Sobre o TipsPro¦Despre TipsPro
-O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança, e todos os resultados ficam no histórico público de acertos. Começa com 5 moedas grátis.¦TipsPro publică în fiecare dimineață ponturi de fotbal și hochei pentru meciurile de azi și de mâine. Fiecare pont arată analiza, probabilitatea și încrederea, iar toate rezultatele rămân în istoricul public. Începi cu 5 monede gratuite.
+O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança. Começa com 5 moedas grátis.¦TipsPro publică în fiecare dimineață ponturi de fotbal și hochei pentru meciurile de azi și de mâine. Fiecare pronostic arată analiza, probabilitatea și încrederea. Începi cu 5 monede gratuite.
 Prognósticos por liga¦Ponturi pe ligi
 18+ | Joga com responsabilidade.¦18+ | Joacă responsabil.
 Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).¦Ponturile TipsPro sunt opinii bazate pe statistică și nu garantează rezultate. TipsPro nu acceptă pariuri și nu are legătură cu case de pariuri. Dacă jocul nu mai e distracție, cere ajutor în țara ta.
@@ -136,12 +135,10 @@ Os jogos do dia no teu telemóvel¦Meciurile zilei pe telefonul tău
 Atualizado todos os dias às 8h¦Actualizat în fiecare dimineață
 Prognósticos para¦Ponturi pentru
 hoje e amanhã¦azi și mâine
-Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.¦Alese de un model statistic pe baza golurilor, formei și clasamentului. Fiecare rezultat este verificat automat.
+Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação.¦Alese de un model statistic pe baza golurilor, formei și clasamentului.
 Criar conta grátis · 5 moedas¦Cont gratuit · 5 monede
-Ver histórico de acertos¦Vezi istoricul
 prognósticos ativos¦ponturi active
 Novo¦Nou
-histórico a começar¦istoric la început
 ligas hoje¦ligi azi
 Destaques do dia¦Recomandările zilei
 Todos os prognósticos¦Toate ponturile
@@ -577,18 +574,15 @@ Abre os prognósticos¦Deschide ponturile
 Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.¦Simplu pentru 1 monedă, Pontul zilei pentru 3. Prețul combinatului apare pe buton.
 Ou VIP com tudo aberto.¦Sau VIP cu totul deschis.
 Acompanha os resultados¦Urmărește rezultatele
-Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.¦Fiecare meci este marcat automat câștigat sau pierdut și rămâne în istoricul public.
+Vê os resultados em direto no GoloPro, ao minuto e grátis.¦Vezi rezultatele live pe GoloPro, minut cu minut și gratuit.
 Prognósticos novos todos os dias¦Ponturi noi în fiecare zi
-Histórico público e verificado¦Istoric public și verificat
 Pagamento seguro com Stripe¦Plată sigură cu Stripe
 Cancelas o VIP quando quiseres¦Anulezi VIP oricând
 Leva o TipsPro no bolso¦TipsPro în buzunar
 Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.¦Instalează aplicația și deschide ponturile zilei dintr-o atingere. Ușoară și mereu actualizată.
 A app na Google Play está a caminho¦Aplicația din Google Play e pe drum
 Em breve na¦În curând pe
-Histórico de resultados¦Istoricul rezultatelor
 Todos os prognósticos fechados ficam públicos e gratuitos.¦Toate ponturile încheiate sunt publice și gratuite.
-Acertos no total¦Total câștigate
 Data¦Data
 Jogo¦Meci
 Jogos¦Meciuri
@@ -680,7 +674,7 @@ Página não encontrada¦Pagina nu a fost găsită
 Este prognóstico já não existe. Vê os jogos de cada liga:¦Acest pont nu mai există. Meciuri pe ligi:
 Prognósticos de futebol por liga¦Ponturi de fotbal pe ligi
 Prognósticos de futebol por liga: hoje e amanhã¦Ponturi de fotbal pe ligi: azi și mâine
-O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora. Todos os resultados ficam num histórico público, com os acertos e as falhas.¦TipsPro publică în fiecare dimineață ponturi pentru meciurile de azi și de mâine. Un model statistic compară golurile de acasă și din deplasare. Toate rezultatele rămân publice.
+O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora.¦TipsPro publică în fiecare dimineață ponturi pentru meciurile de azi și de mâine. Un model statistic compară golurile de acasă și din deplasare.
 Os próximos prognósticos saem às 8h.¦Următoarele ponturi apar dimineața.
 Últimos resultados¦Ultimele rezultate
 Como são feitos¦Cum sunt făcute

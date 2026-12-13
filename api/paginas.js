@@ -44,20 +44,19 @@ const ABAS = [
   ['/#golopro', 'GoloPro', 'M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M12 11.5v1'],
   ['/#ver', 'Em direto', 'M4 5h16a1.500 1.500 0 0 1 1.500 1.500v9a1.500 1.500 0 0 1-1.500 1.500H4a1.500 1.500 0 0 1-1.500-1.500v-9A1.500 1.500 0 0 1 4 5zM8.500 20.500h7M10 8.200v5.600l4.800-2.800z'],
   ['/#noticias', 'Notícias', 'M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7.5 9h6M7.5 12.5h6M7.5 16h4'],
-  ['/#historico', 'Histórico', 'M5 20v-8M12 20V4M19 20v-11'],
   ['/#jogo', 'Minijogos', 'M7 7h10a5 5 0 0 1 5 5v2.500a3 3 0 0 1-5.400 1.800L15.500 15h-7l-1.100 1.300A3 3 0 0 1 2 14.500V12a5 5 0 0 1 5-5zM8 9.500v4M6 11.500h4M16.500 11.500h.010'],
   ['/#moedas', 'Moedas', 'M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 7l12-3v3M16.5 13.5h.500'],
 ];
 const pagina = ({ titulo, desc, caminho, corpo, ld = [], indexar = true }) => `<!DOCTYPE html>
 <html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-1038089328883522">
-<script src="/idioma.js?v=16"></script><title>${esc(titulo)}</title><meta name="description" content="${esc(desc)}">
+<script src="/idioma.js?v=17"></script><title>${esc(titulo)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE}${esc(caminho)}"><meta name="robots" content="${indexar ? 'index, follow, max-image-preview:large' : 'noindex, follow'}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="TipsPro"><meta property="og:locale" content="pt_PT"><meta property="og:url" content="${SITE}${esc(caminho)}"><meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.svg" type="image/svg+xml"><meta name="theme-color" content="#060a13"><style>${CSS}</style>
 ${ld.map(o => `<script type="application/ld+json">${json({ '@context': 'https://schema.org', ...o })}</script>`).join('')}</head>
 <body><header><div><a class="logo" href="/">Tips<b>Pro</b></a><nav class="abas" aria-label="Secções">${ABAS.map(([u, t, i]) => `<a href="${u}"${/^\/notici/.test(caminho) && t === 'Notícias' || /^\/prognostico/.test(caminho) && t === 'Prognósticos' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${i}"/></svg>${t}</a>`).join('')}</nav><span data-lingua></span></div></header><main>${corpo}</main>
-<footer><div><p><b>18+ | Joga com responsabilidade.</b> Os prognósticos são opiniões baseadas em estatística e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Ajuda: em França, Joueurs Info Service, 09 74 75 13 13; em Portugal, SICAD, linha 1414.</p><p><a href="/noticias">Notícias</a> · <a href="/prognosticos">Prognósticos por liga</a> · <a href="/#historico">Histórico</a> · <a href="/privacidade.html">Privacidade</a></p></div></footer></body></html>`;
+<footer><div><p><b>18+ | Joga com responsabilidade.</b> Os prognósticos são opiniões baseadas em estatística e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Ajuda: em França, Joueurs Info Service, 09 74 75 13 13; em Portugal, SICAD, linha 1414.</p><p><a href="/noticias">Notícias</a> · <a href="/prognosticos">Prognósticos por liga</a> · <a href="/privacidade.html">Privacidade</a></p></div></footer></body></html>`;
 
 const migalhas = itens => ({
   html: `<nav class="mig" aria-label="Caminho">${itens.map(([n, u], i) => i < itens.length - 1 ? `<a href="${u}">${esc(n)}</a> › ` : esc(n)).join('')}</nav>`,
@@ -65,10 +64,6 @@ const migalhas = itens => ({
 });
 const listaLigas = () => `<ul class="ligas">${Object.entries(LIGAS).map(([s, l]) => `<li><a href="/prognosticos/${s}">${l.n}</a></li>`).join('')}</ul>`;
 const cartao = t => `<a class="c" href="${urlJogo(t)}"><b>${esc(t.home)} x ${esc(t.away)}</b><br><span class="m">${esc(t.league)} · ${esc(diaHora(t.starts_at))} · Confiança ${t.conf}/5</span></a>`;
-const resultado = t => {
-  const s = segredo(t);
-  return `<a class="c" href="${urlJogo(t)}"><b>${esc(t.home)} ${esc((t.score || '').replace('-', ' - ') || 'x')} ${esc(t.away)}</b><br><span class="m">${esc(dia(t.starts_at))}${s ? ` · Prognóstico: ${esc(s.pick)}` : ''} · </span><span class="${t.status === 'ganhou' ? 'ok' : 'ko'}">${t.status === 'ganhou' ? 'Acertou' : 'Falhou'}</span></a>`;
-};
 const naoHa = () => ({ codigo: 404, html: pagina({ titulo: 'Página não encontrada | TipsPro', desc: 'Esta página não existe.', caminho: '/prognosticos', indexar: false, corpo: `<h1>Página não encontrada</h1><p>Este prognóstico já não existe. Vê os jogos de cada liga:</p>${listaLigas()}` }) });
 const futuros = () => `status=eq.pendente&starts_at=gt.${new Date().toISOString()}&order=starts_at.asc`;
 
@@ -78,21 +73,20 @@ const ligas = async () => {
     titulo: 'Prognósticos de futebol por liga: hoje e amanhã | TipsPro',
     desc: 'Prognósticos de futebol e NHL por liga: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1 e mais. Atualizados todos os dias às 8h.',
     caminho: '/prognosticos', ld: [m.ld],
-    corpo: `${m.html}<h1>Prognósticos de futebol por liga</h1><p>O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora. Todos os resultados ficam num histórico público, com os acertos e as falhas.</p>${listaLigas()}<h2>Próximos jogos</h2>${jogos.map(cartao).join('') || '<p>Os próximos prognósticos saem às 8h.</p>'}`,
+    corpo: `${m.html}<h1>Prognósticos de futebol por liga</h1><p>O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora.</p>${listaLigas()}<h2>Próximos jogos</h2>${jogos.map(cartao).join('') || '<p>Os próximos prognósticos saem às 8h.</p>'}`,
   }) };
 };
 
 const liga = async s => {
   const l = Object.hasOwn(LIGAS, s) ? LIGAS[s] : null; if (!l) return naoHa();
   const f = `league=eq.${encodeURIComponent(l.n)}`;
-  const [prox, fim] = await Promise.all([ler(`${f}&${futuros()}&limit=30`), ler(`${f}&status=neq.pendente&order=starts_at.desc&limit=40`)]);
-  const g = fim.filter(t => t.status === 'ganhou').length;
+  const prox = await ler(`${f}&${futuros()}&limit=30`);
   const m = migalhas([['TipsPro', '/'], ['Prognósticos por liga', '/prognosticos'], [l.n, `/prognosticos/${s}`]]);
   return { html: pagina({
     titulo: `Prognósticos ${l.n}: hoje e amanhã | TipsPro`,
-    desc: `Prognósticos ${l.n} para os jogos de hoje e de amanhã, com estatísticas das equipas, nível de confiança e histórico público de resultados.`,
+    desc: `Prognósticos ${l.n} para os jogos de hoje e de amanhã, com estatísticas das equipas e nível de confiança.`,
     caminho: `/prognosticos/${s}`, ld: [m.ld],
-    corpo: `${m.html}<h1>Prognósticos ${esc(l.n)}</h1><p>${esc(l.t)}</p><h2>Próximos jogos</h2>${prox.map(cartao).join('') || `<p>Não há prognósticos ativos para ${esc(l.n)}. Os novos saem todos os dias às 8h, quando o modelo encontra jogos com vantagem.</p>`}${fim.length ? `<h2>Últimos resultados</h2><p>${g} de ${fim.length} ${fim.length === 1 ? 'prognóstico certo' : 'prognósticos certos'} nos últimos jogos fechados.</p>${fim.slice(0, 15).map(resultado).join('')}` : ''}<h2>Como são feitos</h2><p>O modelo usa a distribuição de Poisson sobre os golos que cada equipa marca e sofre ${l.h ? 'em casa e fora' : 'em casa e fora, com mais prudência quando há poucos jogos'}. Só entram os jogos em que a probabilidade passa um mínimo. Nenhum modelo garante resultados.</p><h2>Outras ligas</h2>${listaLigas()}`,
+    corpo: `${m.html}<h1>Prognósticos ${esc(l.n)}</h1><p>${esc(l.t)}</p><h2>Próximos jogos</h2>${prox.map(cartao).join('') || `<p>Não há prognósticos ativos para ${esc(l.n)}. Os novos saem todos os dias às 8h, quando o modelo encontra jogos com vantagem.</p>`}<h2>Como são feitos</h2><p>O modelo usa a distribuição de Poisson sobre os golos que cada equipa marca e sofre ${l.h ? 'em casa e fora' : 'em casa e fora, com mais prudência quando há poucos jogos'}. Só entram os jogos em que a probabilidade passa um mínimo. Nenhum modelo garante resultados.</p><h2>Outras ligas</h2>${listaLigas()}`,
   }) };
 };
 
@@ -111,7 +105,7 @@ const jogo = async s => {
     caminho: u, indexar: !!t.preview && recente,
     ld: [m.ld, { '@type': 'SportsEvent', name: n, startDate: t.starts_at, sport: ({ hoquei: 'Ice hockey', basquetebol: 'Basketball', tenis: 'Tennis', andebol: 'Handball', americano: 'American football', basebol: 'Baseball', raguebi: 'Rugby' })[t.sport] || 'Soccer', homeTeam: { '@type': 'SportsTeam', name: t.home }, awayTeam: { '@type': 'SportsTeam', name: t.away } }],
     corpo: `${m.html}<h1>${fim ? `${esc(n)}: resultado e prognóstico` : `Prognóstico ${esc(n)}`}</h1><p class="m">${esc(t.league)} · ${esc(diaHora(t.starts_at))} (hora de Portugal)</p>
-${fim ? `<div class="c"><b>Resultado: ${esc(t.score || 'por confirmar')}</b><br>${sec ? `Prognóstico: ${esc(sec.pick)} · ` : ''}<span class="${t.status === 'ganhou' ? 'ok' : 'ko'}">${t.status === 'ganhou' ? 'Acertou' : 'Falhou'}</span></div>` : ''}
+${fim ? `<div class="c"><b>Resultado: ${esc(t.score || 'por confirmar')}</b><br>${sec ? `Prognóstico: ${esc(sec.pick)}` : ''}</div>` : ''}
 <h2>Estatísticas das equipas</h2><p>${esc(t.preview || 'A análise deste jogo está na app.')}</p>${sec && sec.why ? `<h2>O que dizia o modelo</h2><p>${esc(t.preview ? sec.why.replace(t.preview, '').trim() : sec.why)}</p>` : ''}
 ${fim ? '' : `<h2>O nosso prognóstico</h2><div class="c"><b>Confiança ${t.conf} de 5</b><p>O palpite e a probabilidade estão na app. Cria uma conta grátis e recebe 5 moedas para abrir prognósticos.</p><a class="btn" href="/">Ver o prognóstico</a></div>`}
 ${outros.length ? `<h2>Mais jogos: ${esc(t.league)}</h2>${outros.map(cartao).join('')}` : ''}${ls ? `<p><a href="/prognosticos/${ls}">Todos os prognósticos ${esc(t.league)}</a></p>` : ''}`,

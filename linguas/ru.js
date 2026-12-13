@@ -3,7 +3,6 @@
 var G="ru",I=1,X={"r":"#","c":["победы","ничьи","поражения"],"u":" (в доп. время)"};window.LOCAL="ru";
 var FIXOS=`Prognósticos¦Прогнозы
 Notícias¦Новости
-Histórico¦История
 Moedas¦Монеты
 moedas¦монеты
 + Moedas¦+ Монеты
@@ -19,7 +18,7 @@ Caminho¦Путь
 Prognósticos de Futebol e Hóquei¦Прогнозы на футбол и хоккей
 Prognósticos de futebol para hoje e amanhã¦Прогнозы на футбол на сегодня и завтра
 Sobre o TipsPro¦О TipsPro
-O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança, e todos os resultados ficam no histórico público de acertos. Começa com 5 moedas grátis.¦TipsPro каждое утро публикует прогнозы на футбол и хоккей на матчи сегодня и завтра. Каждый прогноз показывает анализ, вероятность и уверенность, а все результаты остаются в открытой истории. Начни с 5 бесплатных монет.
+O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança. Começa com 5 moedas grátis.¦TipsPro каждое утро публикует прогнозы на футбол и хоккей на матчи сегодня и завтра. Каждый прогноз показывает анализ, вероятность и уверенность. Начни с 5 бесплатных монет.
 Prognósticos por liga¦Прогнозы по лигам
 18+ | Joga com responsabilidade.¦18+ | Играй ответственно.
 Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).¦Прогнозы TipsPro — это мнения на основе статистики, они не гарантируют результат. TipsPro не принимает ставки и не связан с букмекерами. Если игра перестала быть развлечением, обратись за помощью в своей стране.
@@ -136,12 +135,10 @@ Os jogos do dia no teu telemóvel¦Матчи дня в твоём телефо�
 Atualizado todos os dias às 8h¦Обновляется каждое утро
 Prognósticos para¦Прогнозы на
 hoje e amanhã¦сегодня и завтра
-Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.¦Выбраны статистической моделью по голам, форме и таблице. Каждый результат проверяется автоматически.
+Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação.¦Выбраны статистической моделью по голам, форме и таблице.
 Criar conta grátis · 5 moedas¦Аккаунт бесплатно · 5 монет
-Ver histórico de acertos¦История результатов
 prognósticos ativos¦активных прогнозов
 Novo¦Новое
-histórico a começar¦история только начинается
 ligas hoje¦лиг сегодня
 Destaques do dia¦Главное за день
 Todos os prognósticos¦Все прогнозы
@@ -577,18 +574,15 @@ Abre os prognósticos¦Открывай прогнозы
 Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.¦Одиночный за 1 монету, прогноз дня за 3. Цена экспресса указана на кнопке.
 Ou VIP com tudo aberto.¦Или VIP, где всё открыто.
 Acompanha os resultados¦Следи за результатами
-Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.¦Каждый матч автоматически отмечается и остаётся в открытой истории.
+Vê os resultados em direto no GoloPro, ao minuto e grátis.¦Смотри результаты в прямом эфире на GoloPro, поминутно и бесплатно.
 Prognósticos novos todos os dias¦Новые прогнозы каждый день
-Histórico público e verificado¦Открытая проверенная история
 Pagamento seguro com Stripe¦Безопасная оплата через Stripe
 Cancelas o VIP quando quiseres¦VIP можно отменить в любой момент
 Leva o TipsPro no bolso¦TipsPro в кармане
 Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.¦Установи приложение и открывай прогнозы дня одним касанием. Лёгкое и всегда обновлённое.
 A app na Google Play está a caminho¦Приложение в Google Play скоро появится
 Em breve na¦Скоро в
-Histórico de resultados¦История результатов
 Todos os prognósticos fechados ficam públicos e gratuitos.¦Все завершённые прогнозы открыты и бесплатны.
-Acertos no total¦Всего верных
 Data¦Дата
 Jogo¦Матч
 Jogos¦Матчи
@@ -680,7 +674,7 @@ Página não encontrada¦Страница не найдена
 Este prognóstico já não existe. Vê os jogos de cada liga:¦Этого прогноза больше нет. Матчи по лигам:
 Prognósticos de futebol por liga¦Прогнозы на футбол по лигам
 Prognósticos de futebol por liga: hoje e amanhã¦Прогнозы на футбол по лигам: сегодня и завтра
-O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora. Todos os resultados ficam num histórico público, com os acertos e as falhas.¦TipsPro каждое утро публикует прогнозы на матчи сегодня и завтра. Статистическая модель сравнивает голы дома и в гостях. Все результаты остаются открытыми.
+O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora.¦TipsPro каждое утро публикует прогнозы на матчи сегодня и завтра. Статистическая модель сравнивает голы дома и в гостях.
 Os próximos prognósticos saem às 8h.¦Следующие прогнозы выйдут утром.
 Últimos resultados¦Последние результаты
 Como são feitos¦Как они делаются

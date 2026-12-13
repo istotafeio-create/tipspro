@@ -3,7 +3,6 @@
 var G="ar",I=1,X={"r":"رقم #","c":["فوز","تعادل","خسارة"],"u":" (بعد الوقت الإضافي)"};window.LOCAL="ar";
 var FIXOS=`Prognósticos¦توقعات
 Notícias¦أخبار
-Histórico¦السجل
 Moedas¦العملات
 moedas¦عملات
 + Moedas¦+ عملات
@@ -19,7 +18,7 @@ Caminho¦المسار
 Prognósticos de Futebol e Hóquei¦توقعات كرة القدم والهوكي
 Prognósticos de futebol para hoje e amanhã¦توقعات كرة القدم لليوم والغد
 Sobre o TipsPro¦عن TipsPro
-O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança, e todos os resultados ficam no histórico público de acertos. Começa com 5 moedas grátis.¦ينشر TipsPro كل صباح توقعات كرة القدم وهوكي الجليد لمباريات اليوم والغد. يعرض كل توقع التحليل والاحتمال ومستوى الثقة، وتبقى جميع النتائج في السجل العام. ابدأ بخمس عملات مجانية.
+O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança. Começa com 5 moedas grátis.¦ينشر TipsPro كل صباح توقعات كرة القدم وهوكي الجليد لمباريات اليوم والغد. يعرض كل توقع التحليل والاحتمال ومستوى الثقة. ابدأ بخمس عملات مجانية.
 Prognósticos por liga¦توقعات حسب الدوري
 18+ | Joga com responsabilidade.¦+18 | العب بمسؤولية.
 Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).¦توقعات TipsPro آراء مبنية على الإحصاءات ولا تضمن النتائج. لا يقبل TipsPro الرهانات ولا علاقة له بشركات المراهنة. إذا لم يعد اللعب ترفيهًا، فاطلب المساعدة في بلدك.
@@ -136,12 +135,10 @@ Os jogos do dia no teu telemóvel¦مباريات اليوم على هاتفك
 Atualizado todos os dias às 8h¦يُحدَّث كل صباح
 Prognósticos para¦توقعات
 hoje e amanhã¦اليوم والغد
-Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.¦يختارها نموذج إحصائي بناءً على الأهداف والمستوى والترتيب. تُراجع كل نتيجة تلقائيًا.
+Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação.¦يختارها نموذج إحصائي بناءً على الأهداف والمستوى والترتيب.
 Criar conta grátis · 5 moedas¦حساب مجاني · 5 عملات
-Ver histórico de acertos¦شاهد السجل
 prognósticos ativos¦توقعات نشطة
 Novo¦جديد
-histórico a começar¦السجل في بدايته
 ligas hoje¦دوريات اليوم
 Destaques do dia¦أبرز توقعات اليوم
 Todos os prognósticos¦كل التوقعات
@@ -577,18 +574,15 @@ Abre os prognósticos¦افتح التوقعات
 Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.¦المفرد بعملة واحدة، وتوقع اليوم بثلاث. سعر المجمّع يظهر على الزر.
 Ou VIP com tudo aberto.¦أو VIP مع كل شيء مفتوح.
 Acompanha os resultados¦تابع النتائج
-Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.¦تُعلَّم كل مباراة تلقائيًا صحيحة أو خاطئة وتبقى في السجل العام.
+Vê os resultados em direto no GoloPro, ao minuto e grátis.¦شاهد النتائج المباشرة على GoloPro دقيقة بدقيقة ومجانًا.
 Prognósticos novos todos os dias¦توقعات جديدة كل يوم
-Histórico público e verificado¦سجل عام وموثق
 Pagamento seguro com Stripe¦دفع آمن عبر Stripe
 Cancelas o VIP quando quiseres¦ألغِ VIP متى شئت
 Leva o TipsPro no bolso¦TipsPro في جيبك
 Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.¦ثبّت التطبيق وافتح توقعات اليوم بلمسة. خفيف ومحدّث دائمًا.
 A app na Google Play está a caminho¦تطبيق Google Play في الطريق
 Em breve na¦قريبًا على
-Histórico de resultados¦سجل النتائج
 Todos os prognósticos fechados ficam públicos e gratuitos.¦كل التوقعات المنتهية عامة ومجانية.
-Acertos no total¦إجمالي الصحيحة
 Data¦التاريخ
 Jogo¦المباراة
 Jogos¦المباريات
@@ -680,7 +674,7 @@ Página não encontrada¦الصفحة غير موجودة
 Este prognóstico já não existe. Vê os jogos de cada liga:¦هذا التوقع لم يعد موجودًا. المباريات حسب الدوري:
 Prognósticos de futebol por liga¦توقعات كرة القدم حسب الدوري
 Prognósticos de futebol por liga: hoje e amanhã¦توقعات كرة القدم حسب الدوري: اليوم والغد
-O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora. Todos os resultados ficam num histórico público, com os acertos e as falhas.¦ينشر TipsPro كل صباح توقعات لمباريات اليوم والغد. يقارن نموذج إحصائي الأهداف داخل الأرض وخارجها. تبقى كل النتائج علنية.
+O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora.¦ينشر TipsPro كل صباح توقعات لمباريات اليوم والغد. يقارن نموذج إحصائي الأهداف داخل الأرض وخارجها.
 Os próximos prognósticos saem às 8h.¦تصدر التوقعات التالية في الصباح.
 Últimos resultados¦آخر النتائج
 Como são feitos¦كيف تُعد

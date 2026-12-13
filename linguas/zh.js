@@ -3,7 +3,6 @@
 var G="zh",I=1,X={"r":"#","c":["胜","平","负"],"u":"（加时）","p":"。"};window.LOCAL="zh-Hans";
 var FIXOS=`Prognósticos¦预测
 Notícias¦新闻
-Histórico¦历史
 Moedas¦金币
 moedas¦金币
 + Moedas¦+ 金币
@@ -19,7 +18,7 @@ Caminho¦路径
 Prognósticos de Futebol e Hóquei¦足球与冰球预测
 Prognósticos de futebol para hoje e amanhã¦今明两天足球预测
 Sobre o TipsPro¦关于 TipsPro
-O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança, e todos os resultados ficam no histórico público de acertos. Começa com 5 moedas grátis.¦TipsPro 每天早上发布今明两天的足球和冰球预测。每条预测都显示分析、概率和信心，所有结果都保留在公开历史中。注册即送 5 枚免费金币。
+O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança. Começa com 5 moedas grátis.¦TipsPro 每天早上发布今明两天的足球和冰球预测。每条预测都显示分析、概率和信心。注册即送 5 枚免费金币。
 Prognósticos por liga¦按联赛查看预测
 18+ | Joga com responsabilidade.¦18+ | 理性投注。
 Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).¦TipsPro 的预测是基于统计的观点，不保证结果。TipsPro 不接受投注，与博彩公司无任何关联。如果投注不再是娱乐，请在您所在的国家寻求帮助。
@@ -136,12 +135,10 @@ Os jogos do dia no teu telemóvel¦每日比赛推送到手机
 Atualizado todos os dias às 8h¦每天早上更新
 Prognósticos para¦足球预测
 hoje e amanhã¦今天和明天
-Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.¦由统计模型根据进失球、主客场状态和排名选出。每个结果都会自动核对。
+Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação.¦由统计模型根据进失球、主客场状态和排名选出。
 Criar conta grátis · 5 moedas¦免费注册 · 送 5 金币
-Ver histórico de acertos¦查看命中记录
 prognósticos ativos¦条有效预测
 Novo¦新
-histórico a começar¦记录刚刚开始
 ligas hoje¦个联赛
 Destaques do dia¦今日推荐
 Todos os prognósticos¦全部预测
@@ -577,18 +574,15 @@ Abre os prognósticos¦解锁预测
 Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.¦单场 1 金币，今日精选 3 金币。串关价格显示在按钮上。
 Ou VIP com tudo aberto.¦或开通 VIP 解锁全部。
 Acompanha os resultados¦跟踪结果
-Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.¦每场比赛自动标记命中或未中，并保留在公开历史中。
+Vê os resultados em direto no GoloPro, ao minuto e grátis.¦在 GoloPro 免费逐分钟查看实时比分。
 Prognósticos novos todos os dias¦每日更新预测
-Histórico público e verificado¦公开可查的历史记录
 Pagamento seguro com Stripe¦Stripe 安全支付
 Cancelas o VIP quando quiseres¦VIP 可随时取消
 Leva o TipsPro no bolso¦随身携带 TipsPro
 Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.¦安装应用，一键打开每日预测。轻巧，自动更新。
 A app na Google Play está a caminho¦Google Play 应用即将上线
 Em breve na¦即将登陆
-Histórico de resultados¦结果历史
 Todos os prognósticos fechados ficam públicos e gratuitos.¦所有已结束的预测均公开免费。
-Acertos no total¦总命中
 Data¦日期
 Jogo¦比赛
 Jogos¦场次
@@ -680,7 +674,7 @@ Página não encontrada¦页面不存在
 Este prognóstico já não existe. Vê os jogos de cada liga:¦该预测已不存在。按联赛查看比赛：
 Prognósticos de futebol por liga¦各联赛足球预测
 Prognósticos de futebol por liga: hoje e amanhã¦各联赛足球预测：今天和明天
-O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora. Todos os resultados ficam num histórico público, com os acertos e as falhas.¦TipsPro 每天早上发布今明两天比赛的预测。统计模型比较各队主客场进失球。所有结果均公开保留。
+O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora.¦TipsPro 每天早上发布今明两天比赛的预测。统计模型比较各队主客场进失球。
 Os próximos prognósticos saem às 8h.¦下一批预测将于早上发布。
 Últimos resultados¦最近结果
 Como são feitos¦预测方法

@@ -3,7 +3,6 @@
 var G="de",I=1,X={"r":"#.","c":["Siege","Remis","Niederlagen"],"u":" (n. V.)"};window.LOCAL="de";
 var FIXOS=`Prognósticos¦Tipps
 Notícias¦News
-Histórico¦Verlauf
 Moedas¦Münzen
 moedas¦Münzen
 + Moedas¦+ Münzen
@@ -19,7 +18,7 @@ Caminho¦Pfad
 Prognósticos de Futebol e Hóquei¦Fußball- und Eishockeytipps
 Prognósticos de futebol para hoje e amanhã¦Fußballtipps für heute und morgen
 Sobre o TipsPro¦Über TipsPro
-O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança, e todos os resultados ficam no histórico público de acertos. Começa com 5 moedas grátis.¦TipsPro veröffentlicht jeden Morgen Tipps zu Fußball und Eishockey für die Spiele von heute und morgen. Jeder Tipp zeigt Analyse, Wahrscheinlichkeit und Vertrauen, und alle Ergebnisse bleiben im öffentlichen Verlauf. Starte mit 5 kostenlosen Münzen.
+O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança. Começa com 5 moedas grátis.¦TipsPro veröffentlicht jeden Morgen Tipps zu Fußball und Eishockey für die Spiele von heute und morgen. Jeder Tipp zeigt die Analyse, die Wahrscheinlichkeit und das Vertrauen. Starte mit 5 kostenlosen Münzen.
 Prognósticos por liga¦Tipps nach Liga
 18+ | Joga com responsabilidade.¦18+ | Spiele verantwortungsvoll.
 Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).¦Die Tipps von TipsPro sind Meinungen auf Basis von Statistik und garantieren keine Ergebnisse. TipsPro nimmt keine Wetten an und hat keine Verbindung zu Wettanbietern. Wenn Spielen keinen Spaß mehr macht, hol dir Hilfe in deinem Land.
@@ -136,12 +135,10 @@ Os jogos do dia no teu telemóvel¦Die Spiele des Tages auf dein Handy
 Atualizado todos os dias às 8h¦Jeden Morgen aktualisiert
 Prognósticos para¦Tipps für
 hoje e amanhã¦heute und morgen
-Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.¦Ausgewählt von einem statistischen Modell anhand von Toren, Form und Tabelle. Jedes Ergebnis wird automatisch geprüft.
+Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação.¦Ausgewählt von einem statistischen Modell anhand von Toren, Form und Tabelle.
 Criar conta grátis · 5 moedas¦Gratis-Konto · 5 Münzen
-Ver histórico de acertos¦Trefferquote ansehen
 prognósticos ativos¦aktive Tipps
 Novo¦Neu
-histórico a começar¦Verlauf startet gerade
 ligas hoje¦Ligen heute
 Destaques do dia¦Highlights des Tages
 Todos os prognósticos¦Alle Tipps
@@ -577,18 +574,15 @@ Abre os prognósticos¦Öffne die Tipps
 Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.¦Einzel für 1 Münze, Tipp des Tages für 3. Der Preis der Kombi steht auf dem Button.
 Ou VIP com tudo aberto.¦Oder VIP mit allem offen.
 Acompanha os resultados¦Verfolge die Ergebnisse
-Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.¦Jedes Spiel wird automatisch als gewonnen oder verloren markiert und bleibt öffentlich.
+Vê os resultados em direto no GoloPro, ao minuto e grátis.¦Sieh dir die Live-Ergebnisse bei GoloPro an, minutengenau und kostenlos.
 Prognósticos novos todos os dias¦Jeden Tag neue Tipps
-Histórico público e verificado¦Öffentlicher, geprüfter Verlauf
 Pagamento seguro com Stripe¦Sichere Zahlung mit Stripe
 Cancelas o VIP quando quiseres¦VIP jederzeit kündbar
 Leva o TipsPro no bolso¦TipsPro für die Hosentasche
 Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.¦Installiere die App und öffne die Tipps des Tages mit einem Tipp. Klein, leicht und immer aktuell.
 A app na Google Play está a caminho¦Die Google-Play-App ist unterwegs
 Em breve na¦Bald bei
-Histórico de resultados¦Ergebnisverlauf
 Todos os prognósticos fechados ficam públicos e gratuitos.¦Alle beendeten Tipps sind öffentlich und kostenlos.
-Acertos no total¦Treffer gesamt
 Data¦Datum
 Jogo¦Spiel
 Jogos¦Spiele
@@ -680,7 +674,7 @@ Página não encontrada¦Seite nicht gefunden
 Este prognóstico já não existe. Vê os jogos de cada liga:¦Diesen Tipp gibt es nicht mehr. Spiele nach Liga:
 Prognósticos de futebol por liga¦Fußballtipps nach Liga
 Prognósticos de futebol por liga: hoje e amanhã¦Fußballtipps nach Liga: heute und morgen
-O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora. Todos os resultados ficam num histórico público, com os acertos e as falhas.¦TipsPro veröffentlicht jeden Morgen Tipps für die Spiele von heute und morgen. Ein statistisches Modell vergleicht Tore zu Hause und auswärts. Alle Ergebnisse bleiben öffentlich.
+O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora.¦TipsPro veröffentlicht jeden Morgen Tipps für die Spiele von heute und morgen. Ein statistisches Modell vergleicht Tore zu Hause und auswärts.
 Os próximos prognósticos saem às 8h.¦Die nächsten Tipps kommen am Morgen.
 Últimos resultados¦Letzte Ergebnisse
 Como são feitos¦So entstehen sie
