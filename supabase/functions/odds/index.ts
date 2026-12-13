@@ -78,7 +78,7 @@ const pickOdd = (t: any, pick: string, o?: Odds | null): number | null => {
 type Leg = { id: string; home: string; away: string; sport: string; starts_at: string; pick: string; odd: number; p: number };
 // Entre os conjuntos com cota total igual ou pouco acima do alvo, escolhe o que o modelo acha mais provável.
 const build = (all: Leg[], alvo: number, max: number) => {
-  const c = [...all].sort((a, b) => b.p - a.p).slice(0, 14);
+  const c = [...all].sort((a, b) => b.p - a.p).slice(0, 18);
   let best: { legs: Leg[]; total: number; prob: number; score: number } | null = null;
   for (let mask = 1; mask < 1 << c.length; mask++) {
     let total = 1, prob = 1, n = 0;
