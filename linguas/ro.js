@@ -391,6 +391,54 @@ Escolhas guardadas¦Alegeri salvate
 Não foi possível guardar as escolhas¦Alegerile nu au putut fi salvate
 Podes escolher até 30 equipas¦Poți alege până la 30 de echipe
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Jocuri de sport, aventură, cărți și tablă chiar aici pe site. Fiecare joc costă 1 monedă, iar antrenamentul este gratuit.
+O meu craque¦Starul meu
+Evolui o teu equipamento e fica mais forte nos jogos.¦Îmbunătățește-ți echipamentul și devino mai puternic în jocuri.
+Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Îmbunătățește ghetele, mănușile, mașina și multe altele cu monedele tale.
+Entra na tua conta para evoluir o teu craque.¦Intră în cont ca să îți îmbunătățești starul.
+Evoluir¦Îmbunătățește
+Evoluir o craque¦Îmbunătățește starul
+Botas¦Ghete
+O guarda-redes rival chega a menos bolas nos livres.¦Portarul advers ajunge la mai puține mingi la loviturile libere.
+Luvas¦Mănuși
+Defendes bolas que passam mais longe das mãos.¦Aperi mingi care trec mai departe de mâini.
+Bola de basquete¦Minge de baschet
+O lançamento perdoa mais os erros de força e de pontaria.¦Aruncarea iartă mai multe greșeli de forță și țintire.
+Sapatilhas¦Pantofi de alergare
+Ficas protegido mais tempo depois de um choque e a velocidade sobe mais devagar.¦Ești protejat mai mult după o ciocnire, iar viteza crește mai încet.
+Carro¦Mașină
+Passas em espaços mais apertados e ficas protegido mais tempo depois de um choque.¦Treci prin spații mai înguste și ești protejat mai mult după o ciocnire.
+Mão firme¦Mână sigură
+É mais fácil acertar um bloco perfeito.¦E mai ușor să nimerești un bloc perfect.
+Talento¦Talent
+Começas a carreira com mais remate, velocidade e técnica.¦Începi cariera cu mai mult șut, viteză și tehnică.
+Começas no ringue com mais força e mais vida.¦Începi în ring cu mai multă forță și viață.
+Nível¦Nivel
+Confirmar¦Confirmă
+No máximo¦La maximum
+Usar¦Folosește
+A usar¦În uz
+As tuas cores¦Culorile tale
+Para a camisola e o carro dos jogos 3D.¦Pentru tricoul și mașina din jocurile 3D.
+Verde¦Verde
+Azul¦Albastru
+Vermelho¦Roșu
+Amarelo¦Galben
+Roxo¦Mov
+Branco¦Alb
+Preto¦Negru
+Dourado¦Auriu
+O preço é sempre o que vês no botão, sem sorte nem surpresas. O que compras fica na tua conta, vale no treino e nas partidas a sério, e não se troca por moedas nem por dinheiro.¦Prețul este mereu cel de pe buton, fără noroc și fără surprize. Ce cumperi rămâne în cont, e valabil la antrenament și în partidele adevărate și nu se schimbă pe monede sau bani.
+No pacote mais pequeno, 1 moeda custa cerca de 0,10 €.¦În cel mai mic pachet, 1 monedă costă aproximativ 0,10 €.
+Não tens moedas suficientes para esta compra.¦Nu ai destule monede pentru această cumpărătură.
+Não foi possível comprar¦Cumpărarea nu a reușit
+Cor nova!¦Culoare nouă!
+Subiste de nível!¦Ai urcat în nivel!
+Última falha!¦Ultima greșeală!
+Com a vida extra continuas com os mesmos pontos.¦Cu viața suplimentară continui cu aceleași puncte.
+Continuar · 1 moeda¦Continuă · 1 monedă
+Terminar o jogo¦Termină jocul
+Evolução nos minijogos¦Îmbunătățire în minijocuri
+Vida extra¦Viață suplimentară
 Jogos em 3D¦Jocuri 3D
 Jogos da moda¦Jocuri la modă
 Livres diretos 3D¦Lovituri libere 3D

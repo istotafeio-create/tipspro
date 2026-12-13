@@ -391,6 +391,54 @@ Escolhas guardadas¦Seçimler kaydedildi
 Não foi possível guardar as escolhas¦Seçimler kaydedilemedi
 Podes escolher até 30 equipas¦En fazla 30 takım seçebilirsin
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sitede oynayabileceğin spor, macera, kart ve masa oyunları. Her oyun 1 jeton, antrenman ücretsiz.
+O meu craque¦Yıldızım
+Evolui o teu equipamento e fica mais forte nos jogos.¦Ekipmanını geliştir, oyunlarda güçlen.
+Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Jetonlarınla kramponu, eldiveni, arabayı ve daha fazlasını geliştir.
+Entra na tua conta para evoluir o teu craque.¦Yıldızını geliştirmek için hesabına gir.
+Evoluir¦Geliştir
+Evoluir o craque¦Yıldızını geliştir
+Botas¦Krampon
+O guarda-redes rival chega a menos bolas nos livres.¦Rakip kaleci serbest vuruşlarda daha az topa yetişir.
+Luvas¦Eldivenler
+Defendes bolas que passam mais longe das mãos.¦Ellerinden daha uzağa giden topları kurtarırsın.
+Bola de basquete¦Basketbol topu
+O lançamento perdoa mais os erros de força e de pontaria.¦Atış, güç ve nişan hatalarını daha çok affeder.
+Sapatilhas¦Koşu ayakkabısı
+Ficas protegido mais tempo depois de um choque e a velocidade sobe mais devagar.¦Çarpışmadan sonra daha uzun korunursun ve hız daha yavaş artar.
+Carro¦Araba
+Passas em espaços mais apertados e ficas protegido mais tempo depois de um choque.¦Daha dar yerlerden geçersin ve çarpışmadan sonra daha uzun korunursun.
+Mão firme¦Sağlam el
+É mais fácil acertar um bloco perfeito.¦Kusursuz blok yapmak daha kolaydır.
+Talento¦Yetenek
+Começas a carreira com mais remate, velocidade e técnica.¦Kariyere daha iyi şut, hız ve teknikle başlarsın.
+Começas no ringue com mais força e mais vida.¦Ringe daha fazla güç ve canla başlarsın.
+Nível¦Seviye
+Confirmar¦Onayla
+No máximo¦En üstte
+Usar¦Kullan
+A usar¦Kullanılıyor
+As tuas cores¦Renklerin
+Para a camisola e o carro dos jogos 3D.¦3D oyunlardaki forma ve araba için.
+Verde¦Yeşil
+Azul¦Mavi
+Vermelho¦Kırmızı
+Amarelo¦Sarı
+Roxo¦Mor
+Branco¦Beyaz
+Preto¦Siyah
+Dourado¦Altın
+O preço é sempre o que vês no botão, sem sorte nem surpresas. O que compras fica na tua conta, vale no treino e nas partidas a sério, e não se troca por moedas nem por dinheiro.¦Fiyat her zaman düğmede gördüğündür, şans ya da sürpriz yok. Aldıkların hesabında kalır, antrenmanda ve gerçek oyunlarda geçerlidir, jetona veya paraya çevrilemez.
+No pacote mais pequeno, 1 moeda custa cerca de 0,10 €.¦En küçük pakette 1 jeton yaklaşık 0,10 €.
+Não tens moedas suficientes para esta compra.¦Bu alışveriş için yeterli jetonun yok.
+Não foi possível comprar¦Satın alınamadı
+Cor nova!¦Yeni renk!
+Subiste de nível!¦Seviye atladın!
+Última falha!¦Son hata!
+Com a vida extra continuas com os mesmos pontos.¦Ekstra canla aynı puanla devam edersin.
+Continuar · 1 moeda¦Devam et · 1 jeton
+Terminar o jogo¦Oyunu bitir
+Evolução nos minijogos¦Mini oyun geliştirmesi
+Vida extra¦Ekstra can
 Jogos em 3D¦3D oyunlar
 Jogos da moda¦Popüler oyunlar
 Livres diretos 3D¦3D serbest vuruş

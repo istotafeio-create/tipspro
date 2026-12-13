@@ -391,6 +391,54 @@ Escolhas guardadas¦已保存选择
 Não foi possível guardar as escolhas¦无法保存选择
 Podes escolher até 30 equipas¦最多可选 30 支球队
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦体育、冒险、纸牌和棋盘游戏，就在本站畅玩。每局 1 枚金币，练习免费。
+O meu craque¦我的球星
+Evolui o teu equipamento e fica mais forte nos jogos.¦升级装备，在游戏中变得更强。
+Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦用你的金币升级球鞋、手套、赛车等等。
+Entra na tua conta para evoluir o teu craque.¦登录账户来升级你的球星。
+Evoluir¦升级
+Evoluir o craque¦升级球星
+Botas¦球鞋
+O guarda-redes rival chega a menos bolas nos livres.¦任意球时，对方门将能扑到的球更少。
+Luvas¦手套
+Defendes bolas que passam mais longe das mãos.¦能扑到离手更远的球。
+Bola de basquete¦篮球
+O lançamento perdoa mais os erros de força e de pontaria.¦投篮时对力度和瞄准的误差更宽容。
+Sapatilhas¦跑鞋
+Ficas protegido mais tempo depois de um choque e a velocidade sobe mais devagar.¦撞击后保护时间更长，速度提升更慢。
+Carro¦赛车
+Passas em espaços mais apertados e ficas protegido mais tempo depois de um choque.¦能穿过更窄的空隙，撞车后保护时间更长。
+Mão firme¦稳定之手
+É mais fácil acertar um bloco perfeito.¦更容易完美放置方块。
+Talento¦天赋
+Começas a carreira com mais remate, velocidade e técnica.¦开始生涯时射门、速度和技术更高。
+Começas no ringue com mais força e mais vida.¦上擂台时力量和生命更高。
+Nível¦等级
+Confirmar¦确认
+No máximo¦已满级
+Usar¦使用
+A usar¦使用中
+As tuas cores¦你的颜色
+Para a camisola e o carro dos jogos 3D.¦用于3D游戏中的球衣和赛车。
+Verde¦绿色
+Azul¦蓝色
+Vermelho¦红色
+Amarelo¦黄色
+Roxo¦紫色
+Branco¦白色
+Preto¦黑色
+Dourado¦金色
+O preço é sempre o que vês no botão, sem sorte nem surpresas. O que compras fica na tua conta, vale no treino e nas partidas a sério, e não se troca por moedas nem por dinheiro.¦价格就是按钮上显示的价格，没有随机，也没有意外。购买的内容保留在你的账户中，在练习和正式比赛中都有效，不能兑换成金币或现金。
+No pacote mais pequeno, 1 moeda custa cerca de 0,10 €.¦最小的套餐中，1枚金币约0.10欧元。
+Não tens moedas suficientes para esta compra.¦金币不足，无法购买。
+Não foi possível comprar¦购买失败
+Cor nova!¦新颜色！
+Subiste de nível!¦升级成功！
+Última falha!¦最后一次失误！
+Com a vida extra continuas com os mesmos pontos.¦使用额外生命，分数保留继续玩。
+Continuar · 1 moeda¦继续 · 1枚金币
+Terminar o jogo¦结束游戏
+Evolução nos minijogos¦小游戏升级
+Vida extra¦额外生命
 Jogos em 3D¦3D游戏
 Jogos da moda¦热门游戏
 Livres diretos 3D¦3D任意球

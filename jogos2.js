@@ -9,7 +9,7 @@ const APELIDOS=['Silva','Rossi','Müller','Kim','Dubois','Novak','Costa','Ivanov
 const CLUBES=['FC Aurora','Real Nova','Atlas FC','Vulcano SC','Delta United','Olimpo AC','Meteor FC'];
 // ---- carreira de craque (RPG) ----
 const carreira=k=>{const g=k.g;let S,f='espera',tr=0,bonus=0,an=null,msg='',depois=null;
- const novo=()=>({ep:0,j:0,oc:0,niv:1,rem:42,vel:42,tec:42,ene:100,gols:0,ass:0,pe:0});S=novo();
+ const novo=()=>({ep:0,j:0,oc:0,niv:1,rem:42+2*JogoKit.nv('talento'),vel:42+2*JogoKit.nv('talento'),tec:42+2*JogoKit.nv('talento'),ene:100,gols:0,ass:0,pe:0});S=novo();
  const dif=()=>32+S.niv*10,pr=(s,b)=>lim(b+(S[s]-dif())*.009+(S.ene-60)*.0025,.08,.93),pc=p=>Math.round(p*100)+'%';
  const marca=p=>{k.ponto(p);S.pe+=p};
  const passa=(m,tipo,ir)=>{msg=m;an={t:0,tipo};f='anima';depois=ir;k.painel()};
@@ -35,7 +35,7 @@ const carreira=k=>{const g=k.g;let S,f='espera',tr=0,bonus=0,an=null,msg='',depo
    sombra(g,bx,by+H*.42,H*.06);bolaDe(g,'futebol',bx,yy,H*.065,q*9);if(msg)esc(k,k.T(msg),H*.22,Math.min(38,W*.085),/Golo|Assis|Passaste/.test(msg)?'#2ee88f':'#ff8a90')},get j(){return{S,f,pr,bonus}}}};
 // ---- campeão do ringue (RPG por turnos) ----
 const ringue=k=>{const g=k.g;let E,R,f='espera',an=0,notas=[],t=0;
- const ini=()=>{E={v:100,m:100,fo:12,de:3,ar:4,cura:2,n:0}};
+ const ini=()=>{const n=JogoKit.nv('forca');E={v:100+n*6,m:100+n*6,fo:12+n,de:3,ar:4,cura:2,n:0}};
  const rival=()=>{const n=E.n;R={m:48+n*17,v:48+n*17,fo:9+n*2.3,nome:APELIDOS[(n*7+3)%APELIDOS.length],cor:['#e0454f','#ffc940','#b06cff','#3d8bff','#ff8a1f'][n%5]};E.cura=2;E.ar=4;plano()};
  const plano=()=>{const c=Math.random();R.p=c<.52?'jab':c<.78?'gancho':'defende'};ini();rival();
  const dano=()=>Math.max(2,Math.round(R.fo*(R.p==='gancho'?2:1)-E.de));

@@ -391,6 +391,54 @@ Escolhas guardadas¦Keuzes opgeslagen
 Não foi possível guardar as escolhas¦Keuzes opslaan is niet gelukt
 Podes escolher até 30 equipas¦Je kunt maximaal 30 teams kiezen
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sport-, avonturen-, kaart- en bordspellen om hier op de site te spelen. Elk spel kost 1 munt en oefenen is gratis.
+O meu craque¦Mijn ster
+Evolui o teu equipamento e fica mais forte nos jogos.¦Verbeter je uitrusting en word sterker in de spellen.
+Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Verbeter je schoenen, handschoenen, auto en nog veel meer met je munten.
+Entra na tua conta para evoluir o teu craque.¦Log in om je ster te verbeteren.
+Evoluir¦Verbeteren
+Evoluir o craque¦Ster verbeteren
+Botas¦Voetbalschoenen
+O guarda-redes rival chega a menos bolas nos livres.¦De keeper van de tegenstander haalt minder ballen bij vrije trappen.
+Luvas¦Handschoenen
+Defendes bolas que passam mais longe das mãos.¦Je stopt ballen die verder van je handen komen.
+Bola de basquete¦Basketbal
+O lançamento perdoa mais os erros de força e de pontaria.¦Je worp vergeeft meer fouten in kracht en richting.
+Sapatilhas¦Hardloopschoenen
+Ficas protegido mais tempo depois de um choque e a velocidade sobe mais devagar.¦Je bent langer beschermd na een botsing en de snelheid stijgt langzamer.
+Carro¦Auto
+Passas em espaços mais apertados e ficas protegido mais tempo depois de um choque.¦Je past door smallere gaten en bent langer beschermd na een botsing.
+Mão firme¦Vaste hand
+É mais fácil acertar um bloco perfeito.¦Een perfect blok lukt makkelijker.
+Talento¦Talent
+Começas a carreira com mais remate, velocidade e técnica.¦Je begint je carrière met meer schot, snelheid en techniek.
+Começas no ringue com mais força e mais vida.¦Je begint in de ring met meer kracht en leven.
+Nível¦Niveau
+Confirmar¦Bevestigen
+No máximo¦Maximaal
+Usar¦Gebruiken
+A usar¦In gebruik
+As tuas cores¦Jouw kleuren
+Para a camisola e o carro dos jogos 3D.¦Voor het shirt en de auto in de 3D-spellen.
+Verde¦Groen
+Azul¦Blauw
+Vermelho¦Rood
+Amarelo¦Geel
+Roxo¦Paars
+Branco¦Wit
+Preto¦Zwart
+Dourado¦Goud
+O preço é sempre o que vês no botão, sem sorte nem surpresas. O que compras fica na tua conta, vale no treino e nas partidas a sério, e não se troca por moedas nem por dinheiro.¦De prijs is altijd wat op de knop staat, zonder geluk of verrassingen. Wat je koopt blijft in je account, geldt in de training en in echte potjes, en is niet in te ruilen voor munten of geld.
+No pacote mais pequeno, 1 moeda custa cerca de 0,10 €.¦In het kleinste pakket kost 1 munt ongeveer € 0,10.
+Não tens moedas suficientes para esta compra.¦Je hebt niet genoeg munten voor deze aankoop.
+Não foi possível comprar¦Kopen is niet gelukt
+Cor nova!¦Nieuwe kleur!
+Subiste de nível!¦Niveau omhoog!
+Última falha!¦Laatste fout!
+Com a vida extra continuas com os mesmos pontos.¦Met het extra leven ga je verder met dezelfde punten.
+Continuar · 1 moeda¦Doorgaan · 1 munt
+Terminar o jogo¦Spel beëindigen
+Evolução nos minijogos¦Verbetering in minigames
+Vida extra¦Extra leven
 Jogos em 3D¦3D-spellen
 Jogos da moda¦Populaire spellen
 Livres diretos 3D¦Vrije trappen 3D

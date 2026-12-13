@@ -391,6 +391,54 @@ Escolhas guardadas¦تم حفظ الاختيارات
 Não foi possível guardar as escolhas¦تعذر حفظ الاختيارات
 Podes escolher até 30 equipas¦يمكنك اختيار 30 فريقًا كحد أقصى
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦ألعاب رياضية ومغامرات وورق وألواح تلعبها هنا في الموقع. كل لعبة بعملة واحدة والتدريب مجاني.
+O meu craque¦نجمي
+Evolui o teu equipamento e fica mais forte nos jogos.¦طوّر معداتك وكن أقوى في الألعاب.
+Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦طوّر الحذاء والقفازين والسيارة وغيرها بعملاتك.
+Entra na tua conta para evoluir o teu craque.¦سجّل الدخول لتطوير نجمك.
+Evoluir¦تطوير
+Evoluir o craque¦طوّر نجمك
+Botas¦الحذاء
+O guarda-redes rival chega a menos bolas nos livres.¦يصل حارس الخصم إلى كرات أقل في الركلات الحرة.
+Luvas¦القفازات
+Defendes bolas que passam mais longe das mãos.¦تتصدى لكرات أبعد عن يديك.
+Bola de basquete¦كرة السلة
+O lançamento perdoa mais os erros de força e de pontaria.¦الرمية تتسامح أكثر مع أخطاء القوة والدقة.
+Sapatilhas¦حذاء الجري
+Ficas protegido mais tempo depois de um choque e a velocidade sobe mais devagar.¦تبقى محميًا مدة أطول بعد الاصطدام وتزداد السرعة ببطء أكبر.
+Carro¦السيارة
+Passas em espaços mais apertados e ficas protegido mais tempo depois de um choque.¦تمر في مساحات أضيق وتبقى محميًا مدة أطول بعد الاصطدام.
+Mão firme¦يد ثابتة
+É mais fácil acertar um bloco perfeito.¦يصبح وضع مكعب مثالي أسهل.
+Talento¦الموهبة
+Começas a carreira com mais remate, velocidade e técnica.¦تبدأ المسيرة بتسديد وسرعة ومهارة أعلى.
+Começas no ringue com mais força e mais vida.¦تبدأ في الحلبة بقوة وصحة أكبر.
+Nível¦المستوى
+Confirmar¦تأكيد
+No máximo¦الحد الأقصى
+Usar¦استخدم
+A usar¦قيد الاستخدام
+As tuas cores¦ألوانك
+Para a camisola e o carro dos jogos 3D.¦للقميص والسيارة في الألعاب ثلاثية الأبعاد.
+Verde¦أخضر
+Azul¦أزرق
+Vermelho¦أحمر
+Amarelo¦أصفر
+Roxo¦بنفسجي
+Branco¦أبيض
+Preto¦أسود
+Dourado¦ذهبي
+O preço é sempre o que vês no botão, sem sorte nem surpresas. O que compras fica na tua conta, vale no treino e nas partidas a sério, e não se troca por moedas nem por dinheiro.¦السعر هو دائمًا ما تراه على الزر، بلا حظ ولا مفاجآت. ما تشتريه يبقى في حسابك ويعمل في التدريب والمباريات الرسمية، ولا يُستبدل بعملات أو مال.
+No pacote mais pequeno, 1 moeda custa cerca de 0,10 €.¦في أصغر حزمة، تكلف العملة الواحدة حوالي 0.10 €.
+Não tens moedas suficientes para esta compra.¦ليس لديك عملات كافية لهذا الشراء.
+Não foi possível comprar¦تعذر الشراء
+Cor nova!¦لون جديد!
+Subiste de nível!¦ارتفع مستواك!
+Última falha!¦الخطأ الأخير!
+Com a vida extra continuas com os mesmos pontos.¦مع الحياة الإضافية تواصل بالنقاط نفسها.
+Continuar · 1 moeda¦متابعة · عملة واحدة
+Terminar o jogo¦إنهاء اللعبة
+Evolução nos minijogos¦تطوير في الألعاب المصغرة
+Vida extra¦حياة إضافية
 Jogos em 3D¦ألعاب ثلاثية الأبعاد
 Jogos da moda¦ألعاب رائجة
 Livres diretos 3D¦ركلات حرة ثلاثية الأبعاد

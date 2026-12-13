@@ -391,6 +391,54 @@ Escolhas guardadas¦Scelte salvate
 Não foi possível guardar as escolhas¦Impossibile salvare le scelte
 Podes escolher até 30 equipas¦Puoi scegliere fino a 30 squadre
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Giochi di sport, avventura, carte e tavolo da giocare qui sul sito. Ogni partita costa 1 moneta e l'allenamento è gratis.
+O meu craque¦Il mio campione
+Evolui o teu equipamento e fica mais forte nos jogos.¦Migliora la tua attrezzatura e diventa più forte nei giochi.
+Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Migliora scarpini, guanti, auto e molto altro con le tue monete.
+Entra na tua conta para evoluir o teu craque.¦Accedi al tuo account per migliorare il tuo campione.
+Evoluir¦Migliora
+Evoluir o craque¦Migliora il campione
+Botas¦Scarpini
+O guarda-redes rival chega a menos bolas nos livres.¦Il portiere avversario arriva su meno palloni nelle punizioni.
+Luvas¦Guanti
+Defendes bolas que passam mais longe das mãos.¦Pari palloni che passano più lontano dalle mani.
+Bola de basquete¦Pallone da basket
+O lançamento perdoa mais os erros de força e de pontaria.¦Il tiro perdona di più gli errori di forza e di mira.
+Sapatilhas¦Scarpe da corsa
+Ficas protegido mais tempo depois de um choque e a velocidade sobe mais devagar.¦Resti protetto più a lungo dopo un urto e la velocità sale più piano.
+Carro¦Auto
+Passas em espaços mais apertados e ficas protegido mais tempo depois de um choque.¦Passi in spazi più stretti e resti protetto più a lungo dopo un urto.
+Mão firme¦Mano ferma
+É mais fácil acertar um bloco perfeito.¦È più facile fare un blocco perfetto.
+Talento¦Talento
+Começas a carreira com mais remate, velocidade e técnica.¦Inizi la carriera con più tiro, velocità e tecnica.
+Começas no ringue com mais força e mais vida.¦Inizi sul ring con più forza e più vita.
+Nível¦Livello
+Confirmar¦Conferma
+No máximo¦Al massimo
+Usar¦Usa
+A usar¦In uso
+As tuas cores¦I tuoi colori
+Para a camisola e o carro dos jogos 3D.¦Per la maglia e l'auto dei giochi 3D.
+Verde¦Verde
+Azul¦Blu
+Vermelho¦Rosso
+Amarelo¦Giallo
+Roxo¦Viola
+Branco¦Bianco
+Preto¦Nero
+Dourado¦Oro
+O preço é sempre o que vês no botão, sem sorte nem surpresas. O que compras fica na tua conta, vale no treino e nas partidas a sério, e não se troca por moedas nem por dinheiro.¦Il prezzo è sempre quello sul pulsante, senza fortuna né sorprese. Quello che compri resta nel tuo account, vale in allenamento e nelle partite vere, e non si cambia con monete o denaro.
+No pacote mais pequeno, 1 moeda custa cerca de 0,10 €.¦Nel pacchetto più piccolo, 1 moneta costa circa 0,10 €.
+Não tens moedas suficientes para esta compra.¦Non hai abbastanza monete per questo acquisto.
+Não foi possível comprar¦Acquisto non riuscito
+Cor nova!¦Colore nuovo!
+Subiste de nível!¦Sei salito di livello!
+Última falha!¦Ultimo errore!
+Com a vida extra continuas com os mesmos pontos.¦Con la vita extra continui con gli stessi punti.
+Continuar · 1 moeda¦Continua · 1 moneta
+Terminar o jogo¦Finisci il gioco
+Evolução nos minijogos¦Miglioramento nei minigiochi
+Vida extra¦Vita extra
 Jogos em 3D¦Giochi in 3D
 Jogos da moda¦Giochi di tendenza
 Livres diretos 3D¦Punizioni 3D

@@ -391,6 +391,54 @@ Escolhas guardadas¦Выбор сохранён
 Não foi possível guardar as escolhas¦Не удалось сохранить выбор
 Podes escolher até 30 equipas¦Можно выбрать до 30 команд
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Спортивные, приключенческие, карточные и настольные игры прямо на сайте. Каждая игра стоит 1 монету, тренировка бесплатна.
+O meu craque¦Моя звезда
+Evolui o teu equipamento e fica mais forte nos jogos.¦Улучшай снаряжение и становись сильнее в играх.
+Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Улучшай бутсы, перчатки, машину и многое другое за свои монеты.
+Entra na tua conta para evoluir o teu craque.¦Войди в аккаунт, чтобы улучшить свою звезду.
+Evoluir¦Улучшить
+Evoluir o craque¦Улучшить звезду
+Botas¦Бутсы
+O guarda-redes rival chega a menos bolas nos livres.¦Вратарь соперника достаёт меньше мячей при штрафных.
+Luvas¦Перчатки
+Defendes bolas que passam mais longe das mãos.¦Ты отбиваешь мячи, летящие дальше от рук.
+Bola de basquete¦Баскетбольный мяч
+O lançamento perdoa mais os erros de força e de pontaria.¦Бросок прощает больше ошибок в силе и точности.
+Sapatilhas¦Кроссовки
+Ficas protegido mais tempo depois de um choque e a velocidade sobe mais devagar.¦После столкновения ты дольше защищён, а скорость растёт медленнее.
+Carro¦Машина
+Passas em espaços mais apertados e ficas protegido mais tempo depois de um choque.¦Ты проходишь в более узкие места и дольше защищён после аварии.
+Mão firme¦Твёрдая рука
+É mais fácil acertar um bloco perfeito.¦Легче поставить идеальный блок.
+Talento¦Талант
+Começas a carreira com mais remate, velocidade e técnica.¦Ты начинаешь карьеру с лучшим ударом, скоростью и техникой.
+Começas no ringue com mais força e mais vida.¦Ты выходишь на ринг с большей силой и здоровьем.
+Nível¦Уровень
+Confirmar¦Подтвердить
+No máximo¦Максимум
+Usar¦Выбрать
+A usar¦Выбрано
+As tuas cores¦Твои цвета
+Para a camisola e o carro dos jogos 3D.¦Для футболки и машины в 3D-играх.
+Verde¦Зелёный
+Azul¦Синий
+Vermelho¦Красный
+Amarelo¦Жёлтый
+Roxo¦Фиолетовый
+Branco¦Белый
+Preto¦Чёрный
+Dourado¦Золотой
+O preço é sempre o que vês no botão, sem sorte nem surpresas. O que compras fica na tua conta, vale no treino e nas partidas a sério, e não se troca por moedas nem por dinheiro.¦Цена всегда та, что на кнопке, без случайности и сюрпризов. Купленное остаётся в аккаунте, действует в тренировке и в зачётных играх и не обменивается на монеты или деньги.
+No pacote mais pequeno, 1 moeda custa cerca de 0,10 €.¦В самом маленьком пакете 1 монета стоит около 0,10 €.
+Não tens moedas suficientes para esta compra.¦Не хватает монет для этой покупки.
+Não foi possível comprar¦Не удалось купить
+Cor nova!¦Новый цвет!
+Subiste de nível!¦Новый уровень!
+Última falha!¦Последняя ошибка!
+Com a vida extra continuas com os mesmos pontos.¦С дополнительной жизнью ты продолжишь с теми же очками.
+Continuar · 1 moeda¦Продолжить · 1 монета
+Terminar o jogo¦Закончить игру
+Evolução nos minijogos¦Улучшение в мини-играх
+Vida extra¦Дополнительная жизнь
 Jogos em 3D¦3D-игры
 Jogos da moda¦Модные игры
 Livres diretos 3D¦Штрафные удары 3D

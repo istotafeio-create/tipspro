@@ -3,7 +3,7 @@
 // Cada jogo é uma função cria(k) que devolve {comeca, passo(dt), pinta, toca(x,y), move(x,y), larga(), tecla(codigo)}.
 // k: {g,W,H,T,s:{pts,f,rem},ponto(n),falha(),fim()}. Todos acabam à terceira falha. Limites iguais em supabase/jogo.sql (tabela jogo_regras).
 (function(){
-let ativo=false,raf=0;
+let ativo=false,pausa=false,raf=0;
 const fundo=new Image;
 // ---- desenho partilhado ----
 const bola=(g,px,py,r,a)=>{g.save();g.translate(px,py);g.rotate(a);g.fillStyle='#fff';g.beginPath();g.arc(0,0,r,0,7);g.fill();g.clip();g.fillStyle='#141c2c';
@@ -430,15 +430,21 @@ const pagina=q=>`<a class="jgv" href="#jogo">Todos os minijogos</a><div class="h
 <aside><h2 class="sec">Os melhores da semana</h2><ol class="jgt" id="jgT"></ol>
 <h2 class="sec">Como se joga</h2>${q.como.map(t=>`<p class="note">${t}</p>`).join('')}<p class="note">O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.</p></aside></div>`;
 // Ficheiros com mais jogos: cada um junta os seus com JogoKit.junta. Se algum falhar, ficam os outros.
-const MAIS=['/jogos2.js?v=1','/jogos3.js?v=1','/jogos3d.js?v=1','/jogos4.js?v=1'],GRUPOS=['Jogos em 3D','Jogos da moda','Aventura e gestão','Cartas e tabuleiro','Futebol','Outros desportos com bola','Outros desportos'];let grupo='Todos',mais=null;
+const MAIS=['/jogos2.js?v=2','/jogos3.js?v=1','/jogos3d.js?v=2','/jogos4.js?v=1','/craque.js?v=1'],GRUPOS=['Jogos em 3D','Jogos da moda','Aventura e gestão','Cartas e tabuleiro','Futebol','Outros desportos com bola','Outros desportos'];let grupo='Todos',mais=null;
 const junta=o=>Object.assign(JOGOS,o);
+// Evoluções compradas com moedas (craque.js, supabase/evoluir.sql): N tem o nível de cada uma.
+const N={},CAMIS={verde:'#1fb86f',azul:'#1f6fe0',vermelho:'#d4303c',amarelo:'#ffc940',roxo:'#8a44e0',branco:'#f4f6fb',preto:'#1b2230',ouro:'#e0a613'},EVO=['livres','guarda','basket','corrida','carros','torre','carreira','ringue'];
+const nv=i=>N[i]||0,corId=()=>{let c='';try{c=localStorage.tpCor}catch(e){}return CAMIS[c]&&(c==='verde'||N['cor_'+c])?c:'verde'};let dono='';
+const le=async(x,outra)=>{const u=x.S.user?.id||'';if(u===dono&&!outra)return false;if(u!==dono)for(const i in N)delete N[i];dono=u;if(!u)return true;const{data,error}=await x.sb.rpc('jogo_itens_meus');if(dono!==u)return false;if(error){dono='';return false}Object.assign(N,data||{});return true};
+const minis=(el,T)=>{const l=[...el.querySelectorAll('canvas[data-m]')].map(cv=>{const k=tela(cv,()=>cv.clientHeight||170,T);return{cv,k,j:JOGOS[cv.dataset.m].cria(k)}});const p=()=>l.forEach(m=>{if(!m.cv.isConnected)return;m.k.mede();limpa(m.k);m.j.pinta()});p();return{l,p}};
 const carrega=()=>mais||=Promise.all(MAIS.map(u=>new Promise(r=>{const s=document.createElement('script');s.src=u;s.onload=s.onerror=r;document.head.append(s)})));
 const lista=()=>`<div class="head"><h1>Minijogos</h1><span class="note">Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.</span></div>
+<div class="vipbar palbar"><div><b>O meu craque</b><small>Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.</small></div><a class="btn" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:13px;font-weight:700;text-decoration:none" href="#jogo-craque">Evoluir</a></div>
 <div class="dias" role="group" aria-label="Tipo de jogo">${['Todos',...GRUPOS].map(v=>`<button type="button" class="chip" data-jg="${v}" aria-pressed="${v===grupo}">${v}</button>`).join('')}</div>
 ${GRUPOS.filter(v=>grupo==='Todos'||v===grupo).map(v=>`<h2 class="sec">${v}</h2><div class="jgl">${Object.entries(JOGOS).filter(([,q])=>(q.g||'Futebol')===v).map(([i,q])=>`<a href="#jogo-${i}"><canvas data-m="${i}" aria-hidden="true"></canvas><div><h3>${q.nome}</h3><p class="note">${q.nota}</p><span class="btn">Jogar</span></div></a>`).join('')}</div>`).join('')}`;
 const css=`.jgg{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,1fr);gap:26px;align-items:start;margin-bottom:34px}.jgq{position:relative;border:1px solid var(--line2);border-radius:20px;overflow:hidden;background:#07101f}
 .jgq canvas{display:block;width:100%;touch-action:manipulation;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}.jgp{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;gap:6px;white-space:nowrap}.jgp>span{flex:none}.jgp small{color:var(--mute);margin-inline-end:6px}#jgF{font-size:20px!important}.jgp b{font:800 26px/1 "Barlow Condensed",Inter}#jgF{color:var(--loss);letter-spacing:2px}#jgTreino{font-size:12px;font-weight:700;color:#04130b;background:var(--acc);border-radius:99px;padding:3px 8px}
-.jgb{display:flex;gap:10px;margin:12px}.jgb:empty{display:none}.jgb button{flex:1;justify-content:center;min-height:58px;font-size:20px;touch-action:manipulation;user-select:none;-webkit-user-select:none}.jgb svg{width:28px;height:28px}.jgq.fim .jgb[hidden]{visibility:hidden}.jgq:not(.fim) .jgb[hidden],#jgTreino[hidden],.jgm[hidden]{display:none}.jgm{z-index:2;position:absolute;inset:48px 0 0;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:rgba(5,9,18,.72);text-align:center;padding:16px}.jgm b{font:800 40px/1 "Barlow Condensed",Inter}.jgm button{justify-content:center;text-align:center;min-width:min(100%,270px);min-height:52px}.jgm .pt{font:800 62px/.9 "Barlow Condensed",Inter;color:var(--acc)}.jgq .jgp span[hidden]{display:none}
+.jgb{display:flex;gap:10px;margin:12px}.jgb:empty{display:none}.jgb button{flex:1;justify-content:center;min-height:58px;font-size:20px;touch-action:manipulation;user-select:none;-webkit-user-select:none}.jgb svg{width:28px;height:28px}.jgq.fim .jgb[hidden]{visibility:hidden}.jgq:not(.fim) .jgb[hidden],#jgTreino[hidden],.jgm[hidden]{display:none}.jgm{z-index:2;position:absolute;inset:48px 0 0;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:rgba(5,9,18,.72);text-align:center;padding:16px}.jgm b{font:800 40px/1 "Barlow Condensed",Inter}.jgm button{justify-content:center;text-align:center;min-width:min(100%,270px);min-height:52px}.jgm .pt{font:800 62px/.9 "Barlow Condensed",Inter;color:var(--acc)}.jgq .jgp span[hidden]{display:none}.jgm .jgev{display:flex;align-items:center;justify-content:center;min-width:min(100%,270px);min-height:48px;text-decoration:none;font-weight:700}
 .jgq canvas.on{touch-action:none}.jgl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr));gap:18px;margin-bottom:34px}.jgl a{display:flex;flex-direction:column;border:1px solid var(--line2);border-radius:20px;overflow:hidden;background:var(--card);color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}.jgl a:hover,.jgl a:focus-visible{border-color:var(--acc);transform:translateY(-3px)}.jgl canvas{display:block;width:100%;height:170px}.jgl div{display:flex;flex-direction:column;gap:8px;padding:16px;flex:1}.jgl h3{margin:0;font:800 26px/1 "Barlow Condensed",Inter}.jgl p{margin:0 0 6px}.jgl .btn{margin-top:auto;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:13px;font-weight:700}.jgv{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--acc);font-weight:700;text-decoration:none}.jgv::before{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 0 2px 2px;transform:rotate(45deg)}[dir=rtl] .jgv::before{transform:rotate(225deg)}
 .jgd{display:grid;gap:12px;padding:14px;border-top:1px solid var(--line2)}.jgd[hidden]{display:none}.jgq.fim:has(.jgd) .jgm{justify-content:flex-start;padding-top:26px;background:rgba(5,9,18,.9)}.jgd p{margin:0;line-height:1.45}.jgd .mau{color:#ff8a90}.jxt{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14.5px;color:var(--mute)}.jxt b{color:var(--ink);margin-inline-start:4px}.jxs{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}.jxb{display:flex;flex-wrap:wrap;justify-content:space-between;font-size:14px}.jxb i{flex:0 0 100%;height:7px;border-radius:9px;margin-top:4px;background:linear-gradient(90deg,var(--acc) var(--v),rgba(255,255,255,.12) var(--v))}.jxb.mau i{background:linear-gradient(90deg,#ff6b72 var(--v),rgba(255,255,255,.12) var(--v))}
 .jxo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(46%,140px),1fr));gap:8px}.jxo button{display:flex;flex-direction:column;gap:3px;align-items:center;justify-content:center;min-height:56px;padding:8px;border-radius:13px;background:var(--card2);border:1px solid var(--line2);color:var(--ink);font-size:16px;font-weight:700;line-height:1.2;touch-action:manipulation}.jxo button:not(:disabled):hover{border-color:var(--acc)}.jxo button small{font-size:13.5px;color:var(--acc);font-weight:600}.jxo button:disabled,.jxk button:disabled{opacity:.5}
@@ -451,25 +457,28 @@ const limpa=k=>{k.g.setTransform(k.d,0,0,k.d,0,0);k.g.clearRect(0,0,k.W,k.H);k.g
 function montar(el,x,qual){
  if(!mais||!mais.ok){if(!el.firstChild)el.innerHTML='<div class="empty">A carregar…</div>';cancelAnimationFrame(raf);ativo=false;carrega().then(()=>{mais.ok=1;if(el.isConnected)montar(el,x,location.hash.slice(6))});return}
  if(!document.getElementById('jgCss')){const s=document.createElement('style');s.id='jgCss';s.textContent=css;document.head.append(s)}
- cancelAnimationFrame(raf);ativo=false;const T=x.T,q=JOGOS[qual];
+ cancelAnimationFrame(raf);ativo=false;pausa=false;const T=x.T,q=JOGOS[qual];
+ if(qual==='craque'){const p=e=>{const m=minis(e,T);fundo.decode().then(m.p,()=>{})};if(!fundo.src)fundo.src='/fundo/estadio-m.webp';JogoKit.craque(el,x,p);le(x).then(m=>{if(m&&el.isConnected&&location.hash==='#jogo-craque')JogoKit.craque(el,x,p)});return}
+ le(x);
  if(!fundo.src)fundo.src='/fundo/estadio-m.webp';
- if(!q){el.innerHTML=lista();const l=[...el.querySelectorAll('canvas')].map(cv=>{const k=tela(cv,()=>cv.clientHeight||170,T);return{cv,k,j:JOGOS[cv.dataset.m].cria(k)}});
-  const p=()=>l.forEach(m=>{if(!m.cv.isConnected)return;m.k.mede();limpa(m.k);m.j.pinta()});p();fundo.decode().then(p,()=>{});document.fonts.load('800 40px "Barlow Condensed"').then(p,()=>{});
+ if(!q){el.innerHTML=lista();const{l,p}=minis(el,T);fundo.decode().then(p,()=>{});document.fonts.load('800 40px "Barlow Condensed"').then(p,()=>{});
   const ro=new ResizeObserver(()=>{if(!l[0].cv.isConnected)ro.disconnect();else if(l.some(m=>m.cv.clientWidth!==m.k.W))p()});ro.observe(el);
   el.querySelector('.dias').addEventListener('click',e=>{const b=e.target.closest('[data-jg]');if(!b)return;const s=b.parentNode.scrollLeft;grupo=b.dataset.jg;ro.disconnect();montar(el,x,qual);const d=el.querySelector('.dias');d.scrollLeft=s;d.querySelector('[aria-pressed=true]').focus({preventScroll:true})});return}
  el.innerHTML=pagina(q);
  const $=i=>document.getElementById(i),cv=$('jgC'),k=tela(cv,W=>{const h=q.palco?q.palco(W):q.alt?q.alt(W):q.alto?Math.max(360,Math.min(W*.8,480,innerHeight*.62)):Math.round(Math.max(270,Math.min(W*.68,440)));cv.style.height=h+'px';return h},T);
  const ro=new ResizeObserver(()=>{if(cv.clientWidth!==k.W)k.mede()});ro.observe(cv);
- let id=null;
+ let id=null,vidas=0;
  const placar=()=>{$('jgPts').textContent=k.s.pts;$('jgF').textContent=[0,1,2].map(i=>i<k.s.f?'●':'○').join('')};
  const treme=v=>{try{navigator.vibrate&&navigator.vibrate(v)}catch(e){}};
- k.ponto=n=>{k.s.pts+=n;treme(n>2?[40,40,80]:25);placar()};k.falha=()=>{k.s.f++;treme(90);placar()};
+ k.ponto=n=>{k.s.pts+=n;treme(n>2?[40,40,80]:25);placar()};k.falha=()=>{if(k.s.f===2&&id&&vidas<3&&x.moedas()>0){ativo=false;pausa=true;placar();$('jgF').textContent='●●●';treme(90);ofereceVida();return}k.s.f++;treme(90);placar()};
  const mesa=(h,fim)=>{const m=$('jgM');m.parentNode.classList.toggle('fim',!!fim);m.hidden=!h;m.innerHTML=h||'';$('jgB').hidden=!!h;if($('jgD'))$('jgD').hidden=!!h&&!$('jgD').innerHTML;cv.classList.toggle('on',!h)};
- const botoes='<button type="button" class="btn big" id="jgPaga">Jogar a sério · 1 moeda</button><button type="button" class="ghost" id="jgLivre">Treinar grátis</button>';
+ // Vida extra: à última falha de uma partida a contar, a pessoa escolhe se continua por 1 moeda (até 3 vezes).
+ const ofereceVida=()=>{mesa(`<b>Última falha!</b><span class="pt">${k.s.pts}</span><span class="note">Com a vida extra continuas com os mesmos pontos.</span><button type="button" class="btn big" id="jgVida" disabled>Continuar · 1 moeda</button><button type="button" class="ghost" id="jgAcaba" disabled>Terminar o jogo</button>`);setTimeout(()=>$('jgM')?.querySelectorAll('#jgVida,#jgAcaba').forEach(b=>b.disabled=false),700)};
+ const botoes='<button type="button" class="btn big" id="jgPaga">Jogar a sério · 1 moeda</button><button type="button" class="ghost" id="jgLivre">Treinar grátis</button>'+(EVO.includes(qual)?'<a class="ghost jgev" href="#jogo-craque">Evoluir o craque</a>':'');
  k.painel=()=>{const d=$('jgD');if(!d||!jogo)return;const a=d.contains(document.activeElement)?document.activeElement.dataset.a:'',y=d.querySelector('.jxk')?.scrollLeft;d.innerHTML=jogo.html();if(y)d.querySelector('.jxk').scrollLeft=y;if(a)d.querySelector(`[data-a="${a}"]`)?.focus({preventScroll:true})};
  const jogo=q.cria(k);
  if(q.palco)$('jgD').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&ativo&&!b.disabled)jogo.ato(b.dataset.a)});
- const arranca=i=>{id=i;k.s={pts:0,f:0,rem:0};ativo=true;$('jgTreino').hidden=!!i;placar();mesa('');jogo.comeca();cv.parentNode.scrollIntoView({block:'center',behavior:'smooth'})};
+ const arranca=i=>{id=i;vidas=0;k.s={pts:0,f:0,rem:0};ativo=true;$('jgTreino').hidden=!!i;placar();mesa('');jogo.comeca();cv.parentNode.scrollIntoView({block:'center',behavior:'smooth'})};
  k.fim=async()=>{const f=k.s,i=id;ativo=false;mesa(`<b>Fim do jogo</b><span class="pt">${f.pts}</span><span class="note">${i?'Pontos':'Treino: os pontos não contam para a classificação.'}</span>${botoes}`,1);
   if(i){const{error}=await x.sb.rpc('jogo_acabar',{p_id:i,p_pontos:f.pts,p_remates:f.rem});if(error)x.toast('Não foi possível guardar os pontos');top()}};
  const top=async()=>{const{data,error}=await x.sb.rpc('jogo_top',{p_jogo:qual});const l=$('jgT');if(!l||!cv.isConnected)return;
@@ -483,7 +492,11 @@ function montar(el,x,qual){
  $('jgB').addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(b&&ativo){e.preventDefault();jogo.carrega(b.dataset.k)}});
  $('jgB').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&ativo&&e.detail===0)jogo.carrega(b.dataset.k)});
  $('jgM').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
-  if(b.id==='jgLivre')arranca(null);
+  if(b.id==='jgAcaba'){pausa=false;k.s.f=3;placar();k.fim()}
+  else if(b.id==='jgVida'){b.disabled=true;$('jgAcaba').disabled=true;const{data,error}=await x.sb.rpc('jogo_vida',{p_id:id,p_vidas:vidas});if(!cv.isConnected)return;
+   if(error){x.toast(/not_enough/.test(error.message)?'Não tens moedas suficientes':'Não foi possível comprar');$('jgAcaba').disabled=false;return}
+   vidas=data.vidas;x.gasta(data.coins);pausa=false;ativo=true;placar();mesa('')}
+  else if(b.id==='jgLivre')arranca(null);
   else if(b.id==='jgPaga'){if(!x.S.user){x.login();return}if(x.moedas()<1){x.semMoedas();return}
    b.disabled=true;const{data,error}=await x.sb.rpc('jogo_comecar',{p_jogo:qual});b.disabled=false;
    if(error){x.toast(/not_enough/.test(error.message)?'Não tens moedas suficientes':'Não foi possível começar o jogo');return}
@@ -491,6 +504,6 @@ function montar(el,x,qual){
  mesa(botoes);placar();top();raf=requestAnimationFrame(ciclo);
  Jogo._={jogo,k};
 }
-window.JogoKit={bola,estadio,esc,boneco,lim,ale,vaivem,ceu,circ,linha,caixa,sombra,forca,bolaDe,base,seta,BOLAS,junta};
-window.Jogo={montar,regra,volta,get lista(){return Object.keys(JOGOS)},get ativo(){return ativo}};
+window.JogoKit={bola,estadio,esc,boneco,lim,ale,vaivem,ceu,circ,linha,caixa,sombra,forca,bolaDe,base,seta,BOLAS,junta,N,nv,le,CORES:CAMIS,corId};
+window.Jogo={montar,regra,volta,get lista(){return Object.keys(JOGOS)},get ativo(){return ativo||pausa}};
 })();

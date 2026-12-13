@@ -396,6 +396,54 @@ Escolhas guardadas¦Cambios guardados¦Choix enregistrés¦Choices saved
 Não foi possível guardar as escolhas¦No se han podido guardar los cambios¦Impossible d'enregistrer les choix¦Couldn't save your choices
 Podes escolher até 30 equipas¦Puedes elegir hasta 30 equipos¦Tu peux choisir jusqu'à 30 équipes¦You can choose up to 30 teams
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Juegos de deporte, aventura, cartas y tablero para jugar aquí en la web. Cada partida cuesta 1 moneda y entrenar es gratis.¦Des jeux de sport, d'aventure, de cartes et de plateau à jouer ici sur le site. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Sports, adventure, card and board games to play right here on the site. Each game costs 1 coin and practice is free.
+O meu craque¦Mi crack¦Mon champion¦My star player
+Evolui o teu equipamento e fica mais forte nos jogos.¦Mejora tu equipamiento y sé más fuerte en los juegos.¦Améliore ton équipement et deviens plus fort dans les jeux.¦Upgrade your gear and get stronger in the games.
+Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Mejora las botas, los guantes, el coche y mucho más con tus monedas.¦Améliore les chaussures, les gants, la voiture et bien plus avec tes pièces.¦Upgrade your boots, gloves, car and much more with your coins.
+Entra na tua conta para evoluir o teu craque.¦Entra en tu cuenta para mejorar a tu crack.¦Connecte-toi pour améliorer ton champion.¦Log in to upgrade your star player.
+Evoluir¦Mejorar¦Améliorer¦Upgrade
+Evoluir o craque¦Mejorar a tu crack¦Améliorer ton champion¦Upgrade your player
+Botas¦Botas¦Chaussures¦Boots
+O guarda-redes rival chega a menos bolas nos livres.¦El portero rival llega a menos balones en los tiros libres.¦Le gardien adverse touche moins de ballons sur les coups francs.¦The rival keeper reaches fewer balls on free kicks.
+Luvas¦Guantes¦Gants¦Gloves
+Defendes bolas que passam mais longe das mãos.¦Paras balones que pasan más lejos de las manos.¦Tu arrêtes des ballons qui passent plus loin des mains.¦You save balls that pass further from your hands.
+Bola de basquete¦Balón de baloncesto¦Ballon de basket¦Basketball
+O lançamento perdoa mais os erros de força e de pontaria.¦El tiro perdona más los errores de fuerza y puntería.¦Le tir pardonne mieux les erreurs de force et de visée.¦Your shot forgives more mistakes in power and aim.
+Sapatilhas¦Zapatillas¦Baskets¦Running shoes
+Ficas protegido mais tempo depois de um choque e a velocidade sobe mais devagar.¦Estás protegido más tiempo tras un choque y la velocidad sube más despacio.¦Tu es protégé plus longtemps après un choc et la vitesse monte plus lentement.¦You stay protected longer after a crash and the speed rises more slowly.
+Carro¦Coche¦Voiture¦Car
+Passas em espaços mais apertados e ficas protegido mais tempo depois de um choque.¦Pasas por espacios más estrechos y estás protegido más tiempo tras un choque.¦Tu passes dans des espaces plus étroits et tu es protégé plus longtemps après un choc.¦You fit through tighter gaps and stay protected longer after a crash.
+Mão firme¦Pulso firme¦Main sûre¦Steady hand
+É mais fácil acertar um bloco perfeito.¦Es más fácil acertar un bloque perfecto.¦Il est plus facile de réussir un bloc parfait.¦It is easier to land a perfect block.
+Talento¦Talento¦Talent¦Talent
+Começas a carreira com mais remate, velocidade e técnica.¦Empiezas la carrera con más tiro, velocidad y técnica.¦Tu commences ta carrière avec plus de tir, de vitesse et de technique.¦You start your career with more shooting, pace and technique.
+Começas no ringue com mais força e mais vida.¦Empiezas en el ring con más fuerza y más vida.¦Tu commences sur le ring avec plus de force et de vie.¦You start in the ring with more strength and health.
+Nível¦Nivel¦Niveau¦Level
+Confirmar¦Confirmar¦Confirmer¦Confirm
+No máximo¦Al máximo¦Au maximum¦Maxed out
+Usar¦Usar¦Utiliser¦Use
+A usar¦En uso¦Utilisée¦In use
+As tuas cores¦Tus colores¦Tes couleurs¦Your colours
+Para a camisola e o carro dos jogos 3D.¦Para la camiseta y el coche de los juegos 3D.¦Pour le maillot et la voiture des jeux 3D.¦For the shirt and car in the 3D games.
+Verde¦Verde¦Vert¦Green
+Azul¦Azul¦Bleu¦Blue
+Vermelho¦Rojo¦Rouge¦Red
+Amarelo¦Amarillo¦Jaune¦Yellow
+Roxo¦Morado¦Violet¦Purple
+Branco¦Blanco¦Blanc¦White
+Preto¦Negro¦Noir¦Black
+Dourado¦Dorado¦Doré¦Gold
+O preço é sempre o que vês no botão, sem sorte nem surpresas. O que compras fica na tua conta, vale no treino e nas partidas a sério, e não se troca por moedas nem por dinheiro.¦El precio es siempre el que ves en el botón, sin suerte ni sorpresas. Lo que compras se queda en tu cuenta, vale en el entrenamiento y en las partidas en serio, y no se cambia por monedas ni dinero.¦Le prix est toujours celui affiché sur le bouton, sans hasard ni surprise. Ce que tu achètes reste sur ton compte, compte à l'entraînement et en vraie partie, et ne s'échange ni contre des pièces ni contre de l'argent.¦The price is always the one on the button, with no luck and no surprises. What you buy stays in your account, works in practice and ranked games, and can't be exchanged for coins or money.
+No pacote mais pequeno, 1 moeda custa cerca de 0,10 €.¦En el paquete más pequeño, 1 moneda cuesta unos 0,10 €.¦Dans le plus petit pack, 1 pièce coûte environ 0,10 €.¦In the smallest pack, 1 coin costs about €0.10.
+Não tens moedas suficientes para esta compra.¦No tienes monedas suficientes para esta compra.¦Tu n'as pas assez de pièces pour cet achat.¦You don't have enough coins for this purchase.
+Não foi possível comprar¦No se ha podido comprar¦Achat impossible¦The purchase didn't go through
+Cor nova!¦¡Color nuevo!¦Nouvelle couleur !¦New colour!
+Subiste de nível!¦¡Has subido de nivel!¦Niveau supérieur !¦Level up!
+Última falha!¦¡Último fallo!¦Dernière erreur !¦Last miss!
+Com a vida extra continuas com os mesmos pontos.¦Con la vida extra sigues con los mismos puntos.¦Avec la vie supplémentaire, tu continues avec les mêmes points.¦With the extra life you carry on with the same points.
+Continuar · 1 moeda¦Continuar · 1 moneda¦Continuer · 1 pièce¦Continue · 1 coin
+Terminar o jogo¦Terminar el juego¦Finir la partie¦End the game
+Evolução nos minijogos¦Mejora en los minijuegos¦Amélioration dans les mini-jeux¦Minigame upgrade
+Vida extra¦Vida extra¦Vie supplémentaire¦Extra life
 Jogos em 3D¦Juegos en 3D¦Jeux en 3D¦3D games
 Jogos da moda¦Juegos de moda¦Jeux à la mode¦Trending games
 Livres diretos 3D¦Tiros libres 3D¦Coups francs 3D¦3D free kicks

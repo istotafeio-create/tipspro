@@ -391,6 +391,54 @@ Escolhas guardadas¦Auswahl gespeichert
 Não foi possível guardar as escolhas¦Auswahl konnte nicht gespeichert werden
 Podes escolher até 30 equipas¦Du kannst bis zu 30 Teams wählen
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sport-, Abenteuer-, Karten- und Brettspiele direkt hier auf der Seite. Jedes Spiel kostet 1 Münze, Üben ist kostenlos.
+O meu craque¦Mein Star
+Evolui o teu equipamento e fica mais forte nos jogos.¦Verbessere deine Ausrüstung und werde stärker in den Spielen.
+Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Verbessere Schuhe, Handschuhe, Auto und vieles mehr mit deinen Münzen.
+Entra na tua conta para evoluir o teu craque.¦Melde dich an, um deinen Star zu verbessern.
+Evoluir¦Verbessern
+Evoluir o craque¦Star verbessern
+Botas¦Fußballschuhe
+O guarda-redes rival chega a menos bolas nos livres.¦Der gegnerische Torwart erreicht bei Freistößen weniger Bälle.
+Luvas¦Handschuhe
+Defendes bolas que passam mais longe das mãos.¦Du hältst Bälle, die weiter von den Händen entfernt sind.
+Bola de basquete¦Basketball
+O lançamento perdoa mais os erros de força e de pontaria.¦Der Wurf verzeiht mehr Fehler bei Kraft und Richtung.
+Sapatilhas¦Laufschuhe
+Ficas protegido mais tempo depois de um choque e a velocidade sobe mais devagar.¦Nach einem Zusammenstoß bist du länger geschützt und das Tempo steigt langsamer.
+Carro¦Auto
+Passas em espaços mais apertados e ficas protegido mais tempo depois de um choque.¦Du passt durch engere Lücken und bist nach einem Unfall länger geschützt.
+Mão firme¦Ruhige Hand
+É mais fácil acertar um bloco perfeito.¦Ein perfekter Block gelingt leichter.
+Talento¦Talent
+Começas a carreira com mais remate, velocidade e técnica.¦Du startest die Karriere mit mehr Schuss, Tempo und Technik.
+Começas no ringue com mais força e mais vida.¦Du startest im Ring mit mehr Kraft und Leben.
+Nível¦Stufe
+Confirmar¦Bestätigen
+No máximo¦Maximum
+Usar¦Benutzen
+A usar¦In Gebrauch
+As tuas cores¦Deine Farben
+Para a camisola e o carro dos jogos 3D.¦Für Trikot und Auto in den 3D-Spielen.
+Verde¦Grün
+Azul¦Blau
+Vermelho¦Rot
+Amarelo¦Gelb
+Roxo¦Lila
+Branco¦Weiß
+Preto¦Schwarz
+Dourado¦Gold
+O preço é sempre o que vês no botão, sem sorte nem surpresas. O que compras fica na tua conta, vale no treino e nas partidas a sério, e não se troca por moedas nem por dinheiro.¦Der Preis steht immer auf dem Knopf, ohne Glück und ohne Überraschungen. Gekauftes bleibt in deinem Konto, gilt im Training und in gewerteten Spielen und kann nicht gegen Münzen oder Geld getauscht werden.
+No pacote mais pequeno, 1 moeda custa cerca de 0,10 €.¦Im kleinsten Paket kostet 1 Münze etwa 0,10 €.
+Não tens moedas suficientes para esta compra.¦Du hast nicht genug Münzen für diesen Kauf.
+Não foi possível comprar¦Kauf nicht möglich
+Cor nova!¦Neue Farbe!
+Subiste de nível!¦Stufe aufgestiegen!
+Última falha!¦Letzter Fehler!
+Com a vida extra continuas com os mesmos pontos.¦Mit dem Extraleben machst du mit denselben Punkten weiter.
+Continuar · 1 moeda¦Weiter · 1 Münze
+Terminar o jogo¦Spiel beenden
+Evolução nos minijogos¦Verbesserung in Minispielen
+Vida extra¦Extraleben
 Jogos em 3D¦3D-Spiele
 Jogos da moda¦Angesagte Spiele
 Livres diretos 3D¦Freistöße 3D
