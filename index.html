@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-1038089328883522">
-<script src="/idioma.js?v=12"></script>
+<script src="/idioma.js?v=13"></script>
 <title>Prognósticos de futebol para hoje e amanhã | TipsPro</title>
 <meta name="claude:search" content="TipsPro é uma aplicação web de prognósticos desportivos para futebol, basquetebol, hóquei no gelo e ténis. O utilizador começa com 5 moedas grátis e gasta moedas para desbloquear cada prognóstico, compra pacotes de moedas e consulta o histórico de acertos. Tem um painel de administração para publicar prognósticos e marcar resultados, com visual de bilhete de jogo sobre verde de relvado.">
 <meta name="description" content="Prognósticos de futebol para hoje e amanhã: Liga Portugal, Premier League, LaLiga, Ligue 1 e mais, além da NHL. Novos todos os dias às 8h, com histórico público de resultados.">
@@ -504,12 +504,16 @@ const abreJogo=()=>{const el=$('jogoPage');if(!el)return;const x={S,sb,T,toast,m
 const abrePalpites=()=>{const el=$('palPage');if(!el)return;const x={S,sb,esc,toast,localDay,dayLabel,ordem:LIGA_ORD,games:()=>games,carregado:()=>!!gamesAt,login:()=>loginDlg('signup')};
  if(window.Palpites){Palpites.montar(el,x);return}
  const s=document.createElement('script');s.src='/palpites.js?v=1';s.onload=()=>{const e=$('palPage');if(e)Palpites.montar(e,x)};s.onerror=()=>{s.remove();toast('Não foi possível abrir a página')};document.head.append(s)};
+// Avisos no telemóvel (#avisos): o código está em avisos.js.
+const comAvisos=f=>{if(window.Avisos){f();return}const s=document.createElement('script');s.src='/avisos.js?v=1';s.onload=f;s.onerror=()=>s.remove();document.head.append(s)},avX=()=>({sb,esc,toast});
+const avBar=()=>'<div class="vipbar palbar"><div><b>Avisos no telemóvel</b><small>Sabe quando as tuas equipas jogam e marcam, mesmo com a app fechada. É grátis.</small></div><button class="btn" data-go="avisos">Escolher equipas</button></div>';
 const palBar=()=>'<div class="vipbar palbar"><div><b>Liga de palpites</b><small>Adivinha os resultados das grandes ligas e sobe na classificação. É grátis.</small></div><button class="btn" data-go="palpites">Dar palpites</button></div>';
 const views={
+avisos(){setTimeout(()=>comAvisos(()=>{const e=$('avPage');if(e)Avisos.montar(e,avX())}));return '<section id="avPage" aria-label="Avisos no telemóvel" style="min-height:60vh"></section>'},
 palpites(){setTimeout(abrePalpites);return '<section id="palPage" aria-label="Liga de palpites" style="min-height:60vh"></section>'},
 jogo(){setTimeout(abreJogo);return (location.hash==='#jogo'?palBar():'')+'<section id="jogoPage" aria-label="Minijogos" style="min-height:60vh"></section>'},
 ver(){setTimeout(loadTv);return `<section class="live" id="verPage" aria-label="Ver em direto">${verBox()}</section>${vipBar()}`},
-golopro(){setTimeout(()=>{drawMundo();loadMundo()});return `<section class="live" id="livePage" aria-label="GoloPro, resultados em direto">${directoBox()}</section>${palBar()}<section class="live" id="mundo" aria-label="Todos os países" hidden><h2 class="sec">Todos os países</h2><input type="search" id="paBusca" placeholder="Procurar país, liga ou equipa" aria-label="Procurar país, liga ou equipa" value="${esc(pbusca)}" autocomplete="off"><div class="lgs" id="mundoL"></div></section>${vipBar()}`},
+golopro(){setTimeout(()=>{drawMundo();loadMundo()});return `<section class="live" id="livePage" aria-label="GoloPro, resultados em direto">${directoBox()}</section>${avBar()}${palBar()}<section class="live" id="mundo" aria-label="Todos os países" hidden><h2 class="sec">Todos os países</h2><input type="search" id="paBusca" placeholder="Procurar país, liga ou equipa" aria-label="Procurar país, liga ou equipa" value="${esc(pbusca)}" autocomplete="off"><div class="lgs" id="mundoL"></div></section>${vipBar()}`},
 noticias(){return `<section class="news" id="newsPage" aria-label="Notícias de futebol">${newsPage()}</section>`},
 prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar prognósticos">'+'<div class="skel"></div>'.repeat(6)+'</div>';
  const {live,de,nome,seps}=separa();
@@ -525,7 +529,7 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  <div class="hero-cta">${S.user?'':'<button class="btn big" data-login>Criar conta grátis · 5 moedas</button>'}${isApp?'':'<button class="ghost big dl" data-install><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Descarregar a app</button>'}<a class="ghost big" href="#historico">Ver histórico de acertos</a></div></div>
  <div class="kpis"><div><b>${live.length}</b><small>prognósticos ativos</small></div><div><b>${r.n?r.p+'%':'Novo'}</b><small>${r.n?`acertos em ${r.n} fechados`:'histórico a começar'}</small></div><div><b>${new Set(live.filter(t=>!t.legs?.length).map(t=>t.league)).size}</b><small>ligas hoje</small></div></div>
  </section>
- ${palBar()}
+ ${palBar()}${avBar()}
  <div class="toolbar" id="seps"><h2 class="sec">Escolhe o desporto</h2></div><div class="dias" role="group" aria-label="Desporto">${['todos',...seps].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${k==='todos'?'Todos':nome(k)}<small>${k==='todos'?live.length:de(k).length}</small></button>`).join('')}</div>
  ${filter==='todos'?(top||combo||altas.length?`<section class="sep"><h2 class="sec">Destaques do dia</h2><div class="feat">${[top,combo,...altas].filter(Boolean).map(ticket).join('')}</div></section>`:'')+vipBar()+seps.filter(k=>de(k).length).map(k=>{const l=de(k);return`<section class="sep"><div class="toolbar"><h2 class="sec">${nome(k)}</h2>${l.length>6?`<button class="ghost" data-f="${k}">Ver todos</button>`:''}</div><div class="grid">${l.slice(0,6).map(ticket).join('')}</div></section>`}).join(''):de(filter).length?`<section class="sep"><h2 class="sec">${nome(filter)}</h2>${porDia(de(filter))}</section>${vipBar()}`:`<div class="empty">${filter==='tenis'?'O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.':'Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.'}</div>`}
  <p class="note" style="margin:0 0 22px">Simples 1 moeda · Tip do dia 3 · Combinada: o preço depende dos jogos · Horas do teu país · Modelo estatístico, sem garantia de ganhos · Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.</p>
@@ -607,7 +611,7 @@ document.addEventListener('click',e=>{const n=e.target.closest('#navP'),b=e.targ
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('menuP').hidden){menuP(false);$('navP').focus()}});
 addEventListener('resize',()=>$('menuP').hidden||menuP(false));addEventListener('hashchange',()=>menuP(false));
 const route=()=>{let h=location.hash.slice(1);if(h==='direto')h='golopro';const jg=h;if(/^jogo-/.test(h))h='jogo';if(!views[h])h='prognosticos';$('navAdmin').hidden=!S.profile?.is_admin&&h!=='admin';if(h==='jogo'&&route.jg===jg&&window.Jogo?.ativo&&$('jogoPage')){showCoins();return}if(route.cur&&(route.cur!==h||h==='jogo'&&route.jg!==jg))scrollTo({top:0,behavior:'instant'});
- route.jg=jg;document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+(h==='palpites'?'jogo':h)?'page':'false'));
+ route.jg=jg;document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+(h==='palpites'?'jogo':h==='avisos'?'golopro':h)?'page':'false'));
  $('view').innerHTML=views[h]();showCoins();route.cur=h};
 const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 const dialog=html=>{$('dlgBox').classList.remove('vd');$('dlgBox').innerHTML=html;$('dlg').hidden=false;$('dlgBox').querySelector('input,button')?.focus()};
@@ -693,6 +697,7 @@ route();
 try{startOnline()}catch(e){}
 if(!S.age){$('age').hidden=false;$('ageYes').focus()}
 try{if('serviceWorker' in navigator&&window.top===window&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+try{if(window.Notification&&Notification.permission==='granted'&&/"on":1/.test(localStorage.tpAvisos||''))setTimeout(()=>comAvisos(()=>Avisos.renova(avX())),6000)}catch(e){}
 }
 </script>
 </body>

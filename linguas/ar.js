@@ -363,6 +363,33 @@ Perdeste!¦خسرت!
 Jogadas¦الحركات
 Bola branca!¦الكرة البيضاء!
 Golo do rival!¦هدف للخصم!
+Avisos no telemóvel¦إشعارات الهاتف
+Sabe quando as tuas equipas jogam e marcam, mesmo com a app fechada. É grátis.¦اعرف متى تلعب فرقك ومتى تسجل حتى والتطبيق مغلق. مجانًا.
+Escolher equipas¦اختر الفرق
+Primeiro, põe o TipsPro no ecrã principal¦أولًا، أضف TipsPro إلى الشاشة الرئيسية
+No iPhone, os avisos só funcionam com a app no ecrã principal.¦على iPhone تعمل الإشعارات فقط عندما يكون التطبيق على الشاشة الرئيسية.
+Depois abre o TipsPro pelo ícone novo e volta a esta página para ligar os avisos.¦ثم افتح TipsPro من الأيقونة الجديدة وعد إلى هذه الصفحة لتفعيل الإشعارات.
+Este navegador não recebe avisos. Experimenta no Chrome, no Edge ou no Firefox.¦هذا المتصفح لا يستقبل الإشعارات. جرّب Chrome أو Edge أو Firefox.
+Os avisos do TipsPro estão bloqueados neste aparelho. Autoriza-os nas definições e volta a esta página.¦إشعارات TipsPro محظورة على هذا الجهاز. اسمح بها من الإعدادات ثم عد إلى هذه الصفحة.
+Avisos ligados neste aparelho¦الإشعارات مفعلة على هذا الجهاز
+Podes mudar as equipas quando quiseres. Fica tudo guardado sozinho.¦يمكنك تغيير الفرق متى شئت. يُحفظ كل شيء تلقائيًا.
+Desligar avisos¦إيقاف الإشعارات
+Avisos desligados¦الإشعارات متوقفة
+Escolhe as tuas equipas e carrega no botão. O telemóvel pergunta se autorizas.¦اختر فرقك واضغط الزر. سيطلب الهاتف إذنك.
+Ligar avisos¦تفعيل الإشعارات
+O que queres receber¦ما الذي تريد استلامه
+Prognósticos novos, uma vez por dia¦توقعات جديدة، مرة في اليوم
+Das equipas que escolheres: jogo quase a começar, golos e resultado final. Os golos podem chegar com alguns minutos de atraso.¦للفرق التي تختارها: اقتراب بداية المباراة والأهداف والنتيجة النهائية. قد تتأخر الأهداف بضع دقائق.
+As minhas equipas¦فرقي
+Ainda não escolheste nenhuma equipa.¦لم تختر أي فريق بعد.
+Procurar equipa¦ابحث عن فريق
+A carregar as equipas…¦جارٍ تحميل الفرق…
+Avisos ligados. O primeiro chega dentro de um minuto.¦تم تفعيل الإشعارات. يصل الأول خلال دقيقة.
+Não foi possível ligar os avisos¦تعذر تفعيل الإشعارات
+Não foi possível desligar os avisos¦تعذر إيقاف الإشعارات
+Escolhas guardadas¦تم حفظ الاختيارات
+Não foi possível guardar as escolhas¦تعذر حفظ الاختيارات
+Podes escolher até 30 equipas¦يمكنك اختيار 30 فريقًا كحد أقصى
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦ألعاب رياضية ومغامرات وورق وألواح تلعبها هنا في الموقع. كل لعبة بعملة واحدة والتدريب مجاني.
 Acerta no cesto antes de falhares três vezes.¦سجّل في السلة قبل أن تخطئ ثلاث مرات.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦اضغط مطولًا لزيادة القوة. اترك عندما يشير الخط إلى السلة. كل سلة بنقطتين والمثالية بثلاث نقاط.

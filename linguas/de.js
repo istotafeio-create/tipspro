@@ -363,6 +363,33 @@ Perdeste!¦Verloren!
 Jogadas¦Züge
 Bola branca!¦Weiße Kugel!
 Golo do rival!¦Gegentor!
+Avisos no telemóvel¦Benachrichtigungen aufs Handy
+Sabe quando as tuas equipas jogam e marcam, mesmo com a app fechada. É grátis.¦Erfahre, wann deine Teams spielen und treffen, auch bei geschlossener App. Kostenlos.
+Escolher equipas¦Teams wählen
+Primeiro, põe o TipsPro no ecrã principal¦Füge TipsPro zuerst zum Home-Bildschirm hinzu
+No iPhone, os avisos só funcionam com a app no ecrã principal.¦Auf dem iPhone funktionieren Benachrichtigungen nur mit der App auf dem Home-Bildschirm.
+Depois abre o TipsPro pelo ícone novo e volta a esta página para ligar os avisos.¦Öffne TipsPro dann über das neue Symbol und komm auf diese Seite zurück, um die Benachrichtigungen einzuschalten.
+Este navegador não recebe avisos. Experimenta no Chrome, no Edge ou no Firefox.¦Dieser Browser empfängt keine Benachrichtigungen. Versuch es mit Chrome, Edge oder Firefox.
+Os avisos do TipsPro estão bloqueados neste aparelho. Autoriza-os nas definições e volta a esta página.¦Benachrichtigungen von TipsPro sind auf diesem Gerät blockiert. Erlaube sie in den Einstellungen und komm zurück.
+Avisos ligados neste aparelho¦Benachrichtigungen auf diesem Gerät an
+Podes mudar as equipas quando quiseres. Fica tudo guardado sozinho.¦Du kannst die Teams jederzeit ändern. Alles wird automatisch gespeichert.
+Desligar avisos¦Benachrichtigungen ausschalten
+Avisos desligados¦Benachrichtigungen aus
+Escolhe as tuas equipas e carrega no botão. O telemóvel pergunta se autorizas.¦Wähle deine Teams und tippe auf den Button. Das Handy fragt nach der Erlaubnis.
+Ligar avisos¦Benachrichtigungen einschalten
+O que queres receber¦Was du erhalten möchtest
+Prognósticos novos, uma vez por dia¦Neue Tipps, einmal am Tag
+Das equipas que escolheres: jogo quase a começar, golos e resultado final. Os golos podem chegar com alguns minutos de atraso.¦Für deine Teams: Spiel beginnt gleich, Tore und Endstand. Tore können ein paar Minuten später ankommen.
+As minhas equipas¦Meine Teams
+Ainda não escolheste nenhuma equipa.¦Du hast noch kein Team gewählt.
+Procurar equipa¦Team suchen
+A carregar as equipas…¦Teams werden geladen…
+Avisos ligados. O primeiro chega dentro de um minuto.¦Benachrichtigungen an. Die erste kommt innerhalb einer Minute.
+Não foi possível ligar os avisos¦Benachrichtigungen konnten nicht eingeschaltet werden
+Não foi possível desligar os avisos¦Benachrichtigungen konnten nicht ausgeschaltet werden
+Escolhas guardadas¦Auswahl gespeichert
+Não foi possível guardar as escolhas¦Auswahl konnte nicht gespeichert werden
+Podes escolher até 30 equipas¦Du kannst bis zu 30 Teams wählen
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sport-, Abenteuer-, Karten- und Brettspiele direkt hier auf der Seite. Jedes Spiel kostet 1 Münze, Üben ist kostenlos.
 Acerta no cesto antes de falhares três vezes.¦Triff den Korb, bevor du dreimal danebenwirfst.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Halte gedrückt, um Kraft aufzubauen. Lass los, wenn die Linie zum Korb zeigt. Jeder Korb zählt 2 Punkte, ein perfekter 3.

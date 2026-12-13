@@ -363,6 +363,33 @@ Perdeste!¦Проигрыш!
 Jogadas¦Ходы
 Bola branca!¦Белый шар!
 Golo do rival!¦Гол соперника!
+Avisos no telemóvel¦Уведомления на телефон
+Sabe quando as tuas equipas jogam e marcam, mesmo com a app fechada. É grátis.¦Узнавай, когда твои команды играют и забивают, даже если приложение закрыто. Бесплатно.
+Escolher equipas¦Выбрать команды
+Primeiro, põe o TipsPro no ecrã principal¦Сначала добавь TipsPro на экран «Домой»
+No iPhone, os avisos só funcionam com a app no ecrã principal.¦На iPhone уведомления работают, только если приложение на экране «Домой».
+Depois abre o TipsPro pelo ícone novo e volta a esta página para ligar os avisos.¦Затем открой TipsPro через новый значок и вернись на эту страницу, чтобы включить уведомления.
+Este navegador não recebe avisos. Experimenta no Chrome, no Edge ou no Firefox.¦Этот браузер не принимает уведомления. Попробуй Chrome, Edge или Firefox.
+Os avisos do TipsPro estão bloqueados neste aparelho. Autoriza-os nas definições e volta a esta página.¦Уведомления TipsPro заблокированы на этом устройстве. Разреши их в настройках и вернись на эту страницу.
+Avisos ligados neste aparelho¦Уведомления на этом устройстве включены
+Podes mudar as equipas quando quiseres. Fica tudo guardado sozinho.¦Команды можно менять в любое время. Всё сохраняется само.
+Desligar avisos¦Выключить уведомления
+Avisos desligados¦Уведомления выключены
+Escolhe as tuas equipas e carrega no botão. O telemóvel pergunta se autorizas.¦Выбери команды и нажми кнопку. Телефон спросит разрешение.
+Ligar avisos¦Включить уведомления
+O que queres receber¦Что ты хочешь получать
+Prognósticos novos, uma vez por dia¦Новые прогнозы, раз в день
+Das equipas que escolheres: jogo quase a começar, golos e resultado final. Os golos podem chegar com alguns minutos de atraso.¦По выбранным командам: скорое начало матча, голы и итоговый счёт. Голы могут приходить с опозданием на несколько минут.
+As minhas equipas¦Мои команды
+Ainda não escolheste nenhuma equipa.¦Ты ещё не выбрал команды.
+Procurar equipa¦Найти команду
+A carregar as equipas…¦Загрузка команд…
+Avisos ligados. O primeiro chega dentro de um minuto.¦Уведомления включены. Первое придёт в течение минуты.
+Não foi possível ligar os avisos¦Не удалось включить уведомления
+Não foi possível desligar os avisos¦Не удалось выключить уведомления
+Escolhas guardadas¦Выбор сохранён
+Não foi possível guardar as escolhas¦Не удалось сохранить выбор
+Podes escolher até 30 equipas¦Можно выбрать до 30 команд
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Спортивные, приключенческие, карточные и настольные игры прямо на сайте. Каждая игра стоит 1 монету, тренировка бесплатна.
 Acerta no cesto antes de falhares três vezes.¦Забивай в кольцо, пока не промахнёшься три раза.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Удерживай, чтобы набрать силу. Отпусти, когда линия укажет на кольцо. Каждый бросок — 2 очка, идеальный — 3.

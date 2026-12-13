@@ -363,6 +363,33 @@ Perdeste!¦Verloren!
 Jogadas¦Zetten
 Bola branca!¦Witte bal!
 Golo do rival!¦Tegendoelpunt!
+Avisos no telemóvel¦Meldingen op je telefoon
+Sabe quando as tuas equipas jogam e marcam, mesmo com a app fechada. É grátis.¦Weet wanneer je teams spelen en scoren, ook als de app dicht is. Gratis.
+Escolher equipas¦Teams kiezen
+Primeiro, põe o TipsPro no ecrã principal¦Zet TipsPro eerst op je beginscherm
+No iPhone, os avisos só funcionam com a app no ecrã principal.¦Op de iPhone werken meldingen alleen met de app op het beginscherm.
+Depois abre o TipsPro pelo ícone novo e volta a esta página para ligar os avisos.¦Open TipsPro daarna via het nieuwe icoon en kom terug naar deze pagina om meldingen aan te zetten.
+Este navegador não recebe avisos. Experimenta no Chrome, no Edge ou no Firefox.¦Deze browser kan geen meldingen ontvangen. Probeer Chrome, Edge of Firefox.
+Os avisos do TipsPro estão bloqueados neste aparelho. Autoriza-os nas definições e volta a esta página.¦Meldingen van TipsPro zijn op dit apparaat geblokkeerd. Sta ze toe in de instellingen en kom terug naar deze pagina.
+Avisos ligados neste aparelho¦Meldingen staan aan op dit apparaat
+Podes mudar as equipas quando quiseres. Fica tudo guardado sozinho.¦Je kunt je teams altijd wijzigen. Alles wordt vanzelf opgeslagen.
+Desligar avisos¦Meldingen uitzetten
+Avisos desligados¦Meldingen staan uit
+Escolhe as tuas equipas e carrega no botão. O telemóvel pergunta se autorizas.¦Kies je teams en tik op de knop. Je telefoon vraagt om toestemming.
+Ligar avisos¦Meldingen aanzetten
+O que queres receber¦Wat je wilt ontvangen
+Prognósticos novos, uma vez por dia¦Nieuwe tips, één keer per dag
+Das equipas que escolheres: jogo quase a começar, golos e resultado final. Os golos podem chegar com alguns minutos de atraso.¦Voor de teams die je kiest: wedstrijd begint bijna, doelpunten en eindstand. Doelpunten kunnen een paar minuten later komen.
+As minhas equipas¦Mijn teams
+Ainda não escolheste nenhuma equipa.¦Je hebt nog geen team gekozen.
+Procurar equipa¦Team zoeken
+A carregar as equipas…¦Teams laden…
+Avisos ligados. O primeiro chega dentro de um minuto.¦Meldingen aan. De eerste komt binnen een minuut.
+Não foi possível ligar os avisos¦Meldingen aanzetten is niet gelukt
+Não foi possível desligar os avisos¦Meldingen uitzetten is niet gelukt
+Escolhas guardadas¦Keuzes opgeslagen
+Não foi possível guardar as escolhas¦Keuzes opslaan is niet gelukt
+Podes escolher até 30 equipas¦Je kunt maximaal 30 teams kiezen
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sport-, avonturen-, kaart- en bordspellen om hier op de site te spelen. Elk spel kost 1 munt en oefenen is gratis.
 Acerta no cesto antes de falhares três vezes.¦Scoor voordat je drie keer mist.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Houd ingedrukt voor meer kracht. Laat los als de lijn naar de ring wijst. Elke score is 2 punten waard en een perfecte 3.

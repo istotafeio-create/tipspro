@@ -363,6 +363,33 @@ Perdeste!¦Hai perso!
 Jogadas¦Mosse
 Bola branca!¦Palla bianca!
 Golo do rival!¦Gol del rivale!
+Avisos no telemóvel¦Notifiche sul telefono
+Sabe quando as tuas equipas jogam e marcam, mesmo com a app fechada. É grátis.¦Scopri quando le tue squadre giocano e segnano, anche con l'app chiusa. È gratis.
+Escolher equipas¦Scegli le squadre
+Primeiro, põe o TipsPro no ecrã principal¦Prima aggiungi TipsPro alla schermata Home
+No iPhone, os avisos só funcionam com a app no ecrã principal.¦Su iPhone le notifiche funzionano solo con l'app nella schermata Home.
+Depois abre o TipsPro pelo ícone novo e volta a esta página para ligar os avisos.¦Poi apri TipsPro dalla nuova icona e torna su questa pagina per attivare le notifiche.
+Este navegador não recebe avisos. Experimenta no Chrome, no Edge ou no Firefox.¦Questo browser non riceve notifiche. Prova con Chrome, Edge o Firefox.
+Os avisos do TipsPro estão bloqueados neste aparelho. Autoriza-os nas definições e volta a esta página.¦Le notifiche di TipsPro sono bloccate su questo dispositivo. Autorizzale nelle impostazioni e torna su questa pagina.
+Avisos ligados neste aparelho¦Notifiche attive su questo dispositivo
+Podes mudar as equipas quando quiseres. Fica tudo guardado sozinho.¦Puoi cambiare le squadre quando vuoi. Si salva tutto da solo.
+Desligar avisos¦Disattiva le notifiche
+Avisos desligados¦Notifiche disattivate
+Escolhe as tuas equipas e carrega no botão. O telemóvel pergunta se autorizas.¦Scegli le tue squadre e premi il pulsante. Il telefono ti chiederà il permesso.
+Ligar avisos¦Attiva le notifiche
+O que queres receber¦Cosa vuoi ricevere
+Prognósticos novos, uma vez por dia¦Nuovi pronostici, una volta al giorno
+Das equipas que escolheres: jogo quase a começar, golos e resultado final. Os golos podem chegar com alguns minutos de atraso.¦Per le squadre che scegli: partita in arrivo, gol e risultato finale. I gol possono arrivare con qualche minuto di ritardo.
+As minhas equipas¦Le mie squadre
+Ainda não escolheste nenhuma equipa.¦Non hai ancora scelto nessuna squadra.
+Procurar equipa¦Cerca squadra
+A carregar as equipas…¦Caricamento squadre…
+Avisos ligados. O primeiro chega dentro de um minuto.¦Notifiche attivate. La prima arriva entro un minuto.
+Não foi possível ligar os avisos¦Impossibile attivare le notifiche
+Não foi possível desligar os avisos¦Impossibile disattivare le notifiche
+Escolhas guardadas¦Scelte salvate
+Não foi possível guardar as escolhas¦Impossibile salvare le scelte
+Podes escolher até 30 equipas¦Puoi scegliere fino a 30 squadre
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Giochi di sport, avventura, carte e tavolo da giocare qui sul sito. Ogni partita costa 1 moneta e l'allenamento è gratis.
 Acerta no cesto antes de falhares três vezes.¦Fai canestro prima di sbagliare tre volte.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Tieni premuto per dare forza. Lascia quando la linea punta al canestro. Ogni canestro vale 2 punti e uno perfetto 3.

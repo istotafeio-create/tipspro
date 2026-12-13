@@ -368,6 +368,33 @@ Perdeste!¦¡Has perdido!¦Perdu !¦You lost!
 Jogadas¦Jugadas¦Coups¦Moves
 Bola branca!¦¡Bola blanca!¦Bille blanche !¦White ball!
 Golo do rival!¦¡Gol del rival!¦But adverse !¦Rival scores!
+Avisos no telemóvel¦Avisos en el móvil¦Notifications sur le téléphone¦Phone notifications
+Sabe quando as tuas equipas jogam e marcam, mesmo com a app fechada. É grátis.¦Entérate cuando tus equipos juegan y marcan, incluso con la app cerrada. Es gratis.¦Sache quand tes équipes jouent et marquent, même avec l'app fermée. C'est gratuit.¦Know when your teams play and score, even with the app closed. It's free.
+Escolher equipas¦Elegir equipos¦Choisir mes équipes¦Choose teams
+Primeiro, põe o TipsPro no ecrã principal¦Primero, pon TipsPro en la pantalla de inicio¦D'abord, ajoute TipsPro à l'écran d'accueil¦First, add TipsPro to your home screen
+No iPhone, os avisos só funcionam com a app no ecrã principal.¦En el iPhone, los avisos solo funcionan con la app en la pantalla de inicio.¦Sur iPhone, les notifications marchent seulement avec l'app sur l'écran d'accueil.¦On iPhone, notifications only work with the app on the home screen.
+Depois abre o TipsPro pelo ícone novo e volta a esta página para ligar os avisos.¦Después abre TipsPro con el icono nuevo y vuelve a esta página para activar los avisos.¦Ensuite, ouvre TipsPro avec la nouvelle icône et reviens sur cette page pour activer les notifications.¦Then open TipsPro from the new icon and come back to this page to turn on notifications.
+Este navegador não recebe avisos. Experimenta no Chrome, no Edge ou no Firefox.¦Este navegador no recibe avisos. Prueba con Chrome, Edge o Firefox.¦Ce navigateur ne reçoit pas de notifications. Essaie avec Chrome, Edge ou Firefox.¦This browser can't receive notifications. Try Chrome, Edge or Firefox.
+Os avisos do TipsPro estão bloqueados neste aparelho. Autoriza-os nas definições e volta a esta página.¦Los avisos de TipsPro están bloqueados en este dispositivo. Permítelos en los ajustes y vuelve a esta página.¦Les notifications de TipsPro sont bloquées sur cet appareil. Autorise-les dans les réglages et reviens sur cette page.¦TipsPro notifications are blocked on this device. Allow them in the settings and come back to this page.
+Avisos ligados neste aparelho¦Avisos activados en este dispositivo¦Notifications activées sur cet appareil¦Notifications are on for this device
+Podes mudar as equipas quando quiseres. Fica tudo guardado sozinho.¦Puedes cambiar los equipos cuando quieras. Todo se guarda solo.¦Tu peux changer les équipes quand tu veux. Tout s'enregistre tout seul.¦You can change your teams any time. Everything saves by itself.
+Desligar avisos¦Desactivar avisos¦Désactiver les notifications¦Turn off notifications
+Avisos desligados¦Avisos desactivados¦Notifications désactivées¦Notifications are off
+Escolhe as tuas equipas e carrega no botão. O telemóvel pergunta se autorizas.¦Elige tus equipos y pulsa el botón. El móvil te pedirá permiso.¦Choisis tes équipes et appuie sur le bouton. Le téléphone te demandera l'autorisation.¦Choose your teams and tap the button. Your phone will ask for permission.
+Ligar avisos¦Activar avisos¦Activer les notifications¦Turn on notifications
+O que queres receber¦Qué quieres recibir¦Ce que tu veux recevoir¦What you want to receive
+Prognósticos novos, uma vez por dia¦Pronósticos nuevos, una vez al día¦Nouveaux pronostics, une fois par jour¦New tips, once a day
+Das equipas que escolheres: jogo quase a começar, golos e resultado final. Os golos podem chegar com alguns minutos de atraso.¦De los equipos que elijas: partido a punto de empezar, goles y resultado final. Los goles pueden llegar con unos minutos de retraso.¦Pour tes équipes : match sur le point de commencer, buts et score final. Les buts peuvent arriver avec quelques minutes de retard.¦For the teams you choose: match about to start, goals and final score. Goals may arrive a few minutes late.
+As minhas equipas¦Mis equipos¦Mes équipes¦My teams
+Ainda não escolheste nenhuma equipa.¦Todavía no has elegido ningún equipo.¦Tu n'as pas encore choisi d'équipe.¦You haven't chosen any team yet.
+Procurar equipa¦Buscar equipo¦Chercher une équipe¦Search for a team
+A carregar as equipas…¦Cargando los equipos…¦Chargement des équipes…¦Loading teams…
+Avisos ligados. O primeiro chega dentro de um minuto.¦Avisos activados. El primero llega en un minuto.¦Notifications activées. La première arrive d'ici une minute.¦Notifications on. The first one arrives within a minute.
+Não foi possível ligar os avisos¦No se han podido activar los avisos¦Impossible d'activer les notifications¦Couldn't turn on notifications
+Não foi possível desligar os avisos¦No se han podido desactivar los avisos¦Impossible de désactiver les notifications¦Couldn't turn off notifications
+Escolhas guardadas¦Cambios guardados¦Choix enregistrés¦Choices saved
+Não foi possível guardar as escolhas¦No se han podido guardar los cambios¦Impossible d'enregistrer les choix¦Couldn't save your choices
+Podes escolher até 30 equipas¦Puedes elegir hasta 30 equipos¦Tu peux choisir jusqu'à 30 équipes¦You can choose up to 30 teams
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Juegos de deporte, aventura, cartas y tablero para jugar aquí en la web. Cada partida cuesta 1 moneda y entrenar es gratis.¦Des jeux de sport, d'aventure, de cartes et de plateau à jouer ici sur le site. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Sports, adventure, card and board games to play right here on the site. Each game costs 1 coin and practice is free.
 Acerta no cesto antes de falhares três vezes.¦Encesta antes de fallar tres veces.¦Marque des paniers avant de rater trois fois.¦Score baskets before you miss three times.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Mantén pulsado para dar fuerza. Suelta cuando la línea apunte al aro. Cada canasta vale 2 puntos y una perfecta vale 3.¦Reste appuyé pour doser la force. Relâche quand la ligne vise le panier. Chaque panier vaut 2 points et un parfait en vaut 3.¦Press and hold to build power. Release when the line points at the hoop. Each basket is worth 2 points and a perfect one 3.

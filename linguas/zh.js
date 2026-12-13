@@ -363,6 +363,33 @@ Perdeste!¦你输了！
 Jogadas¦步数
 Bola branca!¦白球落袋！
 Golo do rival!¦对手进球！
+Avisos no telemóvel¦手机通知
+Sabe quando as tuas equipas jogam e marcam, mesmo com a app fechada. É grátis.¦即使关闭应用，也能知道你的球队何时比赛和进球。免费。
+Escolher equipas¦选择球队
+Primeiro, põe o TipsPro no ecrã principal¦先把 TipsPro 添加到主屏幕
+No iPhone, os avisos só funcionam com a app no ecrã principal.¦在 iPhone 上，只有把应用添加到主屏幕后才能收到通知。
+Depois abre o TipsPro pelo ícone novo e volta a esta página para ligar os avisos.¦然后通过新图标打开 TipsPro，回到本页开启通知。
+Este navegador não recebe avisos. Experimenta no Chrome, no Edge ou no Firefox.¦此浏览器无法接收通知。请尝试 Chrome、Edge 或 Firefox。
+Os avisos do TipsPro estão bloqueados neste aparelho. Autoriza-os nas definições e volta a esta página.¦此设备已屏蔽 TipsPro 的通知。请在设置中允许后返回本页。
+Avisos ligados neste aparelho¦此设备已开启通知
+Podes mudar as equipas quando quiseres. Fica tudo guardado sozinho.¦你可以随时更改球队，一切自动保存。
+Desligar avisos¦关闭通知
+Avisos desligados¦通知已关闭
+Escolhe as tuas equipas e carrega no botão. O telemóvel pergunta se autorizas.¦选择你的球队并点击按钮。手机会请求授权。
+Ligar avisos¦开启通知
+O que queres receber¦你想接收的内容
+Prognósticos novos, uma vez por dia¦新预测，每天一次
+Das equipas que escolheres: jogo quase a começar, golos e resultado final. Os golos podem chegar com alguns minutos de atraso.¦你选择的球队：即将开赛、进球和最终比分。进球通知可能会延迟几分钟。
+As minhas equipas¦我的球队
+Ainda não escolheste nenhuma equipa.¦你还没有选择球队。
+Procurar equipa¦搜索球队
+A carregar as equipas…¦正在加载球队…
+Avisos ligados. O primeiro chega dentro de um minuto.¦通知已开启。第一条将在一分钟内送达。
+Não foi possível ligar os avisos¦无法开启通知
+Não foi possível desligar os avisos¦无法关闭通知
+Escolhas guardadas¦已保存选择
+Não foi possível guardar as escolhas¦无法保存选择
+Podes escolher até 30 equipas¦最多可选 30 支球队
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦体育、冒险、纸牌和棋盘游戏，就在本站畅玩。每局 1 枚金币，练习免费。
 Acerta no cesto antes de falhares três vezes.¦在失误三次之前投篮命中。
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦按住蓄力，当线条对准篮筐时松开。每次命中得 2 分，完美命中得 3 分。

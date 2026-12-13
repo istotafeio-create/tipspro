@@ -363,6 +363,33 @@ Perdeste!¦Kaybettin!
 Jogadas¦Hamle
 Bola branca!¦Beyaz top!
 Golo do rival!¦Rakip gol attı!
+Avisos no telemóvel¦Telefon bildirimleri
+Sabe quando as tuas equipas jogam e marcam, mesmo com a app fechada. É grátis.¦Takımların oynadığında ve gol attığında, uygulama kapalıyken bile haberin olsun. Ücretsiz.
+Escolher equipas¦Takımları seç
+Primeiro, põe o TipsPro no ecrã principal¦Önce TipsPro'yu ana ekrana ekle
+No iPhone, os avisos só funcionam com a app no ecrã principal.¦iPhone'da bildirimler yalnızca uygulama ana ekrandayken çalışır.
+Depois abre o TipsPro pelo ícone novo e volta a esta página para ligar os avisos.¦Sonra TipsPro'yu yeni simgeden aç ve bildirimleri açmak için bu sayfaya dön.
+Este navegador não recebe avisos. Experimenta no Chrome, no Edge ou no Firefox.¦Bu tarayıcı bildirim alamıyor. Chrome, Edge veya Firefox'u dene.
+Os avisos do TipsPro estão bloqueados neste aparelho. Autoriza-os nas definições e volta a esta página.¦TipsPro bildirimleri bu cihazda engellenmiş. Ayarlardan izin ver ve bu sayfaya dön.
+Avisos ligados neste aparelho¦Bu cihazda bildirimler açık
+Podes mudar as equipas quando quiseres. Fica tudo guardado sozinho.¦Takımlarını istediğin zaman değiştirebilirsin. Her şey kendiliğinden kaydedilir.
+Desligar avisos¦Bildirimleri kapat
+Avisos desligados¦Bildirimler kapalı
+Escolhe as tuas equipas e carrega no botão. O telemóvel pergunta se autorizas.¦Takımlarını seç ve düğmeye bas. Telefon izin isteyecek.
+Ligar avisos¦Bildirimleri aç
+O que queres receber¦Ne almak istiyorsun
+Prognósticos novos, uma vez por dia¦Yeni tahminler, günde bir kez
+Das equipas que escolheres: jogo quase a começar, golos e resultado final. Os golos podem chegar com alguns minutos de atraso.¦Seçtiğin takımlar için: maç başlamak üzere, goller ve maç sonucu. Goller birkaç dakika gecikebilir.
+As minhas equipas¦Takımlarım
+Ainda não escolheste nenhuma equipa.¦Henüz takım seçmedin.
+Procurar equipa¦Takım ara
+A carregar as equipas…¦Takımlar yükleniyor…
+Avisos ligados. O primeiro chega dentro de um minuto.¦Bildirimler açık. İlki bir dakika içinde gelir.
+Não foi possível ligar os avisos¦Bildirimler açılamadı
+Não foi possível desligar os avisos¦Bildirimler kapatılamadı
+Escolhas guardadas¦Seçimler kaydedildi
+Não foi possível guardar as escolhas¦Seçimler kaydedilemedi
+Podes escolher até 30 equipas¦En fazla 30 takım seçebilirsin
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sitede oynayabileceğin spor, macera, kart ve masa oyunları. Her oyun 1 jeton, antrenman ücretsiz.
 Acerta no cesto antes de falhares três vezes.¦Üç kez kaçırmadan basket at.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Güç için basılı tut. Çizgi potayı gösterince bırak. Her basket 2 puan, mükemmel atış 3 puan.

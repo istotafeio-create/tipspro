@@ -363,6 +363,33 @@ Perdeste!¦Ai pierdut!
 Jogadas¦Mutări
 Bola branca!¦Bila albă!
 Golo do rival!¦Gol al adversarului!
+Avisos no telemóvel¦Notificări pe telefon
+Sabe quando as tuas equipas jogam e marcam, mesmo com a app fechada. É grátis.¦Află când joacă și marchează echipele tale, chiar și cu aplicația închisă. Este gratuit.
+Escolher equipas¦Alege echipele
+Primeiro, põe o TipsPro no ecrã principal¦Mai întâi, adaugă TipsPro pe ecranul principal
+No iPhone, os avisos só funcionam com a app no ecrã principal.¦Pe iPhone, notificările funcționează doar cu aplicația pe ecranul principal.
+Depois abre o TipsPro pelo ícone novo e volta a esta página para ligar os avisos.¦Apoi deschide TipsPro din pictograma nouă și revino pe această pagină ca să activezi notificările.
+Este navegador não recebe avisos. Experimenta no Chrome, no Edge ou no Firefox.¦Acest browser nu primește notificări. Încearcă în Chrome, Edge sau Firefox.
+Os avisos do TipsPro estão bloqueados neste aparelho. Autoriza-os nas definições e volta a esta página.¦Notificările TipsPro sunt blocate pe acest dispozitiv. Permite-le din setări și revino pe această pagină.
+Avisos ligados neste aparelho¦Notificări activate pe acest dispozitiv
+Podes mudar as equipas quando quiseres. Fica tudo guardado sozinho.¦Poți schimba echipele oricând. Totul se salvează singur.
+Desligar avisos¦Dezactivează notificările
+Avisos desligados¦Notificări dezactivate
+Escolhe as tuas equipas e carrega no botão. O telemóvel pergunta se autorizas.¦Alege echipele și apasă butonul. Telefonul îți va cere permisiunea.
+Ligar avisos¦Activează notificările
+O que queres receber¦Ce vrei să primești
+Prognósticos novos, uma vez por dia¦Pronosticuri noi, o dată pe zi
+Das equipas que escolheres: jogo quase a começar, golos e resultado final. Os golos podem chegar com alguns minutos de atraso.¦Pentru echipele alese: meciul e pe cale să înceapă, goluri și scor final. Golurile pot ajunge cu câteva minute întârziere.
+As minhas equipas¦Echipele mele
+Ainda não escolheste nenhuma equipa.¦Nu ai ales încă nicio echipă.
+Procurar equipa¦Caută echipa
+A carregar as equipas…¦Se încarcă echipele…
+Avisos ligados. O primeiro chega dentro de um minuto.¦Notificări activate. Prima ajunge într-un minut.
+Não foi possível ligar os avisos¦Notificările nu au putut fi activate
+Não foi possível desligar os avisos¦Notificările nu au putut fi dezactivate
+Escolhas guardadas¦Alegeri salvate
+Não foi possível guardar as escolhas¦Alegerile nu au putut fi salvate
+Podes escolher até 30 equipas¦Poți alege până la 30 de echipe
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Jocuri de sport, aventură, cărți și tablă chiar aici pe site. Fiecare joc costă 1 monedă, iar antrenamentul este gratuit.
 Acerta no cesto antes de falhares três vezes.¦Înscrie la coș înainte să ratezi de trei ori.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Ține apăsat pentru forță. Eliberează când linia arată spre coș. Fiecare coș valorează 2 puncte, iar unul perfect 3.

@@ -363,6 +363,33 @@ Perdeste!¦Przegrana!
 Jogadas¦Ruchy
 Bola branca!¦Biała bila!
 Golo do rival!¦Gol rywala!
+Avisos no telemóvel¦Powiadomienia na telefon
+Sabe quando as tuas equipas jogam e marcam, mesmo com a app fechada. É grátis.¦Dowiedz się, kiedy Twoje drużyny grają i strzelają, nawet przy zamkniętej aplikacji. Za darmo.
+Escolher equipas¦Wybierz drużyny
+Primeiro, põe o TipsPro no ecrã principal¦Najpierw dodaj TipsPro do ekranu głównego
+No iPhone, os avisos só funcionam com a app no ecrã principal.¦Na iPhonie powiadomienia działają tylko z aplikacją na ekranie głównym.
+Depois abre o TipsPro pelo ícone novo e volta a esta página para ligar os avisos.¦Potem otwórz TipsPro nową ikoną i wróć na tę stronę, aby włączyć powiadomienia.
+Este navegador não recebe avisos. Experimenta no Chrome, no Edge ou no Firefox.¦Ta przeglądarka nie obsługuje powiadomień. Spróbuj w Chrome, Edge lub Firefoksie.
+Os avisos do TipsPro estão bloqueados neste aparelho. Autoriza-os nas definições e volta a esta página.¦Powiadomienia TipsPro są zablokowane na tym urządzeniu. Zezwól na nie w ustawieniach i wróć na tę stronę.
+Avisos ligados neste aparelho¦Powiadomienia włączone na tym urządzeniu
+Podes mudar as equipas quando quiseres. Fica tudo guardado sozinho.¦Możesz zmieniać drużyny, kiedy chcesz. Wszystko zapisuje się samo.
+Desligar avisos¦Wyłącz powiadomienia
+Avisos desligados¦Powiadomienia wyłączone
+Escolhe as tuas equipas e carrega no botão. O telemóvel pergunta se autorizas.¦Wybierz drużyny i naciśnij przycisk. Telefon zapyta o zgodę.
+Ligar avisos¦Włącz powiadomienia
+O que queres receber¦Co chcesz otrzymywać
+Prognósticos novos, uma vez por dia¦Nowe typy, raz dziennie
+Das equipas que escolheres: jogo quase a começar, golos e resultado final. Os golos podem chegar com alguns minutos de atraso.¦Dla wybranych drużyn: mecz zaraz się zacznie, gole i wynik końcowy. Gole mogą przyjść z kilkuminutowym opóźnieniem.
+As minhas equipas¦Moje drużyny
+Ainda não escolheste nenhuma equipa.¦Nie wybrano jeszcze żadnej drużyny.
+Procurar equipa¦Szukaj drużyny
+A carregar as equipas…¦Ładowanie drużyn…
+Avisos ligados. O primeiro chega dentro de um minuto.¦Powiadomienia włączone. Pierwsze przyjdzie w ciągu minuty.
+Não foi possível ligar os avisos¦Nie udało się włączyć powiadomień
+Não foi possível desligar os avisos¦Nie udało się wyłączyć powiadomień
+Escolhas guardadas¦Zapisano wybór
+Não foi possível guardar as escolhas¦Nie udało się zapisać wyboru
+Podes escolher até 30 equipas¦Możesz wybrać do 30 drużyn
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Gry sportowe, przygodowe, karciane i planszowe tutaj na stronie. Każda gra kosztuje 1 monetę, a trening jest darmowy.
 Acerta no cesto antes de falhares três vezes.¦Trafiaj do kosza, zanim spudłujesz trzy razy.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Przytrzymaj, aby nabrać siły. Puść, gdy linia wskazuje kosz. Każdy kosz to 2 punkty, a idealny 3.
