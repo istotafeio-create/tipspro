@@ -486,7 +486,7 @@ prognosticos(){if(S.loading)return '<div class="grid" aria-label="A carregar pro
  const day0=localDay(new Date(Date.now()-8*3600e3));
  const live=S.tips.filter(t=>t.status==='pendente'&&localDay(new Date(t.date))>=day0);
  const up=live.filter(t=>filter==='todos'||t.sport===filter).sort((a,b)=>a.date.localeCompare(b.date));
- const r=calc(S.tips),top=live.find(t=>t.type==='dia'),combo=live.find(t=>t.legs?.length&&!t.odds?.total),altas=live.filter(t=>t.odds?.total).sort((a,b)=>a.odds.total-b.odds.total).filter((t,i,l)=>l.findIndex(x=>x.league===t.league)===i);
+ const r=calc(S.tips),top=live.find(t=>t.type==='dia'),combo=live.find(t=>t.legs?.length&&!t.odds?.total),comecou=t=>+(new Date(t.date)<Date.now()),altas=live.filter(t=>t.odds?.total).sort((a,b)=>comecou(a)-comecou(b)||new Date(a.date)-new Date(b.date)).filter((t,i,l)=>l.findIndex(x=>x.league===t.league)===i).sort((a,b)=>a.odds.total-b.odds.total);
  const groups=[];for(const t of up){const k=localDay(new Date(t.date));let g=groups.find(x=>x.k===k);if(!g)groups.push(g={k,items:[]});g.items.push(t)}
  return `<a class="tgbar" href="https://t.me/tipsprobet_app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M21.9 4.3 18.7 19.6c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.3l-4.8-1.5c-1-.3-1-1 .2-1.5l18.9-7.3c.9-.3 1.6.2 1.4 1.3z" fill="#fff"/></svg><span>Canal grátis no Telegram<small>Os jogos do dia no teu telemóvel</small></span><b>Juntar-me</b></a>
  <section class="hero">
