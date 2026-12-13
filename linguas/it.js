@@ -230,6 +230,28 @@ Perfeito!¦Perfetto!
 Falhou!¦Mancato!
 Cedo demais!¦Troppo presto!
 Tarde demais!¦Troppo tardi!
+Liga de palpites¦Lega dei pronostici
+Adivinha os resultados das grandes ligas e sobe na classificação. É grátis.¦Indovina i risultati dei grandi campionati e scala la classifica. È gratis.
+Dar palpites¦Fai i pronostici
+Guardar palpite¦Salva pronostico
+Mudar palpite¦Cambia pronostico
+Palpite guardado¦Pronostico salvato
+Menos um golo¦Un gol in meno
+Mais um golo¦Un gol in più
+Os meus palpites¦I miei pronostici
+O teu palpite¦Il tuo pronostico
+À espera¦In attesa
+Os teus pontos esta semana¦I tuoi punti questa settimana
+O teu lugar¦La tua posizione
+Ainda ninguém tem pontos esta semana.¦Nessuno ha ancora punti questa settimana.
+Acertar no resultado certo vale 3 pontos. Acertar só em quem ganha, ou no empate, vale 1 ponto.¦Il risultato esatto vale 3 punti. Indovinare solo chi vince, o il pareggio, vale 1 punto.
+Podes mudar o teu palpite até à hora do jogo.¦Puoi cambiare il tuo pronostico fino all'inizio della partita.
+Conta o resultado no fim do jogo, com prolongamento mas sem os penáltis.¦Conta il risultato a fine partita, supplementari compresi ma senza i rigori.
+É só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦È solo per divertimento: non dà monete né premi. La classifica riparte ogni lunedì.
+Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Ora non ci sono partite da pronosticare. Le prossime appariranno qui da sole.
+Este jogo já começou¦Questa partita è già iniziata
+Não foi possível guardar o palpite¦Impossibile salvare il pronostico
+Não foi possível abrir a página¦Impossibile aprire la pagina
 Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Venti giochi sportivi da giocare qui sul sito. Ogni partita costa 1 moneta e l'allenamento è gratis.
 Acerta no cesto antes de falhares três vezes.¦Fai canestro prima di sbagliare tre volte.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Tieni premuto per dare forza. Lascia quando la linea punta al canestro. Ogni canestro vale 2 punti e uno perfetto 3.

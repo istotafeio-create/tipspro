@@ -230,6 +230,28 @@ Perfeito!¦ممتاز!
 Falhou!¦أخطأت!
 Cedo demais!¦مبكر جدًا!
 Tarde demais!¦متأخر جدًا!
+Liga de palpites¦دوري التوقعات
+Adivinha os resultados das grandes ligas e sobe na classificação. É grátis.¦خمّن نتائج الدوريات الكبرى واصعد في الترتيب. مجانًا.
+Dar palpites¦ابدأ التوقع
+Guardar palpite¦احفظ التوقع
+Mudar palpite¦غيّر التوقع
+Palpite guardado¦تم حفظ التوقع
+Menos um golo¦هدف أقل
+Mais um golo¦هدف إضافي
+Os meus palpites¦توقعاتي
+O teu palpite¦توقعك
+À espera¦قيد الانتظار
+Os teus pontos esta semana¦نقاطك هذا الأسبوع
+O teu lugar¦مركزك
+Ainda ninguém tem pontos esta semana.¦لا أحد لديه نقاط هذا الأسبوع بعد.
+Acertar no resultado certo vale 3 pontos. Acertar só em quem ganha, ou no empate, vale 1 ponto.¦النتيجة الصحيحة تمامًا بثلاث نقاط. معرفة الفائز فقط أو التعادل بنقطة واحدة.
+Podes mudar o teu palpite até à hora do jogo.¦يمكنك تغيير توقعك حتى موعد المباراة.
+Conta o resultado no fim do jogo, com prolongamento mas sem os penáltis.¦تُحسب النتيجة عند نهاية المباراة، مع الوقت الإضافي ودون ركلات الترجيح.
+É só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦للمتعة فقط: لا عملات ولا جوائز. يبدأ الترتيب من جديد كل يوم اثنين.
+Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦لا توجد الآن مباريات للتوقع. ستظهر المباريات القادمة هنا تلقائيًا.
+Este jogo já começou¦بدأت هذه المباراة بالفعل
+Não foi possível guardar o palpite¦تعذر حفظ التوقع
+Não foi possível abrir a página¦تعذر فتح الصفحة
 Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦عشرون لعبة رياضية تلعبها هنا في الموقع. كل لعبة تكلف عملة واحدة والتدريب مجاني.
 Acerta no cesto antes de falhares três vezes.¦سجّل في السلة قبل أن تخطئ ثلاث مرات.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦اضغط مطولًا لزيادة القوة. اترك عندما يشير الخط إلى السلة. كل سلة بنقطتين والمثالية بثلاث نقاط.

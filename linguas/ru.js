@@ -230,6 +230,28 @@ Perfeito!¦Идеально!
 Falhou!¦Мимо!
 Cedo demais!¦Слишком рано!
 Tarde demais!¦Слишком поздно!
+Liga de palpites¦Лига прогнозов
+Adivinha os resultados das grandes ligas e sobe na classificação. É grátis.¦Угадывай счёт матчей больших лиг и поднимайся в рейтинге. Это бесплатно.
+Dar palpites¦Сделать прогноз
+Guardar palpite¦Сохранить прогноз
+Mudar palpite¦Изменить прогноз
+Palpite guardado¦Прогноз сохранён
+Menos um golo¦На гол меньше
+Mais um golo¦На гол больше
+Os meus palpites¦Мои прогнозы
+O teu palpite¦Твой прогноз
+À espera¦Ожидание
+Os teus pontos esta semana¦Твои очки за неделю
+O teu lugar¦Твоё место
+Ainda ninguém tem pontos esta semana.¦На этой неделе очков пока ни у кого нет.
+Acertar no resultado certo vale 3 pontos. Acertar só em quem ganha, ou no empate, vale 1 ponto.¦Точный счёт — 3 очка. Только победитель или ничья — 1 очко.
+Podes mudar o teu palpite até à hora do jogo.¦Прогноз можно менять до начала матча.
+Conta o resultado no fim do jogo, com prolongamento mas sem os penáltis.¦Учитывается счёт в конце матча, с дополнительным временем, но без серии пенальти.
+É só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Только ради удовольствия: ни монет, ни призов. Рейтинг начинается заново каждый понедельник.
+Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Сейчас нет матчей для прогноза. Следующие появятся здесь сами.
+Este jogo já começou¦Этот матч уже начался
+Não foi possível guardar o palpite¦Не удалось сохранить прогноз
+Não foi possível abrir a página¦Не удалось открыть страницу
 Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Двадцать спортивных игр прямо на сайте. Каждая игра стоит 1 монету, тренировка бесплатна.
 Acerta no cesto antes de falhares três vezes.¦Забивай в кольцо, пока не промахнёшься три раза.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Удерживай, чтобы набрать силу. Отпусти, когда линия укажет на кольцо. Каждый бросок — 2 очка, идеальный — 3.

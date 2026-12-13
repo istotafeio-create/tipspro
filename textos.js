@@ -235,6 +235,28 @@ Perfeito!¦¡Perfecto!¦Parfait !¦Perfect!
 Falhou!¦¡Fallo!¦Manqué !¦Missed!
 Cedo demais!¦¡Demasiado pronto!¦Trop tôt !¦Too early!
 Tarde demais!¦¡Demasiado tarde!¦Trop tard !¦Too late!
+Liga de palpites¦Liga de predicciones¦Ligue des pronos¦Prediction league
+Adivinha os resultados das grandes ligas e sobe na classificação. É grátis.¦Adivina los resultados de las grandes ligas y sube en la clasificación. Es gratis.¦Devine les scores des grands championnats et grimpe au classement. C'est gratuit.¦Guess the scores in the big leagues and climb the ranking. It's free.
+Dar palpites¦Hacer predicciones¦Pronostiquer¦Make predictions
+Guardar palpite¦Guardar predicción¦Enregistrer¦Save prediction
+Mudar palpite¦Cambiar predicción¦Modifier¦Change prediction
+Palpite guardado¦Predicción guardada¦Prono enregistré¦Prediction saved
+Menos um golo¦Un gol menos¦Un but de moins¦One goal less
+Mais um golo¦Un gol más¦Un but de plus¦One goal more
+Os meus palpites¦Mis predicciones¦Mes pronos¦My predictions
+O teu palpite¦Tu predicción¦Ton prono¦Your prediction
+À espera¦En espera¦En attente¦Waiting
+Os teus pontos esta semana¦Tus puntos esta semana¦Tes points cette semaine¦Your points this week
+O teu lugar¦Tu puesto¦Ta place¦Your place
+Ainda ninguém tem pontos esta semana.¦Nadie tiene puntos todavía esta semana.¦Personne n'a encore de points cette semaine.¦Nobody has points yet this week.
+Acertar no resultado certo vale 3 pontos. Acertar só em quem ganha, ou no empate, vale 1 ponto.¦Acertar el resultado exacto vale 3 puntos. Acertar solo quién gana, o el empate, vale 1 punto.¦Le score exact vaut 3 points. Trouver seulement le vainqueur, ou le match nul, vaut 1 point.¦The exact score is worth 3 points. Getting only the winner, or the draw, is worth 1 point.
+Podes mudar o teu palpite até à hora do jogo.¦Puedes cambiar tu predicción hasta la hora del partido.¦Tu peux modifier ton prono jusqu'à l'heure du match.¦You can change your prediction until kick-off.
+Conta o resultado no fim do jogo, com prolongamento mas sem os penáltis.¦Cuenta el resultado al final del partido, con prórroga pero sin los penaltis.¦C'est le score à la fin du match qui compte, prolongation comprise mais sans les tirs au but.¦The score at the end of the match counts, including extra time but not the shootout.
+É só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Es solo por diversión: no da monedas ni premios. La clasificación vuelve a empezar todos los lunes.¦C'est juste pour le plaisir : pas de pièces ni de lots. Le classement repart à zéro tous les lundis.¦It's just for fun: no coins and no prizes. The ranking starts again every Monday.
+Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Ahora no hay partidos para predecir. Los próximos aparecerán aquí solos.¦Aucun match à pronostiquer pour l'instant. Les prochains apparaîtront ici tout seuls.¦There are no matches to predict right now. The next ones will show up here on their own.
+Este jogo já começou¦Este partido ya empezó¦Ce match a déjà commencé¦This match has already started
+Não foi possível guardar o palpite¦No se pudo guardar la predicción¦Impossible d'enregistrer le prono¦Couldn't save your prediction
+Não foi possível abrir a página¦No se pudo abrir la página¦Impossible d'ouvrir la page¦Couldn't open the page
 Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Veinte juegos de deporte para jugar aquí en la web. Cada partida cuesta 1 moneda y entrenar es gratis.¦Vingt jeux de sport à jouer ici sur le site. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Twenty sports games to play right here on the site. Each game costs 1 coin and practice is free.
 Acerta no cesto antes de falhares três vezes.¦Encesta antes de fallar tres veces.¦Marque des paniers avant de rater trois fois.¦Score baskets before you miss three times.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Mantén pulsado para dar fuerza. Suelta cuando la línea apunte al aro. Cada canasta vale 2 puntos y una perfecta vale 3.¦Reste appuyé pour doser la force. Relâche quand la ligne vise le panier. Chaque panier vaut 2 points et un parfait en vaut 3.¦Press and hold to build power. Release when the line points at the hoop. Each basket is worth 2 points and a perfect one 3.

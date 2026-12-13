@@ -230,6 +230,28 @@ Perfeito!¦Perfekt!
 Falhou!¦Daneben!
 Cedo demais!¦Zu früh!
 Tarde demais!¦Zu spät!
+Liga de palpites¦Tipp-Liga
+Adivinha os resultados das grandes ligas e sobe na classificação. É grátis.¦Tippe die Ergebnisse der großen Ligen und klettere in der Rangliste. Kostenlos.
+Dar palpites¦Jetzt tippen
+Guardar palpite¦Tipp speichern
+Mudar palpite¦Tipp ändern
+Palpite guardado¦Tipp gespeichert
+Menos um golo¦Ein Tor weniger
+Mais um golo¦Ein Tor mehr
+Os meus palpites¦Meine Tipps
+O teu palpite¦Dein Tipp
+À espera¦Ausstehend
+Os teus pontos esta semana¦Deine Punkte diese Woche
+O teu lugar¦Dein Platz
+Ainda ninguém tem pontos esta semana.¦Diese Woche hat noch niemand Punkte.
+Acertar no resultado certo vale 3 pontos. Acertar só em quem ganha, ou no empate, vale 1 ponto.¦Das genaue Ergebnis zählt 3 Punkte. Nur der richtige Sieger oder das Unentschieden zählt 1 Punkt.
+Podes mudar o teu palpite até à hora do jogo.¦Du kannst deinen Tipp bis zum Anpfiff ändern.
+Conta o resultado no fim do jogo, com prolongamento mas sem os penáltis.¦Es zählt das Ergebnis am Spielende, mit Verlängerung, aber ohne Elfmeterschießen.
+É só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Nur zum Spaß: Es gibt weder Münzen noch Preise. Die Rangliste beginnt jeden Montag neu.
+Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Zurzeit gibt es keine Spiele zum Tippen. Die nächsten erscheinen hier von selbst.
+Este jogo já começou¦Dieses Spiel hat schon begonnen
+Não foi possível guardar o palpite¦Der Tipp konnte nicht gespeichert werden
+Não foi possível abrir a página¦Die Seite konnte nicht geöffnet werden
 Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Zwanzig Sportspiele direkt hier auf der Seite. Jedes Spiel kostet 1 Münze, Üben ist kostenlos.
 Acerta no cesto antes de falhares três vezes.¦Triff den Korb, bevor du dreimal danebenwirfst.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Halte gedrückt, um Kraft aufzubauen. Lass los, wenn die Linie zum Korb zeigt. Jeder Korb zählt 2 Punkte, ein perfekter 3.

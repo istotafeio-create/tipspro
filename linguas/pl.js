@@ -230,6 +230,28 @@ Perfeito!¦Idealnie!
 Falhou!¦Pudło!
 Cedo demais!¦Za wcześnie!
 Tarde demais!¦Za późno!
+Liga de palpites¦Liga typerów
+Adivinha os resultados das grandes ligas e sobe na classificação. É grátis.¦Zgaduj wyniki wielkich lig i pnij się w rankingu. To nic nie kosztuje.
+Dar palpites¦Typuj wyniki
+Guardar palpite¦Zapisz typ
+Mudar palpite¦Zmień typ
+Palpite guardado¦Typ zapisany
+Menos um golo¦O jednego gola mniej
+Mais um golo¦O jednego gola więcej
+Os meus palpites¦Moje typy
+O teu palpite¦Twój typ
+À espera¦Oczekuje
+Os teus pontos esta semana¦Twoje punkty w tym tygodniu
+O teu lugar¦Twoje miejsce
+Ainda ninguém tem pontos esta semana.¦W tym tygodniu nikt jeszcze nie ma punktów.
+Acertar no resultado certo vale 3 pontos. Acertar só em quem ganha, ou no empate, vale 1 ponto.¦Dokładny wynik to 3 punkty. Sam zwycięzca albo remis to 1 punkt.
+Podes mudar o teu palpite até à hora do jogo.¦Możesz zmienić typ aż do rozpoczęcia meczu.
+Conta o resultado no fim do jogo, com prolongamento mas sem os penáltis.¦Liczy się wynik na koniec meczu, z dogrywką, ale bez rzutów karnych.
+É só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦To tylko zabawa: bez monet i nagród. Ranking zaczyna się od nowa w każdy poniedziałek.
+Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Teraz nie ma meczów do typowania. Następne pojawią się tu same.
+Este jogo já começou¦Ten mecz już się rozpoczął
+Não foi possível guardar o palpite¦Nie udało się zapisać typu
+Não foi possível abrir a página¦Nie udało się otworzyć strony
 Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Dwadzieścia gier sportowych tutaj na stronie. Każda gra kosztuje 1 monetę, a trening jest darmowy.
 Acerta no cesto antes de falhares três vezes.¦Trafiaj do kosza, zanim spudłujesz trzy razy.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Przytrzymaj, aby nabrać siły. Puść, gdy linia wskazuje kosz. Każdy kosz to 2 punkty, a idealny 3.

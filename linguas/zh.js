@@ -230,6 +230,28 @@ Perfeito!¦完美！
 Falhou!¦失误！
 Cedo demais!¦太早了！
 Tarde demais!¦太晚了！
+Liga de palpites¦竞猜联赛
+Adivinha os resultados das grandes ligas e sobe na classificação. É grátis.¦竞猜各大联赛比分，提升排名。完全免费。
+Dar palpites¦开始竞猜
+Guardar palpite¦保存竞猜
+Mudar palpite¦修改竞猜
+Palpite guardado¦竞猜已保存
+Menos um golo¦减少一球
+Mais um golo¦增加一球
+Os meus palpites¦我的竞猜
+O teu palpite¦你的竞猜
+À espera¦等待中
+Os teus pontos esta semana¦你本周的积分
+O teu lugar¦你的排名
+Ainda ninguém tem pontos esta semana.¦本周还没有人得分。
+Acertar no resultado certo vale 3 pontos. Acertar só em quem ganha, ou no empate, vale 1 ponto.¦猜中准确比分得 3 分。只猜中胜方或平局得 1 分。
+Podes mudar o teu palpite até à hora do jogo.¦开赛前都可以修改竞猜。
+Conta o resultado no fim do jogo, com prolongamento mas sem os penáltis.¦以比赛结束时的比分为准，包括加时赛，不包括点球大战。
+É só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦仅供娱乐：没有金币，也没有奖品。排名每周一重新开始。
+Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦目前没有可竞猜的比赛。接下来的比赛会自动出现在这里。
+Este jogo já começou¦这场比赛已经开始
+Não foi possível guardar o palpite¦无法保存竞猜
+Não foi possível abrir a página¦无法打开页面
 Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦二十款体育小游戏，直接在本站玩。每场花费 1 枚金币，练习免费。
 Acerta no cesto antes de falhares três vezes.¦在失误三次之前投篮命中。
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦按住蓄力，当线条对准篮筐时松开。每次命中得 2 分，完美命中得 3 分。

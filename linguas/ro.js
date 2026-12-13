@@ -230,6 +230,28 @@ Perfeito!¦Perfect!
 Falhou!¦Ratat!
 Cedo demais!¦Prea devreme!
 Tarde demais!¦Prea târziu!
+Liga de palpites¦Liga predicțiilor
+Adivinha os resultados das grandes ligas e sobe na classificação. É grátis.¦Ghicește scorurile din marile ligi și urcă în clasament. Este gratuit.
+Dar palpites¦Fă predicții
+Guardar palpite¦Salvează predicția
+Mudar palpite¦Schimbă predicția
+Palpite guardado¦Predicție salvată
+Menos um golo¦Un gol mai puțin
+Mais um golo¦Un gol mai mult
+Os meus palpites¦Predicțiile mele
+O teu palpite¦Predicția ta
+À espera¦În așteptare
+Os teus pontos esta semana¦Punctele tale săptămâna aceasta
+O teu lugar¦Locul tău
+Ainda ninguém tem pontos esta semana.¦Nimeni nu are încă puncte săptămâna aceasta.
+Acertar no resultado certo vale 3 pontos. Acertar só em quem ganha, ou no empate, vale 1 ponto.¦Scorul exact valorează 3 puncte. Doar câștigătorul sau egalul valorează 1 punct.
+Podes mudar o teu palpite até à hora do jogo.¦Poți schimba predicția până la ora meciului.
+Conta o resultado no fim do jogo, com prolongamento mas sem os penáltis.¦Contează scorul de la finalul meciului, cu prelungiri, dar fără loviturile de departajare.
+É só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Este doar pentru distracție: nu oferă monede sau premii. Clasamentul reîncepe în fiecare luni.
+Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Acum nu sunt meciuri de ghicit. Următoarele apar aici singure.
+Este jogo já começou¦Acest meci a început deja
+Não foi possível guardar o palpite¦Predicția nu a putut fi salvată
+Não foi possível abrir a página¦Pagina nu a putut fi deschisă
 Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Douăzeci de jocuri sportive chiar aici pe site. Fiecare joc costă 1 monedă, iar antrenamentul este gratuit.
 Acerta no cesto antes de falhares três vezes.¦Înscrie la coș înainte să ratezi de trei ori.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Ține apăsat pentru forță. Eliberează când linia arată spre coș. Fiecare coș valorează 2 puncte, iar unul perfect 3.

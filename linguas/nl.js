@@ -230,6 +230,28 @@ Perfeito!¦Perfect!
 Falhou!¦Mis!
 Cedo demais!¦Te vroeg!
 Tarde demais!¦Te laat!
+Liga de palpites¦Voorspelcompetitie
+Adivinha os resultados das grandes ligas e sobe na classificação. É grátis.¦Voorspel de uitslagen van de grote competities en stijg op de ranglijst. Het is gratis.
+Dar palpites¦Voorspellen
+Guardar palpite¦Voorspelling opslaan
+Mudar palpite¦Voorspelling wijzigen
+Palpite guardado¦Voorspelling opgeslagen
+Menos um golo¦Eén goal minder
+Mais um golo¦Eén goal meer
+Os meus palpites¦Mijn voorspellingen
+O teu palpite¦Jouw voorspelling
+À espera¦In afwachting
+Os teus pontos esta semana¦Jouw punten deze week
+O teu lugar¦Jouw plaats
+Ainda ninguém tem pontos esta semana.¦Niemand heeft deze week al punten.
+Acertar no resultado certo vale 3 pontos. Acertar só em quem ganha, ou no empate, vale 1 ponto.¦De exacte uitslag is 3 punten waard. Alleen de winnaar of het gelijkspel goed is 1 punt waard.
+Podes mudar o teu palpite até à hora do jogo.¦Je kunt je voorspelling wijzigen tot de aftrap.
+Conta o resultado no fim do jogo, com prolongamento mas sem os penáltis.¦De stand aan het einde van de wedstrijd telt, met verlenging maar zonder strafschoppen.
+É só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Het is alleen voor de lol: geen munten en geen prijzen. De ranglijst begint elke maandag opnieuw.
+Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Er zijn nu geen wedstrijden om te voorspellen. De volgende verschijnen hier vanzelf.
+Este jogo já começou¦Deze wedstrijd is al begonnen
+Não foi possível guardar o palpite¦De voorspelling kon niet worden opgeslagen
+Não foi possível abrir a página¦De pagina kon niet worden geopend
 Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Twintig sportspellen om hier op de site te spelen. Elk spel kost 1 munt en oefenen is gratis.
 Acerta no cesto antes de falhares três vezes.¦Scoor voordat je drie keer mist.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Houd ingedrukt voor meer kracht. Laat los als de lijn naar de ring wijst. Elke score is 2 punten waard en een perfecte 3.

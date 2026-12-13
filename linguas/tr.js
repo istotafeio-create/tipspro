@@ -230,6 +230,28 @@ Perfeito!¦Mükemmel!
 Falhou!¦Kaçtı!
 Cedo demais!¦Çok erken!
 Tarde demais!¦Çok geç!
+Liga de palpites¦Tahmin ligi
+Adivinha os resultados das grandes ligas e sobe na classificação. É grátis.¦Büyük liglerin skorlarını tahmin et ve sıralamada yüksel. Ücretsiz.
+Dar palpites¦Tahmin yap
+Guardar palpite¦Tahmini kaydet
+Mudar palpite¦Tahmini değiştir
+Palpite guardado¦Tahmin kaydedildi
+Menos um golo¦Bir gol azalt
+Mais um golo¦Bir gol ekle
+Os meus palpites¦Tahminlerim
+O teu palpite¦Tahminin
+À espera¦Bekleniyor
+Os teus pontos esta semana¦Bu haftaki puanların
+O teu lugar¦Sıran
+Ainda ninguém tem pontos esta semana.¦Bu hafta henüz kimsenin puanı yok.
+Acertar no resultado certo vale 3 pontos. Acertar só em quem ganha, ou no empate, vale 1 ponto.¦Skoru tam bilmek 3 puan. Yalnızca kazananı ya da beraberliği bilmek 1 puan.
+Podes mudar o teu palpite até à hora do jogo.¦Tahminini maç saatine kadar değiştirebilirsin.
+Conta o resultado no fim do jogo, com prolongamento mas sem os penáltis.¦Maç sonundaki skor geçerlidir; uzatmalar dahil, penaltılar hariç.
+É só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Sadece eğlence içindir: jeton veya ödül yoktur. Sıralama her pazartesi yeniden başlar.
+Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Şu anda tahmin edilecek maç yok. Sonrakiler burada kendiliğinden görünür.
+Este jogo já começou¦Bu maç zaten başladı
+Não foi possível guardar o palpite¦Tahmin kaydedilemedi
+Não foi possível abrir a página¦Sayfa açılamadı
 Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sitede oynayabileceğin yirmi spor oyunu. Her oyun 1 jeton, antrenman ücretsiz.
 Acerta no cesto antes de falhares três vezes.¦Üç kez kaçırmadan basket at.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Güç için basılı tut. Çizgi potayı gösterince bırak. Her basket 2 puan, mükemmel atış 3 puan.
