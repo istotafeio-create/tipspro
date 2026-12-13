@@ -15,7 +15,7 @@ alter table public.jogo_partidas add column if not exists vidas integer not null
 create or replace function public.jogo_preco(p_item text, p_nivel integer) returns integer
 language sql immutable set search_path = public as $$
   select case
-    when p_item in ('botas','luvas','bola','tenis','carro','mao','talento','forca') then (array[2,4,8,12,18])[p_nivel + 1]
+    when p_item in ('botas','luvas','bola','tenis','carro','mao','talento','forca','molas') then (array[2,4,8,12,18])[p_nivel + 1]
     when p_nivel > 0 then null
     when p_item in ('cor_azul','cor_vermelho','cor_amarelo','cor_roxo','cor_branco','cor_preto') then 5
     when p_item = 'cor_ouro' then 15 end;

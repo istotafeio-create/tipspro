@@ -391,6 +391,47 @@ Escolhas guardadas¦已保存选择
 Não foi possível guardar as escolhas¦无法保存选择
 Podes escolher até 30 equipas¦最多可选 30 支球队
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦体育、冒险、纸牌和棋盘游戏，就在本站畅玩。每局 1 枚金币，练习免费。
+Mundos 3D¦3D世界
+Percurso maluco¦疯狂跑酷
+Salta de plataforma em plataforma sem cair.¦在平台之间跳跃，别掉下去。
+A lava sobe¦岩浆上升
+Sobe a torre antes que a lava te apanhe.¦在岩浆追上你之前爬上高塔。
+Chão de cores¦彩色地板
+Corre para a cor certa antes que o chão caia.¦在地板掉落前跑到正确的颜色上。
+Foge dos zombies¦逃离僵尸
+Apanha as bolas douradas e não te deixes apanhar.¦收集金球，别被抓住。
+Constrói o teu estádio¦建造你的球场
+Junta bilhetes e faz crescer o teu estádio.¦收集门票，扩建你的球场。
+Anda com o comando da esquerda e salta com o botão verde. Arrasta do lado direito para rodar a câmara. No computador usa as setas e a barra de espaço.¦用左侧摇杆移动，按绿色按钮跳跃。在右侧拖动可转动视角。电脑上使用方向键和空格键。
+Cada plataforma nova vale 1 ponto e cada ponto seguro vale 2. O vermelho elimina e o amarelo desaparece.¦每个新平台得1分，每个安全点得2分。红色会淘汰你，黄色会消失。
+Cada plataforma nova vale 1 ponto e cada plataforma branca vale 2. A lava sobe cada vez mais depressa.¦每个新平台得1分，每个白色平台得2分。岩浆上升越来越快。
+Cada ronda vale 1 ponto e, a partir da décima primeira, vale 2. Tens cada vez menos tempo.¦每轮得1分，从第十一轮起得2分。时间越来越少。
+Cada bola dourada vale 1 ponto. Saltar em cima de um zombie vale 2.¦每个金球得1分，踩到僵尸得2分。
+Tens 2 minutos e meio. Recolhe os bilhetes no círculo amarelo e pisa os círculos verdes para construir. Cada obra vale mais pontos do que a anterior.¦你有两分半钟。在黄色圆圈收集门票，踩绿色圆圈建造。每项建筑的得分都比上一项高。
+Anda à esquerda e salta no botão verde¦左侧移动，绿色跳跃
+Corre para esta cor¦跑到这个颜色
+Recolhe os bilhetes no amarelo, constrói no verde¦黄色收票，绿色建造
+Cuidado com o vermelho!¦小心红色！
+Caíste!¦你掉下去了！
+Ponto seguro!¦安全点！
+A lava apanhou-te!¦岩浆追上你了！
+Apanharam-te!¦你被抓住了！
+Lava¦岩浆
+Na bilheteira¦售票处
+Relvado¦草坪
+Balizas¦球门
+Bancada norte¦北看台
+Bancada este¦东看台
+Bancada oeste¦西看台
+Holofotes¦泛光灯
+Loja¦商店
+Ecrã gigante¦巨型屏幕
+Estátua¦雕像
+Cobertura¦顶棚
+Fogo de artifício¦烟花
+Mais adeptos¦更多球迷
+Molas¦弹簧
+Saltas mais alto e mais longe nos Mundos 3D.¦在3D世界中跳得更高更远。
 O meu craque¦我的球星
 Evolui o teu equipamento e fica mais forte nos jogos.¦升级装备，在游戏中变得更强。
 Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦用你的金币升级球鞋、手套、赛车等等。

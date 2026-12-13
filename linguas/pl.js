@@ -391,6 +391,47 @@ Escolhas guardadas¦Zapisano wybór
 Não foi possível guardar as escolhas¦Nie udało się zapisać wyboru
 Podes escolher até 30 equipas¦Możesz wybrać do 30 drużyn
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Gry sportowe, przygodowe, karciane i planszowe tutaj na stronie. Każda gra kosztuje 1 monetę, a trening jest darmowy.
+Mundos 3D¦Światy 3D
+Percurso maluco¦Szalony tor
+Salta de plataforma em plataforma sem cair.¦Skacz z platformy na platformę i nie spadnij.
+A lava sobe¦Lawa się podnosi
+Sobe a torre antes que a lava te apanhe.¦Wejdź na wieżę, zanim dopadnie cię lawa.
+Chão de cores¦Kolorowa podłoga
+Corre para a cor certa antes que o chão caia.¦Biegnij na właściwy kolor, zanim podłoga spadnie.
+Foge dos zombies¦Uciekaj przed zombie
+Apanha as bolas douradas e não te deixes apanhar.¦Zbieraj złote kule i nie daj się złapać.
+Constrói o teu estádio¦Zbuduj swój stadion
+Junta bilhetes e faz crescer o teu estádio.¦Zbieraj bilety i rozbudowuj stadion.
+Anda com o comando da esquerda e salta com o botão verde. Arrasta do lado direito para rodar a câmara. No computador usa as setas e a barra de espaço.¦Poruszaj się gałką po lewej i skacz zielonym przyciskiem. Przeciągnij po prawej, aby obrócić kamerę. Na komputerze użyj strzałek i spacji.
+Cada plataforma nova vale 1 ponto e cada ponto seguro vale 2. O vermelho elimina e o amarelo desaparece.¦Każda nowa platforma to 1 punkt, a każdy bezpieczny punkt 2. Czerwone eliminuje, a żółte znika.
+Cada plataforma nova vale 1 ponto e cada plataforma branca vale 2. A lava sobe cada vez mais depressa.¦Każda nowa platforma to 1 punkt, a każda biała 2. Lawa podnosi się coraz szybciej.
+Cada ronda vale 1 ponto e, a partir da décima primeira, vale 2. Tens cada vez menos tempo.¦Każda runda to 1 punkt, a od jedenastej 2. Masz coraz mniej czasu.
+Cada bola dourada vale 1 ponto. Saltar em cima de um zombie vale 2.¦Każda złota kula to 1 punkt. Skok na zombie to 2.
+Tens 2 minutos e meio. Recolhe os bilhetes no círculo amarelo e pisa os círculos verdes para construir. Cada obra vale mais pontos do que a anterior.¦Masz dwie i pół minuty. Odbieraj bilety w żółtym kole i stawaj na zielonych kołach, aby budować. Każda budowa daje więcej punktów niż poprzednia.
+Anda à esquerda e salta no botão verde¦Ruch po lewej, skok zielonym
+Corre para esta cor¦Biegnij na ten kolor
+Recolhe os bilhetes no amarelo, constrói no verde¦Zbieraj na żółtym, buduj na zielonym
+Cuidado com o vermelho!¦Uważaj na czerwone!
+Caíste!¦Spadasz!
+Ponto seguro!¦Bezpieczny punkt!
+A lava apanhou-te!¦Lawa cię dopadła!
+Apanharam-te!¦Złapali cię!
+Lava¦Lawa
+Na bilheteira¦W kasie
+Relvado¦Murawa
+Balizas¦Bramki
+Bancada norte¦Trybuna północna
+Bancada este¦Trybuna wschodnia
+Bancada oeste¦Trybuna zachodnia
+Holofotes¦Reflektory
+Loja¦Sklep
+Ecrã gigante¦Wielki ekran
+Estátua¦Pomnik
+Cobertura¦Dach
+Fogo de artifício¦Fajerwerki
+Mais adeptos¦Więcej kibiców
+Molas¦Sprężyny
+Saltas mais alto e mais longe nos Mundos 3D.¦Skaczesz wyżej i dalej w Światach 3D.
 O meu craque¦Mój as
 Evolui o teu equipamento e fica mais forte nos jogos.¦Ulepsz swój sprzęt i bądź silniejszy w grach.
 Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Ulepszaj buty, rękawice, auto i wiele więcej za swoje monety.

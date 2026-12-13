@@ -391,6 +391,47 @@ Escolhas guardadas¦Alegeri salvate
 Não foi possível guardar as escolhas¦Alegerile nu au putut fi salvate
 Podes escolher até 30 equipas¦Poți alege până la 30 de echipe
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Jocuri de sport, aventură, cărți și tablă chiar aici pe site. Fiecare joc costă 1 monedă, iar antrenamentul este gratuit.
+Mundos 3D¦Lumi 3D
+Percurso maluco¦Traseu nebun
+Salta de plataforma em plataforma sem cair.¦Sari din platformă în platformă fără să cazi.
+A lava sobe¦Lava urcă
+Sobe a torre antes que a lava te apanhe.¦Urcă turnul înainte să te prindă lava.
+Chão de cores¦Podeaua de culori
+Corre para a cor certa antes que o chão caia.¦Aleargă la culoarea corectă înainte să cadă podeaua.
+Foge dos zombies¦Fugi de zombi
+Apanha as bolas douradas e não te deixes apanhar.¦Adună bilele aurii și nu te lăsa prins.
+Constrói o teu estádio¦Construiește-ți stadionul
+Junta bilhetes e faz crescer o teu estádio.¦Strânge bilete și mărește-ți stadionul.
+Anda com o comando da esquerda e salta com o botão verde. Arrasta do lado direito para rodar a câmara. No computador usa as setas e a barra de espaço.¦Mergi cu maneta din stânga și sari cu butonul verde. Trage în partea dreaptă ca să rotești camera. Pe calculator folosește săgețile și bara de spațiu.
+Cada plataforma nova vale 1 ponto e cada ponto seguro vale 2. O vermelho elimina e o amarelo desaparece.¦Fiecare platformă nouă valorează 1 punct, iar fiecare punct sigur 2. Roșul elimină și galbenul dispare.
+Cada plataforma nova vale 1 ponto e cada plataforma branca vale 2. A lava sobe cada vez mais depressa.¦Fiecare platformă nouă valorează 1 punct, iar fiecare platformă albă 2. Lava urcă tot mai repede.
+Cada ronda vale 1 ponto e, a partir da décima primeira, vale 2. Tens cada vez menos tempo.¦Fiecare rundă valorează 1 punct, iar de la a unsprezecea 2. Ai tot mai puțin timp.
+Cada bola dourada vale 1 ponto. Saltar em cima de um zombie vale 2.¦Fiecare bilă aurie valorează 1 punct. Săritura pe un zombi valorează 2.
+Tens 2 minutos e meio. Recolhe os bilhetes no círculo amarelo e pisa os círculos verdes para construir. Cada obra vale mais pontos do que a anterior.¦Ai 2 minute și jumătate. Ia biletele din cercul galben și calcă pe cercurile verzi ca să construiești. Fiecare construcție valorează mai multe puncte decât precedenta.
+Anda à esquerda e salta no botão verde¦Mergi în stânga, sari cu verde
+Corre para esta cor¦Aleargă la această culoare
+Recolhe os bilhetes no amarelo, constrói no verde¦Ia de pe galben, construiește pe verde
+Cuidado com o vermelho!¦Atenție la roșu!
+Caíste!¦Ai căzut!
+Ponto seguro!¦Punct sigur!
+A lava apanhou-te!¦Te-a prins lava!
+Apanharam-te!¦Te-au prins!
+Lava¦Lavă
+Na bilheteira¦La casă
+Relvado¦Gazon
+Balizas¦Porți
+Bancada norte¦Tribuna nord
+Bancada este¦Tribuna est
+Bancada oeste¦Tribuna vest
+Holofotes¦Reflectoare
+Loja¦Magazin
+Ecrã gigante¦Ecran gigant
+Estátua¦Statuie
+Cobertura¦Acoperiș
+Fogo de artifício¦Artificii
+Mais adeptos¦Mai mulți fani
+Molas¦Arcuri
+Saltas mais alto e mais longe nos Mundos 3D.¦Sari mai sus și mai departe în Lumile 3D.
 O meu craque¦Starul meu
 Evolui o teu equipamento e fica mais forte nos jogos.¦Îmbunătățește-ți echipamentul și devino mai puternic în jocuri.
 Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Îmbunătățește ghetele, mănușile, mașina și multe altele cu monedele tale.

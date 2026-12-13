@@ -391,6 +391,47 @@ Escolhas guardadas¦Keuzes opgeslagen
 Não foi possível guardar as escolhas¦Keuzes opslaan is niet gelukt
 Podes escolher até 30 equipas¦Je kunt maximaal 30 teams kiezen
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sport-, avonturen-, kaart- en bordspellen om hier op de site te spelen. Elk spel kost 1 munt en oefenen is gratis.
+Mundos 3D¦3D-werelden
+Percurso maluco¦Gek parcours
+Salta de plataforma em plataforma sem cair.¦Spring van platform naar platform zonder te vallen.
+A lava sobe¦De lava stijgt
+Sobe a torre antes que a lava te apanhe.¦Klim de toren op voordat de lava je pakt.
+Chão de cores¦Kleurenvloer
+Corre para a cor certa antes que o chão caia.¦Ren naar de juiste kleur voordat de vloer valt.
+Foge dos zombies¦Ontsnap aan de zombies
+Apanha as bolas douradas e não te deixes apanhar.¦Pak de gouden ballen en laat je niet vangen.
+Constrói o teu estádio¦Bouw je stadion
+Junta bilhetes e faz crescer o teu estádio.¦Verzamel kaartjes en laat je stadion groeien.
+Anda com o comando da esquerda e salta com o botão verde. Arrasta do lado direito para rodar a câmara. No computador usa as setas e a barra de espaço.¦Loop met de stick links en spring met de groene knop. Sleep aan de rechterkant om de camera te draaien. Op de computer gebruik je de pijltjes en de spatiebalk.
+Cada plataforma nova vale 1 ponto e cada ponto seguro vale 2. O vermelho elimina e o amarelo desaparece.¦Elk nieuw platform is 1 punt waard en elk veilig punt 2. Rood schakelt je uit en geel verdwijnt.
+Cada plataforma nova vale 1 ponto e cada plataforma branca vale 2. A lava sobe cada vez mais depressa.¦Elk nieuw platform is 1 punt waard en elk wit platform 2. De lava stijgt steeds sneller.
+Cada ronda vale 1 ponto e, a partir da décima primeira, vale 2. Tens cada vez menos tempo.¦Elke ronde is 1 punt waard en vanaf de elfde 2. Je hebt steeds minder tijd.
+Cada bola dourada vale 1 ponto. Saltar em cima de um zombie vale 2.¦Elke gouden bal is 1 punt waard. Op een zombie springen is 2 punten waard.
+Tens 2 minutos e meio. Recolhe os bilhetes no círculo amarelo e pisa os círculos verdes para construir. Cada obra vale mais pontos do que a anterior.¦Je hebt 2,5 minuut. Haal kaartjes op in de gele cirkel en stap op de groene cirkels om te bouwen. Elk bouwwerk levert meer punten op dan het vorige.
+Anda à esquerda e salta no botão verde¦Links lopen, springen met groen
+Corre para esta cor¦Ren naar deze kleur
+Recolhe os bilhetes no amarelo, constrói no verde¦Ophalen op geel, bouwen op groen
+Cuidado com o vermelho!¦Pas op voor rood!
+Caíste!¦Gevallen!
+Ponto seguro!¦Veilig punt!
+A lava apanhou-te!¦De lava heeft je!
+Apanharam-te!¦Ze hebben je!
+Lava¦Lava
+Na bilheteira¦Bij de kassa
+Relvado¦Grasveld
+Balizas¦Doelen
+Bancada norte¦Noordtribune
+Bancada este¦Oosttribune
+Bancada oeste¦Westtribune
+Holofotes¦Lichtmasten
+Loja¦Winkel
+Ecrã gigante¦Reuzenscherm
+Estátua¦Standbeeld
+Cobertura¦Dak
+Fogo de artifício¦Vuurwerk
+Mais adeptos¦Meer fans
+Molas¦Springveren
+Saltas mais alto e mais longe nos Mundos 3D.¦Je springt hoger en verder in de 3D-werelden.
 O meu craque¦Mijn ster
 Evolui o teu equipamento e fica mais forte nos jogos.¦Verbeter je uitrusting en word sterker in de spellen.
 Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Verbeter je schoenen, handschoenen, auto en nog veel meer met je munten.

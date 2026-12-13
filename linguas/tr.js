@@ -391,6 +391,47 @@ Escolhas guardadas¦Seçimler kaydedildi
 Não foi possível guardar as escolhas¦Seçimler kaydedilemedi
 Podes escolher até 30 equipas¦En fazla 30 takım seçebilirsin
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sitede oynayabileceğin spor, macera, kart ve masa oyunları. Her oyun 1 jeton, antrenman ücretsiz.
+Mundos 3D¦3D dünyalar
+Percurso maluco¦Çılgın parkur
+Salta de plataforma em plataforma sem cair.¦Düşmeden platformdan platforma zıpla.
+A lava sobe¦Lav yükseliyor
+Sobe a torre antes que a lava te apanhe.¦Lav seni yakalamadan kuleye tırman.
+Chão de cores¦Renkli zemin
+Corre para a cor certa antes que o chão caia.¦Zemin düşmeden doğru renge koş.
+Foge dos zombies¦Zombilerden kaç
+Apanha as bolas douradas e não te deixes apanhar.¦Altın topları topla ve yakalanma.
+Constrói o teu estádio¦Stadyumunu kur
+Junta bilhetes e faz crescer o teu estádio.¦Bilet topla ve stadyumunu büyüt.
+Anda com o comando da esquerda e salta com o botão verde. Arrasta do lado direito para rodar a câmara. No computador usa as setas e a barra de espaço.¦Soldaki kolla yürü, yeşil düğmeyle zıpla. Kamerayı çevirmek için sağ tarafta sürükle. Bilgisayarda ok tuşlarını ve boşluk tuşunu kullan.
+Cada plataforma nova vale 1 ponto e cada ponto seguro vale 2. O vermelho elimina e o amarelo desaparece.¦Her yeni platform 1 puan, her güvenli nokta 2 puan. Kırmızı eler, sarı kaybolur.
+Cada plataforma nova vale 1 ponto e cada plataforma branca vale 2. A lava sobe cada vez mais depressa.¦Her yeni platform 1 puan, her beyaz platform 2 puan. Lav gittikçe daha hızlı yükselir.
+Cada ronda vale 1 ponto e, a partir da décima primeira, vale 2. Tens cada vez menos tempo.¦Her tur 1 puan, on birinciden itibaren 2 puan. Süren gittikçe azalır.
+Cada bola dourada vale 1 ponto. Saltar em cima de um zombie vale 2.¦Her altın top 1 puan. Zombinin üstüne zıplamak 2 puan.
+Tens 2 minutos e meio. Recolhe os bilhetes no círculo amarelo e pisa os círculos verdes para construir. Cada obra vale mais pontos do que a anterior.¦2,5 dakikan var. Biletleri sarı dairede topla, inşa etmek için yeşil dairelere bas. Her yapı bir öncekinden daha çok puan getirir.
+Anda à esquerda e salta no botão verde¦Solda yürü, yeşille zıpla
+Corre para esta cor¦Bu renge koş
+Recolhe os bilhetes no amarelo, constrói no verde¦Sarıda topla, yeşilde inşa et
+Cuidado com o vermelho!¦Kırmızıya dikkat!
+Caíste!¦Düştün!
+Ponto seguro!¦Güvenli nokta!
+A lava apanhou-te!¦Lav seni yakaladı!
+Apanharam-te!¦Yakalandın!
+Lava¦Lav
+Na bilheteira¦Gişede
+Relvado¦Çim saha
+Balizas¦Kaleler
+Bancada norte¦Kuzey tribünü
+Bancada este¦Doğu tribünü
+Bancada oeste¦Batı tribünü
+Holofotes¦Projektörler
+Loja¦Mağaza
+Ecrã gigante¦Dev ekran
+Estátua¦Heykel
+Cobertura¦Çatı
+Fogo de artifício¦Havai fişek
+Mais adeptos¦Daha çok taraftar
+Molas¦Yaylar
+Saltas mais alto e mais longe nos Mundos 3D.¦3D dünyalarda daha yükseğe ve uzağa zıplarsın.
 O meu craque¦Yıldızım
 Evolui o teu equipamento e fica mais forte nos jogos.¦Ekipmanını geliştir, oyunlarda güçlen.
 Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Jetonlarınla kramponu, eldiveni, arabayı ve daha fazlasını geliştir.

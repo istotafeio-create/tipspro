@@ -430,14 +430,14 @@ const pagina=q=>`<a class="jgv" href="#jogo">Todos os minijogos</a><div class="h
 <aside><h2 class="sec">Os melhores da semana</h2><ol class="jgt" id="jgT"></ol>
 <h2 class="sec">Como se joga</h2>${q.como.map(t=>`<p class="note">${t}</p>`).join('')}<p class="note">O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.</p></aside></div>`;
 // Ficheiros com mais jogos: cada um junta os seus com JogoKit.junta. Se algum falhar, ficam os outros.
-const MAIS=['/jogos2.js?v=2','/jogos3.js?v=1','/jogos3d.js?v=2','/jogos4.js?v=1','/craque.js?v=1'],GRUPOS=['Jogos em 3D','Jogos da moda','Aventura e gestão','Cartas e tabuleiro','Futebol','Outros desportos com bola','Outros desportos'];let grupo='Todos',mais=null;
+const MAIS=['/jogos2.js?v=2','/jogos3.js?v=1','/jogos3d.js?v=3','/jogos4.js?v=1','/craque.js?v=2','/mundos.js?v=1'],GRUPOS=['Mundos 3D','Jogos em 3D','Jogos da moda','Aventura e gestão','Cartas e tabuleiro','Futebol','Outros desportos com bola','Outros desportos'];let grupo='Todos',mais=null;
 const junta=o=>Object.assign(JOGOS,o);
 // Evoluções compradas com moedas (craque.js, supabase/evoluir.sql): N tem o nível de cada uma.
-const N={},CAMIS={verde:'#1fb86f',azul:'#1f6fe0',vermelho:'#d4303c',amarelo:'#ffc940',roxo:'#8a44e0',branco:'#f4f6fb',preto:'#1b2230',ouro:'#e0a613'},EVO=['livres','guarda','basket','corrida','carros','torre','carreira','ringue'];
+const N={},CAMIS={verde:'#1fb86f',azul:'#1f6fe0',vermelho:'#d4303c',amarelo:'#ffc940',roxo:'#8a44e0',branco:'#f4f6fb',preto:'#1b2230',ouro:'#e0a613'},EVO=['livres','guarda','basket','corrida','carros','torre','carreira','ringue','percurso','lava','cores','zombies','obra'];
 const nv=i=>N[i]||0,corId=()=>{let c='';try{c=localStorage.tpCor}catch(e){}return CAMIS[c]&&(c==='verde'||N['cor_'+c])?c:'verde'};let dono='';
 const le=async(x,outra)=>{const u=x.S.user?.id||'';if(u===dono&&!outra)return false;if(u!==dono)for(const i in N)delete N[i];dono=u;if(!u)return true;const{data,error}=await x.sb.rpc('jogo_itens_meus');if(dono!==u)return false;if(error){dono='';return false}Object.assign(N,data||{});return true};
 const minis=(el,T)=>{const l=[...el.querySelectorAll('canvas[data-m]')].map(cv=>{const k=tela(cv,()=>cv.clientHeight||170,T);return{cv,k,j:JOGOS[cv.dataset.m].cria(k)}});const p=()=>l.forEach(m=>{if(!m.cv.isConnected)return;m.k.mede();limpa(m.k);m.j.pinta()});p();return{l,p}};
-const carrega=()=>mais||=Promise.all(MAIS.map(u=>new Promise(r=>{const s=document.createElement('script');s.src=u;s.onload=s.onerror=r;document.head.append(s)})));
+const carrega=()=>mais||=Promise.all(MAIS.map(u=>new Promise(r=>{const s=document.createElement('script');s.src=u;s.async=false;s.onload=s.onerror=r;document.head.append(s)})));
 const lista=()=>`<div class="head"><h1>Minijogos</h1><span class="note">Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.</span></div>
 <div class="vipbar palbar"><div><b>O meu craque</b><small>Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.</small></div><a class="btn" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:13px;font-weight:700;text-decoration:none" href="#jogo-craque">Evoluir</a></div>
 <div class="dias" role="group" aria-label="Tipo de jogo">${['Todos',...GRUPOS].map(v=>`<button type="button" class="chip" data-jg="${v}" aria-pressed="${v===grupo}">${v}</button>`).join('')}</div>
@@ -485,10 +485,10 @@ function montar(el,x,qual){
   l.innerHTML=(!error&&data||[]).map((r,i)=>`<li class="${r.eu?'eu':''}"><i>${i+1}</i><span>${r.eu?'<span>Tu</span> · ':''}<span>Craque</span> ${+r.n}</span><b>${+r.pontos}</b></li>`).join('')||'<li class="note">Ainda ninguém jogou esta semana.</li>'};
  let antes=0;const ciclo=t=>{if(!cv.isConnected){ro.disconnect();document.removeEventListener('keydown',tecla);document.removeEventListener('keyup',solta);return}const dt=Math.min(.05,(t-antes)/1000||0);antes=t;if(ativo||qual==='penaltis')jogo.passo(dt);limpa(k);jogo.pinta();raf=requestAnimationFrame(ciclo)};
  const tecla=e=>{if(!ativo||e.repeat||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||e.code==='Space'&&e.target.tagName==='BUTTON')return;if(jogo.tecla&&jogo.tecla(e.code))e.preventDefault()};document.addEventListener('keydown',tecla);
- const solta=e=>{if(e.code==='Space'||e.code==='ArrowUp')jogo.larga?.()};document.addEventListener('keyup',solta);
+ const solta=e=>{jogo.solta?.(e.code);if(e.code==='Space'||e.code==='ArrowUp')jogo.larga?.()};document.addEventListener('keyup',solta);
  const onde=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*k.W/r.width,(e.clientY-r.top)*k.H/r.height]};
- cv.addEventListener('pointerdown',e=>{if(!ativo)return;e.preventDefault();try{cv.setPointerCapture(e.pointerId)}catch(q){}jogo.toca(...onde(e))});
- cv.addEventListener('pointermove',e=>{if(ativo)jogo.move?.(...onde(e))});for(const t of['pointerup','pointercancel'])cv.addEventListener(t,()=>{jogo.larga?.()});
+ cv.addEventListener('pointerdown',e=>{if(!ativo)return;e.preventDefault();try{cv.setPointerCapture(e.pointerId)}catch(q){}jogo.toca?.(...onde(e),e.pointerId)});
+ cv.addEventListener('pointermove',e=>{if(ativo)jogo.move?.(...onde(e),e.pointerId)});for(const t of['pointerup','pointercancel'])cv.addEventListener(t,e=>{jogo.larga?.(e.pointerId)});
  $('jgB').addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(b&&ativo){e.preventDefault();jogo.carrega(b.dataset.k)}});
  $('jgB').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&ativo&&e.detail===0)jogo.carrega(b.dataset.k)});
  $('jgM').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;

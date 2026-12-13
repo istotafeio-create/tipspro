@@ -396,6 +396,47 @@ Escolhas guardadas¦Cambios guardados¦Choix enregistrés¦Choices saved
 Não foi possível guardar as escolhas¦No se han podido guardar los cambios¦Impossible d'enregistrer les choix¦Couldn't save your choices
 Podes escolher até 30 equipas¦Puedes elegir hasta 30 equipos¦Tu peux choisir jusqu'à 30 équipes¦You can choose up to 30 teams
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Juegos de deporte, aventura, cartas y tablero para jugar aquí en la web. Cada partida cuesta 1 moneda y entrenar es gratis.¦Des jeux de sport, d'aventure, de cartes et de plateau à jouer ici sur le site. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Sports, adventure, card and board games to play right here on the site. Each game costs 1 coin and practice is free.
+Mundos 3D¦Mundos 3D¦Mondes 3D¦3D worlds
+Percurso maluco¦Circuito loco¦Parcours fou¦Crazy course
+Salta de plataforma em plataforma sem cair.¦Salta de plataforma en plataforma sin caerte.¦Saute de plateforme en plateforme sans tomber.¦Jump from platform to platform without falling.
+A lava sobe¦La lava sube¦La lave monte¦Rising lava
+Sobe a torre antes que a lava te apanhe.¦Sube la torre antes de que te alcance la lava.¦Grimpe la tour avant que la lave te rattrape.¦Climb the tower before the lava gets you.
+Chão de cores¦Suelo de colores¦Sol de couleurs¦Colour floor
+Corre para a cor certa antes que o chão caia.¦Corre al color correcto antes de que caiga el suelo.¦Cours vers la bonne couleur avant que le sol tombe.¦Run to the right colour before the floor falls.
+Foge dos zombies¦Huye de los zombis¦Fuis les zombies¦Escape the zombies
+Apanha as bolas douradas e não te deixes apanhar.¦Coge las bolas doradas y no te dejes atrapar.¦Attrape les boules dorées et ne te fais pas attraper.¦Grab the golden balls and don't get caught.
+Constrói o teu estádio¦Construye tu estadio¦Construis ton stade¦Build your stadium
+Junta bilhetes e faz crescer o teu estádio.¦Reúne entradas y haz crecer tu estadio.¦Récolte des billets et agrandis ton stade.¦Collect tickets and grow your stadium.
+Anda com o comando da esquerda e salta com o botão verde. Arrasta do lado direito para rodar a câmara. No computador usa as setas e a barra de espaço.¦Muévete con el mando de la izquierda y salta con el botón verde. Arrastra en el lado derecho para girar la cámara. En el ordenador usa las flechas y la barra espaciadora.¦Déplace-toi avec la manette de gauche et saute avec le bouton vert. Glisse du côté droit pour tourner la caméra. Sur ordinateur, utilise les flèches et la barre d'espace.¦Move with the stick on the left and jump with the green button. Drag on the right side to turn the camera. On a computer use the arrow keys and the space bar.
+Cada plataforma nova vale 1 ponto e cada ponto seguro vale 2. O vermelho elimina e o amarelo desaparece.¦Cada plataforma nueva vale 1 punto y cada punto seguro vale 2. El rojo elimina y el amarillo desaparece.¦Chaque nouvelle plateforme vaut 1 point et chaque point sûr en vaut 2. Le rouge élimine et le jaune disparaît.¦Each new platform is worth 1 point and each safe point is worth 2. Red knocks you out and yellow disappears.
+Cada plataforma nova vale 1 ponto e cada plataforma branca vale 2. A lava sobe cada vez mais depressa.¦Cada plataforma nueva vale 1 punto y cada plataforma blanca vale 2. La lava sube cada vez más rápido.¦Chaque nouvelle plateforme vaut 1 point et chaque plateforme blanche en vaut 2. La lave monte de plus en plus vite.¦Each new platform is worth 1 point and each white platform is worth 2. The lava rises faster and faster.
+Cada ronda vale 1 ponto e, a partir da décima primeira, vale 2. Tens cada vez menos tempo.¦Cada ronda vale 1 punto y, a partir de la undécima, vale 2. Tienes cada vez menos tiempo.¦Chaque manche vaut 1 point et, à partir de la onzième, 2 points. Tu as de moins en moins de temps.¦Each round is worth 1 point, and 2 from the eleventh on. You get less and less time.
+Cada bola dourada vale 1 ponto. Saltar em cima de um zombie vale 2.¦Cada bola dorada vale 1 punto. Saltar encima de un zombi vale 2.¦Chaque boule dorée vaut 1 point. Sauter sur un zombie en vaut 2.¦Each golden ball is worth 1 point. Jumping on a zombie is worth 2.
+Tens 2 minutos e meio. Recolhe os bilhetes no círculo amarelo e pisa os círculos verdes para construir. Cada obra vale mais pontos do que a anterior.¦Tienes 2 minutos y medio. Recoge las entradas en el círculo amarillo y pisa los círculos verdes para construir. Cada obra vale más puntos que la anterior.¦Tu as 2 minutes et demie. Récupère les billets dans le cercle jaune et marche sur les cercles verts pour construire. Chaque construction rapporte plus de points que la précédente.¦You have two and a half minutes. Collect tickets on the yellow circle and step on the green circles to build. Each build is worth more points than the last.
+Anda à esquerda e salta no botão verde¦Muévete a la izquierda y salta con el verde¦Bouge à gauche, saute avec le bouton vert¦Move on the left, jump with the green button
+Corre para esta cor¦Corre a este color¦Cours vers cette couleur¦Run to this colour
+Recolhe os bilhetes no amarelo, constrói no verde¦Recoge en el amarillo, construye en el verde¦Récupère sur le jaune, construis sur le vert¦Collect on yellow, build on green
+Cuidado com o vermelho!¦¡Cuidado con el rojo!¦Attention au rouge !¦Watch out for red!
+Caíste!¦¡Te has caído!¦Tu es tombé !¦You fell!
+Ponto seguro!¦¡Punto seguro!¦Point sûr !¦Safe point!
+A lava apanhou-te!¦¡La lava te ha alcanzado!¦La lave t'a eu !¦The lava got you!
+Apanharam-te!¦¡Te han atrapado!¦Ils t'ont eu !¦They got you!
+Lava¦Lava¦Lave¦Lava
+Na bilheteira¦En taquilla¦Au guichet¦At the box office
+Relvado¦Césped¦Pelouse¦Pitch
+Balizas¦Porterías¦Buts¦Goals
+Bancada norte¦Grada norte¦Tribune nord¦North stand
+Bancada este¦Grada este¦Tribune est¦East stand
+Bancada oeste¦Grada oeste¦Tribune ouest¦West stand
+Holofotes¦Focos¦Projecteurs¦Floodlights
+Loja¦Tienda¦Boutique¦Shop
+Ecrã gigante¦Pantalla gigante¦Écran géant¦Giant screen
+Estátua¦Estatua¦Statue¦Statue
+Cobertura¦Cubierta¦Toit¦Roof
+Fogo de artifício¦Fuegos artificiales¦Feux d'artifice¦Fireworks
+Mais adeptos¦Más aficionados¦Plus de supporters¦More fans
+Molas¦Muelles¦Ressorts¦Springs
+Saltas mais alto e mais longe nos Mundos 3D.¦Saltas más alto y más lejos en los Mundos 3D.¦Tu sautes plus haut et plus loin dans les Mondes 3D.¦You jump higher and further in the 3D worlds.
 O meu craque¦Mi crack¦Mon champion¦My star player
 Evolui o teu equipamento e fica mais forte nos jogos.¦Mejora tu equipamiento y sé más fuerte en los juegos.¦Améliore ton équipement et deviens plus fort dans les jeux.¦Upgrade your gear and get stronger in the games.
 Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Mejora las botas, los guantes, el coche y mucho más con tus monedas.¦Améliore les chaussures, les gants, la voiture et bien plus avec tes pièces.¦Upgrade your boots, gloves, car and much more with your coins.

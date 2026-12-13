@@ -391,6 +391,47 @@ Escolhas guardadas¦تم حفظ الاختيارات
 Não foi possível guardar as escolhas¦تعذر حفظ الاختيارات
 Podes escolher até 30 equipas¦يمكنك اختيار 30 فريقًا كحد أقصى
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦ألعاب رياضية ومغامرات وورق وألواح تلعبها هنا في الموقع. كل لعبة بعملة واحدة والتدريب مجاني.
+Mundos 3D¦عوالم ثلاثية الأبعاد
+Percurso maluco¦المسار المجنون
+Salta de plataforma em plataforma sem cair.¦اقفز من منصة إلى أخرى دون أن تسقط.
+A lava sobe¦الحمم ترتفع
+Sobe a torre antes que a lava te apanhe.¦اصعد البرج قبل أن تصل إليك الحمم.
+Chão de cores¦أرضية الألوان
+Corre para a cor certa antes que o chão caia.¦اركض إلى اللون الصحيح قبل أن تسقط الأرضية.
+Foge dos zombies¦اهرب من الزومبي
+Apanha as bolas douradas e não te deixes apanhar.¦اجمع الكرات الذهبية ولا تدعهم يمسكونك.
+Constrói o teu estádio¦ابنِ ملعبك
+Junta bilhetes e faz crescer o teu estádio.¦اجمع التذاكر ووسّع ملعبك.
+Anda com o comando da esquerda e salta com o botão verde. Arrasta do lado direito para rodar a câmara. No computador usa as setas e a barra de espaço.¦تحرك بالعصا على اليسار واقفز بالزر الأخضر. اسحب في الجهة اليمنى لتدوير الكاميرا. على الكمبيوتر استخدم الأسهم ومفتاح المسافة.
+Cada plataforma nova vale 1 ponto e cada ponto seguro vale 2. O vermelho elimina e o amarelo desaparece.¦كل منصة جديدة بنقطة وكل نقطة آمنة بنقطتين. الأحمر يُقصيك والأصفر يختفي.
+Cada plataforma nova vale 1 ponto e cada plataforma branca vale 2. A lava sobe cada vez mais depressa.¦كل منصة جديدة بنقطة وكل منصة بيضاء بنقطتين. ترتفع الحمم أسرع فأسرع.
+Cada ronda vale 1 ponto e, a partir da décima primeira, vale 2. Tens cada vez menos tempo.¦كل جولة بنقطة، ومن الجولة الحادية عشرة بنقطتين. يقل وقتك شيئًا فشيئًا.
+Cada bola dourada vale 1 ponto. Saltar em cima de um zombie vale 2.¦كل كرة ذهبية بنقطة. القفز فوق زومبي بنقطتين.
+Tens 2 minutos e meio. Recolhe os bilhetes no círculo amarelo e pisa os círculos verdes para construir. Cada obra vale mais pontos do que a anterior.¦لديك دقيقتان ونصف. اجمع التذاكر في الدائرة الصفراء وقف على الدوائر الخضراء للبناء. كل بناء يمنح نقاطًا أكثر من سابقه.
+Anda à esquerda e salta no botão verde¦تحرك يسارًا واقفز بالأخضر
+Corre para esta cor¦اركض إلى هذا اللون
+Recolhe os bilhetes no amarelo, constrói no verde¦اجمع من الأصفر وابنِ على الأخضر
+Cuidado com o vermelho!¦احذر الأحمر!
+Caíste!¦سقطت!
+Ponto seguro!¦نقطة آمنة!
+A lava apanhou-te!¦أمسكت بك الحمم!
+Apanharam-te!¦أمسكوا بك!
+Lava¦الحمم
+Na bilheteira¦في شباك التذاكر
+Relvado¦العشب
+Balizas¦المرميان
+Bancada norte¦المدرج الشمالي
+Bancada este¦المدرج الشرقي
+Bancada oeste¦المدرج الغربي
+Holofotes¦الأضواء الكاشفة
+Loja¦المتجر
+Ecrã gigante¦الشاشة العملاقة
+Estátua¦التمثال
+Cobertura¦السقف
+Fogo de artifício¦الألعاب النارية
+Mais adeptos¦مشجعون أكثر
+Molas¦النوابض
+Saltas mais alto e mais longe nos Mundos 3D.¦تقفز أعلى وأبعد في العوالم ثلاثية الأبعاد.
 O meu craque¦نجمي
 Evolui o teu equipamento e fica mais forte nos jogos.¦طوّر معداتك وكن أقوى في الألعاب.
 Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦طوّر الحذاء والقفازين والسيارة وغيرها بعملاتك.

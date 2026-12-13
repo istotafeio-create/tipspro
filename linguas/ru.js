@@ -391,6 +391,47 @@ Escolhas guardadas¦Выбор сохранён
 Não foi possível guardar as escolhas¦Не удалось сохранить выбор
 Podes escolher até 30 equipas¦Можно выбрать до 30 команд
 Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Спортивные, приключенческие, карточные и настольные игры прямо на сайте. Каждая игра стоит 1 монету, тренировка бесплатна.
+Mundos 3D¦3D-миры
+Percurso maluco¦Безумная полоса
+Salta de plataforma em plataforma sem cair.¦Прыгай с платформы на платформу и не падай.
+A lava sobe¦Лава поднимается
+Sobe a torre antes que a lava te apanhe.¦Поднимись на башню, пока тебя не настигла лава.
+Chão de cores¦Цветной пол
+Corre para a cor certa antes que o chão caia.¦Беги к нужному цвету, пока пол не упал.
+Foge dos zombies¦Убеги от зомби
+Apanha as bolas douradas e não te deixes apanhar.¦Собирай золотые шары и не попадись.
+Constrói o teu estádio¦Построй свой стадион
+Junta bilhetes e faz crescer o teu estádio.¦Собирай билеты и расширяй стадион.
+Anda com o comando da esquerda e salta com o botão verde. Arrasta do lado direito para rodar a câmara. No computador usa as setas e a barra de espaço.¦Двигайся джойстиком слева и прыгай зелёной кнопкой. Проведи справа, чтобы повернуть камеру. На компьютере используй стрелки и пробел.
+Cada plataforma nova vale 1 ponto e cada ponto seguro vale 2. O vermelho elimina e o amarelo desaparece.¦Каждая новая платформа даёт 1 очко, каждая безопасная точка 2. Красное выбивает, жёлтое исчезает.
+Cada plataforma nova vale 1 ponto e cada plataforma branca vale 2. A lava sobe cada vez mais depressa.¦Каждая новая платформа даёт 1 очко, каждая белая 2. Лава поднимается всё быстрее.
+Cada ronda vale 1 ponto e, a partir da décima primeira, vale 2. Tens cada vez menos tempo.¦Каждый раунд даёт 1 очко, а с одиннадцатого 2. Времени всё меньше.
+Cada bola dourada vale 1 ponto. Saltar em cima de um zombie vale 2.¦Каждый золотой шар даёт 1 очко. Прыжок на зомби даёт 2.
+Tens 2 minutos e meio. Recolhe os bilhetes no círculo amarelo e pisa os círculos verdes para construir. Cada obra vale mais pontos do que a anterior.¦У тебя две с половиной минуты. Забирай билеты в жёлтом круге и наступай на зелёные круги, чтобы строить. Каждая постройка даёт больше очков, чем предыдущая.
+Anda à esquerda e salta no botão verde¦Движение слева, прыжок зелёной
+Corre para esta cor¦Беги к этому цвету
+Recolhe os bilhetes no amarelo, constrói no verde¦Жёлтый: билеты, зелёный: стройка
+Cuidado com o vermelho!¦Осторожно, красное!
+Caíste!¦Падение!
+Ponto seguro!¦Безопасная точка!
+A lava apanhou-te!¦Лава тебя настигла!
+Apanharam-te!¦Тебя поймали!
+Lava¦Лава
+Na bilheteira¦В кассе
+Relvado¦Газон
+Balizas¦Ворота
+Bancada norte¦Северная трибуна
+Bancada este¦Восточная трибуна
+Bancada oeste¦Западная трибуна
+Holofotes¦Прожекторы
+Loja¦Магазин
+Ecrã gigante¦Большой экран
+Estátua¦Статуя
+Cobertura¦Крыша
+Fogo de artifício¦Фейерверк
+Mais adeptos¦Больше болельщиков
+Molas¦Пружины
+Saltas mais alto e mais longe nos Mundos 3D.¦Ты прыгаешь выше и дальше в 3D-мирах.
 O meu craque¦Моя звезда
 Evolui o teu equipamento e fica mais forte nos jogos.¦Улучшай снаряжение и становись сильнее в играх.
 Evolui as botas, as luvas, o carro e muito mais com as tuas moedas.¦Улучшай бутсы, перчатки, машину и многое другое за свои монеты.
