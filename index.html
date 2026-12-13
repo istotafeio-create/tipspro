@@ -391,7 +391,7 @@ const cbar=n=>`<span class="cbar" role="img" aria-label="Confiança ${n} de 5">$
 const cota=x=>Number(x).toFixed(2).replace('.',',');
 const oddsBox=t=>{const o=t.odds;if(!o)return '';
  if(o.total)return `<div class="odds50">Cota total <b>~${esc(o.total)}</b><small>Risco muito alto: acerta menos de 1 vez em ${esc(o.total)}</small></div>`;
- return o.h?`<div class="odds" role="group" aria-label="Cotas médias">${[['1',o.h],['X',o.d],['2',o.a],['+2,5',o.o],['−2,5',o.u]].filter(x=>x[1]).map(x=>`<span><small>${x[0]}</small>${cota(x[1])}</span>`).join('')}</div>`:''};
+ return o.h?`<div class="odds" role="group" aria-label="Cotas médias">${[['1',o.h],['X',o.d],['2',o.a],['+2,5',o.o]].filter(x=>x[1]).map(x=>`<span><small>${x[0]}</small>${cota(x[1])}</span>`).join('')}</div>`:''};
 const ticket=t=>{const ty=TYPES[t.type]||TYPES.simples,open=t.open,combo=t.legs?.length;
  return `<article class="tk ${esc(t.type)}">
  <div class="tk-top"><span class="lg">${ICON[t.sport]||''} ${esc(t.league)}</span>${t.type!=='simples'?`<span class="tag ${esc(t.type)}">${ty.n}</span>`:''}<span class="t">${esc(fmt(t.date))}</span></div>

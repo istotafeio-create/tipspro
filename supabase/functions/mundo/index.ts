@@ -83,9 +83,8 @@ export const analisa = (x: any, t: Table) => {
   }
   const b = [
     { pick: `${x.c} vence`, p: pH, min: 0.58, label: `vitória do ${x.c}` }, { pick: `${x.f} vence`, p: pA, min: 0.52, label: `vitória do ${x.f}` },
-    { pick: "Mais de 2,5", p: pO, min: 0.62, label: "mais de 2,5 golos" }, { pick: "Menos de 2,5", p: 1 - pO, min: 0.64, label: "menos de 2,5 golos" },
+    { pick: "Mais de 2,5", p: pO, min: 0.62, label: "mais de 2,5 golos" },
     { pick: "Ambas marcam: Sim", p: pB, min: 0.62, label: "as duas equipas marcarem" },
-    { pick: `${x.c} não perde`, p: pH + pD, min: 0.82, label: `o ${x.c} não perder` }, { pick: `${x.f} não perde`, p: pA + pD, min: 0.76, label: `o ${x.f} não perder` },
   ].map((c) => ({ ...c, edge: c.p - c.min })).filter((c) => c.edge > 0).sort((y, z) => z.edge - y.edge)[0];
   if (!b) return null;
   return {

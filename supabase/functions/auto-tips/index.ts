@@ -83,10 +83,7 @@ const analyse = (m: any, t: Table) => {
     { pick: `${home} vence`, p: pH, edge: pH - 0.58, label: `vitória do ${home}` },
     { pick: `${away} vence`, p: pA, edge: pA - 0.52, label: `vitória do ${away}` },
     { pick: "Mais de 2,5", p: pO, edge: pO - 0.62, label: "mais de 2,5 golos" },
-    { pick: "Menos de 2,5", p: 1 - pO, edge: 1 - pO - 0.64, label: "menos de 2,5 golos" },
     { pick: "Ambas marcam: Sim", p: pB, edge: pB - 0.62, label: "as duas equipas marcarem" },
-    { pick: `${home} não perde`, p: pH + pD, edge: pH + pD - 0.82, label: `o ${home} não perder` },
-    { pick: `${away} não perde`, p: pA + pD, edge: pA + pD - 0.76, label: `o ${away} não perder` },
   ];
   const best = cands.filter((c) => c.edge > 0).sort((a, b) => b.edge - a.edge)[0];
   if (!best) return null;
@@ -145,7 +142,6 @@ const nhlPicks = async (now: number): Promise<Pick[]> => {
       { pick: `${home} vence (incl. prolongamento)`, p: wH, edge: wH - 0.60, label: `vitória dos ${home}` },
       { pick: `${away} vence (incl. prolongamento)`, p: wA, edge: wA - 0.56, label: `vitória dos ${away}` },
       { pick: "Mais de 5,5", p: pO, edge: pO - 0.60, label: "mais de 5,5 golos" },
-      { pick: "Menos de 5,5", p: 1 - pO, edge: 1 - pO - 0.62, label: "menos de 5,5 golos" },
     ];
     const best = cands.filter((c) => c.edge > 0).sort((x, y) => y.edge - x.edge)[0];
     if (!best) continue;
