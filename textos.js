@@ -257,7 +257,118 @@ Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Ah
 Este jogo já começou¦Este partido ya empezó¦Ce match a déjà commencé¦This match has already started
 Não foi possível guardar o palpite¦No se pudo guardar la predicción¦Impossible d'enregistrer le prono¦Couldn't save your prediction
 Não foi possível abrir a página¦No se pudo abrir la página¦Impossible d'ouvrir la page¦Couldn't open the page
-Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Veinte juegos de deporte para jugar aquí en la web. Cada partida cuesta 1 moneda y entrenar es gratis.¦Vingt jeux de sport à jouer ici sur le site. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Twenty sports games to play right here on the site. Each game costs 1 coin and practice is free.
+Tipo de jogo¦Tipo de juego¦Type de jeu¦Game type
+Aventura e gestão¦Aventura y gestión¦Aventure et gestion¦Adventure and management
+Cartas e tabuleiro¦Cartas y tablero¦Cartes et plateau¦Cards and board
+Carreira de craque¦Carrera de crack¦Carrière de star¦Star career
+Treina, joga e chega a um clube maior em três épocas.¦Entrena, juega y llega a un club mayor en tres temporadas.¦Entraîne-toi, joue et rejoins un plus grand club en trois saisons.¦Train, play and reach a bigger club in three seasons.
+Antes de cada jogo escolhes o que treinar. Nos jogos decides se rematas, fintas ou passas.¦Antes de cada partido eliges qué entrenar. En los partidos decides si chutas, regateas o pasas.¦Avant chaque match, tu choisis ton entraînement. En match, tu décides de tirer, dribbler ou passer.¦Before each match you choose what to train. In matches you decide to shoot, dribble or pass.
+Os golos valem mais nos clubes maiores. Uma assistência vale 1 ponto e subir de clube vale 5.¦Los goles valen más en los clubes mayores. Una asistencia vale 1 punto y subir de club vale 5.¦Les buts valent plus dans les grands clubs. Une passe décisive vaut 1 point et changer pour un plus grand club en vaut 5.¦Goals are worth more at bigger clubs. An assist is worth 1 point and moving up a club is worth 5.
+Campeão do ringue¦Campeón del ring¦Champion du ring¦Ring champion
+Combates por turnos, com um lutador que vai ficando mais forte.¦Combates por turnos, con un luchador cada vez más fuerte.¦Des combats au tour par tour avec un boxeur de plus en plus fort.¦Turn-based fights with a fighter who keeps getting stronger.
+Vês sempre o que o rival vai fazer a seguir. Ataca, defende ou recupera na altura certa.¦Siempre ves lo que hará el rival. Ataca, defiende o recupérate en el momento justo.¦Tu vois toujours ce que l'adversaire va faire. Attaque, défends ou récupère au bon moment.¦You always see the rival's next move. Attack, defend or recover at the right time.
+Cada combate ganho vale 3 pontos e dá uma melhoria. O jogo acaba quando ficas sem vida.¦Cada combate ganado vale 3 puntos y da una mejora. El juego acaba cuando te quedas sin vida.¦Chaque combat gagné vaut 3 points et donne une amélioration. La partie s'arrête quand tu n'as plus de vie.¦Each fight won is worth 3 points and gives an upgrade. The game ends when you run out of health.
+Treinador¦Entrenador¦Entraîneur¦Manager
+Compra reforços, escolhe a tática e ganha o campeonato.¦Compra refuerzos, elige la táctica y gana la liga.¦Achète des renforts, choisis la tactique et gagne le championnat.¦Buy players, choose the tactics and win the league.
+São 14 jornadas contra 7 equipas. Com as vitórias ganhas dinheiro para reforçar a equipa.¦Son 14 jornadas contra 7 equipos. Con las victorias ganas dinero para reforzar el equipo.¦14 journées contre 7 équipes. Les victoires rapportent de l'argent pour renforcer l'équipe.¦There are 14 rounds against 7 teams. Wins earn money to strengthen your team.
+Contam os pontos do campeonato. O campeão recebe mais 10, o segundo mais 6 e o terceiro mais 3.¦Cuentan los puntos de la liga. El campeón recibe 10 más, el segundo 6 más y el tercero 3 más.¦Ce sont les points du championnat qui comptent. Le champion reçoit 10 de plus, le deuxième 6 et le troisième 3.¦League points count. The champion gets 10 extra, second place 6 and third place 3.
+Duelo de cartas¦Duelo de cartas¦Duel de cartes¦Card duel
+Escolhe a melhor carta para bater o rival.¦Elige la mejor carta para ganar al rival.¦Choisis la meilleure carte pour battre l'adversaire.¦Pick the best card to beat your rival.
+Cada ronda conta uma qualidade diferente. Joga uma carta com um número maior do que a do rival.¦Cada ronda cuenta una cualidad distinta. Juega una carta con un número mayor que la del rival.¦À chaque manche, une qualité différente compte. Joue une carte plus forte que celle de l'adversaire.¦Each round a different skill counts. Play a card with a higher number than your rival's.
+Ganhar vale 1 ponto, ou 2 se for por 20 ou mais. À terceira derrota o jogo acaba.¦Ganar vale 1 punto, o 2 si es por 20 o más. A la tercera derrota se acaba.¦Gagner vaut 1 point, ou 2 avec 20 d'écart ou plus. À la troisième défaite, c'est fini.¦A win is worth 1 point, or 2 if by 20 or more. The third defeat ends the game.
+Paciência das bolas¦Solitario de balones¦Solitaire des ballons¦Ball solitaire
+Limpa a mesa com cartas de número acima ou abaixo.¦Limpia la mesa con cartas de un número más o menos.¦Vide la table avec des cartes d'un rang au-dessus ou au-dessous.¦Clear the table with cards one higher or one lower.
+Toca numa carta que tenha um número logo acima ou logo abaixo da carta de baixo. Se não houver, vira uma do baralho.¦Toca una carta con un número justo por encima o por debajo de la carta de abajo. Si no hay, gira una del mazo.¦Touche une carte juste au-dessus ou juste en dessous de celle du bas. S'il n'y en a pas, retourne une carte de la pioche.¦Tap a card one number above or below the card at the bottom. If there is none, turn one from the deck.
+Cada carta vale 1 ponto. A partir da quarta seguida vale 2. Limpar a mesa vale mais 10. São três mãos.¦Cada carta vale 1 punto. Desde la cuarta seguida vale 2. Limpiar la mesa vale 10 más. Son tres manos.¦Chaque carte vaut 1 point, et 2 à partir de la quatrième d'affilée. Vider la table rapporte 10 de plus. Il y a trois manches.¦Each card is worth 1 point, or 2 from the fourth in a row. Clearing the table gives 10 more. There are three hands.
+Damas¦Damas¦Dames¦Checkers
+O jogo clássico, contra o computador.¦El juego clásico, contra el ordenador.¦Le jeu classique, contre l'ordinateur.¦The classic game, against the computer.
+Toca numa peça com círculo amarelo e depois na casa para onde queres ir. É obrigatório comer.¦Toca una ficha con círculo amarillo y luego la casilla a la que quieres ir. Es obligatorio comer.¦Touche un pion cerclé de jaune puis la case où tu veux aller. La prise est obligatoire.¦Tap a piece with a yellow circle, then the square you want. Captures are mandatory.
+Cada peça comida vale 1 ponto e ganhar o jogo vale mais 20.¦Cada ficha comida vale 1 punto y ganar la partida vale 20 más.¦Chaque pion pris vaut 1 point et gagner la partie rapporte 20 de plus.¦Each captured piece is worth 1 point and winning gives 20 more.
+Quatro em linha¦Cuatro en raya¦Puissance quatre¦Four in a row
+Junta quatro bolas seguidas antes do computador.¦Junta cuatro balones seguidos antes que el ordenador.¦Aligne quatre ballons avant l'ordinateur.¦Line up four balls before the computer.
+Toca na coluna onde queres largar a bola. Vale na horizontal, na vertical e na diagonal.¦Toca la columna donde quieres soltar el balón. Vale en horizontal, vertical y diagonal.¦Touche la colonne où lâcher le ballon. Ça compte à l'horizontale, à la verticale et en diagonale.¦Tap the column where you want to drop the ball. Horizontal, vertical and diagonal lines count.
+Cada vitória vale 3 pontos e um empate vale 1. O computador joga cada vez melhor. À terceira derrota acaba.¦Cada victoria vale 3 puntos y un empate 1. El ordenador juega cada vez mejor. A la tercera derrota se acaba.¦Une victoire vaut 3 points et un nul 1. L'ordinateur joue de mieux en mieux. À la troisième défaite, c'est fini.¦Each win is worth 3 points and a draw 1. The computer keeps getting better. The third defeat ends the game.
+Três bolas¦Tres balones¦Trois ballons¦Match three balls
+Troca bolas vizinhas e junta três iguais.¦Cambia balones vecinos y junta tres iguales.¦Échange des ballons voisins et aligne trois identiques.¦Swap neighbouring balls and match three.
+Arrasta uma bola para o lado, para cima ou para baixo. Só conta se juntares três ou mais iguais.¦Arrastra un balón a un lado, arriba o abajo. Solo cuenta si juntas tres o más iguales.¦Fais glisser un ballon sur le côté, vers le haut ou vers le bas. Ça compte seulement si tu en alignes trois ou plus.¦Drag a ball sideways, up or down. It only counts if you match three or more.
+Cada bola vale 1 ponto e as que caem a seguir multiplicam os pontos. Tens 30 jogadas.¦Cada balón vale 1 punto y los que caen después multiplican los puntos. Tienes 30 jugadas.¦Chaque ballon vaut 1 point et les réactions en chaîne multiplient les points. Tu as 30 coups.¦Each ball is worth 1 point and chain reactions multiply the points. You have 30 moves.
+Bilhar¦Billar¦Billard¦Pool
+Mete as bolas todas nos buracos.¦Mete todas las bolas en las troneras.¦Rentre toutes les billes.¦Pot all the balls.
+Puxa para trás, aponta e larga. A linha mostra para onde vai a bola.¦Tira hacia atrás, apunta y suelta. La línea muestra adónde va la bola.¦Tire en arrière, vise et lâche. La ligne montre où va la bille.¦Pull back, aim and release. The line shows where the ball goes.
+Cada bola vale 1 ponto e limpar a mesa vale mais 5. É falha meter a bola branca ou dar duas tacadas seguidas sem meter nenhuma.¦Cada bola vale 1 punto y limpiar la mesa vale 5 más. Es fallo meter la bola blanca o dar dos golpes seguidos sin meter ninguna.¦Chaque bille vaut 1 point et vider la table en rapporte 5 de plus. C'est une faute de rentrer la blanche ou de jouer deux coups de suite sans rien rentrer.¦Each ball is worth 1 point and clearing the table gives 5 more. Potting the white ball or two shots in a row without potting is a miss.
+Futebol de botões¦Fútbol de botones¦Foot de table à boutons¦Button football
+Puxa, aponta e marca golos, uma vez cada um.¦Tira, apunta y marca goles, una vez cada uno.¦Tire, vise et marque, chacun son tour.¦Pull, aim and score, taking turns.
+Puxa um dos teus botões para trás, aponta e larga. Depois joga o computador.¦Tira hacia atrás uno de tus botones, apunta y suelta. Luego juega el ordenador.¦Tire un de tes boutons en arrière, vise et lâche. Ensuite, l'ordinateur joue.¦Pull one of your buttons back, aim and release. Then the computer plays.
+Cada golo vale 3 pontos. O jogo acaba ao terceiro golo do rival ou ao fim de 30 jogadas.¦Cada gol vale 3 puntos. El juego acaba con el tercer gol del rival o tras 30 jugadas.¦Chaque but vaut 3 points. La partie s'arrête au troisième but adverse ou après 30 coups.¦Each goal is worth 3 points. The game ends at the rival's third goal or after 30 moves.
+Assistência!¦¡Asistencia!¦Passe décisive !¦Assist!
+Passe cortado!¦¡Pase cortado!¦Passe interceptée !¦Pass intercepted!
+Passaste por ele!¦¡Le has regateado!¦Dribble réussi !¦You got past!
+Remate¦Disparo¦Tir¦Shooting
+Velocidade¦Velocidad¦Vitesse¦Speed
+Técnica¦Técnica¦Technique¦Technique
+Energia¦Energía¦Énergie¦Energy
+Treinar remate¦Entrenar disparo¦Travailler le tir¦Train shooting
+Treinar velocidade¦Entrenar velocidad¦Travailler la vitesse¦Train speed
+Treinar técnica¦Entrenar técnica¦Travailler la technique¦Train technique
+Descansar¦Descansar¦Se reposer¦Rest
+Subiste para um clube maior!¦¡Has subido a un club mayor!¦Tu passes dans un plus grand club !¦You moved up to a bigger club!
+Fim da época. Escolhe uma ajuda.¦Fin de la temporada. Elige una ayuda.¦Fin de la saison. Choisis un bonus.¦End of the season. Choose a boost.
+Botas novas¦Botas nuevas¦Nouvelles chaussures¦New boots
+Ginásio¦Gimnasio¦Salle de sport¦Gym
+Treinador pessoal¦Entrenador personal¦Coach personnel¦Personal coach
+Estás sozinho à frente da baliza!¦¡Estás solo ante la portería!¦Tu es seul face au but !¦You're through on goal!
+Tens a bola. O que fazes?¦Tienes el balón. ¿Qué haces?¦Tu as le ballon. Que fais-tu ?¦You have the ball. What do you do?
+Fintar¦Regatear¦Dribbler¦Dribble
+Passar¦Pasar¦Passer¦Pass
+Mais força¦Más fuerza¦Plus de force¦More strength
+Mais defesa¦Más defensa¦Plus de défense¦More defence
+Mais vida¦Más vida¦Plus de vie¦More health
+O rival vai¦Próximo golpe del rival:¦Prochain coup de l'adversaire :¦Rival's next move:
+dar um soco¦puñetazo¦coup de poing¦punch
+dar um gancho¦gancho¦crochet¦hook
+defender-se¦defenderse¦défense¦defend
+Soco¦Puñetazo¦Coup de poing¦Punch
+Gancho¦Gancho¦Crochet¦Hook
+Defender¦Defender¦Défendre¦Defend
+Recuperar¦Recuperar¦Récupérer¦Recover
+Defesa¦Defensa¦Défense¦Defence
+Meio-campo¦Centro del campo¦Milieu¦Midfield
+Ataque¦Ataque¦Attaque¦Attack
+Atacar¦Atacar¦Attaquer¦Attack
+Equilibrar¦Equilibrar¦Équilibrer¦Balance
+Derrota!¦¡Derrota!¦Défaite !¦Defeat!
+Vitória!¦¡Victoria!¦Victoire !¦Victory!
+Empate!¦¡Empate!¦Match nul !¦Draw!
+Ver o fim da época¦Ver el final de la temporada¦Voir la fin de la saison¦See the end of the season
+Próxima jornada¦Próxima jornada¦Journée suivante¦Next round
+Época¦Temporada¦Saison¦Season
+Clube¦Club¦Club¦Club
+Assistências¦Asistencias¦Passes décisives¦Assists
+O que treinas antes do jogo?¦¿Qué entrenas antes del partido?¦Que travailles-tu avant le match ?¦What do you train before the match?
+Venceste o combate!¦¡Has ganado el combate!¦Tu as gagné le combat !¦You won the fight!
+Escolhe uma melhoria.¦Elige una mejora.¦Choisis une amélioration.¦Choose an upgrade.
+Combate¦Combate¦Combat¦Fight
+Força¦Fuerza¦Force¦Strength
+Fôlego¦Aliento¦Souffle¦Stamina
+Jornada¦Jornada¦Journée¦Round
+Dinheiro¦Dinero¦Argent¦Money
+Lugar¦Puesto¦Place¦Place
+A tua equipa¦Tu equipo¦Ton équipe¦Your team
+Reforços para a equipa¦Refuerzos para el equipo¦Renforts pour l'équipe¦Signings for your team
+Escolhe a tática para começar o jogo.¦Elige la táctica para empezar el partido.¦Choisis la tactique pour commencer le match.¦Choose a tactic to start the match.
+O jogo está a decorrer…¦El partido está en juego…¦Le match est en cours…¦The match is being played…
+Nesta ronda conta¦En esta ronda cuenta:¦Cette manche se joue sur :¦This round counts:
+A carta do rival tem entre¦La carta del rival tiene entre¦La carte adverse vaut entre¦The rival's card is between
+e¦y¦et¦and
+Limpaste a mesa!¦¡Has limpiado la mesa!¦Table vidée !¦Table cleared!
+Sem jogadas¦Sin jugadas¦Plus de coups¦No more moves
+Mão¦Mano¦Manche¦Hand
+Ganhaste!¦¡Has ganado!¦Gagné !¦You won!
+Perdeste!¦¡Has perdido!¦Perdu !¦You lost!
+Jogadas¦Jugadas¦Coups¦Moves
+Bola branca!¦¡Bola blanca!¦Bille blanche !¦White ball!
+Golo do rival!¦¡Gol del rival!¦But adverse !¦Rival scores!
+Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Juegos de deporte, aventura, cartas y tablero para jugar aquí en la web. Cada partida cuesta 1 moneda y entrenar es gratis.¦Des jeux de sport, d'aventure, de cartes et de plateau à jouer ici sur le site. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Sports, adventure, card and board games to play right here on the site. Each game costs 1 coin and practice is free.
 Acerta no cesto antes de falhares três vezes.¦Encesta antes de fallar tres veces.¦Marque des paniers avant de rater trois fois.¦Score baskets before you miss three times.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Mantén pulsado para dar fuerza. Suelta cuando la línea apunte al aro. Cada canasta vale 2 puntos y una perfecta vale 3.¦Reste appuyé pour doser la force. Relâche quand la ligne vise le panier. Chaque panier vaut 2 points et un parfait en vaut 3.¦Press and hold to build power. Release when the line points at the hoop. Each basket is worth 2 points and a perfect one 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Devuelve todas las pelotas. La velocidad aumenta siempre.¦Renvoie toutes les balles. La vitesse augmente toujours.¦Return every ball. It keeps getting faster.

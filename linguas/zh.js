@@ -252,7 +252,118 @@ Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦�
 Este jogo já começou¦这场比赛已经开始
 Não foi possível guardar o palpite¦无法保存竞猜
 Não foi possível abrir a página¦无法打开页面
-Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦二十款体育小游戏，直接在本站玩。每场花费 1 枚金币，练习免费。
+Tipo de jogo¦游戏类型
+Aventura e gestão¦冒险与经营
+Cartas e tabuleiro¦纸牌与棋盘
+Carreira de craque¦球星生涯
+Treina, joga e chega a um clube maior em três épocas.¦训练、比赛，在三个赛季内加盟更大的俱乐部。
+Antes de cada jogo escolhes o que treinar. Nos jogos decides se rematas, fintas ou passas.¦每场比赛前选择训练项目。比赛中决定射门、过人还是传球。
+Os golos valem mais nos clubes maiores. Uma assistência vale 1 ponto e subir de clube vale 5.¦在更大的俱乐部进球分值更高。助攻得 1 分，升入更大俱乐部得 5 分。
+Campeão do ringue¦擂台冠军
+Combates por turnos, com um lutador que vai ficando mais forte.¦回合制对战，你的拳手会越来越强。
+Vês sempre o que o rival vai fazer a seguir. Ataca, defende ou recupera na altura certa.¦你总能看到对手的下一步。在合适的时机进攻、防守或恢复。
+Cada combate ganho vale 3 pontos e dá uma melhoria. O jogo acaba quando ficas sem vida.¦每赢一场得 3 分并获得一次升级。体力耗尽时游戏结束。
+Treinador¦主教练
+Compra reforços, escolhe a tática e ganha o campeonato.¦引进球员、选择战术、赢得联赛。
+São 14 jornadas contra 7 equipas. Com as vitórias ganhas dinheiro para reforçar a equipa.¦与 7 支球队进行 14 轮比赛。赢球可获得资金来补强球队。
+Contam os pontos do campeonato. O campeão recebe mais 10, o segundo mais 6 e o terceiro mais 3.¦按联赛积分计算。冠军额外加 10 分，第二名加 6 分，第三名加 3 分。
+Duelo de cartas¦卡牌对决
+Escolhe a melhor carta para bater o rival.¦选出最好的卡牌击败对手。
+Cada ronda conta uma qualidade diferente. Joga uma carta com um número maior do que a do rival.¦每回合比较不同的能力。打出数字比对手更大的卡牌。
+Ganhar vale 1 ponto, ou 2 se for por 20 ou mais. À terceira derrota o jogo acaba.¦获胜得 1 分，领先 20 或以上得 2 分。输三次游戏结束。
+Paciência das bolas¦球类接龙
+Limpa a mesa com cartas de número acima ou abaixo.¦用大一点或小一点的牌清空桌面。
+Toca numa carta que tenha um número logo acima ou logo abaixo da carta de baixo. Se não houver, vira uma do baralho.¦点击比下方牌大 1 或小 1 的牌。没有的话，从牌堆翻一张。
+Cada carta vale 1 ponto. A partir da quarta seguida vale 2. Limpar a mesa vale mais 10. São três mãos.¦每张牌 1 分，连续第四张起每张 2 分。清空桌面再加 10 分。共三局。
+Damas¦跳棋
+O jogo clássico, contra o computador.¦经典游戏，对战电脑。
+Toca numa peça com círculo amarelo e depois na casa para onde queres ir. É obrigatório comer.¦点击带黄圈的棋子，再点击目标格。能吃子时必须吃。
+Cada peça comida vale 1 ponto e ganhar o jogo vale mais 20.¦每吃一子得 1 分，赢得对局再加 20 分。
+Quatro em linha¦四子连线
+Junta quatro bolas seguidas antes do computador.¦抢在电脑之前连成四个球。
+Toca na coluna onde queres largar a bola. Vale na horizontal, na vertical e na diagonal.¦点击要投球的列。横、竖、斜都算。
+Cada vitória vale 3 pontos e um empate vale 1. O computador joga cada vez melhor. À terceira derrota acaba.¦每胜一局得 3 分，平局得 1 分。电脑会越来越强。输三局结束。
+Três bolas¦三球消除
+Troca bolas vizinhas e junta três iguais.¦交换相邻的球，凑齐三个相同的。
+Arrasta uma bola para o lado, para cima ou para baixo. Só conta se juntares três ou mais iguais.¦向左右、上下拖动球。只有凑齐三个或更多相同的才有效。
+Cada bola vale 1 ponto e as que caem a seguir multiplicam os pontos. Tens 30 jogadas.¦每个球得 1 分，连锁消除会使得分翻倍。共 30 步。
+Bilhar¦台球
+Mete as bolas todas nos buracos.¦把所有球打进袋。
+Puxa para trás, aponta e larga. A linha mostra para onde vai a bola.¦向后拉、瞄准、松开。线条显示球的去向。
+Cada bola vale 1 ponto e limpar a mesa vale mais 5. É falha meter a bola branca ou dar duas tacadas seguidas sem meter nenhuma.¦每进一球得 1 分，清台再加 5 分。打进白球或连续两杆没进球算一次失误。
+Futebol de botões¦纽扣足球
+Puxa, aponta e marca golos, uma vez cada um.¦轮流拉动、瞄准、进球。
+Puxa um dos teus botões para trás, aponta e larga. Depois joga o computador.¦向后拉动你的一颗纽扣，瞄准后松开。然后轮到电脑。
+Cada golo vale 3 pontos. O jogo acaba ao terceiro golo do rival ou ao fim de 30 jogadas.¦每进一球得 3 分。对手进第三球或 30 步后结束。
+Assistência!¦助攻！
+Passe cortado!¦传球被断！
+Passaste por ele!¦过掉了！
+Remate¦射门
+Velocidade¦速度
+Técnica¦技术
+Energia¦体力
+Treinar remate¦训练射门
+Treinar velocidade¦训练速度
+Treinar técnica¦训练技术
+Descansar¦休息
+Subiste para um clube maior!¦你加盟了更大的俱乐部！
+Fim da época. Escolhe uma ajuda.¦赛季结束。选择一项加成。
+Botas novas¦新球鞋
+Ginásio¦健身房
+Treinador pessoal¦私人教练
+Estás sozinho à frente da baliza!¦你单刀面对球门！
+Tens a bola. O que fazes?¦球在你脚下，怎么办？
+Fintar¦过人
+Passar¦传球
+Mais força¦增加力量
+Mais defesa¦增加防守
+Mais vida¦增加体力
+O rival vai¦对手的下一步：
+dar um soco¦直拳
+dar um gancho¦勾拳
+defender-se¦防守
+Soco¦直拳
+Gancho¦勾拳
+Defender¦防守
+Recuperar¦恢复
+Defesa¦防守
+Meio-campo¦中场
+Ataque¦进攻
+Atacar¦进攻
+Equilibrar¦平衡
+Derrota!¦失败！
+Vitória!¦胜利！
+Empate!¦平局！
+Ver o fim da época¦查看赛季结果
+Próxima jornada¦下一轮
+Época¦赛季
+Clube¦俱乐部
+Assistências¦助攻
+O que treinas antes do jogo?¦赛前训练什么？
+Venceste o combate!¦你赢了这场比赛！
+Escolhe uma melhoria.¦选择一项升级。
+Combate¦对战
+Força¦力量
+Fôlego¦耐力
+Jornada¦轮次
+Dinheiro¦资金
+Lugar¦名次
+A tua equipa¦你的球队
+Reforços para a equipa¦球队引援
+Escolhe a tática para começar o jogo.¦选择战术开始比赛。
+O jogo está a decorrer…¦比赛进行中…
+Nesta ronda conta¦本回合比较：
+A carta do rival tem entre¦对手的牌介于
+e¦和
+Limpaste a mesa!¦清台！
+Sem jogadas¦没有可走的步
+Mão¦局
+Ganhaste!¦你赢了！
+Perdeste!¦你输了！
+Jogadas¦步数
+Bola branca!¦白球落袋！
+Golo do rival!¦对手进球！
+Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦体育、冒险、纸牌和棋盘游戏，就在本站畅玩。每局 1 枚金币，练习免费。
 Acerta no cesto antes de falhares três vezes.¦在失误三次之前投篮命中。
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦按住蓄力，当线条对准篮筐时松开。每次命中得 2 分，完美命中得 3 分。
 Devolve todas as bolas. A velocidade aumenta sempre.¦把每个球都打回去。速度会越来越快。

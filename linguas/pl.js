@@ -252,7 +252,118 @@ Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Te
 Este jogo já começou¦Ten mecz już się rozpoczął
 Não foi possível guardar o palpite¦Nie udało się zapisać typu
 Não foi possível abrir a página¦Nie udało się otworzyć strony
-Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Dwadzieścia gier sportowych tutaj na stronie. Każda gra kosztuje 1 monetę, a trening jest darmowy.
+Tipo de jogo¦Rodzaj gry
+Aventura e gestão¦Przygoda i zarządzanie
+Cartas e tabuleiro¦Karty i plansza
+Carreira de craque¦Kariera gwiazdy
+Treina, joga e chega a um clube maior em três épocas.¦Trenuj, graj i w trzy sezony trafiaj do większego klubu.
+Antes de cada jogo escolhes o que treinar. Nos jogos decides se rematas, fintas ou passas.¦Przed każdym meczem wybierasz trening. W meczu decydujesz: strzał, drybling czy podanie.
+Os golos valem mais nos clubes maiores. Uma assistência vale 1 ponto e subir de clube vale 5.¦Gole w większych klubach są warte więcej. Asysta to 1 punkt, a awans do większego klubu 5.
+Campeão do ringue¦Mistrz ringu
+Combates por turnos, com um lutador que vai ficando mais forte.¦Walki turowe z coraz silniejszym zawodnikiem.
+Vês sempre o que o rival vai fazer a seguir. Ataca, defende ou recupera na altura certa.¦Zawsze widzisz kolejny ruch rywala. Atakuj, broń się lub odpoczywaj w dobrym momencie.
+Cada combate ganho vale 3 pontos e dá uma melhoria. O jogo acaba quando ficas sem vida.¦Każda wygrana walka to 3 punkty i ulepszenie. Gra kończy się, gdy stracisz całe zdrowie.
+Treinador¦Trener
+Compra reforços, escolhe a tática e ganha o campeonato.¦Kupuj zawodników, wybieraj taktykę i wygraj ligę.
+São 14 jornadas contra 7 equipas. Com as vitórias ganhas dinheiro para reforçar a equipa.¦14 kolejek przeciwko 7 drużynom. Za wygrane dostajesz pieniądze na wzmocnienia.
+Contam os pontos do campeonato. O campeão recebe mais 10, o segundo mais 6 e o terceiro mais 3.¦Liczą się punkty ligowe. Mistrz dostaje dodatkowo 10, drugi 6, a trzeci 3.
+Duelo de cartas¦Pojedynek na karty
+Escolhe a melhor carta para bater o rival.¦Wybierz najlepszą kartę, aby pokonać rywala.
+Cada ronda conta uma qualidade diferente. Joga uma carta com um número maior do que a do rival.¦W każdej rundzie liczy się inna cecha. Zagraj kartę z wyższą liczbą niż rywal.
+Ganhar vale 1 ponto, ou 2 se for por 20 ou mais. À terceira derrota o jogo acaba.¦Wygrana to 1 punkt, a 2 przy przewadze 20 lub więcej. Trzecia porażka kończy grę.
+Paciência das bolas¦Piłkarski pasjans
+Limpa a mesa com cartas de número acima ou abaixo.¦Wyczyść stół kartami o jeden wyższymi lub niższymi.
+Toca numa carta que tenha um número logo acima ou logo abaixo da carta de baixo. Se não houver, vira uma do baralho.¦Dotknij karty o jeden wyższej lub niższej niż karta na dole. Jeśli jej nie ma, odkryj kartę z talii.
+Cada carta vale 1 ponto. A partir da quarta seguida vale 2. Limpar a mesa vale mais 10. São três mãos.¦Każda karta to 1 punkt, od czwartej z rzędu 2. Pusty stół daje dodatkowo 10. Są trzy rozdania.
+Damas¦Warcaby
+O jogo clássico, contra o computador.¦Klasyczna gra z komputerem.
+Toca numa peça com círculo amarelo e depois na casa para onde queres ir. É obrigatório comer.¦Dotknij pionka z żółtym kółkiem, a potem pola, na które chcesz iść. Bicie jest obowiązkowe.
+Cada peça comida vale 1 ponto e ganhar o jogo vale mais 20.¦Każdy zbity pionek to 1 punkt, a wygrana daje dodatkowo 20.
+Quatro em linha¦Cztery w rzędzie
+Junta quatro bolas seguidas antes do computador.¦Ułóż cztery piłki w rzędzie przed komputerem.
+Toca na coluna onde queres largar a bola. Vale na horizontal, na vertical e na diagonal.¦Dotknij kolumny, do której chcesz wrzucić piłkę. Liczy się poziomo, pionowo i po skosie.
+Cada vitória vale 3 pontos e um empate vale 1. O computador joga cada vez melhor. À terceira derrota acaba.¦Wygrana to 3 punkty, a remis 1. Komputer gra coraz lepiej. Trzecia porażka kończy grę.
+Três bolas¦Trzy piłki
+Troca bolas vizinhas e junta três iguais.¦Zamieniaj sąsiednie piłki i łącz trzy takie same.
+Arrasta uma bola para o lado, para cima ou para baixo. Só conta se juntares três ou mais iguais.¦Przeciągnij piłkę w bok, w górę lub w dół. Liczy się tylko przy trzech lub więcej takich samych.
+Cada bola vale 1 ponto e as que caem a seguir multiplicam os pontos. Tens 30 jogadas.¦Każda piłka to 1 punkt, a reakcje łańcuchowe mnożą punkty. Masz 30 ruchów.
+Bilhar¦Bilard
+Mete as bolas todas nos buracos.¦Wbij wszystkie bile.
+Puxa para trás, aponta e larga. A linha mostra para onde vai a bola.¦Odciągnij, wyceluj i puść. Linia pokazuje, dokąd poleci bila.
+Cada bola vale 1 ponto e limpar a mesa vale mais 5. É falha meter a bola branca ou dar duas tacadas seguidas sem meter nenhuma.¦Każda bila to 1 punkt, a pusty stół daje dodatkowo 5. Błędem jest wbicie białej lub dwa uderzenia z rzędu bez wbicia.
+Futebol de botões¦Piłka guzikowa
+Puxa, aponta e marca golos, uma vez cada um.¦Odciągaj, celuj i strzelaj gole na zmianę.
+Puxa um dos teus botões para trás, aponta e larga. Depois joga o computador.¦Odciągnij jeden ze swoich guzików, wyceluj i puść. Potem gra komputer.
+Cada golo vale 3 pontos. O jogo acaba ao terceiro golo do rival ou ao fim de 30 jogadas.¦Każdy gol to 3 punkty. Gra kończy się po trzecim golu rywala lub po 30 ruchach.
+Assistência!¦Asysta!
+Passe cortado!¦Podanie przejęte!
+Passaste por ele!¦Minięty!
+Remate¦Strzał
+Velocidade¦Szybkość
+Técnica¦Technika
+Energia¦Energia
+Treinar remate¦Trenuj strzał
+Treinar velocidade¦Trenuj szybkość
+Treinar técnica¦Trenuj technikę
+Descansar¦Odpocznij
+Subiste para um clube maior!¦Przechodzisz do większego klubu!
+Fim da época. Escolhe uma ajuda.¦Koniec sezonu. Wybierz bonus.
+Botas novas¦Nowe buty
+Ginásio¦Siłownia
+Treinador pessoal¦Trener osobisty
+Estás sozinho à frente da baliza!¦Jesteś sam przed bramką!
+Tens a bola. O que fazes?¦Masz piłkę. Co robisz?
+Fintar¦Drybluj
+Passar¦Podaj
+Mais força¦Więcej siły
+Mais defesa¦Więcej obrony
+Mais vida¦Więcej zdrowia
+O rival vai¦Następny ruch rywala:
+dar um soco¦cios
+dar um gancho¦hak
+defender-se¦obrona
+Soco¦Cios
+Gancho¦Hak
+Defender¦Broń się
+Recuperar¦Regeneruj
+Defesa¦Obrona
+Meio-campo¦Pomoc
+Ataque¦Atak
+Atacar¦Atakuj
+Equilibrar¦Zrównoważ
+Derrota!¦Porażka!
+Vitória!¦Zwycięstwo!
+Empate!¦Remis!
+Ver o fim da época¦Zobacz koniec sezonu
+Próxima jornada¦Następna kolejka
+Época¦Sezon
+Clube¦Klub
+Assistências¦Asysty
+O que treinas antes do jogo?¦Co trenujesz przed meczem?
+Venceste o combate!¦Wygrana walka!
+Escolhe uma melhoria.¦Wybierz ulepszenie.
+Combate¦Walka
+Força¦Siła
+Fôlego¦Kondycja
+Jornada¦Kolejka
+Dinheiro¦Pieniądze
+Lugar¦Miejsce
+A tua equipa¦Twoja drużyna
+Reforços para a equipa¦Wzmocnienia drużyny
+Escolhe a tática para começar o jogo.¦Wybierz taktykę, aby zacząć mecz.
+O jogo está a decorrer…¦Mecz trwa…
+Nesta ronda conta¦W tej rundzie liczy się:
+A carta do rival tem entre¦Karta rywala ma między
+e¦a
+Limpaste a mesa!¦Stół czysty!
+Sem jogadas¦Brak ruchów
+Mão¦Rozdanie
+Ganhaste!¦Wygrana!
+Perdeste!¦Przegrana!
+Jogadas¦Ruchy
+Bola branca!¦Biała bila!
+Golo do rival!¦Gol rywala!
+Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Gry sportowe, przygodowe, karciane i planszowe tutaj na stronie. Każda gra kosztuje 1 monetę, a trening jest darmowy.
 Acerta no cesto antes de falhares três vezes.¦Trafiaj do kosza, zanim spudłujesz trzy razy.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Przytrzymaj, aby nabrać siły. Puść, gdy linia wskazuje kosz. Każdy kosz to 2 punkty, a idealny 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Odbijaj każdą piłkę. Tempo ciągle rośnie.

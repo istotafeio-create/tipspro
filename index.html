@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-1038089328883522">
-<script src="/idioma.js?v=11"></script>
+<script src="/idioma.js?v=12"></script>
 <title>Prognósticos de futebol para hoje e amanhã | TipsPro</title>
 <meta name="claude:search" content="TipsPro é uma aplicação web de prognósticos desportivos para futebol, basquetebol, hóquei no gelo e ténis. O utilizador começa com 5 moedas grátis e gasta moedas para desbloquear cada prognóstico, compra pacotes de moedas e consulta o histórico de acertos. Tem um painel de administração para publicar prognósticos e marcar resultados, com visual de bilhete de jogo sobre verde de relvado.">
 <meta name="description" content="Prognósticos de futebol para hoje e amanhã: Liga Portugal, Premier League, LaLiga, Ligue 1 e mais, além da NHL. Novos todos os dias às 8h, com histórico público de resultados.">
@@ -499,7 +499,7 @@ const qualJogo=()=>location.hash.slice(6);
 const abreJogo=()=>{const el=$('jogoPage');if(!el)return;const x={S,sb,T,toast,moedas:coins,login:()=>loginDlg('signup'),gasta:n=>{S.profile.coins=n;showCoins(true);loadMe().then(()=>showCoins())},
  semMoedas:()=>dialog('<h2>Faltam moedas</h2><p>Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.</p><div class="row"><button class="btn" data-go="moedas">Ver moedas</button><button class="ghost" data-close>Fechar</button></div>')};
  if(window.Jogo){Jogo.montar(el,x,qualJogo());return}
- const s=document.createElement('script');s.src='/jogo.js?v=4';s.onload=()=>{const e=$('jogoPage');if(e)Jogo.montar(e,x,qualJogo())};s.onerror=()=>{s.remove();toast('Não foi possível começar o jogo')};document.head.append(s)};
+ const s=document.createElement('script');s.src='/jogo.js?v=5';s.onload=()=>{const e=$('jogoPage');if(e)Jogo.montar(e,x,qualJogo())};s.onerror=()=>{s.remove();toast('Não foi possível começar o jogo')};document.head.append(s)};
 // Liga de palpites (#palpites): o código está em palpites.js e só é carregado quando se abre a página.
 const abrePalpites=()=>{const el=$('palPage');if(!el)return;const x={S,sb,esc,toast,localDay,dayLabel,ordem:LIGA_ORD,games:()=>games,carregado:()=>!!gamesAt,login:()=>loginDlg('signup')};
  if(window.Palpites){Palpites.montar(el,x);return}
@@ -551,7 +551,7 @@ historico(){if(S.loading)return '<div class="empty">A carregar…</div>';
 moedas(){if(!S.user)return `<div class="head"><h1>Moedas</h1></div>`+loginBox('Cria uma conta grátis e recebe 5 moedas para desbloquear prognósticos.');
  const bonusDone=S.profile?.bonus_day===lisbonDay();
  return `<div class="head"><h1>Moedas</h1><span class="note">Tens ${coins()} moedas${isVip()?' e acesso VIP ativo':''}.</span></div>
- <section class="jcard"><div><h2 class="sec">Minijogos</h2><p class="note">Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.</p></div><button class="btn big" data-go="jogo">Jogar</button></section>
+ <section class="jcard"><div><h2 class="sec">Minijogos</h2><p class="note">Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.</p></div><button class="btn big" data-go="jogo">Jogar</button></section>
  ${isPlay?'':`${SHOP_ON?'':'<p class="note">As compras de moedas e VIP estão em pausa por agora. Podes continuar a ganhar moedas grátis aqui em baixo.</p>'}<div class="packs"${SHOP_ON?'':' hidden style="display:none"'}>${PACKS.map(p=>`<div class="pack ${p.hot?'hot':''}">${p.label?`<span class="tag ${p.hot?'dia':''}">${p.label}</span>`:''}
  <div class="num">${p.vip?'VIP':`<svg class="coin" style="width:36px;height:36px"><use href="#coin"/></svg>${p.coins}`}</div>
  <div class="price">${p.price}</div><span class="note">${p.vip?'Todos os prognósticos abertos durante 30 dias.':`Desbloqueia até ${p.coins} prognósticos simples.`}</span>

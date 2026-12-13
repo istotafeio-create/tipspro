@@ -252,7 +252,118 @@ Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦ل
 Este jogo já começou¦بدأت هذه المباراة بالفعل
 Não foi possível guardar o palpite¦تعذر حفظ التوقع
 Não foi possível abrir a página¦تعذر فتح الصفحة
-Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦عشرون لعبة رياضية تلعبها هنا في الموقع. كل لعبة تكلف عملة واحدة والتدريب مجاني.
+Tipo de jogo¦نوع اللعبة
+Aventura e gestão¦مغامرة وإدارة
+Cartas e tabuleiro¦ورق وألواح
+Carreira de craque¦مسيرة نجم
+Treina, joga e chega a um clube maior em três épocas.¦تدرب والعب وانتقل إلى نادٍ أكبر خلال ثلاثة مواسم.
+Antes de cada jogo escolhes o que treinar. Nos jogos decides se rematas, fintas ou passas.¦قبل كل مباراة تختار ما تتدرب عليه. وفي المباراة تقرر التسديد أو المراوغة أو التمرير.
+Os golos valem mais nos clubes maiores. Uma assistência vale 1 ponto e subir de clube vale 5.¦الأهداف أعلى قيمة في الأندية الأكبر. التمريرة الحاسمة بنقطة والانتقال إلى نادٍ أكبر بخمس نقاط.
+Campeão do ringue¦بطل الحلبة
+Combates por turnos, com um lutador que vai ficando mais forte.¦نزالات بالأدوار مع ملاكم يزداد قوة.
+Vês sempre o que o rival vai fazer a seguir. Ataca, defende ou recupera na altura certa.¦ترى دائمًا حركة الخصم التالية. هاجم أو دافع أو استعد قوتك في الوقت المناسب.
+Cada combate ganho vale 3 pontos e dá uma melhoria. O jogo acaba quando ficas sem vida.¦كل نزال تفوز به بثلاث نقاط ويمنحك تحسينًا. تنتهي اللعبة عندما تنفد طاقتك.
+Treinador¦المدرب
+Compra reforços, escolhe a tática e ganha o campeonato.¦اشترِ التعزيزات واختر الخطة وافز بالدوري.
+São 14 jornadas contra 7 equipas. Com as vitórias ganhas dinheiro para reforçar a equipa.¦14 جولة ضد 7 فرق. الانتصارات تمنحك المال لتقوية الفريق.
+Contam os pontos do campeonato. O campeão recebe mais 10, o segundo mais 6 e o terceiro mais 3.¦تُحسب نقاط الدوري. البطل ينال 10 نقاط إضافية والثاني 6 والثالث 3.
+Duelo de cartas¦مبارزة البطاقات
+Escolhe a melhor carta para bater o rival.¦اختر أفضل بطاقة للتغلب على الخصم.
+Cada ronda conta uma qualidade diferente. Joga uma carta com um número maior do que a do rival.¦في كل جولة تُحسب مهارة مختلفة. العب بطاقة رقمها أعلى من بطاقة الخصم.
+Ganhar vale 1 ponto, ou 2 se for por 20 ou mais. À terceira derrota o jogo acaba.¦الفوز بنقطة، أو نقطتين إذا كان الفارق 20 أو أكثر. تنتهي اللعبة عند الخسارة الثالثة.
+Paciência das bolas¦سوليتير الكرات
+Limpa a mesa com cartas de número acima ou abaixo.¦أفرغ الطاولة ببطاقات أعلى أو أدنى برقم واحد.
+Toca numa carta que tenha um número logo acima ou logo abaixo da carta de baixo. Se não houver, vira uma do baralho.¦المس بطاقة أعلى أو أدنى برقم واحد من البطاقة السفلى. إن لم توجد، اقلب بطاقة من الرزمة.
+Cada carta vale 1 ponto. A partir da quarta seguida vale 2. Limpar a mesa vale mais 10. São três mãos.¦كل بطاقة بنقطة، ومن الرابعة المتتالية بنقطتين. إفراغ الطاولة يضيف 10. هناك ثلاث جولات.
+Damas¦الداما
+O jogo clássico, contra o computador.¦اللعبة الكلاسيكية ضد الحاسوب.
+Toca numa peça com círculo amarelo e depois na casa para onde queres ir. É obrigatório comer.¦المس قطعة حولها دائرة صفراء ثم المربع الذي تريده. الأكل إجباري.
+Cada peça comida vale 1 ponto e ganhar o jogo vale mais 20.¦كل قطعة تأكلها بنقطة والفوز باللعبة يضيف 20.
+Quatro em linha¦أربعة في صف
+Junta quatro bolas seguidas antes do computador.¦رتب أربع كرات متتالية قبل الحاسوب.
+Toca na coluna onde queres largar a bola. Vale na horizontal, na vertical e na diagonal.¦المس العمود الذي تريد إسقاط الكرة فيه. يُحسب أفقيًا وعموديًا وقطريًا.
+Cada vitória vale 3 pontos e um empate vale 1. O computador joga cada vez melhor. À terceira derrota acaba.¦كل فوز بثلاث نقاط والتعادل بنقطة. الحاسوب يتحسن باستمرار. تنتهي عند الخسارة الثالثة.
+Três bolas¦ثلاث كرات
+Troca bolas vizinhas e junta três iguais.¦بدّل الكرات المتجاورة واجمع ثلاثًا متشابهة.
+Arrasta uma bola para o lado, para cima ou para baixo. Só conta se juntares três ou mais iguais.¦اسحب الكرة جانبًا أو لأعلى أو لأسفل. تُحسب فقط إذا جمعت ثلاثًا أو أكثر.
+Cada bola vale 1 ponto e as que caem a seguir multiplicam os pontos. Tens 30 jogadas.¦كل كرة بنقطة والتفاعلات المتتالية تضاعف النقاط. لديك 30 حركة.
+Bilhar¦البلياردو
+Mete as bolas todas nos buracos.¦أدخل كل الكرات في الجيوب.
+Puxa para trás, aponta e larga. A linha mostra para onde vai a bola.¦اسحب للخلف وصوّب ثم اترك. الخط يبين اتجاه الكرة.
+Cada bola vale 1 ponto e limpar a mesa vale mais 5. É falha meter a bola branca ou dar duas tacadas seguidas sem meter nenhuma.¦كل كرة بنقطة وإفراغ الطاولة يضيف 5. يُحسب خطأ إدخال الكرة البيضاء أو ضربتان متتاليتان دون إدخال.
+Futebol de botões¦كرة قدم الأزرار
+Puxa, aponta e marca golos, uma vez cada um.¦اسحب وصوّب وسجل الأهداف بالتناوب.
+Puxa um dos teus botões para trás, aponta e larga. Depois joga o computador.¦اسحب أحد أزرارك للخلف وصوّب ثم اترك. بعدها يلعب الحاسوب.
+Cada golo vale 3 pontos. O jogo acaba ao terceiro golo do rival ou ao fim de 30 jogadas.¦كل هدف بثلاث نقاط. تنتهي اللعبة عند الهدف الثالث للخصم أو بعد 30 حركة.
+Assistência!¦تمريرة حاسمة!
+Passe cortado!¦قُطعت التمريرة!
+Passaste por ele!¦تجاوزته!
+Remate¦التسديد
+Velocidade¦السرعة
+Técnica¦المهارة
+Energia¦الطاقة
+Treinar remate¦تدريب التسديد
+Treinar velocidade¦تدريب السرعة
+Treinar técnica¦تدريب المهارة
+Descansar¦راحة
+Subiste para um clube maior!¦انتقلت إلى نادٍ أكبر!
+Fim da época. Escolhe uma ajuda.¦انتهى الموسم. اختر مكافأة.
+Botas novas¦حذاء جديد
+Ginásio¦صالة رياضية
+Treinador pessoal¦مدرب شخصي
+Estás sozinho à frente da baliza!¦أنت منفرد أمام المرمى!
+Tens a bola. O que fazes?¦الكرة معك. ماذا تفعل؟
+Fintar¦راوغ
+Passar¦مرر
+Mais força¦قوة أكبر
+Mais defesa¦دفاع أكبر
+Mais vida¦طاقة أكبر
+O rival vai¦حركة الخصم التالية:
+dar um soco¦لكمة
+dar um gancho¦خطافية
+defender-se¦دفاع
+Soco¦لكمة
+Gancho¦خطافية
+Defender¦دافع
+Recuperar¦استعد قوتك
+Defesa¦الدفاع
+Meio-campo¦الوسط
+Ataque¦الهجوم
+Atacar¦هاجم
+Equilibrar¦توازن
+Derrota!¦خسارة!
+Vitória!¦فوز!
+Empate!¦تعادل!
+Ver o fim da época¦عرض نهاية الموسم
+Próxima jornada¦الجولة التالية
+Época¦الموسم
+Clube¦النادي
+Assistências¦التمريرات الحاسمة
+O que treinas antes do jogo?¦ماذا تتدرب عليه قبل المباراة؟
+Venceste o combate!¦فزت بالنزال!
+Escolhe uma melhoria.¦اختر تحسينًا.
+Combate¦النزال
+Força¦القوة
+Fôlego¦النفس
+Jornada¦الجولة
+Dinheiro¦المال
+Lugar¦المركز
+A tua equipa¦فريقك
+Reforços para a equipa¦تعزيزات للفريق
+Escolhe a tática para começar o jogo.¦اختر الخطة لبدء المباراة.
+O jogo está a decorrer…¦المباراة جارية…
+Nesta ronda conta¦في هذه الجولة يُحسب:
+A carta do rival tem entre¦بطاقة الخصم بين
+e¦و
+Limpaste a mesa!¦أفرغت الطاولة!
+Sem jogadas¦لا حركات متبقية
+Mão¦الجولة
+Ganhaste!¦فزت!
+Perdeste!¦خسرت!
+Jogadas¦الحركات
+Bola branca!¦الكرة البيضاء!
+Golo do rival!¦هدف للخصم!
+Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦ألعاب رياضية ومغامرات وورق وألواح تلعبها هنا في الموقع. كل لعبة بعملة واحدة والتدريب مجاني.
 Acerta no cesto antes de falhares três vezes.¦سجّل في السلة قبل أن تخطئ ثلاث مرات.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦اضغط مطولًا لزيادة القوة. اترك عندما يشير الخط إلى السلة. كل سلة بنقطتين والمثالية بثلاث نقاط.
 Devolve todas as bolas. A velocidade aumenta sempre.¦أعد كل الكرات. السرعة تزداد دائمًا.

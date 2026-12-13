@@ -252,7 +252,118 @@ Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Ac
 Este jogo já começou¦Acest meci a început deja
 Não foi possível guardar o palpite¦Predicția nu a putut fi salvată
 Não foi possível abrir a página¦Pagina nu a putut fi deschisă
-Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Douăzeci de jocuri sportive chiar aici pe site. Fiecare joc costă 1 monedă, iar antrenamentul este gratuit.
+Tipo de jogo¦Tip de joc
+Aventura e gestão¦Aventură și management
+Cartas e tabuleiro¦Cărți și tablă
+Carreira de craque¦Carieră de star
+Treina, joga e chega a um clube maior em três épocas.¦Antrenează-te, joacă și ajungi la un club mai mare în trei sezoane.
+Antes de cada jogo escolhes o que treinar. Nos jogos decides se rematas, fintas ou passas.¦Înaintea fiecărui meci alegi ce antrenezi. În meci decizi dacă șutezi, driblezi sau pasezi.
+Os golos valem mais nos clubes maiores. Uma assistência vale 1 ponto e subir de clube vale 5.¦Golurile valorează mai mult la cluburile mari. O pasă de gol valorează 1 punct, iar trecerea la un club mai mare 5.
+Campeão do ringue¦Campionul ringului
+Combates por turnos, com um lutador que vai ficando mais forte.¦Lupte pe ture, cu un luptător tot mai puternic.
+Vês sempre o que o rival vai fazer a seguir. Ataca, defende ou recupera na altura certa.¦Vezi mereu ce urmează să facă adversarul. Atacă, apără-te sau recuperează la momentul potrivit.
+Cada combate ganho vale 3 pontos e dá uma melhoria. O jogo acaba quando ficas sem vida.¦Fiecare luptă câștigată valorează 3 puncte și îți dă o îmbunătățire. Jocul se termină când rămâi fără viață.
+Treinador¦Antrenor
+Compra reforços, escolhe a tática e ganha o campeonato.¦Cumpără întăriri, alege tactica și câștigă campionatul.
+São 14 jornadas contra 7 equipas. Com as vitórias ganhas dinheiro para reforçar a equipa.¦Sunt 14 etape împotriva a 7 echipe. Victoriile aduc bani pentru întărirea echipei.
+Contam os pontos do campeonato. O campeão recebe mais 10, o segundo mais 6 e o terceiro mais 3.¦Contează punctele din campionat. Campionul primește în plus 10, al doilea 6, iar al treilea 3.
+Duelo de cartas¦Duel de cărți
+Escolhe a melhor carta para bater o rival.¦Alege cea mai bună carte ca să învingi adversarul.
+Cada ronda conta uma qualidade diferente. Joga uma carta com um número maior do que a do rival.¦În fiecare rundă contează altă calitate. Joacă o carte cu un număr mai mare decât al adversarului.
+Ganhar vale 1 ponto, ou 2 se for por 20 ou mais. À terceira derrota o jogo acaba.¦O victorie valorează 1 punct sau 2 dacă e la 20 ori mai mult. La a treia înfrângere jocul se termină.
+Paciência das bolas¦Solitaire cu mingi
+Limpa a mesa com cartas de número acima ou abaixo.¦Golește masa cu cărți cu un număr mai sus sau mai jos.
+Toca numa carta que tenha um número logo acima ou logo abaixo da carta de baixo. Se não houver, vira uma do baralho.¦Atinge o carte cu un număr imediat mai mare sau mai mic decât cea de jos. Dacă nu există, întoarce una din pachet.
+Cada carta vale 1 ponto. A partir da quarta seguida vale 2. Limpar a mesa vale mais 10. São três mãos.¦Fiecare carte valorează 1 punct, iar de la a patra la rând 2. Golirea mesei aduce încă 10. Sunt trei mâini.
+Damas¦Dame
+O jogo clássico, contra o computador.¦Jocul clasic, împotriva calculatorului.
+Toca numa peça com círculo amarelo e depois na casa para onde queres ir. É obrigatório comer.¦Atinge o piesă cu cerc galben, apoi pătratul unde vrei să mergi. Captura este obligatorie.
+Cada peça comida vale 1 ponto e ganhar o jogo vale mais 20.¦Fiecare piesă capturată valorează 1 punct, iar victoria aduce încă 20.
+Quatro em linha¦Patru în linie
+Junta quatro bolas seguidas antes do computador.¦Aliniază patru mingi înaintea calculatorului.
+Toca na coluna onde queres largar a bola. Vale na horizontal, na vertical e na diagonal.¦Atinge coloana unde vrei să lași mingea. Se pune pe orizontală, verticală și diagonală.
+Cada vitória vale 3 pontos e um empate vale 1. O computador joga cada vez melhor. À terceira derrota acaba.¦O victorie valorează 3 puncte, iar un egal 1. Calculatorul joacă tot mai bine. La a treia înfrângere se termină.
+Três bolas¦Trei mingi
+Troca bolas vizinhas e junta três iguais.¦Schimbă mingi vecine și potrivește trei la fel.
+Arrasta uma bola para o lado, para cima ou para baixo. Só conta se juntares três ou mais iguais.¦Trage o minge în lateral, în sus sau în jos. Contează doar dacă potrivești trei sau mai multe.
+Cada bola vale 1 ponto e as que caem a seguir multiplicam os pontos. Tens 30 jogadas.¦Fiecare minge valorează 1 punct, iar reacțiile în lanț înmulțesc punctele. Ai 30 de mutări.
+Bilhar¦Biliard
+Mete as bolas todas nos buracos.¦Bagă toate bilele în buzunare.
+Puxa para trás, aponta e larga. A linha mostra para onde vai a bola.¦Trage înapoi, țintește și dă drumul. Linia arată unde merge bila.
+Cada bola vale 1 ponto e limpar a mesa vale mais 5. É falha meter a bola branca ou dar duas tacadas seguidas sem meter nenhuma.¦Fiecare bilă valorează 1 punct, iar golirea mesei aduce încă 5. Este greșeală să bagi bila albă sau să dai două lovituri la rând fără nimic.
+Futebol de botões¦Fotbal cu nasturi
+Puxa, aponta e marca golos, uma vez cada um.¦Trage, țintește și marchează, pe rând.
+Puxa um dos teus botões para trás, aponta e larga. Depois joga o computador.¦Trage înapoi unul dintre nasturii tăi, țintește și dă drumul. Apoi joacă calculatorul.
+Cada golo vale 3 pontos. O jogo acaba ao terceiro golo do rival ou ao fim de 30 jogadas.¦Fiecare gol valorează 3 puncte. Jocul se termină la al treilea gol al adversarului sau după 30 de mutări.
+Assistência!¦Pasă de gol!
+Passe cortado!¦Pasă interceptată!
+Passaste por ele!¦L-ai driblat!
+Remate¦Șut
+Velocidade¦Viteză
+Técnica¦Tehnică
+Energia¦Energie
+Treinar remate¦Antrenează șutul
+Treinar velocidade¦Antrenează viteza
+Treinar técnica¦Antrenează tehnica
+Descansar¦Odihnește-te
+Subiste para um clube maior!¦Ai ajuns la un club mai mare!
+Fim da época. Escolhe uma ajuda.¦Sfârșitul sezonului. Alege un bonus.
+Botas novas¦Ghete noi
+Ginásio¦Sală de forță
+Treinador pessoal¦Antrenor personal
+Estás sozinho à frente da baliza!¦Ești singur în fața porții!
+Tens a bola. O que fazes?¦Ai mingea. Ce faci?
+Fintar¦Driblează
+Passar¦Pasează
+Mais força¦Mai multă forță
+Mais defesa¦Mai multă apărare
+Mais vida¦Mai multă viață
+O rival vai¦Următoarea mișcare a adversarului:
+dar um soco¦pumn
+dar um gancho¦croșeu
+defender-se¦apărare
+Soco¦Pumn
+Gancho¦Croșeu
+Defender¦Apără
+Recuperar¦Recuperează
+Defesa¦Apărare
+Meio-campo¦Mijloc
+Ataque¦Atac
+Atacar¦Atacă
+Equilibrar¦Echilibrează
+Derrota!¦Înfrângere!
+Vitória!¦Victorie!
+Empate!¦Egal!
+Ver o fim da época¦Vezi finalul sezonului
+Próxima jornada¦Etapa următoare
+Época¦Sezon
+Clube¦Club
+Assistências¦Pase de gol
+O que treinas antes do jogo?¦Ce antrenezi înainte de meci?
+Venceste o combate!¦Ai câștigat lupta!
+Escolhe uma melhoria.¦Alege o îmbunătățire.
+Combate¦Luptă
+Força¦Forță
+Fôlego¦Rezistență
+Jornada¦Etapa
+Dinheiro¦Bani
+Lugar¦Loc
+A tua equipa¦Echipa ta
+Reforços para a equipa¦Întăriri pentru echipă
+Escolhe a tática para começar o jogo.¦Alege tactica pentru a începe meciul.
+O jogo está a decorrer…¦Meciul se joacă…
+Nesta ronda conta¦În această rundă contează:
+A carta do rival tem entre¦Cartea adversarului are între
+e¦și
+Limpaste a mesa!¦Ai golit masa!
+Sem jogadas¦Fără mutări
+Mão¦Mâna
+Ganhaste!¦Ai câștigat!
+Perdeste!¦Ai pierdut!
+Jogadas¦Mutări
+Bola branca!¦Bila albă!
+Golo do rival!¦Gol al adversarului!
+Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Jocuri de sport, aventură, cărți și tablă chiar aici pe site. Fiecare joc costă 1 monedă, iar antrenamentul este gratuit.
 Acerta no cesto antes de falhares três vezes.¦Înscrie la coș înainte să ratezi de trei ori.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Ține apăsat pentru forță. Eliberează când linia arată spre coș. Fiecare coș valorează 2 puncte, iar unul perfect 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Returnează toate mingile. Viteza crește mereu.

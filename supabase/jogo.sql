@@ -1,4 +1,4 @@
--- TipsPro: 20 minijogos de desporto. Cada partida a contar custa 1 moeda; não dá moedas nem prémios.
+-- TipsPro: 30 minijogos de desporto. Cada partida a contar custa 1 moeda; não dá moedas nem prémios.
 -- Corre uma vez no SQL Editor. Pode ser corrido de novo.
 create table if not exists public.jogo_jogadores (
   user_id uuid primary key references auth.users(id) on delete cascade,
@@ -35,7 +35,17 @@ insert into public.jogo_regras (jogo, nome, pontos_max, seg_min) values
   ('semaforo', 'Partida rápida', 3, 3),
   ('esqui', 'Esqui', 1, 0.3),
   ('halteres', 'Halterofilia', 1, 0.9),
-  ('surf', 'Surf', 1, 0.5)
+  ('surf', 'Surf', 1, 0.5),
+  ('carreira', 'Carreira de craque', 5, 0.9),
+  ('ringue', 'Campeão do ringue', 3, 0.4),
+  ('treinador', 'Treinador', 4, 2.5),
+  ('duelo', 'Duelo de cartas', 2, 1.5),
+  ('paciencia', 'Paciência das bolas', 2, 0.12),
+  ('damas', 'Damas', 3, 0.35),
+  ('quatro', 'Quatro em linha', 1, 0.4),
+  ('tresbolas', 'Três bolas', 30, 0.5),
+  ('bilhar', 'Bilhar', 4, 0.2),
+  ('botoes', 'Futebol de botões', 3, 0.35)
 on conflict (jogo) do update set nome = excluded.nome, pontos_max = excluded.pontos_max, seg_min = excluded.seg_min;
 alter table public.jogo_regras enable row level security;
 revoke all on public.jogo_regras from anon, authenticated;

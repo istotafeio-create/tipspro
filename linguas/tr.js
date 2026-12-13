@@ -252,7 +252,118 @@ Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Ş
 Este jogo já começou¦Bu maç zaten başladı
 Não foi possível guardar o palpite¦Tahmin kaydedilemedi
 Não foi possível abrir a página¦Sayfa açılamadı
-Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sitede oynayabileceğin yirmi spor oyunu. Her oyun 1 jeton, antrenman ücretsiz.
+Tipo de jogo¦Oyun türü
+Aventura e gestão¦Macera ve yönetim
+Cartas e tabuleiro¦Kart ve masa oyunları
+Carreira de craque¦Yıldız kariyeri
+Treina, joga e chega a um clube maior em três épocas.¦Antrenman yap, oyna ve üç sezonda daha büyük bir kulübe geç.
+Antes de cada jogo escolhes o que treinar. Nos jogos decides se rematas, fintas ou passas.¦Her maçtan önce ne çalışacağını seçersin. Maçta şut, çalım ya da pas kararı verirsin.
+Os golos valem mais nos clubes maiores. Uma assistência vale 1 ponto e subir de clube vale 5.¦Büyük kulüplerde goller daha değerlidir. Asist 1 puan, kulüp yükseltmek 5 puandır.
+Campeão do ringue¦Ring şampiyonu
+Combates por turnos, com um lutador que vai ficando mais forte.¦Giderek güçlenen bir dövüşçüyle sıra tabanlı maçlar.
+Vês sempre o que o rival vai fazer a seguir. Ataca, defende ou recupera na altura certa.¦Rakibin sıradaki hamlesini hep görürsün. Doğru anda saldır, savun ya da toparlan.
+Cada combate ganho vale 3 pontos e dá uma melhoria. O jogo acaba quando ficas sem vida.¦Kazanılan her maç 3 puan ve bir geliştirme verir. Canın bitince oyun biter.
+Treinador¦Teknik direktör
+Compra reforços, escolhe a tática e ganha o campeonato.¦Takviye yap, taktiği seç ve ligi kazan.
+São 14 jornadas contra 7 equipas. Com as vitórias ganhas dinheiro para reforçar a equipa.¦7 takıma karşı 14 hafta. Galibiyetler takımı güçlendirmek için para kazandırır.
+Contam os pontos do campeonato. O campeão recebe mais 10, o segundo mais 6 e o terceiro mais 3.¦Lig puanları sayılır. Şampiyon 10, ikinci 6, üçüncü 3 ek puan alır.
+Duelo de cartas¦Kart düellosu
+Escolhe a melhor carta para bater o rival.¦Rakibi yenmek için en iyi kartı seç.
+Cada ronda conta uma qualidade diferente. Joga uma carta com um número maior do que a do rival.¦Her turda başka bir özellik sayılır. Rakibinkinden yüksek sayılı bir kart oyna.
+Ganhar vale 1 ponto, ou 2 se for por 20 ou mais. À terceira derrota o jogo acaba.¦Kazanmak 1 puan, 20 ve üzeri farkla 2 puandır. Üçüncü yenilgide oyun biter.
+Paciência das bolas¦Top solitaire
+Limpa a mesa com cartas de número acima ou abaixo.¦Masayı bir büyük ya da bir küçük kartlarla temizle.
+Toca numa carta que tenha um número logo acima ou logo abaixo da carta de baixo. Se não houver, vira uma do baralho.¦Alttaki karttan bir büyük ya da bir küçük karta dokun. Yoksa desteden bir kart aç.
+Cada carta vale 1 ponto. A partir da quarta seguida vale 2. Limpar a mesa vale mais 10. São três mãos.¦Her kart 1 puan, art arda dördüncüden itibaren 2 puandır. Masayı temizlemek 10 ek puan verir. Üç el vardır.
+Damas¦Dama
+O jogo clássico, contra o computador.¦Bilgisayara karşı klasik oyun.
+Toca numa peça com círculo amarelo e depois na casa para onde queres ir. É obrigatório comer.¦Sarı halkalı bir taşa, sonra gitmek istediğin kareye dokun. Taş yemek zorunludur.
+Cada peça comida vale 1 ponto e ganhar o jogo vale mais 20.¦Yenen her taş 1 puan, oyunu kazanmak 20 ek puandır.
+Quatro em linha¦Dörtlü sıra
+Junta quatro bolas seguidas antes do computador.¦Bilgisayardan önce dört topu yan yana getir.
+Toca na coluna onde queres largar a bola. Vale na horizontal, na vertical e na diagonal.¦Topu bırakmak istediğin sütuna dokun. Yatay, dikey ve çapraz geçerlidir.
+Cada vitória vale 3 pontos e um empate vale 1. O computador joga cada vez melhor. À terceira derrota acaba.¦Her galibiyet 3, beraberlik 1 puandır. Bilgisayar giderek daha iyi oynar. Üçüncü yenilgide biter.
+Três bolas¦Üç top
+Troca bolas vizinhas e junta três iguais.¦Komşu topları değiştir ve üç aynı topu birleştir.
+Arrasta uma bola para o lado, para cima ou para baixo. Só conta se juntares três ou mais iguais.¦Topu yana, yukarı ya da aşağı sürükle. Yalnızca üç veya daha fazlası birleşince sayılır.
+Cada bola vale 1 ponto e as que caem a seguir multiplicam os pontos. Tens 30 jogadas.¦Her top 1 puandır, zincirleme düşüşler puanı katlar. 30 hamlen var.
+Bilhar¦Bilardo
+Mete as bolas todas nos buracos.¦Bütün topları deliklere sok.
+Puxa para trás, aponta e larga. A linha mostra para onde vai a bola.¦Geri çek, nişan al ve bırak. Çizgi topun nereye gideceğini gösterir.
+Cada bola vale 1 ponto e limpar a mesa vale mais 5. É falha meter a bola branca ou dar duas tacadas seguidas sem meter nenhuma.¦Her top 1 puan, masayı temizlemek 5 ek puandır. Beyaz topu sokmak ya da art arda iki vuruşta top sokamamak hatadır.
+Futebol de botões¦Düğme futbolu
+Puxa, aponta e marca golos, uma vez cada um.¦Çek, nişan al ve sırayla gol at.
+Puxa um dos teus botões para trás, aponta e larga. Depois joga o computador.¦Düğmelerinden birini geri çek, nişan al ve bırak. Sonra bilgisayar oynar.
+Cada golo vale 3 pontos. O jogo acaba ao terceiro golo do rival ou ao fim de 30 jogadas.¦Her gol 3 puandır. Oyun rakibin üçüncü golünde ya da 30 hamleden sonra biter.
+Assistência!¦Asist!
+Passe cortado!¦Pas kesildi!
+Passaste por ele!¦Geçtin!
+Remate¦Şut
+Velocidade¦Hız
+Técnica¦Teknik
+Energia¦Enerji
+Treinar remate¦Şut çalış
+Treinar velocidade¦Hız çalış
+Treinar técnica¦Teknik çalış
+Descansar¦Dinlen
+Subiste para um clube maior!¦Daha büyük bir kulübe geçtin!
+Fim da época. Escolhe uma ajuda.¦Sezon bitti. Bir destek seç.
+Botas novas¦Yeni krampon
+Ginásio¦Spor salonu
+Treinador pessoal¦Özel antrenör
+Estás sozinho à frente da baliza!¦Kaleyle karşı karşıyasın!
+Tens a bola. O que fazes?¦Top sende. Ne yapıyorsun?
+Fintar¦Çalım at
+Passar¦Pas ver
+Mais força¦Daha çok güç
+Mais defesa¦Daha çok savunma
+Mais vida¦Daha çok can
+O rival vai¦Rakibin sıradaki hamlesi:
+dar um soco¦yumruk
+dar um gancho¦kroşe
+defender-se¦savunma
+Soco¦Yumruk
+Gancho¦Kroşe
+Defender¦Savun
+Recuperar¦Toparlan
+Defesa¦Savunma
+Meio-campo¦Orta saha
+Ataque¦Hücum
+Atacar¦Hücum et
+Equilibrar¦Dengeli
+Derrota!¦Yenilgi!
+Vitória!¦Galibiyet!
+Empate!¦Berabere!
+Ver o fim da época¦Sezon sonunu gör
+Próxima jornada¦Sonraki hafta
+Época¦Sezon
+Clube¦Kulüp
+Assistências¦Asistler
+O que treinas antes do jogo?¦Maçtan önce ne çalışacaksın?
+Venceste o combate!¦Maçı kazandın!
+Escolhe uma melhoria.¦Bir geliştirme seç.
+Combate¦Maç
+Força¦Güç
+Fôlego¦Nefes
+Jornada¦Hafta
+Dinheiro¦Para
+Lugar¦Sıra
+A tua equipa¦Takımın
+Reforços para a equipa¦Takıma takviyeler
+Escolhe a tática para começar o jogo.¦Maça başlamak için taktiği seç.
+O jogo está a decorrer…¦Maç oynanıyor…
+Nesta ronda conta¦Bu turda sayılan:
+A carta do rival tem entre¦Rakibin kartı şu aralıkta:
+e¦ve
+Limpaste a mesa!¦Masa temizlendi!
+Sem jogadas¦Hamle kalmadı
+Mão¦El
+Ganhaste!¦Kazandın!
+Perdeste!¦Kaybettin!
+Jogadas¦Hamle
+Bola branca!¦Beyaz top!
+Golo do rival!¦Rakip gol attı!
+Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sitede oynayabileceğin spor, macera, kart ve masa oyunları. Her oyun 1 jeton, antrenman ücretsiz.
 Acerta no cesto antes de falhares três vezes.¦Üç kez kaçırmadan basket at.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Güç için basılı tut. Çizgi potayı gösterince bırak. Her basket 2 puan, mükemmel atış 3 puan.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Her topu geri gönder. Hız sürekli artar.

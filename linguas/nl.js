@@ -252,7 +252,118 @@ Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Er
 Este jogo já começou¦Deze wedstrijd is al begonnen
 Não foi possível guardar o palpite¦De voorspelling kon niet worden opgeslagen
 Não foi possível abrir a página¦De pagina kon niet worden geopend
-Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Twintig sportspellen om hier op de site te spelen. Elk spel kost 1 munt en oefenen is gratis.
+Tipo de jogo¦Soort spel
+Aventura e gestão¦Avontuur en management
+Cartas e tabuleiro¦Kaarten en bord
+Carreira de craque¦Sterrencarrière
+Treina, joga e chega a um clube maior em três épocas.¦Train, speel en bereik in drie seizoenen een grotere club.
+Antes de cada jogo escolhes o que treinar. Nos jogos decides se rematas, fintas ou passas.¦Voor elke wedstrijd kies je wat je traint. In de wedstrijd kies je: schieten, dribbelen of passen.
+Os golos valem mais nos clubes maiores. Uma assistência vale 1 ponto e subir de clube vale 5.¦Doelpunten zijn meer waard bij grotere clubs. Een assist is 1 punt waard en een grotere club 5.
+Campeão do ringue¦Kampioen van de ring
+Combates por turnos, com um lutador que vai ficando mais forte.¦Gevechten om de beurt, met een bokser die steeds sterker wordt.
+Vês sempre o que o rival vai fazer a seguir. Ataca, defende ou recupera na altura certa.¦Je ziet altijd wat de tegenstander gaat doen. Val aan, verdedig of herstel op het juiste moment.
+Cada combate ganho vale 3 pontos e dá uma melhoria. O jogo acaba quando ficas sem vida.¦Elk gewonnen gevecht is 3 punten waard en geeft een verbetering. Het spel stopt als je geen levens meer hebt.
+Treinador¦Trainer
+Compra reforços, escolhe a tática e ganha o campeonato.¦Koop versterking, kies de tactiek en win de competitie.
+São 14 jornadas contra 7 equipas. Com as vitórias ganhas dinheiro para reforçar a equipa.¦14 speelrondes tegen 7 teams. Met zeges verdien je geld om je team te versterken.
+Contam os pontos do campeonato. O campeão recebe mais 10, o segundo mais 6 e o terceiro mais 3.¦De competitiepunten tellen. De kampioen krijgt er 10 bij, de tweede 6 en de derde 3.
+Duelo de cartas¦Kaartduel
+Escolhe a melhor carta para bater o rival.¦Kies de beste kaart om de tegenstander te verslaan.
+Cada ronda conta uma qualidade diferente. Joga uma carta com um número maior do que a do rival.¦Elke ronde telt een andere eigenschap. Speel een kaart met een hoger getal dan de tegenstander.
+Ganhar vale 1 ponto, ou 2 se for por 20 ou mais. À terceira derrota o jogo acaba.¦Winnen is 1 punt waard, of 2 bij 20 of meer verschil. Na de derde nederlaag is het afgelopen.
+Paciência das bolas¦Ballenpatience
+Limpa a mesa com cartas de número acima ou abaixo.¦Maak de tafel leeg met kaarten één hoger of lager.
+Toca numa carta que tenha um número logo acima ou logo abaixo da carta de baixo. Se não houver, vira uma do baralho.¦Tik op een kaart die één hoger of lager is dan de kaart onderaan. Is die er niet, draai er dan een van de stapel.
+Cada carta vale 1 ponto. A partir da quarta seguida vale 2. Limpar a mesa vale mais 10. São três mãos.¦Elke kaart is 1 punt waard, vanaf de vierde op rij 2. Een lege tafel geeft 10 extra. Er zijn drie rondes.
+Damas¦Dammen
+O jogo clássico, contra o computador.¦De klassieker, tegen de computer.
+Toca numa peça com círculo amarelo e depois na casa para onde queres ir. É obrigatório comer.¦Tik op een steen met een gele cirkel en dan op het veld waar je heen wilt. Slaan is verplicht.
+Cada peça comida vale 1 ponto e ganhar o jogo vale mais 20.¦Elke geslagen steen is 1 punt waard en winnen geeft 20 extra.
+Quatro em linha¦Vier op een rij
+Junta quatro bolas seguidas antes do computador.¦Leg vier ballen op een rij vóór de computer.
+Toca na coluna onde queres largar a bola. Vale na horizontal, na vertical e na diagonal.¦Tik op de kolom waar je de bal wilt laten vallen. Horizontaal, verticaal en diagonaal telt.
+Cada vitória vale 3 pontos e um empate vale 1. O computador joga cada vez melhor. À terceira derrota acaba.¦Winst is 3 punten waard en gelijkspel 1. De computer speelt steeds beter. Na de derde nederlaag is het afgelopen.
+Três bolas¦Drie ballen
+Troca bolas vizinhas e junta três iguais.¦Wissel ballen naast elkaar en combineer drie gelijke.
+Arrasta uma bola para o lado, para cima ou para baixo. Só conta se juntares três ou mais iguais.¦Sleep een bal opzij, omhoog of omlaag. Het telt alleen bij drie of meer gelijke.
+Cada bola vale 1 ponto e as que caem a seguir multiplicam os pontos. Tens 30 jogadas.¦Elke bal is 1 punt waard en kettingreacties vermenigvuldigen de punten. Je hebt 30 zetten.
+Bilhar¦Biljart
+Mete as bolas todas nos buracos.¦Speel alle ballen in de pockets.
+Puxa para trás, aponta e larga. A linha mostra para onde vai a bola.¦Trek naar achteren, richt en laat los. De lijn laat zien waar de bal heen gaat.
+Cada bola vale 1 ponto e limpar a mesa vale mais 5. É falha meter a bola branca ou dar duas tacadas seguidas sem meter nenhuma.¦Elke bal is 1 punt waard en een lege tafel geeft 5 extra. Het is een fout als je de witte bal pot of twee keer op rij niets pot.
+Futebol de botões¦Knoopvoetbal
+Puxa, aponta e marca golos, uma vez cada um.¦Trek, richt en scoor, om de beurt.
+Puxa um dos teus botões para trás, aponta e larga. Depois joga o computador.¦Trek een van je knopen naar achteren, richt en laat los. Daarna speelt de computer.
+Cada golo vale 3 pontos. O jogo acaba ao terceiro golo do rival ou ao fim de 30 jogadas.¦Elk doelpunt is 3 punten waard. Het spel stopt bij het derde tegendoelpunt of na 30 zetten.
+Assistência!¦Assist!
+Passe cortado!¦Pass onderschept!
+Passaste por ele!¦Je bent erlangs!
+Remate¦Schot
+Velocidade¦Snelheid
+Técnica¦Techniek
+Energia¦Energie
+Treinar remate¦Schot trainen
+Treinar velocidade¦Snelheid trainen
+Treinar técnica¦Techniek trainen
+Descansar¦Rusten
+Subiste para um clube maior!¦Je gaat naar een grotere club!
+Fim da época. Escolhe uma ajuda.¦Einde van het seizoen. Kies een bonus.
+Botas novas¦Nieuwe schoenen
+Ginásio¦Sportschool
+Treinador pessoal¦Personal trainer
+Estás sozinho à frente da baliza!¦Je staat alleen voor het doel!
+Tens a bola. O que fazes?¦Je hebt de bal. Wat doe je?
+Fintar¦Dribbelen
+Passar¦Passen
+Mais força¦Meer kracht
+Mais defesa¦Meer verdediging
+Mais vida¦Meer leven
+O rival vai¦Volgende actie van de tegenstander:
+dar um soco¦stoot
+dar um gancho¦hoek
+defender-se¦verdedigen
+Soco¦Stoot
+Gancho¦Hoek
+Defender¦Verdedigen
+Recuperar¦Herstellen
+Defesa¦Verdediging
+Meio-campo¦Middenveld
+Ataque¦Aanval
+Atacar¦Aanvallen
+Equilibrar¦In balans
+Derrota!¦Verloren!
+Vitória!¦Gewonnen!
+Empate!¦Gelijk!
+Ver o fim da época¦Einde van het seizoen bekijken
+Próxima jornada¦Volgende ronde
+Época¦Seizoen
+Clube¦Club
+Assistências¦Assists
+O que treinas antes do jogo?¦Wat train je voor de wedstrijd?
+Venceste o combate!¦Je hebt het gevecht gewonnen!
+Escolhe uma melhoria.¦Kies een verbetering.
+Combate¦Gevecht
+Força¦Kracht
+Fôlego¦Adem
+Jornada¦Speelronde
+Dinheiro¦Geld
+Lugar¦Plaats
+A tua equipa¦Jouw team
+Reforços para a equipa¦Versterking voor je team
+Escolhe a tática para começar o jogo.¦Kies de tactiek om de wedstrijd te starten.
+O jogo está a decorrer…¦De wedstrijd is bezig…
+Nesta ronda conta¦Deze ronde telt:
+A carta do rival tem entre¦De kaart van de tegenstander ligt tussen
+e¦en
+Limpaste a mesa!¦Tafel leeg!
+Sem jogadas¦Geen zetten meer
+Mão¦Ronde
+Ganhaste!¦Gewonnen!
+Perdeste!¦Verloren!
+Jogadas¦Zetten
+Bola branca!¦Witte bal!
+Golo do rival!¦Tegendoelpunt!
+Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sport-, avonturen-, kaart- en bordspellen om hier op de site te spelen. Elk spel kost 1 munt en oefenen is gratis.
 Acerta no cesto antes de falhares três vezes.¦Scoor voordat je drie keer mist.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Houd ingedrukt voor meer kracht. Laat los als de lijn naar de ring wijst. Elke score is 2 punten waard en een perfecte 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Sla elke bal terug. Het gaat steeds sneller.

@@ -252,7 +252,118 @@ Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Or
 Este jogo já começou¦Questa partita è già iniziata
 Não foi possível guardar o palpite¦Impossibile salvare il pronostico
 Não foi possível abrir a página¦Impossibile aprire la pagina
-Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Venti giochi sportivi da giocare qui sul sito. Ogni partita costa 1 moneta e l'allenamento è gratis.
+Tipo de jogo¦Tipo di gioco
+Aventura e gestão¦Avventura e gestione
+Cartas e tabuleiro¦Carte e tavolo
+Carreira de craque¦Carriera da campione
+Treina, joga e chega a um clube maior em três épocas.¦Allenati, gioca e arriva in un club più grande in tre stagioni.
+Antes de cada jogo escolhes o que treinar. Nos jogos decides se rematas, fintas ou passas.¦Prima di ogni partita scegli cosa allenare. In partita decidi se tirare, dribblare o passare.
+Os golos valem mais nos clubes maiores. Uma assistência vale 1 ponto e subir de clube vale 5.¦I gol valgono di più nei club più grandi. Un assist vale 1 punto e salire di club ne vale 5.
+Campeão do ringue¦Campione del ring
+Combates por turnos, com um lutador que vai ficando mais forte.¦Incontri a turni con un pugile sempre più forte.
+Vês sempre o que o rival vai fazer a seguir. Ataca, defende ou recupera na altura certa.¦Vedi sempre la prossima mossa del rivale. Attacca, difendi o recupera al momento giusto.
+Cada combate ganho vale 3 pontos e dá uma melhoria. O jogo acaba quando ficas sem vida.¦Ogni incontro vinto vale 3 punti e dà un miglioramento. Il gioco finisce quando resti senza vita.
+Treinador¦Allenatore
+Compra reforços, escolhe a tática e ganha o campeonato.¦Compra rinforzi, scegli la tattica e vinci il campionato.
+São 14 jornadas contra 7 equipas. Com as vitórias ganhas dinheiro para reforçar a equipa.¦Sono 14 giornate contro 7 squadre. Con le vittorie guadagni soldi per rinforzare la squadra.
+Contam os pontos do campeonato. O campeão recebe mais 10, o segundo mais 6 e o terceiro mais 3.¦Contano i punti del campionato. Il campione riceve 10 punti in più, il secondo 6 e il terzo 3.
+Duelo de cartas¦Duello di carte
+Escolhe a melhor carta para bater o rival.¦Scegli la carta migliore per battere il rivale.
+Cada ronda conta uma qualidade diferente. Joga uma carta com um número maior do que a do rival.¦A ogni turno conta una qualità diversa. Gioca una carta con un numero più alto di quella del rivale.
+Ganhar vale 1 ponto, ou 2 se for por 20 ou mais. À terceira derrota o jogo acaba.¦Vincere vale 1 punto, o 2 con 20 o più di scarto. Alla terza sconfitta il gioco finisce.
+Paciência das bolas¦Solitario dei palloni
+Limpa a mesa com cartas de número acima ou abaixo.¦Libera il tavolo con carte di un numero sopra o sotto.
+Toca numa carta que tenha um número logo acima ou logo abaixo da carta de baixo. Se não houver, vira uma do baralho.¦Tocca una carta subito sopra o subito sotto quella in basso. Se non c'è, gira una carta del mazzo.
+Cada carta vale 1 ponto. A partir da quarta seguida vale 2. Limpar a mesa vale mais 10. São três mãos.¦Ogni carta vale 1 punto, 2 dalla quarta di fila. Liberare il tavolo vale altri 10. Sono tre mani.
+Damas¦Dama
+O jogo clássico, contra o computador.¦Il gioco classico, contro il computer.
+Toca numa peça com círculo amarelo e depois na casa para onde queres ir. É obrigatório comer.¦Tocca una pedina con il cerchio giallo e poi la casella dove vuoi andare. Mangiare è obbligatorio.
+Cada peça comida vale 1 ponto e ganhar o jogo vale mais 20.¦Ogni pedina mangiata vale 1 punto e vincere la partita vale altri 20.
+Quatro em linha¦Forza quattro
+Junta quatro bolas seguidas antes do computador.¦Allinea quattro palloni prima del computer.
+Toca na coluna onde queres largar a bola. Vale na horizontal, na vertical e na diagonal.¦Tocca la colonna dove vuoi lasciar cadere il pallone. Vale in orizzontale, verticale e diagonale.
+Cada vitória vale 3 pontos e um empate vale 1. O computador joga cada vez melhor. À terceira derrota acaba.¦Ogni vittoria vale 3 punti e un pareggio 1. Il computer gioca sempre meglio. Alla terza sconfitta finisce.
+Três bolas¦Tre palloni
+Troca bolas vizinhas e junta três iguais.¦Scambia palloni vicini e unisci tre uguali.
+Arrasta uma bola para o lado, para cima ou para baixo. Só conta se juntares três ou mais iguais.¦Trascina un pallone di lato, in alto o in basso. Conta solo se ne unisci tre o più uguali.
+Cada bola vale 1 ponto e as que caem a seguir multiplicam os pontos. Tens 30 jogadas.¦Ogni pallone vale 1 punto e le reazioni a catena moltiplicano i punti. Hai 30 mosse.
+Bilhar¦Biliardo
+Mete as bolas todas nos buracos.¦Manda tutte le palle in buca.
+Puxa para trás, aponta e larga. A linha mostra para onde vai a bola.¦Tira indietro, mira e lascia. La linea mostra dove va la palla.
+Cada bola vale 1 ponto e limpar a mesa vale mais 5. É falha meter a bola branca ou dar duas tacadas seguidas sem meter nenhuma.¦Ogni palla vale 1 punto e liberare il tavolo vale altri 5. È errore imbucare la bianca o fare due tiri di fila senza imbucare.
+Futebol de botões¦Calcio con i bottoni
+Puxa, aponta e marca golos, uma vez cada um.¦Tira, mira e segna, un turno ciascuno.
+Puxa um dos teus botões para trás, aponta e larga. Depois joga o computador.¦Tira indietro uno dei tuoi bottoni, mira e lascia. Poi gioca il computer.
+Cada golo vale 3 pontos. O jogo acaba ao terceiro golo do rival ou ao fim de 30 jogadas.¦Ogni gol vale 3 punti. Il gioco finisce al terzo gol del rivale o dopo 30 mosse.
+Assistência!¦Assist!
+Passe cortado!¦Passaggio intercettato!
+Passaste por ele!¦L'hai saltato!
+Remate¦Tiro
+Velocidade¦Velocità
+Técnica¦Tecnica
+Energia¦Energia
+Treinar remate¦Allena il tiro
+Treinar velocidade¦Allena la velocità
+Treinar técnica¦Allena la tecnica
+Descansar¦Riposa
+Subiste para um clube maior!¦Sei passato a un club più grande!
+Fim da época. Escolhe uma ajuda.¦Fine stagione. Scegli un aiuto.
+Botas novas¦Scarpini nuovi
+Ginásio¦Palestra
+Treinador pessoal¦Allenatore personale
+Estás sozinho à frente da baliza!¦Sei solo davanti alla porta!
+Tens a bola. O que fazes?¦Hai la palla. Cosa fai?
+Fintar¦Dribbla
+Passar¦Passa
+Mais força¦Più forza
+Mais defesa¦Più difesa
+Mais vida¦Più vita
+O rival vai¦Prossima mossa del rivale:
+dar um soco¦pugno
+dar um gancho¦gancio
+defender-se¦difesa
+Soco¦Pugno
+Gancho¦Gancio
+Defender¦Difendi
+Recuperar¦Recupera
+Defesa¦Difesa
+Meio-campo¦Centrocampo
+Ataque¦Attacco
+Atacar¦Attacca
+Equilibrar¦Equilibra
+Derrota!¦Sconfitta!
+Vitória!¦Vittoria!
+Empate!¦Pareggio!
+Ver o fim da época¦Vedi la fine della stagione
+Próxima jornada¦Prossima giornata
+Época¦Stagione
+Clube¦Club
+Assistências¦Assist
+O que treinas antes do jogo?¦Cosa alleni prima della partita?
+Venceste o combate!¦Hai vinto l'incontro!
+Escolhe uma melhoria.¦Scegli un miglioramento.
+Combate¦Incontro
+Força¦Forza
+Fôlego¦Fiato
+Jornada¦Giornata
+Dinheiro¦Soldi
+Lugar¦Posto
+A tua equipa¦La tua squadra
+Reforços para a equipa¦Rinforzi per la squadra
+Escolhe a tática para começar o jogo.¦Scegli la tattica per iniziare la partita.
+O jogo está a decorrer…¦La partita è in corso…
+Nesta ronda conta¦In questo turno conta:
+A carta do rival tem entre¦La carta del rivale è tra
+e¦e
+Limpaste a mesa!¦Tavolo liberato!
+Sem jogadas¦Niente mosse
+Mão¦Mano
+Ganhaste!¦Hai vinto!
+Perdeste!¦Hai perso!
+Jogadas¦Mosse
+Bola branca!¦Palla bianca!
+Golo do rival!¦Gol del rivale!
+Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Giochi di sport, avventura, carte e tavolo da giocare qui sul sito. Ogni partita costa 1 moneta e l'allenamento è gratis.
 Acerta no cesto antes de falhares três vezes.¦Fai canestro prima di sbagliare tre volte.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Tieni premuto per dare forza. Lascia quando la linea punta al canestro. Ogni canestro vale 2 punti e uno perfetto 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Rimanda tutte le palle. La velocità aumenta sempre.

@@ -252,7 +252,118 @@ Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦Zu
 Este jogo já começou¦Dieses Spiel hat schon begonnen
 Não foi possível guardar o palpite¦Der Tipp konnte nicht gespeichert werden
 Não foi possível abrir a página¦Die Seite konnte nicht geöffnet werden
-Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Zwanzig Sportspiele direkt hier auf der Seite. Jedes Spiel kostet 1 Münze, Üben ist kostenlos.
+Tipo de jogo¦Spielart
+Aventura e gestão¦Abenteuer und Management
+Cartas e tabuleiro¦Karten und Brett
+Carreira de craque¦Starkarriere
+Treina, joga e chega a um clube maior em três épocas.¦Trainiere, spiele und schaffe es in drei Saisons zu einem größeren Verein.
+Antes de cada jogo escolhes o que treinar. Nos jogos decides se rematas, fintas ou passas.¦Vor jedem Spiel wählst du dein Training. Im Spiel entscheidest du: schießen, dribbeln oder passen.
+Os golos valem mais nos clubes maiores. Uma assistência vale 1 ponto e subir de clube vale 5.¦Tore zählen bei größeren Vereinen mehr. Eine Vorlage zählt 1 Punkt, ein Vereinsaufstieg 5.
+Campeão do ringue¦Champion im Ring
+Combates por turnos, com um lutador que vai ficando mais forte.¦Rundenkämpfe mit einem Boxer, der immer stärker wird.
+Vês sempre o que o rival vai fazer a seguir. Ataca, defende ou recupera na altura certa.¦Du siehst immer, was der Gegner als Nächstes tut. Greif an, verteidige oder erhole dich im richtigen Moment.
+Cada combate ganho vale 3 pontos e dá uma melhoria. O jogo acaba quando ficas sem vida.¦Jeder Sieg zählt 3 Punkte und bringt eine Verbesserung. Das Spiel endet, wenn du keine Energie mehr hast.
+Treinador¦Trainer
+Compra reforços, escolhe a tática e ganha o campeonato.¦Hol Verstärkung, wähle die Taktik und gewinne die Meisterschaft.
+São 14 jornadas contra 7 equipas. Com as vitórias ganhas dinheiro para reforçar a equipa.¦14 Spieltage gegen 7 Teams. Siege bringen Geld für Verstärkung.
+Contam os pontos do campeonato. O campeão recebe mais 10, o segundo mais 6 e o terceiro mais 3.¦Es zählen die Ligapunkte. Der Meister bekommt 10 extra, der Zweite 6 und der Dritte 3.
+Duelo de cartas¦Kartenduell
+Escolhe a melhor carta para bater o rival.¦Wähle die beste Karte, um den Gegner zu schlagen.
+Cada ronda conta uma qualidade diferente. Joga uma carta com um número maior do que a do rival.¦In jeder Runde zählt eine andere Fähigkeit. Spiele eine Karte mit einer höheren Zahl als der Gegner.
+Ganhar vale 1 ponto, ou 2 se for por 20 ou mais. À terceira derrota o jogo acaba.¦Ein Sieg zählt 1 Punkt, ab 20 Vorsprung 2. Nach der dritten Niederlage ist Schluss.
+Paciência das bolas¦Ball-Solitär
+Limpa a mesa com cartas de número acima ou abaixo.¦Räume den Tisch mit Karten, die eins höher oder niedriger sind.
+Toca numa carta que tenha um número logo acima ou logo abaixo da carta de baixo. Se não houver, vira uma do baralho.¦Tippe auf eine Karte, die eins höher oder niedriger ist als die untere Karte. Gibt es keine, decke eine vom Stapel auf.
+Cada carta vale 1 ponto. A partir da quarta seguida vale 2. Limpar a mesa vale mais 10. São três mãos.¦Jede Karte zählt 1 Punkt, ab der vierten in Folge 2. Ein leerer Tisch bringt 10 extra. Es gibt drei Runden.
+Damas¦Dame
+O jogo clássico, contra o computador.¦Der Klassiker gegen den Computer.
+Toca numa peça com círculo amarelo e depois na casa para onde queres ir. É obrigatório comer.¦Tippe auf einen Stein mit gelbem Kreis und dann auf das Zielfeld. Schlagen ist Pflicht.
+Cada peça comida vale 1 ponto e ganhar o jogo vale mais 20.¦Jeder geschlagene Stein zählt 1 Punkt, ein Sieg bringt 20 extra.
+Quatro em linha¦Vier gewinnt
+Junta quatro bolas seguidas antes do computador.¦Bring vier Bälle in eine Reihe, bevor es der Computer schafft.
+Toca na coluna onde queres largar a bola. Vale na horizontal, na vertical e na diagonal.¦Tippe auf die Spalte, in die der Ball fallen soll. Waagerecht, senkrecht und diagonal zählen.
+Cada vitória vale 3 pontos e um empate vale 1. O computador joga cada vez melhor. À terceira derrota acaba.¦Ein Sieg zählt 3 Punkte, ein Remis 1. Der Computer wird immer besser. Nach der dritten Niederlage ist Schluss.
+Três bolas¦Drei Bälle
+Troca bolas vizinhas e junta três iguais.¦Tausche benachbarte Bälle und bring drei gleiche zusammen.
+Arrasta uma bola para o lado, para cima ou para baixo. Só conta se juntares três ou mais iguais.¦Zieh einen Ball zur Seite, nach oben oder unten. Es zählt nur bei drei oder mehr gleichen.
+Cada bola vale 1 ponto e as que caem a seguir multiplicam os pontos. Tens 30 jogadas.¦Jeder Ball zählt 1 Punkt, Kettenreaktionen vervielfachen die Punkte. Du hast 30 Züge.
+Bilhar¦Billard
+Mete as bolas todas nos buracos.¦Versenke alle Kugeln.
+Puxa para trás, aponta e larga. A linha mostra para onde vai a bola.¦Zieh zurück, ziele und lass los. Die Linie zeigt, wohin die Kugel rollt.
+Cada bola vale 1 ponto e limpar a mesa vale mais 5. É falha meter a bola branca ou dar duas tacadas seguidas sem meter nenhuma.¦Jede Kugel zählt 1 Punkt, ein leerer Tisch bringt 5 extra. Die weiße Kugel zu versenken oder zweimal nacheinander nichts zu treffen ist ein Fehler.
+Futebol de botões¦Knopffußball
+Puxa, aponta e marca golos, uma vez cada um.¦Ziehen, zielen und treffen, immer abwechselnd.
+Puxa um dos teus botões para trás, aponta e larga. Depois joga o computador.¦Zieh einen deiner Knöpfe zurück, ziele und lass los. Dann ist der Computer dran.
+Cada golo vale 3 pontos. O jogo acaba ao terceiro golo do rival ou ao fim de 30 jogadas.¦Jedes Tor zählt 3 Punkte. Das Spiel endet beim dritten Gegentor oder nach 30 Zügen.
+Assistência!¦Vorlage!
+Passe cortado!¦Pass abgefangen!
+Passaste por ele!¦Vorbei!
+Remate¦Schuss
+Velocidade¦Tempo
+Técnica¦Technik
+Energia¦Energie
+Treinar remate¦Schuss trainieren
+Treinar velocidade¦Tempo trainieren
+Treinar técnica¦Technik trainieren
+Descansar¦Ausruhen
+Subiste para um clube maior!¦Du wechselst zu einem größeren Verein!
+Fim da época. Escolhe uma ajuda.¦Saisonende. Wähle einen Bonus.
+Botas novas¦Neue Schuhe
+Ginásio¦Fitnessstudio
+Treinador pessoal¦Privattrainer
+Estás sozinho à frente da baliza!¦Du bist allein vor dem Tor!
+Tens a bola. O que fazes?¦Du hast den Ball. Was machst du?
+Fintar¦Dribbeln
+Passar¦Passen
+Mais força¦Mehr Kraft
+Mais defesa¦Mehr Abwehr
+Mais vida¦Mehr Energie
+O rival vai¦Nächster Zug des Gegners:
+dar um soco¦Schlag
+dar um gancho¦Haken
+defender-se¦Deckung
+Soco¦Schlag
+Gancho¦Haken
+Defender¦Verteidigen
+Recuperar¦Erholen
+Defesa¦Abwehr
+Meio-campo¦Mittelfeld
+Ataque¦Angriff
+Atacar¦Angreifen
+Equilibrar¦Ausgewogen
+Derrota!¦Niederlage!
+Vitória!¦Sieg!
+Empate!¦Unentschieden!
+Ver o fim da época¦Saisonende ansehen
+Próxima jornada¦Nächster Spieltag
+Época¦Saison
+Clube¦Verein
+Assistências¦Vorlagen
+O que treinas antes do jogo?¦Was trainierst du vor dem Spiel?
+Venceste o combate!¦Kampf gewonnen!
+Escolhe uma melhoria.¦Wähle eine Verbesserung.
+Combate¦Kampf
+Força¦Kraft
+Fôlego¦Ausdauer
+Jornada¦Spieltag
+Dinheiro¦Geld
+Lugar¦Platz
+A tua equipa¦Dein Team
+Reforços para a equipa¦Verstärkung für dein Team
+Escolhe a tática para começar o jogo.¦Wähle die Taktik, um das Spiel zu starten.
+O jogo está a decorrer…¦Das Spiel läuft…
+Nesta ronda conta¦In dieser Runde zählt:
+A carta do rival tem entre¦Die Karte des Gegners liegt zwischen
+e¦und
+Limpaste a mesa!¦Tisch leer!
+Sem jogadas¦Keine Züge mehr
+Mão¦Runde
+Ganhaste!¦Gewonnen!
+Perdeste!¦Verloren!
+Jogadas¦Züge
+Bola branca!¦Weiße Kugel!
+Golo do rival!¦Gegentor!
+Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sport-, Abenteuer-, Karten- und Brettspiele direkt hier auf der Seite. Jedes Spiel kostet 1 Münze, Üben ist kostenlos.
 Acerta no cesto antes de falhares três vezes.¦Triff den Korb, bevor du dreimal danebenwirfst.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Halte gedrückt, um Kraft aufzubauen. Lass los, wenn die Linie zum Korb zeigt. Jeder Korb zählt 2 Punkte, ein perfekter 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Schlage jeden Ball zurück. Es wird immer schneller.

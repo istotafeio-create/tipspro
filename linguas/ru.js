@@ -252,7 +252,118 @@ Agora não há jogos para dar palpites. Os próximos aparecem aqui sozinhos.¦С
 Este jogo já começou¦Этот матч уже начался
 Não foi possível guardar o palpite¦Не удалось сохранить прогноз
 Não foi possível abrir a página¦Не удалось открыть страницу
-Vinte jogos de desporto para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Двадцать спортивных игр прямо на сайте. Каждая игра стоит 1 монету, тренировка бесплатна.
+Tipo de jogo¦Тип игры
+Aventura e gestão¦Приключения и управление
+Cartas e tabuleiro¦Карты и настольные
+Carreira de craque¦Карьера звезды
+Treina, joga e chega a um clube maior em três épocas.¦Тренируйся, играй и за три сезона попади в клуб посильнее.
+Antes de cada jogo escolhes o que treinar. Nos jogos decides se rematas, fintas ou passas.¦Перед каждым матчем ты выбираешь тренировку. В матче решаешь: бить, обводить или отдавать пас.
+Os golos valem mais nos clubes maiores. Uma assistência vale 1 ponto e subir de clube vale 5.¦В больших клубах голы ценнее. Голевой пас — 1 очко, переход в клуб посильнее — 5.
+Campeão do ringue¦Чемпион ринга
+Combates por turnos, com um lutador que vai ficando mais forte.¦Пошаговые бои с бойцом, который становится всё сильнее.
+Vês sempre o que o rival vai fazer a seguir. Ataca, defende ou recupera na altura certa.¦Ты всегда видишь следующий ход соперника. Атакуй, защищайся или восстанавливайся вовремя.
+Cada combate ganho vale 3 pontos e dá uma melhoria. O jogo acaba quando ficas sem vida.¦Каждая победа — 3 очка и улучшение. Игра заканчивается, когда здоровье на нуле.
+Treinador¦Тренер
+Compra reforços, escolhe a tática e ganha o campeonato.¦Покупай игроков, выбирай тактику и выиграй чемпионат.
+São 14 jornadas contra 7 equipas. Com as vitórias ganhas dinheiro para reforçar a equipa.¦14 туров против 7 команд. За победы ты получаешь деньги на усиление.
+Contam os pontos do campeonato. O campeão recebe mais 10, o segundo mais 6 e o terceiro mais 3.¦Считаются очки чемпионата. Чемпион получает ещё 10, второй — 6, третий — 3.
+Duelo de cartas¦Карточная дуэль
+Escolhe a melhor carta para bater o rival.¦Выбери лучшую карту, чтобы победить соперника.
+Cada ronda conta uma qualidade diferente. Joga uma carta com um número maior do que a do rival.¦В каждом раунде важно своё качество. Сыграй карту с числом больше, чем у соперника.
+Ganhar vale 1 ponto, ou 2 se for por 20 ou mais. À terceira derrota o jogo acaba.¦Победа — 1 очко, с отрывом 20 и больше — 2. После третьего поражения игра заканчивается.
+Paciência das bolas¦Мячный пасьянс
+Limpa a mesa com cartas de número acima ou abaixo.¦Очисти стол картами на единицу больше или меньше.
+Toca numa carta que tenha um número logo acima ou logo abaixo da carta de baixo. Se não houver, vira uma do baralho.¦Нажми на карту на единицу больше или меньше нижней. Если такой нет, открой карту из колоды.
+Cada carta vale 1 ponto. A partir da quarta seguida vale 2. Limpar a mesa vale mais 10. São três mãos.¦Каждая карта — 1 очко, с четвёртой подряд — 2. За пустой стол ещё 10. Всего три раздачи.
+Damas¦Шашки
+O jogo clássico, contra o computador.¦Классическая игра против компьютера.
+Toca numa peça com círculo amarelo e depois na casa para onde queres ir. É obrigatório comer.¦Нажми на шашку с жёлтым кругом, затем на нужную клетку. Бить обязательно.
+Cada peça comida vale 1 ponto e ganhar o jogo vale mais 20.¦Каждая взятая шашка — 1 очко, победа — ещё 20.
+Quatro em linha¦Четыре в ряд
+Junta quatro bolas seguidas antes do computador.¦Собери четыре мяча в ряд раньше компьютера.
+Toca na coluna onde queres largar a bola. Vale na horizontal, na vertical e na diagonal.¦Нажми на столбец, куда бросить мяч. Считаются линии по горизонтали, вертикали и диагонали.
+Cada vitória vale 3 pontos e um empate vale 1. O computador joga cada vez melhor. À terceira derrota acaba.¦Победа — 3 очка, ничья — 1. Компьютер играет всё лучше. После третьего поражения конец.
+Três bolas¦Три мяча
+Troca bolas vizinhas e junta três iguais.¦Меняй соседние мячи местами и собирай три одинаковых.
+Arrasta uma bola para o lado, para cima ou para baixo. Só conta se juntares três ou mais iguais.¦Перетащи мяч в сторону, вверх или вниз. Засчитывается, только если собрались три и больше.
+Cada bola vale 1 ponto e as que caem a seguir multiplicam os pontos. Tens 30 jogadas.¦Каждый мяч — 1 очко, цепочки умножают очки. У тебя 30 ходов.
+Bilhar¦Бильярд
+Mete as bolas todas nos buracos.¦Забей все шары в лузы.
+Puxa para trás, aponta e larga. A linha mostra para onde vai a bola.¦Оттяни назад, прицелься и отпусти. Линия показывает, куда пойдёт шар.
+Cada bola vale 1 ponto e limpar a mesa vale mais 5. É falha meter a bola branca ou dar duas tacadas seguidas sem meter nenhuma.¦Каждый шар — 1 очко, чистый стол — ещё 5. Ошибка: забить белый шар или два удара подряд без забитого.
+Futebol de botões¦Футбол пуговицами
+Puxa, aponta e marca golos, uma vez cada um.¦Тяни, целься и забивай по очереди.
+Puxa um dos teus botões para trás, aponta e larga. Depois joga o computador.¦Оттяни одну из своих пуговиц, прицелься и отпусти. Потом ходит компьютер.
+Cada golo vale 3 pontos. O jogo acaba ao terceiro golo do rival ou ao fim de 30 jogadas.¦Каждый гол — 3 очка. Игра заканчивается после третьего гола соперника или через 30 ходов.
+Assistência!¦Голевой пас!
+Passe cortado!¦Пас перехвачен!
+Passaste por ele!¦Обвёл!
+Remate¦Удар
+Velocidade¦Скорость
+Técnica¦Техника
+Energia¦Энергия
+Treinar remate¦Тренировать удар
+Treinar velocidade¦Тренировать скорость
+Treinar técnica¦Тренировать технику
+Descansar¦Отдохнуть
+Subiste para um clube maior!¦Ты перешёл в клуб посильнее!
+Fim da época. Escolhe uma ajuda.¦Конец сезона. Выбери бонус.
+Botas novas¦Новые бутсы
+Ginásio¦Спортзал
+Treinador pessoal¦Личный тренер
+Estás sozinho à frente da baliza!¦Ты один на один с воротами!
+Tens a bola. O que fazes?¦Мяч у тебя. Что делаешь?
+Fintar¦Обвести
+Passar¦Отдать пас
+Mais força¦Больше силы
+Mais defesa¦Больше защиты
+Mais vida¦Больше здоровья
+O rival vai¦Следующий ход соперника:
+dar um soco¦удар
+dar um gancho¦хук
+defender-se¦защита
+Soco¦Прямой
+Gancho¦Хук
+Defender¦Защищаться
+Recuperar¦Восстановиться
+Defesa¦Защита
+Meio-campo¦Полузащита
+Ataque¦Атака
+Atacar¦Атаковать
+Equilibrar¦Баланс
+Derrota!¦Поражение!
+Vitória!¦Победа!
+Empate!¦Ничья!
+Ver o fim da época¦Итоги сезона
+Próxima jornada¦Следующий тур
+Época¦Сезон
+Clube¦Клуб
+Assistências¦Голевые пасы
+O que treinas antes do jogo?¦Что тренируешь перед матчем?
+Venceste o combate!¦Бой выигран!
+Escolhe uma melhoria.¦Выбери улучшение.
+Combate¦Бой
+Força¦Сила
+Fôlego¦Дыхание
+Jornada¦Тур
+Dinheiro¦Деньги
+Lugar¦Место
+A tua equipa¦Твоя команда
+Reforços para a equipa¦Усиление команды
+Escolhe a tática para começar o jogo.¦Выбери тактику, чтобы начать матч.
+O jogo está a decorrer…¦Матч идёт…
+Nesta ronda conta¦В этом раунде важно:
+A carta do rival tem entre¦Карта соперника между
+e¦и
+Limpaste a mesa!¦Стол пуст!
+Sem jogadas¦Нет ходов
+Mão¦Раздача
+Ganhaste!¦Победа!
+Perdeste!¦Проигрыш!
+Jogadas¦Ходы
+Bola branca!¦Белый шар!
+Golo do rival!¦Гол соперника!
+Jogos de desporto, aventura, cartas e tabuleiro para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Спортивные, приключенческие, карточные и настольные игры прямо на сайте. Каждая игра стоит 1 монету, тренировка бесплатна.
 Acerta no cesto antes de falhares três vezes.¦Забивай в кольцо, пока не промахнёшься три раза.
 Carrega e mantém para dar força. Larga quando a linha apontar ao cesto. Cada cesto vale 2 pontos e um perfeito vale 3.¦Удерживай, чтобы набрать силу. Отпусти, когда линия укажет на кольцо. Каждый бросок — 2 очка, идеальный — 3.
 Devolve todas as bolas. A velocidade aumenta sempre.¦Отбивай все мячи. Скорость всё время растёт.
