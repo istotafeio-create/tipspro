@@ -1,4 +1,4 @@
--- TipsPro: minijogos (penáltis, toques, fintas, camisolas). Cada partida a contar custa 1 moeda; não dá moedas nem prémios.
+-- TipsPro: 20 minijogos de desporto. Cada partida a contar custa 1 moeda; não dá moedas nem prémios.
 -- Corre uma vez no SQL Editor. Pode ser corrido de novo.
 create table if not exists public.jogo_jogadores (
   user_id uuid primary key references auth.users(id) on delete cascade,
@@ -13,6 +13,32 @@ create table if not exists public.jogo_partidas (
 );
 alter table public.jogo_partidas add column if not exists jogo text not null default 'penaltis';
 create index if not exists jogo_partidas_inicio_idx on public.jogo_partidas(inicio desc);
+-- Regras: nome nos movimentos, pontos máximos por jogada e segundos mínimos por jogada.
+create table if not exists public.jogo_regras (jogo text primary key, nome text not null, pontos_max integer not null, seg_min numeric not null);
+insert into public.jogo_regras (jogo, nome, pontos_max, seg_min) values
+  ('penaltis', 'Jogo dos penáltis', 3, 1.3),
+  ('toques', 'Jogo dos toques', 2, 0.4),
+  ('fintas', 'Jogo das fintas', 3, 0.6),
+  ('camisolas', 'Jogo das camisolas', 0, 0),
+  ('basquete', 'Basquetebol', 3, 1.5),
+  ('tenis', 'Ténis', 1, 0.45),
+  ('golfe', 'Golfe', 2, 0.9),
+  ('bowling', 'Bowling', 3, 1.8),
+  ('volei', 'Voleibol', 2, 0.5),
+  ('raguebi', 'Râguebi', 3, 1.2),
+  ('bolas', 'Bola diferente', 2, 0.5),
+  ('hoquei', 'Hóquei no gelo', 2, 0.6),
+  ('barreiras', 'Corrida de barreiras', 1, 0.4),
+  ('natacao', 'Natação', 2, 0.25),
+  ('arco', 'Tiro com arco', 3, 0.8),
+  ('boxe', 'Boxe', 1, 0.2),
+  ('semaforo', 'Partida rápida', 3, 3),
+  ('esqui', 'Esqui', 1, 0.3),
+  ('halteres', 'Halterofilia', 1, 0.9),
+  ('surf', 'Surf', 1, 0.5)
+on conflict (jogo) do update set nome = excluded.nome, pontos_max = excluded.pontos_max, seg_min = excluded.seg_min;
+alter table public.jogo_regras enable row level security;
+revoke all on public.jogo_regras from anon, authenticated;
 -- Sem políticas: ninguém lê nem escreve diretamente, só através das funções aqui em baixo.
 alter table public.jogo_jogadores enable row level security;
 alter table public.jogo_partidas enable row level security;
@@ -26,8 +52,7 @@ language plpgsql security definer set search_path = public as $$
 declare uid uuid := auth.uid(); c integer; g uuid; nome text;
 begin
   if uid is null then raise exception 'login_required'; end if;
-  nome := case p_jogo when 'penaltis' then 'Jogo dos penáltis' when 'toques' then 'Jogo dos toques'
-    when 'fintas' then 'Jogo das fintas' when 'camisolas' then 'Jogo das camisolas' end;
+  select r.nome into nome from public.jogo_regras r where r.jogo = p_jogo;
   if nome is null then raise exception 'invalid_game'; end if;
   update public.profiles set coins = coins - 1 where id = uid and coins >= 1 returning coins into c;
   if c is null then raise exception 'not_enough_coins'; end if;
@@ -39,7 +64,8 @@ begin
   return json_build_object('id', g, 'coins', c);
 end $$;
 
--- Guarda os pontos uma só vez e recusa resultados impossíveis. p_remates = remates, toques, linhas de defesas ou rondas certas.
+-- Guarda os pontos uma só vez e recusa resultados impossíveis. p_remates = remates, toques, linhas de defesas ou rondas certas;
+-- nos outros é o número de jogadas (certas e falhadas) e os limites vêm de jogo_regras.
 create or replace function public.jogo_acabar(p_id uuid, p_pontos integer, p_remates integer) returns void
 language plpgsql security definer set search_path = public as $$
 begin
@@ -51,7 +77,7 @@ begin
       when 'toques' then p_pontos between p_remates and p_remates * 2 and extract(epoch from now() - inicio) >= p_remates * 0.4
       when 'fintas' then p_remates >= 3 and p_pontos <= (p_remates - 3) * 3 + 6 and extract(epoch from now() - inicio) >= p_remates * 0.6
       when 'camisolas' then p_pontos = p_remates * (p_remates + 3) / 2 and extract(epoch from now() - inicio) >= p_pontos * 0.45
-      else false end;
+      else exists (select 1 from public.jogo_regras r where r.jogo = jogo_partidas.jogo and p_pontos <= p_remates * r.pontos_max and extract(epoch from now() - inicio) >= p_remates * r.seg_min) end;
   if not found then raise exception 'invalid_game'; end if;
 end $$;
 
