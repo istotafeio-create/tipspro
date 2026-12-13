@@ -159,6 +159,36 @@ Râguebi¦Rugby
 No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦La baschet și la celelalte sporturi alegem favoriții după cota medie a mai multor case.
 Prognóstico baseado nas cotas, não garante ganhos.¦Pont bazat pe cote, nu garantează câștiguri.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Încă nu sunt ponturi pentru acest sport. Următoarele apar mâine dimineață.
+Jogo dos penáltis¦Jocul penalty-urilor
+Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Trei ratări și gata. Cu cât marchezi mai mult, cu atât merge mai repede.
+Treinar grátis¦Antrenează-te gratuit
+Jogar a sério · 1 moeda¦Joacă pe bune · 1 monedă
+Rematar¦Șutează
+Falhas¦Ratări
+Treino¦Antrenament
+Escolhe o lado¦Alege partea
+Escolhe a altura¦Alege înălțimea
+Na gaveta!¦La vinclu!
+Defendeu!¦A apărat!
+Ao poste!¦În bară!
+Para fora!¦Pe lângă!
+Fim do jogo¦Jocul s-a terminat
+Os melhores da semana¦Cei mai buni ai săptămânii
+Ainda ninguém jogou esta semana.¦Nimeni nu a jucat încă săptămâna aceasta.
+Tu¦Tu
+Craque¦As
+Treino: os pontos não contam para a classificação.¦Antrenament: punctele nu contează în clasament.
+Como se joga¦Cum se joacă
+Carrega uma vez para parar a mira no lado e outra vez para parar na altura.¦Apasă o dată pentru parte și încă o dată pentru înălțime.
+Um golo vale 1 ponto. Junto ao poste ou à barra vale 2. No canto de cima vale 3.¦Un gol valorează 1 punct. Lângă bară sau transversală, 2. La vinclu, 3.
+O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Jocul este doar pentru distracție: nu oferă monede sau premii. Clasamentul reîncepe în fiecare luni.
+Não foi possível começar o jogo¦Jocul nu a putut începe
+Não foi possível guardar os pontos¦Punctele nu au putut fi salvate
+Gastar moedas¦Cheltuiește monede
+Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Marchează penalty-uri și încearcă să ajungi în fruntea săptămânii. Fiecare joc costă 1 monedă, iar antrenamentul e gratuit.
+Jogar¦Joacă
+Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Fiecare joc costă 1 monedă. Primești monede gratuite cu bonusul zilnic.
+Penáltis¦Penalty
 Como funciona¦Cum funcționează
 Cria conta grátis¦Creează cont gratuit
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Primești 5 monede la început și încă 2 în fiecare zi.

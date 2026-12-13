@@ -93,7 +93,7 @@ Cancelar¦Отмена
 Golo!¦Гол!
 Intervalo¦Перерыв
 Prolong.¦Доп.
-Penáltis¦Пен.
+Penáltis¦Пенальти
 Parado¦Остан.
 Em jogo¦Идёт
 Fim¦Конец
@@ -159,6 +159,36 @@ Râguebi¦Регби
 No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦В баскетболе и других видах спорта мы выбираем фаворитов по среднему коэффициенту нескольких букмекеров.
 Prognóstico baseado nas cotas, não garante ganhos.¦Прогноз основан на коэффициентах, выигрыш не гарантирован.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Пока нет прогнозов на этот спорт. Следующие — завтра утром.
+Jogo dos penáltis¦Игра в пенальти
+Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Три промаха — и конец. Чем больше забиваешь, тем быстрее.
+Treinar grátis¦Тренироваться бесплатно
+Jogar a sério · 1 moeda¦Играть всерьёз · 1 монета
+Rematar¦Удар
+Falhas¦Промахи
+Treino¦Тренировка
+Escolhe o lado¦Выбери сторону
+Escolhe a altura¦Выбери высоту
+Na gaveta!¦В девятку!
+Defendeu!¦Отбил!
+Ao poste!¦В штангу!
+Para fora!¦Мимо!
+Fim do jogo¦Игра окончена
+Os melhores da semana¦Лучшие за неделю
+Ainda ninguém jogou esta semana.¦На этой неделе ещё никто не играл.
+Tu¦Ты
+Craque¦Звезда
+Treino: os pontos não contam para a classificação.¦Тренировка: очки не идут в рейтинг.
+Como se joga¦Как играть
+Carrega uma vez para parar a mira no lado e outra vez para parar na altura.¦Нажми один раз, чтобы выбрать сторону, и ещё раз — высоту.
+Um golo vale 1 ponto. Junto ao poste ou à barra vale 2. No canto de cima vale 3.¦Гол — 1 очко. Рядом со штангой или перекладиной — 2. В девятку — 3.
+O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Игра только для удовольствия: монет и призов нет. Рейтинг обновляется каждый понедельник.
+Não foi possível começar o jogo¦Не удалось начать игру
+Não foi possível guardar os pontos¦Не удалось сохранить очки
+Gastar moedas¦Потратить монеты
+Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Забивай пенальти и попробуй возглавить рейтинг недели. Игра стоит 1 монету, тренировка бесплатна.
+Jogar¦Играть
+Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Игра стоит 1 монету. Получай бесплатные монеты с ежедневным бонусом.
+Penáltis¦Пенальти
 Como funciona¦Как это работает
 Cria conta grátis¦Создай бесплатный аккаунт
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Ты получаешь 5 монет на старте и ещё 2 каждый день.

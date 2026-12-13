@@ -93,7 +93,7 @@ Cancelar¦İptal
 Golo!¦Gol!
 Intervalo¦Devre
 Prolong.¦Uzatma
-Penáltis¦Penaltılar
+Penáltis¦Penaltı
 Parado¦Durdu
 Em jogo¦Canlı
 Fim¦Bitti
@@ -159,6 +159,36 @@ Râguebi¦Ragbi
 No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦Basketbolda ve diğer sporlarda favorileri birkaç bahis sitesinin ortalama oranına göre seçiyoruz.
 Prognóstico baseado nas cotas, não garante ganhos.¦Oranlara dayalı tahmin, kazanç garantisi yoktur.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Bu spor için henüz tahmin yok. Yenileri yarın sabah.
+Jogo dos penáltis¦Penaltı oyunu
+Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Üç kaçırışta oyun biter. Gol attıkça hızlanır.
+Treinar grátis¦Ücretsiz antrenman
+Jogar a sério · 1 moeda¦Ciddi oyna · 1 jeton
+Rematar¦Şut çek
+Falhas¦Kaçan
+Treino¦Antrenman
+Escolhe o lado¦Yönü seç
+Escolhe a altura¦Yüksekliği seç
+Na gaveta!¦Doksana!
+Defendeu!¦Kurtardı!
+Ao poste!¦Direk!
+Para fora!¦Dışarı!
+Fim do jogo¦Oyun bitti
+Os melhores da semana¦Haftanın en iyileri
+Ainda ninguém jogou esta semana.¦Bu hafta henüz kimse oynamadı.
+Tu¦Sen
+Craque¦Yıldız
+Treino: os pontos não contam para a classificação.¦Antrenman: puanlar sıralamaya sayılmaz.
+Como se joga¦Nasıl oynanır
+Carrega uma vez para parar a mira no lado e outra vez para parar na altura.¦Yönü sabitlemek için bir kez, yüksekliği sabitlemek için bir kez daha dokun.
+Um golo vale 1 ponto. Junto ao poste ou à barra vale 2. No canto de cima vale 3.¦Gol 1 puan. Direğe veya üst direğe yakın 2. Doksana 3.
+O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Oyun sadece eğlence içindir: jeton veya ödül vermez. Sıralama her pazartesi yeniden başlar.
+Não foi possível começar o jogo¦Oyun başlatılamadı
+Não foi possível guardar os pontos¦Puanlar kaydedilemedi
+Gastar moedas¦Jeton harca
+Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Penaltıları gole çevir ve haftanın zirvesine çık. Her oyun 1 jeton, antrenman ücretsiz.
+Jogar¦Oyna
+Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Her oyun 1 jeton. Günlük bonusla ücretsiz jeton al.
+Penáltis¦Penaltı
 Como funciona¦Nasıl çalışır
 Cria conta grátis¦Ücretsiz hesap aç
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Başlangıçta 5, her gün 2 jeton daha alırsın.

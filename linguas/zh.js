@@ -159,6 +159,36 @@ Râguebi¦橄榄球
 No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦篮球及其他项目根据多家公司的平均赔率选出热门球队。
 Prognóstico baseado nas cotas, não garante ganhos.¦基于赔率的预测，不保证盈利。
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦该运动暂无预测，明早更新。
+Jogo dos penáltis¦点球游戏
+Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦失误三次即结束。进球越多，速度越快。
+Treinar grátis¦免费练习
+Jogar a sério · 1 moeda¦正式比赛 · 1 枚金币
+Rematar¦射门
+Falhas¦失误
+Treino¦练习
+Escolhe o lado¦选择方向
+Escolhe a altura¦选择高度
+Na gaveta!¦死角！
+Defendeu!¦被扑出！
+Ao poste!¦击中门框！
+Para fora!¦射偏！
+Fim do jogo¦游戏结束
+Os melhores da semana¦本周最佳
+Ainda ninguém jogou esta semana.¦本周还没有人玩过。
+Tu¦你
+Craque¦球星
+Treino: os pontos não contam para a classificação.¦练习：得分不计入排行榜。
+Como se joga¦玩法
+Carrega uma vez para parar a mira no lado e outra vez para parar na altura.¦点一次锁定方向，再点一次锁定高度。
+Um golo vale 1 ponto. Junto ao poste ou à barra vale 2. No canto de cima vale 3.¦进球得 1 分。靠近立柱或横梁得 2 分。射入上角得 3 分。
+O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦本游戏仅供娱乐，不奖励金币或奖品。排行榜每周一重新开始。
+Não foi possível começar o jogo¦无法开始游戏
+Não foi possível guardar os pontos¦无法保存得分
+Gastar moedas¦使用金币
+Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦踢进点球，冲击本周榜首。每局 1 枚金币，练习免费。
+Jogar¦开始游戏
+Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦每局 1 枚金币。领取每日奖励可获得免费金币。
+Penáltis¦点球
 Como funciona¦使用方法
 Cria conta grátis¦免费注册
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦注册送 5 枚金币，每天再领 2 枚。

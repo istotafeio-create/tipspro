@@ -164,6 +164,36 @@ Râguebi¦Rugby¦Rugby¦Rugby
 No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦En baloncesto y en los demás deportes elegimos a los favoritos según la cuota media de varias casas.¦Pour le basket et les autres sports, nous choisissons les favoris selon la cote moyenne de plusieurs bookmakers.¦In basketball and the other sports we pick favourites from the average odds of several bookmakers.
 Prognóstico baseado nas cotas, não garante ganhos.¦Pronóstico basado en las cuotas, no garantiza ganancias.¦Pronostic basé sur les cotes, sans garantie de gain.¦Tip based on the odds, winnings not guaranteed.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Todavía no hay pronósticos para este deporte. Los próximos salen mañana a las 8 h.¦Pas encore de pronostics pour ce sport. Les prochains sortent demain à 8 h.¦No tips for this sport yet. The next ones are out tomorrow morning.
+Jogo dos penáltis¦Juego de penaltis¦Jeu des penalties¦Penalty game
+Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Tres fallos y se acaba. Cuanto más marcas, más rápido va.¦Trois échecs et c'est fini. Plus tu marques, plus ça va vite.¦Three misses and it's over. The more you score, the faster it gets.
+Treinar grátis¦Entrenar gratis¦S'entraîner gratuitement¦Practice for free
+Jogar a sério · 1 moeda¦Jugar en serio · 1 moneda¦Jouer pour de vrai · 1 pièce¦Play for real · 1 coin
+Rematar¦Chutar¦Tirer¦Shoot
+Falhas¦Fallos¦Échecs¦Misses
+Treino¦Entrenamiento¦Entraînement¦Practice
+Escolhe o lado¦Elige el lado¦Choisis le côté¦Pick your side
+Escolhe a altura¦Elige la altura¦Choisis la hauteur¦Pick the height
+Na gaveta!¦¡Por la escuadra!¦Pleine lucarne !¦Top corner!
+Defendeu!¦¡Paró!¦Arrêté !¦Saved!
+Ao poste!¦¡Al palo!¦Sur le poteau !¦Off the post!
+Para fora!¦¡Fuera!¦À côté !¦Off target!
+Fim do jogo¦Fin del juego¦Fin de la partie¦Game over
+Os melhores da semana¦Los mejores de la semana¦Les meilleurs de la semaine¦This week's best
+Ainda ninguém jogou esta semana.¦Nadie ha jugado todavía esta semana.¦Personne n'a encore joué cette semaine.¦Nobody has played yet this week.
+Tu¦Tú¦Toi¦You
+Craque¦Crack¦Crack¦Star
+Treino: os pontos não contam para a classificação.¦Entrenamiento: los puntos no cuentan para la clasificación.¦Entraînement : les points ne comptent pas pour le classement.¦Practice: points don't count for the ranking.
+Como se joga¦Cómo se juega¦Comment jouer¦How to play
+Carrega uma vez para parar a mira no lado e outra vez para parar na altura.¦Pulsa una vez para fijar el lado y otra para fijar la altura.¦Appuie une fois pour fixer le côté, puis une autre pour fixer la hauteur.¦Tap once to lock the side and again to lock the height.
+Um golo vale 1 ponto. Junto ao poste ou à barra vale 2. No canto de cima vale 3.¦Un gol vale 1 punto. Junto al palo o al larguero vale 2. En la escuadra vale 3.¦Un but vaut 1 point. Près du poteau ou de la barre, 2. Dans la lucarne, 3.¦A goal is worth 1 point. Near the post or the bar, 2. In the top corner, 3.
+O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦El juego es solo por diversión: no da monedas ni premios. La clasificación empieza de nuevo cada lunes.¦Le jeu est juste pour s'amuser : il ne donne ni pièces ni prix. Le classement repart à zéro chaque lundi.¦The game is just for fun: it gives no coins or prizes. The ranking restarts every Monday.
+Não foi possível começar o jogo¦No se pudo empezar el juego¦Impossible de lancer la partie¦Couldn't start the game
+Não foi possível guardar os pontos¦No se pudieron guardar los puntos¦Impossible d'enregistrer les points¦Couldn't save your points
+Gastar moedas¦Gastar monedas¦Dépenser des pièces¦Spend coins
+Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Marca penaltis e intenta llegar a lo más alto de la semana. Cada partida cuesta 1 moneda y entrenar es gratis.¦Marque des penalties et vise la tête du classement de la semaine. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Score penalties and try to top the weekly ranking. Each game costs 1 coin and practice is free.
+Jogar¦Jugar¦Jouer¦Play
+Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Cada partida cuesta 1 moneda. Consigue monedas gratis con el bono diario.¦Chaque partie coûte 1 pièce. Reçois des pièces gratuites avec le bonus quotidien.¦Each game costs 1 coin. Get free coins with the daily bonus.
+Penáltis¦Penaltis¦Penalties¦Penalties
 Como funciona¦Cómo funciona¦Comment ça marche¦How it works
 Cria conta grátis¦Crea una cuenta gratis¦Crée un compte gratuit¦Create a free account
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Recibes 5 monedas para empezar y 2 más cada día con el bono diario.¦Tu reçois 5 pièces pour commencer et 2 de plus chaque jour avec le bonus quotidien.¦You get 5 coins to start and 2 more every day with the daily bonus.

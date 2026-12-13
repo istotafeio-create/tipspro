@@ -20,5 +20,5 @@ function menu(){document.querySelectorAll('[data-lingua]').forEach(function(b){i
  s.onchange=function(){try{localStorage.setItem('tp-lang',s.value)}catch(e){}var u=new URL(location.href);u.searchParams.delete('lang');if(u.href===location.href)location.reload();else location.replace(u.href)};
  b.appendChild(s)})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',menu);else menu();
-if(g!=='pt')document.write('<script src="'+(/es|fr|en/.test(g)?'/textos.js':'/linguas/'+g+'.js')+'?v=7"><\/script>');
+if(g!=='pt')document.write('<script src="'+(/es|fr|en/.test(g)?'/textos.js':'/linguas/'+g+'.js')+'?v=8"><\/script>');
 })();

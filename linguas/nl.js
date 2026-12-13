@@ -93,7 +93,7 @@ Cancelar¦Annuleren
 Golo!¦Goal!
 Intervalo¦Rust
 Prolong.¦Verl.
-Penáltis¦Pen.
+Penáltis¦Penalty's
 Parado¦Gestaakt
 Em jogo¦Bezig
 Fim¦Einde
@@ -159,6 +159,36 @@ Râguebi¦Rugby
 No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦Bij basketbal en de andere sporten kiezen we de favorieten op basis van de gemiddelde quotering van meerdere bookmakers.
 Prognóstico baseado nas cotas, não garante ganhos.¦Tip op basis van de quoteringen, geen winstgarantie.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Nog geen tips voor deze sport. De volgende komen morgenochtend.
+Jogo dos penáltis¦Strafschoppenspel
+Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Drie missers en het is voorbij. Hoe meer je scoort, hoe sneller het gaat.
+Treinar grátis¦Gratis oefenen
+Jogar a sério · 1 moeda¦Echt spelen · 1 munt
+Rematar¦Schieten
+Falhas¦Missers
+Treino¦Oefenen
+Escolhe o lado¦Kies de kant
+Escolhe a altura¦Kies de hoogte
+Na gaveta!¦In de kruising!
+Defendeu!¦Gered!
+Ao poste!¦Op de paal!
+Para fora!¦Naast!
+Fim do jogo¦Einde van het spel
+Os melhores da semana¦De besten van de week
+Ainda ninguém jogou esta semana.¦Deze week heeft nog niemand gespeeld.
+Tu¦Jij
+Craque¦Ster
+Treino: os pontos não contam para a classificação.¦Oefenen: punten tellen niet mee voor de ranglijst.
+Como se joga¦Zo speel je
+Carrega uma vez para parar a mira no lado e outra vez para parar na altura.¦Tik één keer voor de kant en nog een keer voor de hoogte.
+Um golo vale 1 ponto. Junto ao poste ou à barra vale 2. No canto de cima vale 3.¦Een goal is 1 punt. Vlak bij de paal of lat 2. In de kruising 3.
+O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Het spel is alleen voor de lol: je wint geen munten of prijzen. De ranglijst begint elke maandag opnieuw.
+Não foi possível começar o jogo¦Het spel kon niet starten
+Não foi possível guardar os pontos¦De punten konden niet worden opgeslagen
+Gastar moedas¦Munten uitgeven
+Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Scoor strafschoppen en ga voor de top van de week. Elk spel kost 1 munt en oefenen is gratis.
+Jogar¦Spelen
+Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Elk spel kost 1 munt. Krijg gratis munten met de dagelijkse bonus.
+Penáltis¦Penalty's
 Como funciona¦Hoe het werkt
 Cria conta grátis¦Maak een gratis account
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Je krijgt 5 munten om te starten en elke dag 2 extra.

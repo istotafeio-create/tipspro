@@ -159,6 +159,36 @@ Râguebi¦Rugby
 No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦W koszykówce i innych sportach wybieramy faworytów według średniego kursu kilku bukmacherów.
 Prognóstico baseado nas cotas, não garante ganhos.¦Typ oparty na kursach, bez gwarancji wygranej.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Brak typów dla tego sportu. Następne jutro rano.
+Jogo dos penáltis¦Gra w karne
+Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Trzy pudła i koniec. Im więcej strzelisz, tym szybciej.
+Treinar grátis¦Trenuj za darmo
+Jogar a sério · 1 moeda¦Graj na serio · 1 moneta
+Rematar¦Strzelaj
+Falhas¦Pudła
+Treino¦Trening
+Escolhe o lado¦Wybierz stronę
+Escolhe a altura¦Wybierz wysokość
+Na gaveta!¦W okienko!
+Defendeu!¦Obronił!
+Ao poste!¦W słupek!
+Para fora!¦Obok!
+Fim do jogo¦Koniec gry
+Os melhores da semana¦Najlepsi tygodnia
+Ainda ninguém jogou esta semana.¦W tym tygodniu nikt jeszcze nie grał.
+Tu¦Ty
+Craque¦As
+Treino: os pontos não contam para a classificação.¦Trening: punkty nie liczą się do rankingu.
+Como se joga¦Jak grać
+Carrega uma vez para parar a mira no lado e outra vez para parar na altura.¦Dotknij raz, aby ustawić stronę, i drugi raz, aby ustawić wysokość.
+Um golo vale 1 ponto. Junto ao poste ou à barra vale 2. No canto de cima vale 3.¦Gol to 1 punkt. Przy słupku lub poprzeczce 2. W okienko 3.
+O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Gra jest tylko dla zabawy: nie daje monet ani nagród. Ranking zaczyna się od nowa w każdy poniedziałek.
+Não foi possível começar o jogo¦Nie udało się rozpocząć gry
+Não foi possível guardar os pontos¦Nie udało się zapisać punktów
+Gastar moedas¦Wydaj monety
+Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Strzelaj karne i walcz o szczyt tygodnia. Każda gra kosztuje 1 monetę, a trening jest darmowy.
+Jogar¦Graj
+Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Każda gra kosztuje 1 monetę. Odbierz darmowe monety w bonusie dziennym.
+Penáltis¦Karne
 Como funciona¦Jak to działa
 Cria conta grátis¦Załóż darmowe konto
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Dostajesz 5 monet na start i 2 kolejne każdego dnia.

@@ -45,12 +45,13 @@ const ABAS = [
   ['/#ver', 'Em direto', 'M4 5h16a1.500 1.500 0 0 1 1.500 1.500v9a1.500 1.500 0 0 1-1.500 1.500H4a1.500 1.500 0 0 1-1.500-1.500v-9A1.500 1.500 0 0 1 4 5zM8.500 20.500h7M10 8.200v5.600l4.800-2.800z'],
   ['/#noticias', 'Notícias', 'M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7.5 9h6M7.5 12.5h6M7.5 16h4'],
   ['/#historico', 'Histórico', 'M5 20v-8M12 20V4M19 20v-11'],
+  ['/#jogo', 'Penáltis', 'M3 19V5h18v14M3 9.500h18M3 14h18M8 5v13M16 5v13M9.500 18a2.500 2.500 0 1 0 5 0 2.500 2.500 0 0 0-5 0z'],
   ['/#moedas', 'Moedas', 'M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 7l12-3v3M16.5 13.5h.500'],
 ];
 const pagina = ({ titulo, desc, caminho, corpo, ld = [], indexar = true }) => `<!DOCTYPE html>
 <html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-1038089328883522">
-<script src="/idioma.js?v=7"></script><title>${esc(titulo)}</title><meta name="description" content="${esc(desc)}">
+<script src="/idioma.js?v=8"></script><title>${esc(titulo)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE}${esc(caminho)}"><meta name="robots" content="${indexar ? 'index, follow, max-image-preview:large' : 'noindex, follow'}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="TipsPro"><meta property="og:locale" content="pt_PT"><meta property="og:url" content="${SITE}${esc(caminho)}"><meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.svg" type="image/svg+xml"><meta name="theme-color" content="#060a13"><style>${CSS}</style>

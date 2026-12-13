@@ -93,7 +93,7 @@ Cancelar¦إلغاء
 Golo!¦هدف!
 Intervalo¦الشوط
 Prolong.¦إضافي
-Penáltis¦ترجيح
+Penáltis¦ركلات
 Parado¦متوقفة
 Em jogo¦جارية
 Fim¦انتهت
@@ -159,6 +159,36 @@ Râguebi¦الرغبي
 No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦في كرة السلة والرياضات الأخرى نختار المرشحين للفوز حسب متوسط معاملات عدة مكاتب.
 Prognóstico baseado nas cotas, não garante ganhos.¦توقع مبني على المعاملات، ولا يضمن الربح.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦لا توجد توقعات لهذه الرياضة بعد. التالية صباح الغد.
+Jogo dos penáltis¦لعبة ركلات الجزاء
+Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦ثلاث محاولات ضائعة وتنتهي اللعبة. كلما سجلت أكثر زادت السرعة.
+Treinar grátis¦تدرّب مجانًا
+Jogar a sério · 1 moeda¦العب بجدية · عملة واحدة
+Rematar¦سدّد
+Falhas¦الإخفاقات
+Treino¦تدريب
+Escolhe o lado¦اختر الجهة
+Escolhe a altura¦اختر الارتفاع
+Na gaveta!¦في الزاوية!
+Defendeu!¦تصدى لها!
+Ao poste!¦في القائم!
+Para fora!¦خارج المرمى!
+Fim do jogo¦انتهت اللعبة
+Os melhores da semana¦الأفضل هذا الأسبوع
+Ainda ninguém jogou esta semana.¦لم يلعب أحد بعد هذا الأسبوع.
+Tu¦أنت
+Craque¦نجم
+Treino: os pontos não contam para a classificação.¦تدريب: النقاط لا تُحتسب في الترتيب.
+Como se joga¦طريقة اللعب
+Carrega uma vez para parar a mira no lado e outra vez para parar na altura.¦اضغط مرة لتحديد الجهة ومرة أخرى لتحديد الارتفاع.
+Um golo vale 1 ponto. Junto ao poste ou à barra vale 2. No canto de cima vale 3.¦الهدف بنقطة واحدة. قرب القائم أو العارضة بنقطتين. في الزاوية العليا بثلاث نقاط.
+O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦اللعبة للتسلية فقط: لا تمنح عملات ولا جوائز. يبدأ الترتيب من جديد كل يوم اثنين.
+Não foi possível começar o jogo¦تعذّر بدء اللعبة
+Não foi possível guardar os pontos¦تعذّر حفظ النقاط
+Gastar moedas¦أنفق العملات
+Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦سجّل ركلات الجزاء وحاول الوصول إلى صدارة الأسبوع. كل لعبة بعملة واحدة والتدريب مجاني.
+Jogar¦العب
+Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦كل لعبة بعملة واحدة. احصل على عملات مجانية من المكافأة اليومية.
+Penáltis¦ركلات
 Como funciona¦كيف يعمل
 Cria conta grátis¦أنشئ حسابًا مجانيًا
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦تحصل على 5 عملات للبدء وعملتين كل يوم.

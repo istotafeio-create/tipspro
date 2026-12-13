@@ -93,7 +93,7 @@ Cancelar¦Abbrechen
 Golo!¦Tor!
 Intervalo¦Pause
 Prolong.¦Verl.
-Penáltis¦Elfm.
+Penáltis¦Elfmeter
 Parado¦Unterbr.
 Em jogo¦Live
 Fim¦Ende
@@ -159,6 +159,36 @@ Râguebi¦Rugby
 No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦Beim Basketball und in den anderen Sportarten wählen wir die Favoriten nach der Durchschnittsquote mehrerer Anbieter.
 Prognóstico baseado nas cotas, não garante ganhos.¦Tipp auf Basis der Quoten, keine Gewinngarantie.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Noch keine Tipps für diese Sportart. Die nächsten kommen morgen früh.
+Jogo dos penáltis¦Elfmeterspiel
+Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Drei Fehlschüsse und es ist vorbei. Je mehr du triffst, desto schneller wird es.
+Treinar grátis¦Kostenlos üben
+Jogar a sério · 1 moeda¦Richtig spielen · 1 Münze
+Rematar¦Schießen
+Falhas¦Fehlschüsse
+Treino¦Training
+Escolhe o lado¦Wähle die Seite
+Escolhe a altura¦Wähle die Höhe
+Na gaveta!¦In den Winkel!
+Defendeu!¦Gehalten!
+Ao poste!¦An den Pfosten!
+Para fora!¦Daneben!
+Fim do jogo¦Spiel vorbei
+Os melhores da semana¦Die Besten der Woche
+Ainda ninguém jogou esta semana.¦Diese Woche hat noch niemand gespielt.
+Tu¦Du
+Craque¦Star
+Treino: os pontos não contam para a classificação.¦Training: Die Punkte zählen nicht für die Rangliste.
+Como se joga¦So wird gespielt
+Carrega uma vez para parar a mira no lado e outra vez para parar na altura.¦Tippe einmal, um die Seite festzulegen, und noch einmal für die Höhe.
+Um golo vale 1 ponto. Junto ao poste ou à barra vale 2. No canto de cima vale 3.¦Ein Tor zählt 1 Punkt. Nahe am Pfosten oder an der Latte 2. Im Winkel 3.
+O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Das Spiel ist nur zum Spaß: Es gibt keine Münzen oder Preise. Die Rangliste startet jeden Montag neu.
+Não foi possível começar o jogo¦Das Spiel konnte nicht gestartet werden
+Não foi possível guardar os pontos¦Die Punkte konnten nicht gespeichert werden
+Gastar moedas¦Münzen ausgeben
+Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Triff Elfmeter und erobere die Spitze der Woche. Jedes Spiel kostet 1 Münze, das Training ist kostenlos.
+Jogar¦Spielen
+Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Jedes Spiel kostet 1 Münze. Mit dem Tagesbonus bekommst du kostenlose Münzen.
+Penáltis¦Elfmeter
 Como funciona¦So funktioniert's
 Cria conta grátis¦Kostenlos registrieren
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Du bekommst 5 Münzen zum Start und täglich 2 weitere.

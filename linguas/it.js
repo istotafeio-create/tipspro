@@ -159,6 +159,36 @@ Râguebi¦Rugby
 No basquetebol e nos outros desportos escolhemos os favoritos pela cota média de várias casas.¦Nel basket e negli altri sport scegliamo i favoriti in base alla quota media di più bookmaker.
 Prognóstico baseado nas cotas, não garante ganhos.¦Pronostico basato sulle quote, non garantisce vincite.
 Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Ancora nessun pronostico per questo sport. I prossimi domani mattina.
+Jogo dos penáltis¦Gioco dei rigori
+Três falhas e acaba. Quanto mais marcas, mais rápido fica.¦Tre errori e finisce. Più segni, più diventa veloce.
+Treinar grátis¦Allenati gratis
+Jogar a sério · 1 moeda¦Gioca sul serio · 1 moneta
+Rematar¦Tira
+Falhas¦Errori
+Treino¦Allenamento
+Escolhe o lado¦Scegli il lato
+Escolhe a altura¦Scegli l'altezza
+Na gaveta!¦All'incrocio!
+Defendeu!¦Parato!
+Ao poste!¦Palo!
+Para fora!¦Fuori!
+Fim do jogo¦Fine della partita
+Os melhores da semana¦I migliori della settimana
+Ainda ninguém jogou esta semana.¦Nessuno ha ancora giocato questa settimana.
+Tu¦Tu
+Craque¦Fuoriclasse
+Treino: os pontos não contam para a classificação.¦Allenamento: i punti non contano per la classifica.
+Como se joga¦Come si gioca
+Carrega uma vez para parar a mira no lado e outra vez para parar na altura.¦Tocca una volta per fissare il lato e un'altra per l'altezza.
+Um golo vale 1 ponto. Junto ao poste ou à barra vale 2. No canto de cima vale 3.¦Un gol vale 1 punto. Vicino al palo o alla traversa vale 2. All'incrocio vale 3.
+O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.¦Il gioco è solo per divertimento: non dà monete né premi. La classifica riparte ogni lunedì.
+Não foi possível começar o jogo¦Impossibile avviare il gioco
+Não foi possível guardar os pontos¦Impossibile salvare i punti
+Gastar moedas¦Spendi monete
+Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Segna i rigori e prova ad arrivare in cima alla settimana. Ogni partita costa 1 moneta e l'allenamento è gratis.
+Jogar¦Gioca
+Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Ogni partita costa 1 moneta. Ricevi monete gratis con il bonus giornaliero.
+Penáltis¦Rigori
 Como funciona¦Come funziona
 Cria conta grátis¦Crea un account gratis
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Ricevi 5 monete per iniziare e altre 2 ogni giorno.
