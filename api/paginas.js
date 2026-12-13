@@ -165,7 +165,7 @@ const sitemap = async () => {
   const jogos = await ler(`preview=not.is.null&starts_at=gt.${new Date(Date.now() - 29 * 86400000).toISOString()}&order=starts_at.desc&limit=1000`);
   const hoje = ymd(Date.now());
   const l = [['/', hoje], ['/prognosticos', hoje], ['/noticias', hoje], ...cron.map(n => [`/noticia/${n.slug}`, ymd(n.published_at)]), ...Object.keys(LIGAS).map(s => [`/prognosticos/${s}`, hoje]),
-    ...jogos.map(t => [urlJogo(t), ymd(t.status === 'pendente' ? t.created_at : t.starts_at)]), ['/privacidade.html', '2026-12-12']];
+    ...jogos.map(t => [urlJogo(t), ymd(t.status === 'pendente' ? t.created_at : t.starts_at)]), ['/privacidade.html', '2026-12-13']];
   return { tipo: 'application/xml; charset=utf-8', html: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${l.map(([u, d]) => `<url><loc>${SITE}${esc(u)}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>` };
 };
 
