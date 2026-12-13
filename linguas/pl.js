@@ -77,7 +77,7 @@ créditos¦autorzy
 Créditos¦Autorzy
 Ver em direto¦Oglądaj na żywo
 Jogo em direto¦Mecz na żywo
-Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Całe mecze za darmo z oficjalnych kanałów lig.
+Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Całe mecze za darmo z kanałów z prawami do transmisji.
 Resumos em vídeo¦Skróty wideo
 Resumo em vídeo¦Skrót wideo
 Ver todos os vídeos¦Wszystkie wideo

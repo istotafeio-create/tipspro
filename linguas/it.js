@@ -77,7 +77,7 @@ créditos¦crediti
 Créditos¦Crediti
 Ver em direto¦Guarda in diretta
 Jogo em direto¦Partita in diretta
-Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Partite intere e gratis, dai canali ufficiali dei campionati.
+Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Partite intere e gratis, da canali con i diritti di trasmissione.
 Resumos em vídeo¦Highlights video
 Resumo em vídeo¦Highlights video
 Ver todos os vídeos¦Tutti i video

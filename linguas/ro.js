@@ -77,7 +77,7 @@ créditos¦credite
 Créditos¦Credite
 Ver em direto¦Vezi live
 Jogo em direto¦Meci live
-Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Meciuri întregi, gratuite, de pe canalele oficiale ale ligilor.
+Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Meciuri întregi, gratuite, de pe canale cu drepturi de difuzare.
 Resumos em vídeo¦Rezumate video
 Resumo em vídeo¦Rezumat video
 Ver todos os vídeos¦Toate videoclipurile

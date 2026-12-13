@@ -77,7 +77,7 @@ créditos¦المصادر
 Créditos¦المصادر
 Ver em direto¦شاهد مباشرة
 Jogo em direto¦مباراة مباشرة
-Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦مباريات كاملة ومجانية من القنوات الرسمية للدوريات.
+Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦مباريات كاملة ومجانية من قنوات تملك حقوق البث.
 Resumos em vídeo¦ملخصات بالفيديو
 Resumo em vídeo¦ملخص بالفيديو
 Ver todos os vídeos¦كل الفيديوهات

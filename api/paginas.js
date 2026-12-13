@@ -49,7 +49,7 @@ const ABAS = [
 const pagina = ({ titulo, desc, caminho, corpo, ld = [], indexar = true }) => `<!DOCTYPE html>
 <html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-1038089328883522">
-<script src="/idioma.js?v=5"></script><title>${esc(titulo)}</title><meta name="description" content="${esc(desc)}">
+<script src="/idioma.js?v=6"></script><title>${esc(titulo)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE}${esc(caminho)}"><meta name="robots" content="${indexar ? 'index, follow, max-image-preview:large' : 'noindex, follow'}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="TipsPro"><meta property="og:locale" content="pt_PT"><meta property="og:url" content="${SITE}${esc(caminho)}"><meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.svg" type="image/svg+xml"><meta name="theme-color" content="#060a13"><style>${CSS}</style>

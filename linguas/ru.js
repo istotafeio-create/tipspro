@@ -77,7 +77,7 @@ créditos¦авторы
 Créditos¦Авторы
 Ver em direto¦Смотреть онлайн
 Jogo em direto¦Матч онлайн
-Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Матчи целиком и бесплатно с официальных каналов лиг.
+Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Матчи целиком и бесплатно с каналов, у которых есть права на трансляцию.
 Resumos em vídeo¦Видеообзоры
 Resumo em vídeo¦Видеообзор
 Ver todos os vídeos¦Все видео

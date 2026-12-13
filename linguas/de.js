@@ -77,7 +77,7 @@ créditos¦Bildnachweise
 Créditos¦Bildnachweise
 Ver em direto¦Live ansehen
 Jogo em direto¦Livespiel
-Jogos inteiros e grátis, passados pelos canais oficiais das ligas.¦Ganze Spiele, kostenlos, von den offiziellen Kanälen der Ligen.
+Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Ganze Spiele, kostenlos, von Kanälen mit Übertragungsrechten.
 Resumos em vídeo¦Video-Highlights
 Resumo em vídeo¦Video-Highlights
 Ver todos os vídeos¦Alle Videos
