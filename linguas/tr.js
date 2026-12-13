@@ -93,7 +93,7 @@ Cancelar¦İptal
 Golo!¦Gol!
 Intervalo¦Devre
 Prolong.¦Uzatma
-Penáltis¦Penaltı
+Penáltis¦Penaltılar
 Parado¦Durdu
 Em jogo¦Canlı
 Fim¦Bitti
@@ -185,10 +185,32 @@ O jogo é só por diversão: não dá moedas nem prémios. A classificação rec
 Não foi possível começar o jogo¦Oyun başlatılamadı
 Não foi possível guardar os pontos¦Puanlar kaydedilemedi
 Gastar moedas¦Jeton harca
-Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Penaltıları gole çevir ve haftanın zirvesine çık. Her oyun 1 jeton, antrenman ücretsiz.
 Jogar¦Oyna
 Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Her oyun 1 jeton. Günlük bonusla ücretsiz jeton al.
-Penáltis¦Penaltı
+Minijogos¦Mini oyun
+Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.¦Bir oyun seç. Antrenman ücretsiz, sıralamaya giren her oyun 1 jeton.
+Todos os minijogos¦Tüm mini oyunlar
+Jogo dos toques¦Top sektirme
+Mantém a bola no ar. Três quedas e acaba.¦Topu havada tut. Üç kez düşerse oyun biter.
+Toca na bola quando ela vem a cair. Se tocares de lado, ela foge para o outro lado.¦Top düşerken ona dokun. Yandan dokunursan öbür tarafa kaçar.
+Cada toque vale 1 ponto. Um toque quase na relva vale 2.¦Her dokunuş 1 puan. Çime yakın dokunuş 2 puan.
+Jogo das fintas¦Çalım oyunu
+Passa pelos defesas sem perder a bola. Três choques e acaba.¦Topu kaybetmeden savunmacıları geç. Üç çarpışmada oyun biter.
+Usa os botões, as setas do teclado ou toca no lado do campo para onde queres ir.¦Düğmeleri, klavye oklarını kullan ya da sahada gitmek istediğin tarafa dokun.
+Cada linha de defesas que passas vale 1 ponto. Cada estrela vale mais 2.¦Geçtiğin her savunma hattı 1 puan. Her yıldız 2 puan daha.
+Jogo das camisolas¦Forma hafızası
+Decora a ordem das camisolas e repete. Três erros e acaba.¦Formaların sırasını ezberle ve tekrarla. Üç hatada oyun biter.
+Vê as camisolas que acendem e toca nelas pela mesma ordem.¦Yanan formaları izle ve aynı sırayla dokun.
+Cada ronda junta mais uma camisola e vale tantos pontos como as camisolas que tem.¦Her turda bir forma daha eklenir ve tur, forma sayısı kadar puan verir.
+Esquerda¦Sol
+Direita¦Sağ
+Decora¦Ezberle
+Agora tu!¦Sıra sende!
+Certo!¦Doğru!
+Errado!¦Yanlış!
+Caiu!¦Düştü!
+Perdeste a bola!¦Topu kaptırdın!
+Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Sitede oynayabileceğin dört futbol oyunu. Her oyun 1 jeton, antrenman ücretsiz.
 Como funciona¦Nasıl çalışır
 Cria conta grátis¦Ücretsiz hesap aç
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Başlangıçta 5, her gün 2 jeton daha alırsın.

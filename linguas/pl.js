@@ -185,10 +185,32 @@ O jogo é só por diversão: não dá moedas nem prémios. A classificação rec
 Não foi possível começar o jogo¦Nie udało się rozpocząć gry
 Não foi possível guardar os pontos¦Nie udało się zapisać punktów
 Gastar moedas¦Wydaj monety
-Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Strzelaj karne i walcz o szczyt tygodnia. Każda gra kosztuje 1 monetę, a trening jest darmowy.
 Jogar¦Graj
 Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Każda gra kosztuje 1 monetę. Odbierz darmowe monety w bonusie dziennym.
-Penáltis¦Karne
+Minijogos¦Minigry
+Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.¦Wybierz grę. Trening jest darmowy, a każda gra do rankingu kosztuje 1 monetę.
+Todos os minijogos¦Wszystkie minigry
+Jogo dos toques¦Podbijanie piłki
+Mantém a bola no ar. Três quedas e acaba.¦Utrzymaj piłkę w powietrzu. Trzy upadki i koniec.
+Toca na bola quando ela vem a cair. Se tocares de lado, ela foge para o outro lado.¦Dotknij piłki, gdy opada. Jeśli trafisz z boku, ucieknie w drugą stronę.
+Cada toque vale 1 ponto. Um toque quase na relva vale 2.¦Każde dotknięcie to 1 punkt. Tuż nad murawą 2.
+Jogo das fintas¦Gra w drybling
+Passa pelos defesas sem perder a bola. Três choques e acaba.¦Mijaj obrońców, nie tracąc piłki. Trzy zderzenia i koniec.
+Usa os botões, as setas do teclado ou toca no lado do campo para onde queres ir.¦Użyj przycisków, strzałek na klawiaturze lub dotknij tej strony boiska, na którą chcesz iść.
+Cada linha de defesas que passas vale 1 ponto. Cada estrela vale mais 2.¦Każda minięta linia obrony to 1 punkt. Każda gwiazdka daje 2 więcej.
+Jogo das camisolas¦Gra w koszulki
+Decora a ordem das camisolas e repete. Três erros e acaba.¦Zapamiętaj kolejność koszulek i powtórz ją. Trzy błędy i koniec.
+Vê as camisolas que acendem e toca nelas pela mesma ordem.¦Patrz, które koszulki się zapalają, i dotykaj ich w tej samej kolejności.
+Cada ronda junta mais uma camisola e vale tantos pontos como as camisolas que tem.¦Każda runda dodaje jedną koszulkę i daje tyle punktów, ile ma koszulek.
+Esquerda¦W lewo
+Direita¦W prawo
+Decora¦Zapamiętaj
+Agora tu!¦Teraz ty!
+Certo!¦Dobrze!
+Errado!¦Źle!
+Caiu!¦Spadła!
+Perdeste a bola!¦Strata piłki!
+Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Cztery gry piłkarskie tutaj na stronie. Każda gra kosztuje 1 monetę, a trening jest darmowy.
 Como funciona¦Jak to działa
 Cria conta grátis¦Załóż darmowe konto
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Dostajesz 5 monet na start i 2 kolejne każdego dnia.

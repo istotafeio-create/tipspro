@@ -185,10 +185,32 @@ O jogo é só por diversão: não dá moedas nem prémios. A classificação rec
 Não foi possível começar o jogo¦Impossibile avviare il gioco
 Não foi possível guardar os pontos¦Impossibile salvare i punti
 Gastar moedas¦Spendi monete
-Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Segna i rigori e prova ad arrivare in cima alla settimana. Ogni partita costa 1 moneta e l'allenamento è gratis.
 Jogar¦Gioca
 Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Ogni partita costa 1 moneta. Ricevi monete gratis con il bonus giornaliero.
-Penáltis¦Rigori
+Minijogos¦Minigiochi
+Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.¦Scegli un gioco. L'allenamento è gratis e ogni partita in classifica costa 1 moneta.
+Todos os minijogos¦Tutti i minigiochi
+Jogo dos toques¦Gioco dei palleggi
+Mantém a bola no ar. Três quedas e acaba.¦Tieni la palla in aria. Tre cadute e finisce.
+Toca na bola quando ela vem a cair. Se tocares de lado, ela foge para o outro lado.¦Tocca la palla mentre scende. Se la tocchi di lato, scappa dall'altra parte.
+Cada toque vale 1 ponto. Um toque quase na relva vale 2.¦Ogni tocco vale 1 punto. Un tocco quasi sull'erba vale 2.
+Jogo das fintas¦Gioco dei dribbling
+Passa pelos defesas sem perder a bola. Três choques e acaba.¦Supera i difensori senza perdere palla. Tre scontri e finisce.
+Usa os botões, as setas do teclado ou toca no lado do campo para onde queres ir.¦Usa i pulsanti, le frecce della tastiera o tocca il lato del campo dove vuoi andare.
+Cada linha de defesas que passas vale 1 ponto. Cada estrela vale mais 2.¦Ogni linea di difensori superata vale 1 punto. Ogni stella vale altri 2.
+Jogo das camisolas¦Gioco delle maglie
+Decora a ordem das camisolas e repete. Três erros e acaba.¦Memorizza l'ordine delle maglie e ripetilo. Tre errori e finisce.
+Vê as camisolas que acendem e toca nelas pela mesma ordem.¦Guarda le maglie che si accendono e toccale nello stesso ordine.
+Cada ronda junta mais uma camisola e vale tantos pontos como as camisolas que tem.¦Ogni turno aggiunge una maglia e vale tanti punti quante sono le maglie.
+Esquerda¦Sinistra
+Direita¦Destra
+Decora¦Memorizza
+Agora tu!¦Tocca a te!
+Certo!¦Giusto!
+Errado!¦Sbagliato!
+Caiu!¦Caduta!
+Perdeste a bola!¦Palla persa!
+Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Quattro giochi di calcio da giocare qui sul sito. Ogni partita costa 1 moneta e l'allenamento è gratis.
 Como funciona¦Come funziona
 Cria conta grátis¦Crea un account gratis
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Ricevi 5 monete per iniziare e altre 2 ogni giorno.

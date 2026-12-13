@@ -185,10 +185,32 @@ O jogo é só por diversão: não dá moedas nem prémios. A classificação rec
 Não foi possível começar o jogo¦Jocul nu a putut începe
 Não foi possível guardar os pontos¦Punctele nu au putut fi salvate
 Gastar moedas¦Cheltuiește monede
-Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Marchează penalty-uri și încearcă să ajungi în fruntea săptămânii. Fiecare joc costă 1 monedă, iar antrenamentul e gratuit.
 Jogar¦Joacă
 Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Fiecare joc costă 1 monedă. Primești monede gratuite cu bonusul zilnic.
-Penáltis¦Penalty
+Minijogos¦Minijocuri
+Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.¦Alege un joc. Antrenamentul este gratuit, iar fiecare joc care contează costă 1 monedă.
+Todos os minijogos¦Toate minijocurile
+Jogo dos toques¦Jocul jonglării
+Mantém a bola no ar. Três quedas e acaba.¦Ține mingea în aer. Trei căderi și gata.
+Toca na bola quando ela vem a cair. Se tocares de lado, ela foge para o outro lado.¦Atinge mingea când coboară. Dacă o atingi dintr-o parte, fuge în cealaltă.
+Cada toque vale 1 ponto. Um toque quase na relva vale 2.¦Fiecare atingere valorează 1 punct. Aproape de iarbă valorează 2.
+Jogo das fintas¦Jocul driblingurilor
+Passa pelos defesas sem perder a bola. Três choques e acaba.¦Treci de fundași fără să pierzi mingea. Trei ciocniri și gata.
+Usa os botões, as setas do teclado ou toca no lado do campo para onde queres ir.¦Folosește butoanele, săgețile tastaturii sau atinge partea terenului spre care vrei să mergi.
+Cada linha de defesas que passas vale 1 ponto. Cada estrela vale mais 2.¦Fiecare linie de fundași depășită valorează 1 punct. Fiecare stea aduce încă 2.
+Jogo das camisolas¦Jocul tricourilor
+Decora a ordem das camisolas e repete. Três erros e acaba.¦Memorează ordinea tricourilor și repet-o. Trei greșeli și gata.
+Vê as camisolas que acendem e toca nelas pela mesma ordem.¦Privește tricourile care se aprind și atinge-le în aceeași ordine.
+Cada ronda junta mais uma camisola e vale tantos pontos como as camisolas que tem.¦Fiecare rundă adaugă un tricou și valorează atâtea puncte câte tricouri are.
+Esquerda¦Stânga
+Direita¦Dreapta
+Decora¦Memorează
+Agora tu!¦Acum tu!
+Certo!¦Corect!
+Errado!¦Greșit!
+Caiu!¦A căzut!
+Perdeste a bola!¦Ai pierdut mingea!
+Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Patru jocuri de fotbal chiar aici pe site. Fiecare joc costă 1 monedă, iar antrenamentul este gratuit.
 Como funciona¦Cum funcționează
 Cria conta grátis¦Creează cont gratuit
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Primești 5 monede la început și încă 2 în fiecare zi.

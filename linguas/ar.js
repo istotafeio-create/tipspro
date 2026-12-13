@@ -93,7 +93,7 @@ Cancelar¦إلغاء
 Golo!¦هدف!
 Intervalo¦الشوط
 Prolong.¦إضافي
-Penáltis¦ركلات
+Penáltis¦ترجيح
 Parado¦متوقفة
 Em jogo¦جارية
 Fim¦انتهت
@@ -185,10 +185,32 @@ O jogo é só por diversão: não dá moedas nem prémios. A classificação rec
 Não foi possível começar o jogo¦تعذّر بدء اللعبة
 Não foi possível guardar os pontos¦تعذّر حفظ النقاط
 Gastar moedas¦أنفق العملات
-Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦سجّل ركلات الجزاء وحاول الوصول إلى صدارة الأسبوع. كل لعبة بعملة واحدة والتدريب مجاني.
 Jogar¦العب
 Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦كل لعبة بعملة واحدة. احصل على عملات مجانية من المكافأة اليومية.
-Penáltis¦ركلات
+Minijogos¦ألعاب
+Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.¦اختر لعبة. التدريب مجاني وكل لعبة محتسبة تكلف عملة واحدة.
+Todos os minijogos¦كل الألعاب
+Jogo dos toques¦لعبة تنطيط الكرة
+Mantém a bola no ar. Três quedas e acaba.¦أبقِ الكرة في الهواء. ثلاث سقطات وتنتهي اللعبة.
+Toca na bola quando ela vem a cair. Se tocares de lado, ela foge para o outro lado.¦المس الكرة وهي تهبط. إذا لمستها من جانب طارت إلى الجانب الآخر.
+Cada toque vale 1 ponto. Um toque quase na relva vale 2.¦كل لمسة تساوي نقطة واحدة. واللمسة القريبة من العشب تساوي نقطتين.
+Jogo das fintas¦لعبة المراوغة
+Passa pelos defesas sem perder a bola. Três choques e acaba.¦تجاوز المدافعين دون أن تفقد الكرة. ثلاث اصطدامات وتنتهي اللعبة.
+Usa os botões, as setas do teclado ou toca no lado do campo para onde queres ir.¦استخدم الأزرار أو أسهم لوحة المفاتيح أو المس جهة الملعب التي تريد الذهاب إليها.
+Cada linha de defesas que passas vale 1 ponto. Cada estrela vale mais 2.¦كل خط دفاع تتجاوزه يساوي نقطة واحدة. وكل نجمة تضيف نقطتين.
+Jogo das camisolas¦لعبة القمصان
+Decora a ordem das camisolas e repete. Três erros e acaba.¦احفظ ترتيب القمصان وكرره. ثلاثة أخطاء وتنتهي اللعبة.
+Vê as camisolas que acendem e toca nelas pela mesma ordem.¦شاهد القمصان التي تضيء والمسها بالترتيب نفسه.
+Cada ronda junta mais uma camisola e vale tantos pontos como as camisolas que tem.¦كل جولة تضيف قميصًا وتمنح نقاطًا بعدد قمصانها.
+Esquerda¦يسار
+Direita¦يمين
+Decora¦احفظ
+Agora tu!¦دورك الآن!
+Certo!¦صحيح!
+Errado!¦خطأ!
+Caiu!¦سقطت!
+Perdeste a bola!¦فقدت الكرة!
+Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦أربع ألعاب كرة قدم تلعبها هنا في الموقع. كل لعبة تكلف عملة واحدة والتدريب مجاني.
 Como funciona¦كيف يعمل
 Cria conta grátis¦أنشئ حسابًا مجانيًا
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦تحصل على 5 عملات للبدء وعملتين كل يوم.

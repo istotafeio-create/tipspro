@@ -93,7 +93,7 @@ Cancelar¦Abbrechen
 Golo!¦Tor!
 Intervalo¦Pause
 Prolong.¦Verl.
-Penáltis¦Elfmeter
+Penáltis¦Elfm.
 Parado¦Unterbr.
 Em jogo¦Live
 Fim¦Ende
@@ -185,10 +185,32 @@ O jogo é só por diversão: não dá moedas nem prémios. A classificação rec
 Não foi possível começar o jogo¦Das Spiel konnte nicht gestartet werden
 Não foi possível guardar os pontos¦Die Punkte konnten nicht gespeichert werden
 Gastar moedas¦Münzen ausgeben
-Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Triff Elfmeter und erobere die Spitze der Woche. Jedes Spiel kostet 1 Münze, das Training ist kostenlos.
 Jogar¦Spielen
 Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Jedes Spiel kostet 1 Münze. Mit dem Tagesbonus bekommst du kostenlose Münzen.
-Penáltis¦Elfmeter
+Minijogos¦Minispiele
+Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.¦Wähle ein Spiel. Üben ist kostenlos, jedes gewertete Spiel kostet 1 Münze.
+Todos os minijogos¦Alle Minispiele
+Jogo dos toques¦Ball hochhalten
+Mantém a bola no ar. Três quedas e acaba.¦Halte den Ball in der Luft. Dreimal am Boden und es ist vorbei.
+Toca na bola quando ela vem a cair. Se tocares de lado, ela foge para o outro lado.¦Tippe den Ball an, wenn er herunterkommt. Triffst du ihn seitlich, fliegt er zur anderen Seite.
+Cada toque vale 1 ponto. Um toque quase na relva vale 2.¦Jede Berührung zählt 1 Punkt. Kurz über dem Rasen zählt sie 2.
+Jogo das fintas¦Dribbellauf
+Passa pelos defesas sem perder a bola. Três choques e acaba.¦Umspiele die Verteidiger, ohne den Ball zu verlieren. Drei Zusammenstöße und es ist vorbei.
+Usa os botões, as setas do teclado ou toca no lado do campo para onde queres ir.¦Nutze die Knöpfe, die Pfeiltasten oder tippe auf die Seite des Feldes, zu der du willst.
+Cada linha de defesas que passas vale 1 ponto. Cada estrela vale mais 2.¦Jede überwundene Abwehrreihe zählt 1 Punkt. Jeder Stern bringt 2 dazu.
+Jogo das camisolas¦Trikot-Memory
+Decora a ordem das camisolas e repete. Três erros e acaba.¦Merk dir die Reihenfolge der Trikots und wiederhole sie. Drei Fehler und es ist vorbei.
+Vê as camisolas que acendem e toca nelas pela mesma ordem.¦Sieh, welche Trikots aufleuchten, und tippe sie in derselben Reihenfolge an.
+Cada ronda junta mais uma camisola e vale tantos pontos como as camisolas que tem.¦Jede Runde kommt ein Trikot dazu und bringt so viele Punkte, wie sie Trikots hat.
+Esquerda¦Links
+Direita¦Rechts
+Decora¦Merken
+Agora tu!¦Jetzt du!
+Certo!¦Richtig!
+Errado!¦Falsch!
+Caiu!¦Am Boden!
+Perdeste a bola!¦Ball verloren!
+Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Vier Fußballspiele direkt hier auf der Seite. Jedes Spiel kostet 1 Münze, Üben ist kostenlos.
 Como funciona¦So funktioniert's
 Cria conta grátis¦Kostenlos registrieren
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Du bekommst 5 Münzen zum Start und täglich 2 weitere.

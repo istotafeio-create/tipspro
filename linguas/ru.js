@@ -93,7 +93,7 @@ Cancelar¦Отмена
 Golo!¦Гол!
 Intervalo¦Перерыв
 Prolong.¦Доп.
-Penáltis¦Пенальти
+Penáltis¦Пен.
 Parado¦Остан.
 Em jogo¦Идёт
 Fim¦Конец
@@ -185,10 +185,32 @@ O jogo é só por diversão: não dá moedas nem prémios. A classificação rec
 Não foi possível começar o jogo¦Не удалось начать игру
 Não foi possível guardar os pontos¦Не удалось сохранить очки
 Gastar moedas¦Потратить монеты
-Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Забивай пенальти и попробуй возглавить рейтинг недели. Игра стоит 1 монету, тренировка бесплатна.
 Jogar¦Играть
 Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Игра стоит 1 монету. Получай бесплатные монеты с ежедневным бонусом.
-Penáltis¦Пенальти
+Minijogos¦Мини-игры
+Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.¦Выбери игру. Тренировка бесплатна, а каждая игра в зачёт стоит 1 монету.
+Todos os minijogos¦Все мини-игры
+Jogo dos toques¦Чеканка мяча
+Mantém a bola no ar. Três quedas e acaba.¦Держи мяч в воздухе. Три падения — и конец.
+Toca na bola quando ela vem a cair. Se tocares de lado, ela foge para o outro lado.¦Касайся мяча, когда он падает. Заденешь сбоку — он улетит в другую сторону.
+Cada toque vale 1 ponto. Um toque quase na relva vale 2.¦Каждое касание — 1 очко. Касание у самой травы — 2.
+Jogo das fintas¦Игра в дриблинг
+Passa pelos defesas sem perder a bola. Três choques e acaba.¦Обходи защитников, не теряя мяч. Три столкновения — и конец.
+Usa os botões, as setas do teclado ou toca no lado do campo para onde queres ir.¦Используй кнопки, стрелки клавиатуры или касайся той стороны поля, куда хочешь бежать.
+Cada linha de defesas que passas vale 1 ponto. Cada estrela vale mais 2.¦Каждая пройденная линия защиты — 1 очко. Каждая звезда — ещё 2.
+Jogo das camisolas¦Игра с футболками
+Decora a ordem das camisolas e repete. Três erros e acaba.¦Запомни порядок футболок и повтори его. Три ошибки — и конец.
+Vê as camisolas que acendem e toca nelas pela mesma ordem.¦Смотри, какие футболки загораются, и нажимай на них в том же порядке.
+Cada ronda junta mais uma camisola e vale tantos pontos como as camisolas que tem.¦В каждом раунде на одну футболку больше, и он даёт столько очков, сколько в нём футболок.
+Esquerda¦Влево
+Direita¦Вправо
+Decora¦Запоминай
+Agora tu!¦Твой ход!
+Certo!¦Верно!
+Errado!¦Неверно!
+Caiu!¦Упал!
+Perdeste a bola!¦Потеря мяча!
+Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Четыре футбольные игры прямо на сайте. Каждая игра стоит 1 монету, тренировка бесплатна.
 Como funciona¦Как это работает
 Cria conta grátis¦Создай бесплатный аккаунт
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Ты получаешь 5 монет на старте и ещё 2 каждый день.

@@ -190,10 +190,32 @@ O jogo é só por diversão: não dá moedas nem prémios. A classificação rec
 Não foi possível começar o jogo¦No se pudo empezar el juego¦Impossible de lancer la partie¦Couldn't start the game
 Não foi possível guardar os pontos¦No se pudieron guardar los puntos¦Impossible d'enregistrer les points¦Couldn't save your points
 Gastar moedas¦Gastar monedas¦Dépenser des pièces¦Spend coins
-Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Marca penaltis e intenta llegar a lo más alto de la semana. Cada partida cuesta 1 moneda y entrenar es gratis.¦Marque des penalties et vise la tête du classement de la semaine. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Score penalties and try to top the weekly ranking. Each game costs 1 coin and practice is free.
 Jogar¦Jugar¦Jouer¦Play
 Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Cada partida cuesta 1 moneda. Consigue monedas gratis con el bono diario.¦Chaque partie coûte 1 pièce. Reçois des pièces gratuites avec le bonus quotidien.¦Each game costs 1 coin. Get free coins with the daily bonus.
-Penáltis¦Penaltis¦Penalties¦Penalties
+Minijogos¦Minijuegos¦Mini-jeux¦Minigames
+Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.¦Elige un juego. Entrenar es gratis y cada partida que cuenta cuesta 1 moneda.¦Choisis un jeu. L'entraînement est gratuit et chaque partie classée coûte 1 pièce.¦Pick a game. Practice is free and each ranked game costs 1 coin.
+Todos os minijogos¦Todos los minijuegos¦Tous les mini-jeux¦All minigames
+Jogo dos toques¦Juego de toques¦Jeu des jongles¦Keepy-uppy
+Mantém a bola no ar. Três quedas e acaba.¦Mantén el balón en el aire. Tres caídas y se acaba.¦Garde le ballon en l'air. Trois chutes et c'est fini.¦Keep the ball in the air. Three drops and it's over.
+Toca na bola quando ela vem a cair. Se tocares de lado, ela foge para o outro lado.¦Toca el balón cuando viene cayendo. Si lo tocas de lado, se va hacia el otro.¦Touche le ballon quand il retombe. Si tu le touches sur un côté, il part de l'autre.¦Tap the ball as it comes down. Tap one side and it flies off to the other.
+Cada toque vale 1 ponto. Um toque quase na relva vale 2.¦Cada toque vale 1 punto. Un toque casi en el césped vale 2.¦Chaque touche vaut 1 point. Une touche au ras de la pelouse vaut 2.¦Each touch is worth 1 point. A touch just above the grass is worth 2.
+Jogo das fintas¦Juego de regates¦Jeu des dribbles¦Dribble run
+Passa pelos defesas sem perder a bola. Três choques e acaba.¦Supera a los defensas sin perder el balón. Tres choques y se acaba.¦Passe les défenseurs sans perdre le ballon. Trois chocs et c'est fini.¦Get past the defenders without losing the ball. Three collisions and it's over.
+Usa os botões, as setas do teclado ou toca no lado do campo para onde queres ir.¦Usa los botones, las flechas del teclado o toca el lado del campo al que quieres ir.¦Utilise les boutons, les flèches du clavier ou touche le côté du terrain où tu veux aller.¦Use the buttons, the arrow keys or tap the side of the pitch you want to go to.
+Cada linha de defesas que passas vale 1 ponto. Cada estrela vale mais 2.¦Cada línea de defensas que superas vale 1 punto. Cada estrella vale 2 más.¦Chaque ligne de défenseurs passée vaut 1 point. Chaque étoile en vaut 2 de plus.¦Each line of defenders you pass is worth 1 point. Each star adds 2 more.
+Jogo das camisolas¦Juego de las camisetas¦Jeu des maillots¦Shirt memory
+Decora a ordem das camisolas e repete. Três erros e acaba.¦Memoriza el orden de las camisetas y repítelo. Tres errores y se acaba.¦Mémorise l'ordre des maillots et répète-le. Trois erreurs et c'est fini.¦Memorise the order of the shirts and repeat it. Three mistakes and it's over.
+Vê as camisolas que acendem e toca nelas pela mesma ordem.¦Mira las camisetas que se iluminan y tócalas en el mismo orden.¦Regarde les maillots qui s'allument et touche-les dans le même ordre.¦Watch the shirts light up and tap them in the same order.
+Cada ronda junta mais uma camisola e vale tantos pontos como as camisolas que tem.¦Cada ronda suma una camiseta más y vale tantos puntos como camisetas tiene.¦Chaque manche ajoute un maillot et vaut autant de points qu'elle a de maillots.¦Each round adds one more shirt and is worth as many points as it has shirts.
+Esquerda¦Izquierda¦Gauche¦Left
+Direita¦Derecha¦Droite¦Right
+Decora¦Memoriza¦Mémorise¦Memorise
+Agora tu!¦¡Ahora tú!¦À toi !¦Your turn!
+Certo!¦¡Bien!¦Bravo !¦Correct!
+Errado!¦¡Mal!¦Raté !¦Wrong!
+Caiu!¦¡Se cayó!¦Par terre !¦Dropped!
+Perdeste a bola!¦¡Perdiste el balón!¦Ballon perdu !¦Lost the ball!
+Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Cuatro juegos de fútbol para jugar aquí en la web. Cada partida cuesta 1 moneda y entrenar es gratis.¦Quatre jeux de foot à jouer ici sur le site. Chaque partie coûte 1 pièce et l'entraînement est gratuit.¦Four football games to play right here on the site. Each game costs 1 coin and practice is free.
 Como funciona¦Cómo funciona¦Comment ça marche¦How it works
 Cria conta grátis¦Crea una cuenta gratis¦Crée un compte gratuit¦Create a free account
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Recibes 5 monedas para empezar y 2 más cada día con el bono diario.¦Tu reçois 5 pièces pour commencer et 2 de plus chaque jour avec le bonus quotidien.¦You get 5 coins to start and 2 more every day with the daily bonus.

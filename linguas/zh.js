@@ -185,10 +185,32 @@ O jogo é só por diversão: não dá moedas nem prémios. A classificação rec
 Não foi possível começar o jogo¦无法开始游戏
 Não foi possível guardar os pontos¦无法保存得分
 Gastar moedas¦使用金币
-Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦踢进点球，冲击本周榜首。每局 1 枚金币，练习免费。
 Jogar¦开始游戏
 Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦每局 1 枚金币。领取每日奖励可获得免费金币。
-Penáltis¦点球
+Minijogos¦小游戏
+Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.¦选择一个游戏。练习免费，每场计分比赛花费 1 枚金币。
+Todos os minijogos¦全部小游戏
+Jogo dos toques¦颠球游戏
+Mantém a bola no ar. Três quedas e acaba.¦让球保持在空中。落地三次即结束。
+Toca na bola quando ela vem a cair. Se tocares de lado, ela foge para o outro lado.¦球下落时点击它。点在一侧，球会飞向另一侧。
+Cada toque vale 1 ponto. Um toque quase na relva vale 2.¦每次触球得 1 分。贴近草地触球得 2 分。
+Jogo das fintas¦盘带游戏
+Passa pelos defesas sem perder a bola. Três choques e acaba.¦带球突破后卫，不要丢球。碰撞三次即结束。
+Usa os botões, as setas do teclado ou toca no lado do campo para onde queres ir.¦使用按钮、键盘方向键，或点击想去的那一侧球场。
+Cada linha de defesas que passas vale 1 ponto. Cada estrela vale mais 2.¦每突破一排后卫得 1 分。每颗星再加 2 分。
+Jogo das camisolas¦球衣记忆
+Decora a ordem das camisolas e repete. Três erros e acaba.¦记住球衣亮起的顺序并重复。错误三次即结束。
+Vê as camisolas que acendem e toca nelas pela mesma ordem.¦看清亮起的球衣，并按相同顺序点击。
+Cada ronda junta mais uma camisola e vale tantos pontos como as camisolas que tem.¦每轮增加一件球衣，球衣有几件就得几分。
+Esquerda¦向左
+Direita¦向右
+Decora¦记住
+Agora tu!¦轮到你了！
+Certo!¦正确！
+Errado!¦错误！
+Caiu!¦落地了！
+Perdeste a bola!¦丢球了！
+Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦四款足球小游戏，直接在本站玩。每场花费 1 枚金币，练习免费。
 Como funciona¦使用方法
 Cria conta grátis¦免费注册
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦注册送 5 枚金币，每天再领 2 枚。

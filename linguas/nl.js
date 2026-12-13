@@ -93,7 +93,7 @@ Cancelar¦Annuleren
 Golo!¦Goal!
 Intervalo¦Rust
 Prolong.¦Verl.
-Penáltis¦Penalty's
+Penáltis¦Pen.
 Parado¦Gestaakt
 Em jogo¦Bezig
 Fim¦Einde
@@ -185,10 +185,32 @@ O jogo é só por diversão: não dá moedas nem prémios. A classificação rec
 Não foi possível começar o jogo¦Het spel kon niet starten
 Não foi possível guardar os pontos¦De punten konden niet worden opgeslagen
 Gastar moedas¦Munten uitgeven
-Marca penáltis e tenta chegar ao topo da semana. Cada jogo custa 1 moeda e o treino é grátis.¦Scoor strafschoppen en ga voor de top van de week. Elk spel kost 1 munt en oefenen is gratis.
 Jogar¦Spelen
 Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.¦Elk spel kost 1 munt. Krijg gratis munten met de dagelijkse bonus.
-Penáltis¦Penalty's
+Minijogos¦Minigames
+Escolhe um jogo. O treino é grátis e cada jogo a contar custa 1 moeda.¦Kies een spel. Oefenen is gratis en elk spel dat telt kost 1 munt.
+Todos os minijogos¦Alle minigames
+Jogo dos toques¦Hooghouden
+Mantém a bola no ar. Três quedas e acaba.¦Houd de bal in de lucht. Drie keer op de grond en het is voorbij.
+Toca na bola quando ela vem a cair. Se tocares de lado, ela foge para o outro lado.¦Tik op de bal als hij naar beneden komt. Raak je de zijkant, dan vliegt hij de andere kant op.
+Cada toque vale 1 ponto. Um toque quase na relva vale 2.¦Elke aanraking is 1 punt waard. Vlak boven het gras 2.
+Jogo das fintas¦Dribbelspel
+Passa pelos defesas sem perder a bola. Três choques e acaba.¦Passeer de verdedigers zonder de bal te verliezen. Drie botsingen en het is voorbij.
+Usa os botões, as setas do teclado ou toca no lado do campo para onde queres ir.¦Gebruik de knoppen, de pijltjestoetsen of tik op de kant van het veld waar je heen wilt.
+Cada linha de defesas que passas vale 1 ponto. Cada estrela vale mais 2.¦Elke rij verdedigers die je passeert is 1 punt waard. Elke ster geeft er 2 bij.
+Jogo das camisolas¦Shirtjes onthouden
+Decora a ordem das camisolas e repete. Três erros e acaba.¦Onthoud de volgorde van de shirts en herhaal die. Drie fouten en het is voorbij.
+Vê as camisolas que acendem e toca nelas pela mesma ordem.¦Kijk welke shirts oplichten en tik ze in dezelfde volgorde aan.
+Cada ronda junta mais uma camisola e vale tantos pontos como as camisolas que tem.¦Elke ronde komt er een shirt bij en levert zoveel punten op als er shirts zijn.
+Esquerda¦Links
+Direita¦Rechts
+Decora¦Onthoud
+Agora tu!¦Nu jij!
+Certo!¦Goed!
+Errado!¦Fout!
+Caiu!¦Gevallen!
+Perdeste a bola!¦Bal kwijt!
+Quatro jogos de futebol para jogares aqui no site. Cada jogo custa 1 moeda e o treino é grátis.¦Vier voetbalspellen om hier op de site te spelen. Elk spel kost 1 munt en oefenen is gratis.
 Como funciona¦Hoe het werkt
 Cria conta grátis¦Maak een gratis account
 Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Je krijgt 5 munten om te starten en elke dag 2 extra.
