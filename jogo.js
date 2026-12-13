@@ -12,14 +12,14 @@ const regra=(x,y,kx,nivel)=>{
  return ax>.7&&y>.64?{t:'Na gaveta!',p:3}:{t:'Golo!',p:ax>.7||y>.7?2:1}};
 const volta=n=>Math.max(.95,2.1-n*.07);  // segundos de uma passagem completa da mira
 const html=`<div class="head"><h1>Jogo dos penáltis</h1><span class="note">Três falhas e acaba. Quanto mais marcas, mais rápido fica.</span></div>
-<div class="jg"><div class="jgq"><div class="jgp" aria-live="polite"><span><small>Pontos</small><b id="jgPts">0</b></span><span id="jgTreino" hidden>Treino</span><span><small>Falhas</small><b id="jgF">○ ○ ○</b></span></div>
+<div class="jg"><div class="jgq"><div class="jgp" aria-live="polite"><span><small>Pontos</small><b id="jgPts">0</b></span><span id="jgTreino" hidden>Treino</span><span><small>Falhas</small><b id="jgF">○○○</b></span></div>
 <canvas id="jgC" role="img" aria-label="Jogo dos penáltis"></canvas>
 <div class="jgm" id="jgM"></div>
 <button type="button" class="btn big" id="jgR" hidden>Rematar</button></div>
 <aside><h2 class="sec">Os melhores da semana</h2><ol class="jgt" id="jgT"></ol>
 <h2 class="sec">Como se joga</h2><p class="note">Carrega uma vez para parar a mira no lado e outra vez para parar na altura.</p><p class="note">Um golo vale 1 ponto. Junto ao poste ou à barra vale 2. No canto de cima vale 3.</p><p class="note">O jogo é só por diversão: não dá moedas nem prémios. A classificação recomeça todas as segundas-feiras.</p></aside></div>`;
 const css=`.jg{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,1fr);gap:26px;align-items:start;margin-bottom:34px}.jgq{position:relative;border:1px solid var(--line2);border-radius:20px;overflow:hidden;background:#07101f}
-.jgq canvas{display:block;width:100%;touch-action:manipulation;cursor:pointer;user-select:none;-webkit-user-select:none}.jgp{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;gap:10px}.jgp small{color:var(--mute);margin-inline-end:8px}.jgp b{font:800 26px/1 "Barlow Condensed",Inter}#jgF{color:var(--loss);letter-spacing:2px}#jgTreino{font-size:13px;font-weight:700;color:#04130b;background:var(--acc);border-radius:99px;padding:3px 12px}
+.jgq canvas{display:block;width:100%;touch-action:manipulation;cursor:pointer;user-select:none;-webkit-user-select:none}.jgp{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;gap:6px;white-space:nowrap}.jgp>span{flex:none}.jgp small{color:var(--mute);margin-inline-end:6px}#jgF{font-size:20px!important}.jgp b{font:800 26px/1 "Barlow Condensed",Inter}#jgF{color:var(--loss);letter-spacing:2px}#jgTreino{font-size:12px;font-weight:700;color:#04130b;background:var(--acc);border-radius:99px;padding:3px 8px}
 #jgR{display:block;width:calc(100% - 24px);margin:12px;min-height:58px;font-size:20px}.jgq.fim #jgR[hidden]{display:block;visibility:hidden}.jgq:not(.fim) #jgR[hidden],#jgTreino[hidden],.jgm[hidden]{display:none}.jgm{position:absolute;inset:48px 0 0;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:rgba(5,9,18,.72);text-align:center;padding:16px}.jgm b{font:800 40px/1 "Barlow Condensed",Inter}.jgm button{justify-content:center;text-align:center;min-width:min(100%,270px);min-height:52px}.jgm .pt{font:800 62px/.9 "Barlow Condensed",Inter;color:var(--acc)}
 .jgt{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:6px}.jgt li{display:flex;gap:12px;align-items:center;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.jgt li>i{font:800 20px/1 "Barlow Condensed",Inter;width:22px;color:var(--gold);font-style:normal}.jgt li>b{margin-inline-start:auto;font:800 22px/1 "Barlow Condensed",Inter}.jgt li.eu{border-color:var(--acc);background:rgba(46,232,143,.1)}
 @media(max-width:820px){.jg{grid-template-columns:minmax(0,1fr)}}`;
@@ -33,7 +33,7 @@ function montar(el,x){
  let j=novo();let msg=null;
  function novo(){return{id:null,pts:0,f:0,rem:0,golos:0,fase:'espera',t:0,kt:Math.random()*6,mx:0,my:0,tx:0,ty:0,kx:0,dir:0}}
  const geo=()=>{const gw=Math.min(W*.8,H*1.36),gh=gw/2.75,by=H*.62;return{gw,gh,by,cx:W/2,X:v=>W/2+v*gw/2,Y:v=>by-v*gh}};
- const placar=()=>{$('jgPts').textContent=j.pts;$('jgF').textContent=[0,1,2].map(i=>i<j.f?'●':'○').join(' ')};
+ const placar=()=>{$('jgPts').textContent=j.pts;$('jgF').textContent=[0,1,2].map(i=>i<j.f?'●':'○').join("")};
  const mesa=(h,fim)=>{const m=$('jgM');m.parentNode.classList.toggle('fim',!!fim);m.hidden=!h;m.innerHTML=h||'';$('jgR').hidden=!!h};
  const botoes='<button type="button" class="btn big" id="jgPaga">Jogar a sério · 1 moeda</button><button type="button" class="ghost" id="jgLivre">Treinar grátis</button>';
  const menu=()=>mesa(botoes);

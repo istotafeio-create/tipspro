@@ -498,7 +498,7 @@ let gvolta=0;loadGames();setInterval(()=>{const t=Date.now();if(++gvolta%3===0||
 const abreJogo=()=>{const el=$('jogoPage');if(!el)return;const x={S,sb,T,toast,moedas:coins,login:()=>loginDlg('signup'),gasta:n=>{S.profile.coins=n;showCoins(true);loadMe().then(()=>showCoins())},
  semMoedas:()=>dialog('<h2>Faltam moedas</h2><p>Cada jogo custa 1 moeda. Recebe moedas grátis com o bónus diário.</p><div class="row"><button class="btn" data-go="moedas">Ver moedas</button><button class="ghost" data-close>Fechar</button></div>')};
  if(window.Jogo){Jogo.montar(el,x);return}
- const s=document.createElement('script');s.src='/jogo.js?v=1';s.onload=()=>{const e=$('jogoPage');if(e)Jogo.montar(e,x)};s.onerror=()=>{s.remove();toast('Não foi possível começar o jogo')};document.head.append(s)};
+ const s=document.createElement('script');s.src='/jogo.js?v=2';s.onload=()=>{const e=$('jogoPage');if(e)Jogo.montar(e,x)};s.onerror=()=>{s.remove();toast('Não foi possível começar o jogo')};document.head.append(s)};
 const views={
 jogo(){setTimeout(abreJogo);return '<section id="jogoPage" aria-label="Jogo dos penáltis" style="min-height:60vh"></section>'},
 ver(){setTimeout(loadTv);return `<section class="live" id="verPage" aria-label="Ver em direto">${verBox()}</section>${vipBar()}`},
