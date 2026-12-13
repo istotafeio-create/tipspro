@@ -75,6 +75,13 @@ Fotografias ilustrativas.¦Illustratieve foto's.
 Fotografia ilustrativa.¦Illustratieve foto.
 créditos¦credits
 Créditos¦Credits
+A dar agora¦Nu bezig
+Agora não há nenhum jogo a dar. Os próximos estão aqui em baixo.¦Er is nu geen wedstrijd bezig. De volgende staan hieronder.
+Agora não há jogos para ver. Assim que um canal abrir a transmissão, o jogo aparece aqui sozinho.¦Er zijn nu geen wedstrijden te zien. Zodra een kanaal de uitzending opent, verschijnt de wedstrijd hier vanzelf.
+Os jogos que aparecem dependem do país onde estás. Os das grandes ligas costumam aparecer só perto da hora.¦Welke wedstrijden je ziet, hangt af van het land waar je bent. Die van de grote competities verschijnen meestal pas kort voor de aftrap.
+Escolhe o desporto¦Kies de sport
+Combinadas¦Combi's
+Ver todos¦Alles bekijken
 Ver em direto¦Live kijken
 Jogo em direto¦Livewedstrijd
 Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Volledige wedstrijden, gratis, via kanalen met de uitzendrechten.

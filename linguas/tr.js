@@ -75,6 +75,13 @@ Fotografias ilustrativas.¦Temsili fotoğraflar.
 Fotografia ilustrativa.¦Temsili fotoğraf.
 créditos¦künye
 Créditos¦Künye
+A dar agora¦Şu an yayında
+Agora não há nenhum jogo a dar. Os próximos estão aqui em baixo.¦Şu an yayında maç yok. Sıradakiler aşağıda.
+Agora não há jogos para ver. Assim que um canal abrir a transmissão, o jogo aparece aqui sozinho.¦Şu an izlenecek maç yok. Bir kanal yayını açar açmaz maç burada kendiliğinden görünür.
+Os jogos que aparecem dependem do país onde estás. Os das grandes ligas costumam aparecer só perto da hora.¦Görünen maçlar bulunduğun ülkeye göre değişir. Büyük liglerin maçları genelde başlama saatine yakın çıkar.
+Escolhe o desporto¦Sporu seç
+Combinadas¦Kombineler
+Ver todos¦Tümünü gör
 Ver em direto¦Canlı izle
 Jogo em direto¦Canlı maç
 Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Yayın haklarına sahip kanallardan ücretsiz tam maçlar.

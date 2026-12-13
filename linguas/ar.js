@@ -75,6 +75,13 @@ Fotografias ilustrativas.¦صور توضيحية.
 Fotografia ilustrativa.¦صورة توضيحية.
 créditos¦المصادر
 Créditos¦المصادر
+A dar agora¦يُعرض الآن
+Agora não há nenhum jogo a dar. Os próximos estão aqui em baixo.¦لا توجد مباراة تُعرض الآن. المباريات القادمة في الأسفل.
+Agora não há jogos para ver. Assim que um canal abrir a transmissão, o jogo aparece aqui sozinho.¦لا توجد مباريات للمشاهدة الآن. بمجرد أن تفتح قناة البث تظهر المباراة هنا تلقائيًا.
+Os jogos que aparecem dependem do país onde estás. Os das grandes ligas costumam aparecer só perto da hora.¦المباريات المعروضة تعتمد على البلد الذي أنت فيه. مباريات الدوريات الكبرى تظهر عادةً قبيل موعدها.
+Escolhe o desporto¦اختر الرياضة
+Combinadas¦المجمّعة
+Ver todos¦عرض الكل
 Ver em direto¦شاهد مباشرة
 Jogo em direto¦مباراة مباشرة
 Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦مباريات كاملة ومجانية من قنوات تملك حقوق البث.

@@ -80,6 +80,13 @@ Fotografias ilustrativas.¦Fotos ilustrativas.¦Photos d'illustration.¦Illustra
 Fotografia ilustrativa.¦Foto ilustrativa.¦Photo d'illustration.¦Illustrative photo.
 créditos¦créditos¦crédits¦credits
 Créditos¦Créditos¦Crédits¦Credits
+A dar agora¦En emisión ahora¦En ce moment¦On now
+Agora não há nenhum jogo a dar. Os próximos estão aqui em baixo.¦Ahora no se emite ningún partido. Los próximos están aquí abajo.¦Aucun match en ce moment. Les prochains sont juste en dessous.¦No match is on right now. The next ones are below.
+Agora não há jogos para ver. Assim que um canal abrir a transmissão, o jogo aparece aqui sozinho.¦Ahora no hay partidos para ver. En cuanto un canal abra la emisión, el partido aparecerá aquí solo.¦Aucun match à regarder pour l'instant. Dès qu'une chaîne ouvre la diffusion, le match apparaît ici tout seul.¦There are no matches to watch right now. As soon as a channel opens its stream, the match shows up here by itself.
+Os jogos que aparecem dependem do país onde estás. Os das grandes ligas costumam aparecer só perto da hora.¦Los partidos que aparecen dependen del país en el que estás. Los de las grandes ligas suelen aparecer poco antes de la hora.¦Les matchs affichés dépendent du pays où tu te trouves. Ceux des grands championnats n'apparaissent souvent que peu avant l'heure.¦The matches shown depend on the country you are in. Those from the big leagues usually appear only shortly before kick-off.
+Escolhe o desporto¦Elige el deporte¦Choisis le sport¦Choose a sport
+Combinadas¦Combinadas¦Combinés¦Accas
+Ver todos¦Ver todos¦Tout voir¦See all
 Ver em direto¦Ver en directo¦Regarder en direct¦Watch live
 Jogo em direto¦Partido en directo¦Match en direct¦Live match
 Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Partidos completos y gratis, emitidos por canales con los derechos de retransmisión.¦Matchs complets et gratuits, diffusés par des chaînes qui ont les droits.¦Full matches, free, from channels that hold the broadcast rights.

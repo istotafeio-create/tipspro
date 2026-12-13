@@ -75,6 +75,13 @@ Fotografias ilustrativas.¦Foto illustrative.
 Fotografia ilustrativa.¦Foto illustrativa.
 créditos¦crediti
 Créditos¦Crediti
+A dar agora¦In onda ora
+Agora não há nenhum jogo a dar. Os próximos estão aqui em baixo.¦In questo momento non c'è nessuna partita. Le prossime sono qui sotto.
+Agora não há jogos para ver. Assim que um canal abrir a transmissão, o jogo aparece aqui sozinho.¦Al momento non ci sono partite da vedere. Appena un canale apre la diretta, la partita compare qui da sola.
+Os jogos que aparecem dependem do país onde estás. Os das grandes ligas costumam aparecer só perto da hora.¦Le partite mostrate dipendono dal paese in cui ti trovi. Quelle dei grandi campionati compaiono di solito poco prima dell'inizio.
+Escolhe o desporto¦Scegli lo sport
+Combinadas¦Multiple
+Ver todos¦Vedi tutti
 Ver em direto¦Guarda in diretta
 Jogo em direto¦Partita in diretta
 Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Partite intere e gratis, da canali con i diritti di trasmissione.

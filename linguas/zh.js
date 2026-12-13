@@ -75,6 +75,13 @@ Fotografias ilustrativas.¦图片仅供参考。
 Fotografia ilustrativa.¦图片仅供参考。
 créditos¦图片来源
 Créditos¦图片来源
+A dar agora¦正在播出
+Agora não há nenhum jogo a dar. Os próximos estão aqui em baixo.¦目前没有正在直播的比赛，接下来的比赛见下方。
+Agora não há jogos para ver. Assim que um canal abrir a transmissão, o jogo aparece aqui sozinho.¦目前没有可观看的比赛。频道一开播，比赛就会自动出现在这里。
+Os jogos que aparecem dependem do país onde estás. Os das grandes ligas costumam aparecer só perto da hora.¦显示的比赛取决于你所在的国家。大联赛的比赛通常在临近开赛时才会出现。
+Escolhe o desporto¦选择运动项目
+Combinadas¦串关
+Ver todos¦查看全部
 Ver em direto¦观看直播
 Jogo em direto¦比赛直播
 Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦由拥有转播权的频道免费直播完整比赛。

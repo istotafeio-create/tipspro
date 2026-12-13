@@ -75,6 +75,13 @@ Fotografias ilustrativas.¦Фото для иллюстрации.
 Fotografia ilustrativa.¦Фото для иллюстрации.
 créditos¦авторы
 Créditos¦Авторы
+A dar agora¦Сейчас в эфире
+Agora não há nenhum jogo a dar. Os próximos estão aqui em baixo.¦Сейчас матчей в эфире нет. Ближайшие — ниже.
+Agora não há jogos para ver. Assim que um canal abrir a transmissão, o jogo aparece aqui sozinho.¦Сейчас смотреть нечего. Как только канал откроет трансляцию, матч появится здесь сам.
+Os jogos que aparecem dependem do país onde estás. Os das grandes ligas costumam aparecer só perto da hora.¦Список матчей зависит от страны, где ты находишься. Матчи больших лиг обычно появляются незадолго до начала.
+Escolhe o desporto¦Выбери вид спорта
+Combinadas¦Экспрессы
+Ver todos¦Смотреть все
 Ver em direto¦Смотреть онлайн
 Jogo em direto¦Матч онлайн
 Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Матчи целиком и бесплатно с каналов, у которых есть права на трансляцию.

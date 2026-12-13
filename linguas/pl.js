@@ -75,6 +75,13 @@ Fotografias ilustrativas.¦Zdjęcia poglądowe.
 Fotografia ilustrativa.¦Zdjęcie poglądowe.
 créditos¦autorzy
 Créditos¦Autorzy
+A dar agora¦Trwa teraz
+Agora não há nenhum jogo a dar. Os próximos estão aqui em baixo.¦Teraz nie trwa żaden mecz. Następne są poniżej.
+Agora não há jogos para ver. Assim que um canal abrir a transmissão, o jogo aparece aqui sozinho.¦Teraz nie ma meczów do obejrzenia. Gdy tylko kanał rozpocznie transmisję, mecz pojawi się tu sam.
+Os jogos que aparecem dependem do país onde estás. Os das grandes ligas costumam aparecer só perto da hora.¦Widoczne mecze zależą od kraju, w którym jesteś. Mecze dużych lig pojawiają się zwykle dopiero tuż przed rozpoczęciem.
+Escolhe o desporto¦Wybierz sport
+Combinadas¦Kupony
+Ver todos¦Zobacz wszystkie
 Ver em direto¦Oglądaj na żywo
 Jogo em direto¦Mecz na żywo
 Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Całe mecze za darmo z kanałów z prawami do transmisji.

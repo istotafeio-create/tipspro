@@ -75,6 +75,13 @@ Fotografias ilustrativas.¦Fotografii ilustrative.
 Fotografia ilustrativa.¦Fotografie ilustrativă.
 créditos¦credite
 Créditos¦Credite
+A dar agora¦Acum în direct
+Agora não há nenhum jogo a dar. Os próximos estão aqui em baixo.¦Acum nu se transmite niciun meci. Următoarele sunt mai jos.
+Agora não há jogos para ver. Assim que um canal abrir a transmissão, o jogo aparece aqui sozinho.¦Acum nu sunt meciuri de urmărit. Imediat ce un canal deschide transmisia, meciul apare aici singur.
+Os jogos que aparecem dependem do país onde estás. Os das grandes ligas costumam aparecer só perto da hora.¦Meciurile afișate depind de țara în care ești. Cele din marile ligi apar de obicei doar aproape de ora de start.
+Escolhe o desporto¦Alege sportul
+Combinadas¦Combinate
+Ver todos¦Vezi toate
 Ver em direto¦Vezi live
 Jogo em direto¦Meci live
 Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Meciuri întregi, gratuite, de pe canale cu drepturi de difuzare.

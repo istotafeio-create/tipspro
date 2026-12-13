@@ -75,6 +75,13 @@ Fotografias ilustrativas.¦Symbolfotos.
 Fotografia ilustrativa.¦Symbolfoto.
 créditos¦Bildnachweise
 Créditos¦Bildnachweise
+A dar agora¦Läuft gerade
+Agora não há nenhum jogo a dar. Os próximos estão aqui em baixo.¦Gerade läuft kein Spiel. Die nächsten stehen hier unten.
+Agora não há jogos para ver. Assim que um canal abrir a transmissão, o jogo aparece aqui sozinho.¦Im Moment gibt es keine Spiele zu sehen. Sobald ein Kanal die Übertragung öffnet, erscheint das Spiel hier von selbst.
+Os jogos que aparecem dependem do país onde estás. Os das grandes ligas costumam aparecer só perto da hora.¦Welche Spiele erscheinen, hängt von deinem Land ab. Die der großen Ligen erscheinen meist erst kurz vor dem Anpfiff.
+Escolhe o desporto¦Wähle die Sportart
+Combinadas¦Kombis
+Ver todos¦Alle ansehen
 Ver em direto¦Live ansehen
 Jogo em direto¦Livespiel
 Jogos inteiros e grátis, passados por canais com os direitos de transmissão.¦Ganze Spiele, kostenlos, von Kanälen mit Übertragungsrechten.
