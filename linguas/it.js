@@ -1,0 +1,605 @@
+// Gerado por linguas/gera.js: não editar à mão.
+(function(){
+var G="it",I=1,X={"r":"#ª","c":["vittorie","pareggi","sconfitte"],"u":" (d.t.s.)"};window.LOCAL="it";
+var FIXOS=`Prognósticos¦Pronostici
+Notícias¦Notizie
+Histórico¦Storico
+Moedas¦Monete
+moedas¦monete
++ Moedas¦+ Monete
+Entrar¦Accedi
+Juntar-me¦Unisciti
+Sair¦Esci
+App TipsPro grátis¦App TipsPro gratis
+App grátis¦App gratis
+Descarregar a app¦Scarica l'app
+TipsPro, início¦TipsPro, home
+Secções¦Sezioni
+Caminho¦Percorso
+Prognósticos de Futebol e Hóquei¦Pronostici di calcio e hockey
+Prognósticos de futebol para hoje e amanhã¦Pronostici di calcio per oggi e domani
+Sobre o TipsPro¦Chi è TipsPro
+O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança, e todos os resultados ficam no histórico público de acertos. Começa com 5 moedas grátis.¦TipsPro pubblica ogni mattina pronostici di calcio e hockey su ghiaccio per le partite di oggi e domani. Ogni pronostico mostra analisi, probabilità e fiducia, e tutti i risultati restano nello storico pubblico. Inizia con 5 monete gratis.
+Prognósticos por liga¦Pronostici per campionato
+18+ | Joga com responsabilidade.¦18+ | Gioca responsabilmente.
+Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).¦I pronostici di TipsPro sono opinioni basate su statistiche e non garantiscono risultati. TipsPro non accetta scommesse e non ha legami con i bookmaker. Se il gioco non è più un divertimento, chiedi aiuto nel tuo paese.
+Os prognósticos são opiniões baseadas em estatística e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Ajuda: em França, Joueurs Info Service, 09 74 75 13 13; em Portugal, SICAD, linha 1414.¦I pronostici sono opinioni basate su statistiche e non garantiscono risultati. TipsPro non accetta scommesse e non ha legami con i bookmaker.
+Segue-nos:¦Seguici:
+As moedas ficam guardadas na tua conta e não têm valor monetário.¦Le monete restano nel tuo account e non hanno valore monetario.
+Privacidade¦Privacy
+Apagar a conta¦Elimina account
+Tens 18 anos ou mais?¦Hai 18 anni o più?
+O TipsPro é só para maiores de idade. Os prognósticos são opiniões e não garantem resultados.¦TipsPro è solo per maggiorenni. I pronostici sono opinioni e non garantiscono risultati.
+Sim, tenho 18+¦Sì, ho 18+
+Não¦No
+Até breve¦A presto
+O TipsPro é só para maiores de 18 anos.¦TipsPro è solo per maggiori di 18 anni.
+Futebol¦Calcio
+⚽ Futebol¦⚽ Calcio
+Basquetebol¦Basket
+🏀 Basquetebol¦🏀 Basket
+Hóquei no gelo¦Hockey su ghiaccio
+🏒 Hóquei no gelo¦🏒 Hockey
+Ténis¦Tennis
+🎾 Ténis¦🎾 Tennis
+Simples¦Singola
+Combinada¦Multipla
+Tip do dia¦Tip del giorno
+Mais escolhido¦Più scelto
++20% bónus¦+20% bonus
+VIP: tudo desbloqueado¦VIP: tutto sbloccato
+9,99 €/mês¦9,99 €/mese
+Não foi possível carregar os prognósticos¦Impossibile caricare i pronostici
+Cotas médias¦Quote medie
+Cota total¦Quota totale
+Confiança¦Fiducia
+Prognóstico¦Pronostico
+Prognóstico bloqueado¦Pronostico bloccato
+Equipa vence e golos¦Vincente e gol
+Acertou¦Vinto
+Falhou¦Perso
+Desbloqueado¦Sbloccato
+Quero o VIP¦Voglio il VIP
+Entrar ou criar conta¦Accedi o registrati
+Últimas notícias¦Ultime notizie
+Ver todas as notícias¦Tutte le notizie
+Escritas pelo TipsPro ao longo do dia, logo depois dos jogos.¦Scritte da TipsPro durante il giorno, subito dopo le partite.
+Todas¦Tutte
+Todos¦Tutti
+Liga¦Campionato
+Dia¦Giorno
+As notícias aparecem aqui depois dos jogos.¦Le notizie compaiono qui dopo le partite.
+A carregar as notícias…¦Caricamento notizie…
+Fotografias ilustrativas,¦Foto illustrative,
+Fotografias ilustrativas.¦Foto illustrative.
+Fotografia ilustrativa.¦Foto illustrativa.
+créditos¦crediti
+Créditos¦Crediti
+Resumos em vídeo¦Highlights video
+Resumo em vídeo¦Highlights video
+Ver todos os vídeos¦Tutti i video
+Fechar¦Chiudi
+Cancelar¦Annulla
+Golo!¦Gol!
+Intervalo¦Intervallo
+Prolong.¦Suppl.
+Penáltis¦Rigori
+Parado¦Sospesa
+Em jogo¦In corso
+Fim¦Finale
+Adiado¦Rinviata
+Cancelado¦Annullata
+Ver resumo¦Guarda highlights
+A atualização está atrasada.¦L'aggiornamento è in ritardo.
+Atualiza sozinho.¦Si aggiorna da solo.
+Os golos podem aparecer com alguns minutos de atraso, e os jogos de outros países com mais.¦I gol possono comparire con qualche minuto di ritardo, di più per gli altri paesi.
+Nenhum jogo encontrado com esse nome.¦Nessuna partita trovata con questo nome.
+Não há jogos a decorrer noutros países agora.¦Nessuna partita in corso in altri paesi.
+Não há jogos de outros países neste dia.¦Nessuna partita di altri paesi in questo giorno.
+Ontem¦Ieri
+Hoje¦Oggi
+Amanhã¦Domani
+Os resultados de futebol em direto do TipsPro.¦I risultati di calcio in diretta di TipsPro.
+Em direto¦In diretta
+em direto¦in diretta
+Vídeos¦Video
+Resumos¦Highlights
+Os resumos aparecem aqui sozinhos, normalmente algumas horas depois do jogo. Fotografias ilustrativas:¦Gli highlights compaiono qui da soli, di solito qualche ora dopo la partita. Foto illustrative:
+Todas as ligas¦Tutti i campionati
+Não consegui carregar os jogos. Vou tentar outra vez daqui a pouco.¦Impossibile caricare le partite. Riprovo tra poco.
+A carregar os jogos…¦Caricamento partite…
+A carregar…¦Caricamento…
+A carregar prognósticos¦Caricamento pronostici
+Não há jogos a decorrer agora. Vê os jogos de hoje e de amanhã.¦Nessuna partita in corso. Guarda quelle di oggi e domani.
+Não há jogos das principais ligas neste dia.¦Nessuna partita dei grandi campionati in questo giorno.
+A decorrer agora¦In corso ora
+Próximos jogos de hoje¦Prossime partite di oggi
+Próximos jogos¦Prossime partite
+Ver todos no GoloPro¦Tutte su GoloPro
+GoloPro, resultados em direto¦GoloPro, risultati in diretta
+Jogos em direto¦Partite in diretta
+Todos os países¦Tutti i paesi
+Procurar país, liga ou equipa¦Cerca paese, lega o squadra
+Notícias de futebol¦Notizie di calcio
+Canal grátis no Telegram¦Canale Telegram gratis
+Os jogos do dia no teu telemóvel¦Le partite del giorno sul telefono
+Atualizado todos os dias às 8h¦Aggiornato ogni mattina
+Prognósticos para¦Pronostici per
+hoje e amanhã¦oggi e domani
+Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.¦Scelti da un modello statistico in base a gol, forma e classifica. Ogni risultato è verificato automaticamente.
+Criar conta grátis · 5 moedas¦Account gratis · 5 monete
+Ver histórico de acertos¦Vedi lo storico
+prognósticos ativos¦pronostici attivi
+Novo¦Nuovo
+histórico a começar¦storico appena iniziato
+ligas hoje¦campionati oggi
+Destaques do dia¦In evidenza oggi
+Todos os prognósticos¦Tutti i pronostici
+Simples 1 moeda¦Singola 1 moneta
+Tip do dia 3¦Tip del giorno 3
+Combinada: o preço depende dos jogos¦Multipla: il prezzo dipende dalle partite
+Horas do teu país¦Orari del tuo paese
+Modelo estatístico, sem garantia de ganhos¦Modello statistico, nessuna garanzia di vincita
+Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.¦Quote: media di vari bookmaker, solo indicative, cambiano fino alla partita. Nessun legame con i bookmaker.
+O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.¦Il tennis è in pausa. I pronostici tornano a gennaio.
+O basquetebol chega em breve.¦Il basket arriva presto.
+Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Ancora nessun pronostico per questo sport. I prossimi domani mattina.
+Como funciona¦Come funziona
+Cria conta grátis¦Crea un account gratis
+Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Ricevi 5 monete per iniziare e altre 2 ogni giorno.
+Abre os prognósticos¦Apri i pronostici
+Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.¦Singola per 1 moneta, Tip del giorno per 3. Il prezzo della multipla è sul pulsante.
+Ou VIP com tudo aberto.¦Oppure VIP con tutto aperto.
+Acompanha os resultados¦Segui i risultati
+Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.¦Ogni partita viene segnata da sola come vinta o persa e resta nello storico pubblico.
+Prognósticos novos todos os dias¦Nuovi pronostici ogni giorno
+Histórico público e verificado¦Storico pubblico e verificato
+Pagamento seguro com Stripe¦Pagamento sicuro con Stripe
+Cancelas o VIP quando quiseres¦Disdici il VIP quando vuoi
+Leva o TipsPro no bolso¦TipsPro in tasca
+Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.¦Installa l'app e apri i pronostici del giorno con un tocco. Leggera e sempre aggiornata.
+A app na Google Play está a caminho¦L'app su Google Play è in arrivo
+Em breve na¦Presto su
+Histórico de resultados¦Storico dei risultati
+Todos os prognósticos fechados ficam públicos e gratuitos.¦Tutti i pronostici chiusi sono pubblici e gratuiti.
+Acertos no total¦Vinti in totale
+Data¦Data
+Jogo¦Partita
+Jogos¦Partite
+Resultado¦Risultato
+Ainda sem resultados. Os jogos de hoje e de amanhã aparecem aqui sozinhos quando acabarem.¦Ancora nessun risultato. Le partite compaiono qui quando finiscono.
+Cria uma conta grátis e recebe 5 moedas para desbloquear prognósticos.¦Crea un account gratis e ricevi 5 monete per sbloccare i pronostici.
+As compras de moedas e VIP estão em pausa por agora. Podes continuar a ganhar moedas grátis aqui em baixo.¦Gli acquisti di monete e VIP sono in pausa. Puoi ancora ottenere monete gratis qui sotto.
+Todos os prognósticos abertos durante 30 dias.¦Tutti i pronostici aperti per 30 giorni.
+Ativo¦Attivo
+Comprar¦Acquista
+Tens o VIP ativo.¦Il tuo VIP è attivo.
+Já tens VIP?¦Hai già il VIP?
+Gerir ou cancelar o VIP¦Gestisci o disdici il VIP
+(entra com o email que usaste no pagamento; o VIP fica ativo até ao fim do mês já pago).¦(accedi con l'email usata per pagare; il VIP resta attivo fino alla fine del mese pagato).
+Moedas grátis¦Monete gratis
+Bónus diário¦Bonus giornaliero
+Bónus de boas-vindas¦Bonus di benvenuto
+Subscrição VIP (30 dias)¦Abbonamento VIP (30 giorni)
++2 moedas por dia¦+2 monete al giorno
++2 moedas¦+2 monete
+Volta amanhã¦Torna domani
+Receber¦Ricevi
+Convidar amigos¦Invita amici
+Partilha o TipsPro com quem gosta de desporto¦Condividi TipsPro con chi ama lo sport
+Copiar convite¦Copia invito
+Movimentos¦Movimenti
+Sem movimentos.¦Nessun movimento.
+A minha conta¦Il mio account
+Podes apagar a conta quando quiseres. As moedas, os movimentos e os prognósticos abertos são apagados para sempre.¦Puoi eliminare l'account quando vuoi. Monete, movimenti e pronostici aperti vengono cancellati per sempre.
+Apagar a minha conta¦Elimina il mio account
+Criar conta¦Registrati
+Entra para usar as tuas moedas.¦Accedi per usare le tue monete.
+Conta grátis com 5 moedas de boas-vindas.¦Account gratis con 5 monete di benvenuto.
+Email¦Email
+Palavra-passe¦Password
+Não tenho conta¦Non ho un account
+Já tenho conta¦Ho già un account
+Email ou palavra-passe errados.¦Email o password errati.
+Já existe uma conta com este email.¦Esiste già un account con questa email.
+Confirma primeiro o teu email (vê a caixa de correio).¦Conferma prima la tua email (controlla la posta).
+Demasiadas tentativas. Tenta daqui a pouco.¦Troppi tentativi. Riprova tra poco.
+A palavra-passe tem de ter pelo menos 6 caracteres.¦La password deve avere almeno 6 caratteri.
+Algo correu mal. Tenta outra vez.¦Qualcosa è andato storto. Riprova.
+Faltam moedas¦Monete insufficienti
+Ver moedas¦Vedi monete
+Não tens moedas suficientes¦Non hai abbastanza monete
+Não foi possível desbloquear¦Impossibile sbloccare
+Assinar VIP¦Abbonati al VIP
+Total:¦Totale:
+por mês, cancelas quando quiseres¦al mese, disdici quando vuoi
+Os pagamentos estão a ser ativados e chegam muito em breve. Até lá, usa o bónus diário para ganhar moedas grátis.¦I pagamenti arrivano a breve. Intanto usa il bonus giornaliero.
+O pagamento é feito na página segura do Stripe. No fim voltas ao TipsPro e o VIP fica logo na tua conta.¦Il pagamento avviene sulla pagina sicura di Stripe. Poi il VIP è subito nel tuo account.
+O pagamento é feito na página segura do Stripe. No fim voltas ao TipsPro e as moedas ficam logo na tua conta.¦Il pagamento avviene sulla pagina sicura di Stripe. Poi le monete sono subito nel tuo account.
+Pagamento recebido! A atualizar a tua conta…¦Pagamento ricevuto! Aggiorno il tuo account…
+Já está na tua conta!¦È nel tuo account!
+App instalada!¦App installata!
+No iPhone, abre o site no¦Su iPhone, apri il sito in
+, carrega em¦, tocca
+Partilhar¦Condividi
+(o quadrado com a seta para cima) e depois em¦(il quadrato con la freccia in su) e poi
+Adicionar ao ecrã principal¦Aggiungi a Home
+Android:¦Android:
+abre o site no Chrome, carrega nos¦apri il sito in Chrome, tocca i
+3 pontos¦3 puntini
+em cima à direita e escolhe¦in alto a destra e scegli
+Instalar app¦Installa app
+ou¦oppure
+Computador:¦Computer:
+carrega no ícone de instalar, à direita da barra de endereço.¦clicca sull'icona di installazione a destra della barra degli indirizzi.
+Apagar a conta?¦Eliminare l'account?
+Perdes todas as moedas e o acesso.¦Perdi tutte le monete e l'accesso.
+Não dá para voltar atrás.¦Non si può annullare.
+Sim, apagar¦Sì, elimina
+Tens o VIP ativo. Cancela-o primeiro e apaga a conta quando terminar.¦Il tuo VIP è attivo. Disdicilo prima ed elimina l'account quando scade.
+Não foi possível apagar a conta¦Impossibile eliminare l'account
+Conta apagada¦Account eliminato
+Sessão terminada¦Disconnesso
+Sessão iniciada¦Accesso effettuato
+Já recebeste o bónus de hoje¦Hai già ricevuto il bonus di oggi
+Não foi possível receber o bónus¦Impossibile ricevere il bonus
+Convite¦Invito
+Convite copiado¦Invito copiato
+Junta-te ao TipsPro: prognósticos de futebol, basquetebol e hóquei, com 5 moedas grátis para começar. https://www.tipsprobet.com¦Unisciti a TipsPro: pronostici di calcio e hockey, con 5 monete gratis. https://www.tipsprobet.com
+Confirma o teu email¦Conferma la tua email
+Enviámos um link para¦Abbiamo inviato un link a
+. Abre-o para ativar a conta e receber as 5 moedas.¦. Aprilo per attivare l'account e ricevere 5 monete.
+Conta criada: +5 moedas¦Account creato: +5 monete
+Página não encontrada¦Pagina non trovata
+Este prognóstico já não existe. Vê os jogos de cada liga:¦Questo pronostico non esiste più. Partite per campionato:
+Prognósticos de futebol por liga¦Pronostici di calcio per campionato
+Prognósticos de futebol por liga: hoje e amanhã¦Pronostici di calcio per campionato: oggi e domani
+O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora. Todos os resultados ficam num histórico público, com os acertos e as falhas.¦TipsPro pubblica ogni mattina pronostici per le partite di oggi e domani. Un modello statistico confronta i gol in casa e in trasferta. Tutti i risultati restano pubblici.
+Os próximos prognósticos saem às 8h.¦I prossimi pronostici escono al mattino.
+Últimos resultados¦Ultimi risultati
+Como são feitos¦Come sono fatti
+O modelo usa a distribuição de Poisson sobre os golos que cada equipa marca e sofre em casa e fora. Só entram os jogos em que a probabilidade passa um mínimo. Nenhum modelo garante resultados.¦Il modello applica la distribuzione di Poisson ai gol di ogni squadra in casa e in trasferta. Entrano solo le partite sopra una probabilità minima. Nessun modello garantisce risultati.
+O modelo usa a distribuição de Poisson sobre os golos que cada equipa marca e sofre em casa e fora, com mais prudência quando há poucos jogos. Só entram os jogos em que a probabilidade passa um mínimo. Nenhum modelo garante resultados.¦Il modello applica la distribuzione di Poisson ai gol di ogni squadra in casa e in trasferta. Entrano solo le partite sopra una probabilità minima. Nessun modello garantisce risultati.
+Outras ligas¦Altri campionati
+O campeonato português junta Benfica, FC Porto e Sporting a equipas que pontuam muito em casa. O fator casa pesa, por isso o modelo olha em separado para os golos marcados e sofridos em casa e fora.¦Per ogni partita il modello confronta gol fatti e subiti in casa e in trasferta e sceglie solo quelle con un vantaggio chiaro. Ogni pronostico mostra il livello di fiducia.
+A primeira divisão inglesa tem 20 equipas e jogos muito equilibrados. Mesmo os favoritos perdem pontos fora, e é por isso que cada prognóstico mostra o nível de confiança.¦Per ogni partita il modello confronta gol fatti e subiti in casa e in trasferta e sceglie solo quelle con un vantaggio chiaro. Ogni pronostico mostra il livello di fiducia.
+A primeira divisão espanhola, com Real Madrid, Barcelona e Atlético de Madrid. A diferença entre o topo e o fundo da tabela costuma notar-se mais nos jogos em casa.¦Per ogni partita il modello confronta gol fatti e subiti in casa e in trasferta e sceglie solo quelle con un vantaggio chiaro. Ogni pronostico mostra il livello di fiducia.
+A primeira divisão italiana, conhecida pela organização defensiva. Aqui o modelo compara os golos sofridos de cada equipa com a média da liga antes de escolher entre vitória e número de golos.¦Per ogni partita il modello confronta gol fatti e subiti in casa e in trasferta e sceglie solo quelle con un vantaggio chiaro. Ogni pronostico mostra il livello di fiducia.
+A primeira divisão alemã tem 18 equipas e costuma ser uma das grandes ligas europeias com mais golos por jogo, o que favorece os prognósticos de mais de 2,5 golos.¦Per ogni partita il modello confronta gol fatti e subiti in casa e in trasferta e sceglie solo quelle con un vantaggio chiaro. Ogni pronostico mostra il livello di fiducia.
+A primeira divisão francesa, com 18 equipas. O PSG domina, mas os jogos entre equipas do meio da tabela são muito disputados e pedem atenção à forma em casa e fora.¦Per ogni partita il modello confronta gol fatti e subiti in casa e in trasferta e sceglie solo quelle con un vantaggio chiaro. Ogni pronostico mostra il livello di fiducia.
+A primeira divisão dos Países Baixos, com Ajax, PSV e Feyenoord. É um campeonato aberto e ofensivo, onde as duas equipas marcam com frequência.¦Per ogni partita il modello confronta gol fatti e subiti in casa e in trasferta e sceglie solo quelle con un vantaggio chiaro. Ogni pronostico mostra il livello di fiducia.
+A segunda divisão inglesa tem 24 equipas e 46 jornadas. É longa e imprevisível, por isso o modelo só escolhe os jogos em que encontra uma vantagem clara.¦Per ogni partita il modello confronta gol fatti e subiti in casa e in trasferta e sceglie solo quelle con un vantaggio chiaro. Ogni pronostico mostra il livello di fiducia.
+A principal prova europeia de clubes. Há menos jogos por equipa do que num campeonato, por isso o modelo é mais prudente e puxa os números para a média da competição.¦Per ogni partita il modello confronta gol fatti e subiti in casa e in trasferta e sceglie solo quelle con un vantaggio chiaro. Ogni pronostico mostra il livello di fiducia.
+A liga norte-americana de hóquei no gelo tem jogos quase todos os dias. Os prognósticos de vitória contam com o prolongamento, e os de golos usam a linha de 5,5.¦Per ogni partita il modello confronta gol fatti e subiti in casa e in trasferta e sceglie solo quelle con un vantaggio chiaro. Ogni pronostico mostra il livello di fiducia.
+Estatísticas das equipas¦Statistiche delle squadre
+A análise deste jogo está na app.¦L'analisi di questa partita è nell'app.
+O que dizia o modelo¦Cosa diceva il modello
+O nosso prognóstico¦Il nostro pronostico
+O palpite e a probabilidade estão na app. Cria uma conta grátis e recebe 5 moedas para abrir prognósticos.¦Pronostico e probabilità sono nell'app. Crea un account gratis e ricevi 5 monete.
+Ver o prognóstico¦Vedi il pronostico
+Resultado: por confirmar¦Risultato: da confermare
+Equipa¦Squadra
+Golos +/-¦Diff. reti
+Golos¦Gol
+Pontos¦Punti
+Hora¦Ora
+Jogador¦Giocatore
+Casa¦Casa
+Fora¦Trasferta
+▶ Ver o resumo do jogo em vídeo¦▶ Guarda gli highlights
+Notícia escrita automaticamente pelo TipsPro com dados dos jogos.¦Articolo scritto automaticamente da TipsPro con i dati delle partite.
+Classificação à hora da notícia.¦Classifica al momento della notizia.
+Football data provided by the Football-Data.org API.¦Football data provided by the Football-Data.org API.
+Mais notícias¦Altre notizie
+Notícias de futebol: resultados, classificações e jogos de hoje¦Notizie di calcio: risultati, classifiche e partite di oggi
+Resultados, classificações, jogos do dia e marcadores e resumos de todos os países.¦Risultati, classifiche, partite del giorno, marcatori e riepiloghi da tutti i paesi.
+As próximas notícias saem quando acabarem os jogos.¦Le prossime notizie escono a fine partite.
+Classificação¦Classifica
+Como ficam as equipas¦La situazione delle squadre
+A forma das equipas¦La forma delle squadre
+O que vem a seguir¦Cosa viene dopo
+Todos os jogos e horas¦Tutte le partite e gli orari
+Os dez melhores marcadores¦I dieci migliori marcatori
+Todos os resultados¦Tutti i risultati
+A primeira parte acabou sem golos.¦Il primo tempo è finito senza gol.
+Ao intervalo ainda não havia golos.¦All'intervallo nessun gol.
+Os dois golos apareceram na segunda parte.¦I due gol sono arrivati nel secondo tempo.
+Prognóstico estatístico, não garante ganhos.¦Pronostico statistico, non garantisce vincite.
+As cotas são a média de várias casas e mudam até ao jogo.¦Le quote sono la media di vari bookmaker e cambiano fino alla partita.
+Odd combinada mais alta, risco maior.¦Quota combinata più alta, rischio maggiore.
+Combinada do dia¦Multipla del giorno
+Combinada cota 50¦Multipla quota 50
+Mais de 2,5¦Over 2,5
+Menos de 2,5¦Under 2,5
+Mais de 5,5¦Over 5,5
+Menos de 5,5¦Under 5,5
+Ambas marcam: Sim¦Entrambe segnano: Sì
+as duas equipas marcarem¦gol di entrambe
+(hora de Portugal)¦(ora del Portogallo)
+Domínio público¦Pubblico dominio`;
+var MODELOS=`{n} pessoa online agora¦{n} online
+{n} pessoas online agora¦{n} online
+{n} jogo¦Partite: {n}
+{n} jogos¦Partite: {n}
+jogo¦partite
+jogos¦partite
+{n} em direto¦{n} in diretta
+Ver os {n} jogos¦Tutte le partite ({n})
+Hoje {h}¦Oggi {h}
+Amanhã {h}¦Domani {h}
+Às {h}¦{h}
+Começou às {h}¦Inizio: {h}
+Atualizado às {h}¦Aggiornato: {h}
+Intervalo: {n1}-{n2}¦Primo tempo: {n1}-{n2}
+Penáltis: {n1}-{n2}¦Rigori: {n1}-{n2}
+há {n} min¦{n} min fa
+há {n} h¦{n} h fa
+há 1 dia¦1 giorno fa
+há {n} dias¦{n} giorni fa
+Confiança {n} de 5¦Fiducia {n}/5
+Confiança {n}/5¦Fiducia {n}/5
+Combinada de {n} jogos¦Multipla da {n}
+Risco muito alto: acerta menos de 1 vez em {n}¦Rischio molto alto: vince meno di 1 volta su {n}
+Abrir · {n}¦Apri · {n}
+VIP: abre tudo por {m}¦VIP: apri tutto per {m}
+{n} prognósticos por abrir agora e os novos de todos os dias, sem gastar moedas. Cancelas quando quiseres.¦Pronostici da aprire ora: {n}, più i nuovi ogni giorno, senza monete. Disdici quando vuoi.
+acertos em {n} fechados¦vinti su {n} chiusi
+{n}% de acertos¦{n}% vinti
+{n1} de {n2}¦{n1} / {n2}
+Tens {n} moedas¦Le tue monete: {n}
+Tens {n} moedas e acesso VIP ativo¦Le tue monete: {n} · VIP attivo
+Desbloqueia até {n} prognósticos simples¦Sblocca fino a {n} singole
+Este prognóstico custa {n} moeda e tens {n2}¦Prezzo: {n} · le tue monete: {n2}
+Este prognóstico custa {n} moedas e tens {n2}¦Prezzo: {n} · le tue monete: {n2}
+Recebe moedas grátis com o bónus diário¦Ricevi monete gratis con il bonus giornaliero
+Compra um pacote ou recebe moedas grátis¦Acquista un pacchetto o ricevi monete gratis
+Desbloqueado por {n} moeda¦Sbloccato · {n}
+Desbloqueado por {n} moedas¦Sbloccato · {n}
+Desbloqueio: {t1} vs {t2}¦Sbloccato: {t1} - {t2}
+Comprar {n} moedas¦Acquisto monete: {n}
+Compra de {n} moedas¦Acquisto monete: {n}
+Pagar {m}¦Paga {m}
+Vídeo oficial de {y}, no leitor do YouTube¦Video ufficiale: {y} (YouTube)
+Vídeo oficial de {y}, no YouTube¦Video ufficiale: {y} (YouTube)
+Ver o resumo de {t1} {n1}, {t2} {n2}¦Highlights: {t1} {n1}, {t2} {n2}
+Prognósticos {l}: hoje e amanhã¦{l}: pronostici per oggi e domani
+Todos os prognósticos {l}¦{l}: tutti i pronostici
+Prognóstico: {x}¦Pronostico: {x}
+Resultado: {n1}-{n2}¦Risultato: {n1}-{n2}
+Mais jogos: {l}¦Altre partite: {l}
+Não há prognósticos ativos para {l}. Os novos saem todos os dias às 8h, quando o modelo encontra jogos com vantagem.¦{l}: nessun pronostico attivo. I nuovi escono ogni mattina, quando il modello trova un vantaggio.
+{n1} de {n2} prognóstico certo nos últimos jogos fechados¦Vinti nelle ultime partite chiuse: {n1}/{n2}
+{n1} de {n2} prognósticos certos nos últimos jogos fechados¦Vinti nelle ultime partite chiuse: {n1}/{n2}
+{t1} x {t2}: resultado e prognóstico¦{t1} - {t2}: risultato e pronostico
+{t1} x {t2}: resultado {n1}-{n2} e prognóstico¦{t1} - {t2}: risultato {n1}-{n2} e pronostico
+Prognóstico {t1} x {t2} ({d})¦Pronostico: {t1} - {t2} ({d})
+Prognóstico {t1} x {t2}¦Pronostico: {t1} - {t2}
+Prognósticos {l}¦Pronostici: {l}
+{d} (hora de Portugal)¦{d} (ora del Portogallo)
+{t1} x {t2}: {x} ({n})¦{t1} - {t2}: {x} ({n})
+{t1} x {t2}: {n}%¦{t1} - {t2}: {n}%
+{t1} x {t2}: {x}¦{t1} - {t2}: {x}
+{t} vence (incl. prolongamento)¦Vince {t} (suppl. inclusi)
+{t} não perde¦{t} non perde
+{t} ({n}.º da NHL) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} (NHL: {n}°), in casa, a partita: gol fatti {n1}, subiti {n2}
+{t} ({n}.º) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} ({n}°), in casa, a partita: gol fatti {n1}, subiti {n2}
+{t} ({n}.º) fora: marca {n1} e sofre {n2}¦{t} ({n}°), in trasferta: gol fatti {n1}, subiti {n2}
+O modelo estima {n1} golos para ~o{t1} e {n2} para ~o{t2}, e dá {n}% de probabilidade a {x}¦Gol previsti dal modello: {t1} {n1}, {t2} {n2}. Probabilità: {x}, {n}%
+O modelo estima {n1} golos para {t1} e {n2} para {t2}, e dá {n}% de probabilidade a {x}¦Gol previsti dal modello: {t1} {n1}, {t2} {n2}. Probabilità: {x}, {n}%
+vitória ~do{t}¦vittoria {t}
+~o{t} não perder¦{t} non perde
+mais de {n} golos¦over {n} gol
+menos de {n} golos¦under {n} gol
+Juntos, o modelo dá {n}% de probabilidade de acertar os {n1}¦Probabilità di indovinarli tutti ({n1}): {n}%
+Cota total de referência: {n}¦Quota totale indicativa: {n}
+São {n} prognósticos e têm de acertar todos¦Pronostici: {n}, e devono vincere tutti
+É uma aposta de risco muito alto: falha quase sempre e acerta, em média, menos de 1 vez em {n}¦È una scommessa a rischio molto alto: perde quasi sempre e vince in media meno di 1 volta su {n}
+{t} elimina ~o{t2} nos penáltis¦Ai rigori: passa {t}, eliminato {t2}
+{t1} e {t2} empatam sem golos¦{t1} - {t2}: pareggio senza gol
+{t1} e {t2} não saem do nulo¦{t1} - {t2}: pareggio senza gol
+{t1} e {t2} empatam {n1}-{n2} num jogo com {n} golos¦{t1} - {t2}: pareggio {n1}-{n2}
+{t1} e {t2} dividem os pontos ({n1}-{n2})¦{t1} - {t2}: pareggio {n1}-{n2}
+{t1} e {t2} empatam {n1}-{n2}¦{t1} - {t2}: pareggio {n1}-{n2}
+{k}: {t1} goleia {t2} por {n1}-{n2}, todos os resultados ~do{y}¦{k}: tutti i risultati, goleada {t1} - {t2} {n1}-{n2} ({y})
+{k}: {n} golos em {n2} jogos, os resultados ~do{y}¦{k}: tutti i risultati ({y}), gol: {n}, partite: {n2}
+{t1} goleia ~o{t2} por {n1}-{n2}¦Goleada di {t1}: {n1}-{n2} contro {t2}
+{t1} goleia {t2} ({n1}-{n2})¦Goleada di {t1}: {n1}-{n2} contro {t2}
+{t1} dá a volta e vence ~o{t2} por {n1}-{n2}¦Rimonta di {t1}: {n1}-{n2} contro {t2}
+Reviravolta ~do{t1}: {n1}-{n2} frente ~ao{t2}¦Rimonta di {t1}: {n1}-{n2} contro {t2}
+{t1} vence ~o{t2} e soma a {r} vitória seguida¦{t1} batte {t2}: {r} vittoria di fila
+{t1} vence ~o{t2}, que soma a {r} derrota seguida¦{t1} batte {t2}, alla {r} sconfitta di fila
+Líder {t1} vence ~o{t2} por {n1}-{n2}¦La capolista {t1} vince {n1}-{n2} contro {t2}
+{t1} vence em casa ~do{t2} por {n1}-{n2}¦{t1} vince {n1}-{n2} in casa di {t2}
+{t1} ganha {n1}-{n2} no terreno ~do{t2}¦{t1} vince {n1}-{n2} in casa di {t2}
+~O{t1} venceu ~o{t2} por {n1}-{n2}{q}{s}, na {n}.ª jornada ~do{l}{u}¦{l}, giornata {n}: {t1} vince {n1}-{n2} contro {t2}{u}
+~O{t1} goleou ~o{t2} por {n1}-{n2}{q}{s}, na {n}.ª jornada ~do{l}{u}¦{l}, giornata {n}: {t1} vince {n1}-{n2} contro {t2}{u}
+~O{t1} venceu ~o{t2} por {n1}-{n2}{q}{s}, na {l}{u}¦{l}: {t1} vince {n1}-{n2} contro {t2}{u}
+~O{t1} goleou ~o{t2} por {n1}-{n2}{q}{s}, na {l}{u}¦{l}: {t1} vince {n1}-{n2} contro {t2}{u}
+~O{t1} e ~o{t2} empataram sem golos {s}, na {n}.ª jornada ~do{l}¦{l}, giornata {n}: {t1} e {t2} pareggiano senza gol
+~O{t1} e ~o{t2} empataram por {n1}-{n2} {s}, na {n}.ª jornada ~do{l}¦{l}, giornata {n}: {t1} e {t2} pareggiano {n1}-{n2}
+~O{t1} e ~o{t2} empataram sem golos {s}, na {l}¦{l}: {t1} e {t2} pareggiano senza gol
+~O{t1} e ~o{t2} empataram por {n1}-{n2} {s}, na {l}¦{l}: {t1} e {t2} pareggiano {n1}-{n2}
+Nos penáltis, ~o{t} foi mais forte e ganhou por {n1}-{n2}¦Ai rigori vince {t} {n1}-{n2}
+Os {n} golos apareceram todos na segunda parte¦Tutti i {n} gol sono arrivati nella ripresa
+Os golos marcaram-se todos na primeira parte: o {n1}-{n2} do intervalo já não mudou até ao fim¦Tutti i gol nel primo tempo: l'{n1}-{n2} dell'intervallo non è cambiato
+O jogo já estava empatado ao intervalo, com {n1}-{n2}, e a segunda parte trouxe mais um golo para cada lado¦Già in parità all'intervallo, {n1}-{n2}; poi stessi gol per parte
+O jogo já estava empatado ao intervalo, com {n1}-{n2}, e a segunda parte trouxe mais {w} golos para cada lado e nova igualdade¦Già in parità all'intervallo, {n1}-{n2}; poi stessi gol per parte
+~O{t1} foi para o intervalo a vencer por {n1}-{n2}, mas ~o{t2} conseguiu recuperar na segunda parte e chegou ao empate¦All'intervallo {t1} era avanti {n1}-{n2}, ma {t2} ha pareggiato nella ripresa
+~O{t} chegou ao intervalo em vantagem, por {n1}-{n2}¦All'intervallo {t} era avanti {n1}-{n2}
+A reviravolta veio depois do descanso, com {n} golo ~do{t}¦La rimonta è arrivata nella ripresa (gol di {t}: {n})
+A reviravolta veio depois do descanso, com {n} golos ~do{t}¦La rimonta è arrivata nella ripresa (gol di {t}: {n})
+O único golo do encontro apareceu depois do intervalo e deu os três pontos ~ao{t}¦L'unico gol è arrivato nella ripresa e ha dato la vittoria a {t}
+O único golo do encontro apareceu depois do intervalo e deu a vitória ~ao{t}¦L'unico gol è arrivato nella ripresa e ha dato la vittoria a {t}
+Os {n} golos apareceram todos depois do intervalo¦Tutti i {n} gol sono arrivati nella ripresa
+Ficou tudo decidido na primeira parte: ~o{t} já vencia por {n1}-{n2} ao intervalo e o resultado não mudou¦Tutto deciso nel primo tempo: {t} era già avanti {n1}-{n2} e il risultato non è cambiato
+Ao intervalo havia empate, {n1}-{n2}¦All'intervallo era {n1}-{n2}
+Na segunda parte ~o{t} marcou o golo que fez a diferença, contra {n} golo ~do{t2}¦Nella ripresa {t} ha segnato il gol decisivo
+Na segunda parte ~o{t} marcou o golo que fez a diferença¦Nella ripresa {t} ha segnato il gol decisivo
+Na segunda parte ~o{t} marcou {n1} golos que fizeram a diferença, contra {n} golo ~do{t2}¦Nella ripresa {t} ha deciso la partita (gol: {n1})
+Na segunda parte ~o{t} marcou {n1} golos que fizeram a diferença, contra {n} golos ~do{t2}¦Nella ripresa {t} ha deciso la partita (gol: {n1})
+Na segunda parte ~o{t} marcou {n1} golos que fizeram a diferença¦Nella ripresa {t} ha deciso la partita (gol: {n1})
+~O{t} já vencia por {n1}-{n2} ao intervalo e segurou a vantagem, apesar de ~o{t2} ainda ter marcado na segunda parte¦{t} era avanti {n1}-{n2} all'intervallo e ha tenuto il vantaggio nonostante il gol di {t2}
+~O{t} já vencia por {n1}-{n2} ao intervalo e aumentou a vantagem na segunda parte¦{t} era avanti {n1}-{n2} all'intervallo e ha allungato nella ripresa
+~O{t} já vencia por {n1}-{n2} ao intervalo, e a segunda parte trouxe mais {n} golos¦{t} era avanti {n1}-{n2} all'intervallo; poi altri {n} gol
+~O{t} lidera a classificação com {n} pontos em {n1} jogos, mais {n2} do que ~o{t2}¦Capolista: {t}, punti: {n}, partite: {n1}, vantaggio su {t2}: {n2}
+~O{t} lidera a classificação com {n} pontos em {n1} jogos, os mesmos pontos ~do{t2}¦Capolista: {t}, punti: {n}, partite: {n1}, a pari punti con {t2}
+~O{t} está no {n}.º lugar, com {n1} pontos em {n2} jogos, a {n3} do líder, ~o{t2}¦{t}: posizione {n}, punti: {n1}, partite: {n2}, distacco dalla capolista {t2}: {n3}
+~O{t} está no {n}.º lugar, com {n1} pontos em {n2} jogos¦{t}: posizione {n}, punti: {n1}, partite: {n2}
+~O{t} está no {n}.º lugar, com 1 ponto em {n2} jogos¦{t}: posizione {n}, punti: 1, partite: {n2}
+Soma {w} vitórias seguidas na {l}¦Vittorie di fila ({l}): {w}
+~O{t} soma {w} vitórias seguidas na {l}¦{t}, vittorie di fila ({l}): {w}
+Não perde há {w} jogos na {l}¦Partite senza sconfitte ({l}): {w}
+~O{t} não perde há {w} jogos na {l}¦{t}, partite senza sconfitte ({l}): {w}
+Perdeu os últimos {w} jogos na {l}¦Sconfitte di fila ({l}): {w}
+~O{t} perdeu os últimos {w} jogos na {l}¦{t}, sconfitte di fila ({l}): {w}
+Não ganha há {w} jogos na {l}¦Partite senza vittorie ({l}): {w}
+~O{t} não ganha há {w} jogos na {l}¦{t}, partite senza vittorie ({l}): {w}
+Nos últimos cinco jogos da prova tem {c}¦Ultime cinque partite nella competizione: {c}
+Nos últimos cinco jogos da prova, ~o{t} tem {c}¦{t}, ultime cinque partite nella competizione: {c}
+~O{t} tem {c}¦{t}: {c}
+No campeonato já marcou 1 golo e sofreu {n2}¦Gol fatti in stagione: 1, subiti: {n2}
+No campeonato já marcou {n1} golos e sofreu {n2}¦Gol fatti in stagione: {n1}, subiti: {n2}
+Na competição já marcou 1 golo e sofreu {n2}¦Gol fatti in stagione: 1, subiti: {n2}
+Na competição já marcou {n1} golos e sofreu {n2}¦Gol fatti in stagione: {n1}, subiti: {n2}
+No próximo jogo ~do{l}, {p}¦Prossime partite ({l}): {p}
+~o{t1} joga em casa ~do{t2} ({d})¦{t2} - {t1} ({d})
+~o{t1} recebe ~o{t2} ({d})¦{t1} - {t2} ({d})
+{l}: {t1} x {t2} em destaque nos {n} jogos de hoje¦{l}: {t1} - {t2} è il big match di oggi (partite: {n})
+Há {n} jogos ~do{l} {s}¦{l}, partite {s}: {n}
+O primeiro começa às {h}, hora de Portugal¦Prima partita: {h} (ora del Portogallo)
+O jogo com as equipas mais bem classificadas é {t1} x {t2}, às {h}¦Sfida tra le squadre meglio piazzate: {t1} - {t2}, {h}
+{n} jogadores dividem a liderança dos marcadores ~do{l}¦{l}: {n} giocatori in testa alla classifica marcatori
+{y} e {y2} dividem a liderança dos marcadores ~do{l}¦{l}: {y} e {y2} guidano insieme la classifica marcatori
+{y} lidera os marcadores ~do{l} com {n} golos¦{l}: {y} guida la classifica marcatori (gol: {n})
+Há {n} jogadores com {n1} golos no topo da lista de marcadores ~do{l}¦{l}: in testa ai marcatori {n} giocatori con {n1} gol
+{y}, ~do{t}, tem {n} golos na {l}, mais {n1} do que {y2}¦{y} ({t}): {n} gol, vantaggio su {y2}: {n1} ({l})
+~O{t} é a equipa com mais jogadores entre os dez melhores: tem {w}¦Più giocatori tra i primi dieci: {t} ({w})
+{y} é quem mais marcou de penálti neste grupo, com 1 golo dessa forma¦Più gol su rigore: {y} (1)
+{y} é quem mais marcou de penálti neste grupo, com {n} golos dessa forma¦Più gol su rigore: {y} ({n})
+Jogaram-se {n} jogos na prova {i} a {d}, com {n1} golo no total¦{i}, {d}. Partite: {n}, gol: {n1}
+Jogaram-se {n} jogos na prova {i} a {d}, com {n1} golos no total¦{i}, {d}. Partite: {n}, gol: {n1}
+As equipas da casa somaram {c1}, as de fora {c2}, e houve {c3}¦Squadre di casa: {c1}; in trasferta: {c2}; {c3}
+A maior diferença foi no {t1} x {t2}, que acabou {n1}-{n2}¦Scarto maggiore: {t1} - {t2} {n1}-{n2}
+{t1} vence ~o{t2} por {n1}-{n2}¦{t1} vince {n1}-{n2} contro {t2}
+{t1} bate ~o{t2} por {n1}-{n2}¦{t1} vince {n1}-{n2} contro {t2}
+{t} vence¦Vince {t}
+{t1} x {t2}¦{t1} - {t2}
+{t1} vs {t2}¦{t1} - {t2}
+{t1} {n1} - {n2} {t2}¦{t1} {n1} - {n2} {t2}
+{t1} - {t2}¦{t1} - {t2}`;
+var NOMES=`Atlético de Madrid¦Atlético Madrid
+Barcelona¦Barcelona
+Sevilha¦Sevilla
+Valência¦Valencia
+Friburgo¦Freiburg
+Augsburgo¦Augsburg
+Estugarda¦Stuttgart
+Union Berlim¦Union Berlin
+Hamburgo¦Hamburg
+Inter de Milão¦Inter Milan
+Nápoles¦Napoli
+Bolonha¦Bologna
+Génova¦Genoa
+Veneza¦Venezia
+Marselha¦Marseille
+Mónaco¦Monaco
+Estrasburgo¦Strasbourg
+Serie A italiana¦Serie A
+Liga dos Campeões¦Champions League
+Bayern Munique¦Bayern Monaco
+Colónia¦Colonia
+Internacional¦Internazionale
+Inglaterra¦Inghilterra
+Escócia¦Scozia
+País de Gales¦Galles
+Irlanda do Norte¦Irlanda del Nord
+Turquia¦Turchia
+Mianmar (Birmânia)¦Myanmar
+Côte d’Ivoire (Costa do Marfim)¦Costa d'Avorio
+Congo-Brazzaville¦Congo
+Congo-Kinshasa¦RD Congo`;
+var parte=function(l){return l.map(function(x){return x.split(' ')})};
+var MESES=parte(['janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro','enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre','janvier février mars avril mai juin juillet août septembre octobre novembre décembre','January February March April May June July August September October November December']);
+var DIAS=parte(['domingo segunda-feira terça-feira quarta-feira quinta-feira sexta-feira sábado','domingo lunes martes miércoles jueves viernes sábado','dimanche lundi mardi mercredi jeudi vendredi samedi','Sunday Monday Tuesday Wednesday Thursday Friday Saturday']);
+var CURTOS='Domingo Segunda Terça Quarta Quinta Sexta Sábado'.split(' ');
+var NUM=parte(['dois três quatro cinco seis sete oito nove dez','dos tres cuatro cinco seis siete ocho nueve diez','deux trois quatre cinq six sept huit neuf dix','two three four five six seven eight nine ten']);
+var ORD=parte(['primeira segunda terceira quarta quinta sexta sétima oitava nona décima','primera segunda tercera cuarta quinta sexta séptima octava novena décima','première deuxième troisième quatrième cinquième sixième septième huitième neuvième dixième','first second third fourth fifth sixth seventh eighth ninth tenth']);
+var LOC=window.LOCAL||G,dsem=function(i){return new Intl.DateTimeFormat(LOC,{weekday:'long',timeZone:'UTC'}).format(new Date(Date.UTC(2023,0,1+i)))};
+var E=X?', ':{es:' y ',fr:' et ',en:' and '}[G];
+var lim=function(s){return s.replace(/\s+/g,' ').trim()},FX=new Map(),NM=new Map();
+FIXOS.trim().split('\n').forEach(function(l){var c=l.split('¦');FX.set(lim(c[0]),c[I])});
+NOMES.trim().split('\n').forEach(function(l){var c=l.split('¦');NM.set(c[0],c[I])});
+// Países: a lista de nomes vem do próprio navegador.
+var PAIS=new Map();try{var A=new Intl.DisplayNames(['pt-PT'],{type:'region'}),B=new Intl.DisplayNames([LOC],{type:'region'});
+ for(var a=65;a<91;a++)for(var b=65;b<91;b++){var cod=String.fromCharCode(a,b),np=A.of(cod);if(np&&np!==cod&&!PAIS.has(np))PAIS.set(np,B.of(cod))}}catch(e){}
+var M='\u0002';
+var ordEn=function(n){n=+n;return n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th')};
+var nome=function(s){return NM.get(s)||s},pais=function(s){return NM.get(s)||PAIS.get(s)||null};
+var data=function(s){
+ var m=/^(?:([a-zç\u00c0-\u017f-]+), )?(\d{1,2}) de ([a-zç]+)(?: de (\d{4}))?(?:(?:,| às) (\d\d:\d\d))?$/.exec(s),d,i;
+ if(m&&(i=MESES[0].indexOf(m[3]))>=0){d=m[1]?DIAS[0].indexOf(m[1]):-1;if(m[1]&&d<0)return null;
+  if(X){var o={day:'numeric',month:'long',timeZone:'UTC'};if(m[4])o.year='numeric';return (d<0?'':dsem(d)+', ')+new Intl.DateTimeFormat(LOC+'-u-nu-latn',o).format(new Date(Date.UTC(m[4]||2024,i,+m[2])))+(m[5]?', '+m[5]:'')}
+  var x=MESES[I][i],w=d<0?'':DIAS[I][d],f=m[5]?', '+m[5]:'';
+  return G==='es'?(w&&w+', ')+m[2]+' de '+x+(m[4]?' de '+m[4]:'')+f:(w&&w+' ')+(G==='fr'&&m[2]==='1'?'1er':m[2])+' '+x+(m[4]?' '+m[4]:'')+f}
+ d=DIAS[0].indexOf(s);if(d>=0)return X?dsem(d):DIAS[I][d];d=CURTOS.indexOf(s);if(X&&d>=0)return dsem(d);return d>=0?DIAS[I][d][0].toUpperCase()+DIAS[I][d].slice(1):null};
+var TIPOS={
+ n:['\\d+(?:[.,]\\d+)?',function(s){return /en|zh|ar/.test(G)?s.replace(',','.'):s}],
+ h:['\\d\\d:\\d\\d',function(s){return s}],m:['.+?',function(s){return tr(s)}],
+ t:['[^]+?',function(s){return M+nome(s)}],y:['[^]+?',function(s){return s}],
+ l:['[^]+?',function(s,o){var r=nome(s);return G==='en'&&!o&&/^(Premier League|Bundesliga|Eredivisie|Champions League|Championship|Italian Serie A)$/.test(r)?'the '+r:r}],
+ d:['[^]+?',data],k:['[^]+?',pais],x:['[^]+',function(s){var r=tr(s);return r===s?null:r}],
+ i:['[^]+ \\([^]+\\)',function(s){return tr(s)}],
+ s:['(?:neste|nesta) [a-z\u00c0-\u017f-]+',function(s){var d=DIAS[0].indexOf(s.split(' ')[1]);return d<0?null:X?'('+dsem(d)+')':{es:'este ',fr:'ce ',en:'on '}[G]+DIAS[I][d]}],
+ w:['[a-z\u00c0-\u017f]+|\\d+',function(s){if(/^\d/.test(s))return s;if(X)return s==='um'?'1':NUM[0].indexOf(s==='duas'?'dois':s)<0?null:NUM[0].indexOf(s==='duas'?'dois':s)+2+'';if(s==='um')return{es:'uno',fr:'un',en:'one'}[G];var i=NUM[0].indexOf(s==='duas'?'dois':s);return i<0?null:NUM[I][i]}],
+ r:['[a-z\u00c0-\u017f]+|\\d+\\.ª',function(s){var i=ORD[0].indexOf(s),n=parseInt(s,10);if(X)return i>=0||n?X.r.replace('#',i>=0?i+1:n):null;return i>=0?ORD[I][i]:n?G==='es'?n+'.ª':G==='fr'?n+'e':ordEn(n):null}],
+ c:['\\d+ (?:vit|emp|der)[^.]*?',function(s){if(X)return s.split(/, | e /).map(function(w){var q=w.split(' ');return X.c['ved'.indexOf(q[1][0])]+' '+q[0]}).join(', ');var p={'vitória':['victoria','victoire','win'],'vitórias':['victorias','victoires','wins'],'empate':['empate','nul','draw'],'empates':['empates','nuls','draws'],'derrota':['derrota','défaite','defeat'],'derrotas':['derrotas','défaites','defeats']};
+  return s.replace(/[a-zó]{3,}/g,function(w){return p[w]?p[w][I-1]:w}).replace(/ e /g,E)}],
+ p:['[^]+',function(s){var l=s.split(') e ').map(function(x,i,a){if(i<a.length-1)x+=')';var r=tr(x);return r===x?null:r});return l.indexOf(null)>=0?null:l.join(E)}],
+ q:[', fora de casa, | ',function(s){return s===' '||X?' ':{es:', fuera de casa, ',fr:" à l'extérieur ",en:' away '}[G]}],
+ u:['(?:, depois do prolongamento)?',function(s){return s?X?X.u:{es:', tras la prórroga',fr:', après prolongation',en:', after extra time'}[G]:''}]};
+var ART={o:'(?:os|as|o|a) ',O:'(?:Os|As|O|A) ','do':'(?:dos|das|do|da) ',ao:'(?:aos|às|ao|à) '};
+var MD=MODELOS.trim().split('\n').map(function(l){var c=l.split('¦'),v=[];
+ var r=c[0].replace(/[.*+?^$()|[\]\\]/g,'\\$&').replace(/~(do|ao|o|O)/g,function(_,x){return ART[x]}).replace(/\{(\w)(\d?)\}/g,function(_,t,n){v.push(t+n);return '('+TIPOS[t][0]+')'});
+ return{r:new RegExp('^'+r+'$'),v:v,o:c[I]}});
+var acerta=function(s){
+ if(G==='fr')s=s.replace(/\b([Dd])e \u0002(?=[AEIOUÉ])/g,"$1'").replace(/\b([Qq])ue \u0002(?=[AEIOUÉ])/g,"$1u'").replace(/\bde \u0002Le /g,'du ').replace(/\bà \u0002Le /g,'au ').replace(/\bde (?=Eredivisie)/g,"d'")
+  .replace(/(^|\D)1e journée/g,function(_,x){return x+'1re journée'}).replace(/(^|\D)1e(?![\wé])/g,function(_,x){return x+'1er'});
+ if(G==='es')s=s.replace(/ y \u0002(?=I|Hi)/g,' e ');
+ return s.replace(/\bla (?=LaLiga)/g,'').replace(/\u0002/g,'')};
+// Onde acaba cada frase. Os pontos das abreviaturas e dos números das equipas (Acad. Viseu, 1. FC Köln) não contam.
+var frases=function(s){return s.replace(/([.!?…]) (?=[A-ZÀ-Ý])/g,function(m,x,i,t){var a=t.slice(0,i);return /(?:^|\s)(?:Acad|St|Sta|Sto|Dep|Atl|Utd|Dr|Jr)$/.test(a)||/(?:^|\s)\d{1,2}$/.test(a)&&/^(FC|SC|SV|FSV|Frauen|Bundesliga|Liga|Division|Lig)\b/.test(t.slice(i+2))?m:x+'\u0001'}).split('\u0001')};
+var modelo=function(s){for(var i=0;i<MD.length;i++){var q=MD[i],m=q.r.exec(s);if(!m)continue;var val={},ok=true;
+  for(var j=0;j<q.v.length&&ok;j++){if('tlyix'.indexOf(q.v[j][0])>=0&&frases(m[j+1]).length>1){ok=false;break}var z=TIPOS[q.v[j][0]][1](m[j+1]);val[q.v[j]]=[m[j+1],z];if(z==null)ok=false}
+  if(ok)return q.o.replace(/\{(\w\d?)(?::(\w))?\}/g,function(_,k,o){var x=val[k];return o==='o'?ordEn(x[0]):o==='s'?TIPOS.l[1](x[0],1):x[1]})}
+ return null};
+var um=function(s){var r=FX.get(s);if(r!=null)return r;if((r=NM.get(s)||PAIS.get(s)||data(s)))return r;
+ var m=/^(\S+ )?(.+) \((.+)\)$/u.exec(s);if(m&&(r=pais(m[3])))return (m[1]||'')+nome(m[2])+' ('+r+')';
+ // Emblema do desporto antes do nome da liga.
+ if((m=/^([⚽🏀🏒🎾]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
+ return modelo(s)};
+var guarda=new Map();
+var tr=function(s){if(!/[A-Za-z\u00c0-\u017f]/.test(s))return s;var k=lim(s),r=guarda.get(k);if(r!=null)return r;
+ r=FX.get(k);
+ if(r==null&&/ \| TipsPro$/.test(k))r=tr(k.slice(0,-10))+' | TipsPro';
+ // Combinada: um prognóstico por jogo.
+ if(r==null&&/ x .*: .* \+ .* x .*: /.test(k)&&frases(k).length<2)r=k.split(' + ').map(tr).join(' + ');
+ if(r==null&&/\.$/.test(k)){r=um(k.slice(0,-1));if(r!=null)r+=X&&X.p||'.'}
+ if(r==null)r=um(k);
+ if(r==null&&/^› /.test(k))r='› '+tr(k.slice(2));
+ if(r==null&&k.indexOf('·')>=0)r=k.split(/(\s*·\s*)/).map(function(x,i){return i%2||!x?x:tr(x)}).join('');
+ if(r==null){var f=frases(k);
+  if(f.length>1){var o=[],i=0,j;while(i<f.length){for(j=f.length;j>i+1&&!FX.has(f.slice(i,j).join(' '));)j--;o.push(tr(f.slice(i,j).join(' ')));i=j}r=o.join(' ')}}
+ if(r==null&&k.indexOf('; ')>=0)r=k.split('; ').map(tr).join(G==='fr'?' ; ':'; ');
+ r=r==null?k:acerta(r);if(r===k&&window.FALTA)window.FALTA.add(k);
+ if(guarda.size>6000)guarda.clear();guarda.set(k,r);return r};
+window.T=tr;
+// Traduz tudo o que aparece na página, antes de ser mostrado.
+var feito=new WeakMap(),AT=['placeholder','aria-label','title','alt'];
+var texto=function(n){var s=n.data;if(feito.get(n)===s||!/\S/.test(s))return;var p=n.parentNode;
+ if(p&&(/^(SCRIPT|STYLE|OPTION|TEXTAREA)$/i.test(p.nodeName)||p.closest&&p.closest('[translate=no]')))return;
+ var r=tr(s);if(r!==lim(s)){r=/^\s*/.exec(s)[0]+r+/\s*$/.exec(s)[0];feito.set(n,r);n.data=r}else feito.set(n,s)};
+var anda=function(n){if(n.nodeType===3)return texto(n);if(n.nodeType!==1)return;
+ for(var e=document.createTreeWalker(n,5),x=n;x;x=e.nextNode()){if(x.nodeType===3)texto(x);else for(var i=0;i<4;i++)if(x.hasAttribute(AT[i])){var v=x.getAttribute(AT[i]),r=v&&tr(v);if(r&&r!==lim(v))x.setAttribute(AT[i],r)}}};
+new MutationObserver(function(l){l.forEach(function(m){if(m.type==='characterData')texto(m.target);else m.addedNodes.forEach(anda)})}).observe(document.documentElement,{childList:true,characterData:true,subtree:true});
+anda(document.documentElement);
+})();

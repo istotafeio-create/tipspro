@@ -1,0 +1,286 @@
+#grupo FIX: frases iguais para vários textos (início da frase em português)
+=O TipsPro publica todos os dias às 8h (hora de França)
+TipsPro veröffentlicht jeden Morgen Tipps für die Spiele von heute und morgen. Ein statistisches Modell vergleicht Tore zu Hause und auswärts. Alle Ergebnisse bleiben öffentlich.¦TipsPro pubblica ogni mattina pronostici per le partite di oggi e domani. Un modello statistico confronta i gol in casa e in trasferta. Tutti i risultati restano pubblici.¦TipsPro publiceert elke ochtend tips voor de wedstrijden van vandaag en morgen. Een statistisch model vergelijkt doelpunten thuis en uit. Alle uitslagen blijven openbaar.¦TipsPro co rano publikuje typy na mecze z dziś i jutra. Model statystyczny porównuje gole u siebie i na wyjeździe. Wszystkie wyniki są publiczne.¦TipsPro publică în fiecare dimineață ponturi pentru meciurile de azi și de mâine. Un model statistic compară golurile de acasă și din deplasare. Toate rezultatele rămân publice.¦TipsPro her sabah bugünün ve yarının maçları için tahmin yayınlar. İstatistik modeli iç saha ve deplasman gollerini karşılaştırır. Tüm sonuçlar herkese açıktır.¦TipsPro каждое утро публикует прогнозы на матчи сегодня и завтра. Статистическая модель сравнивает голы дома и в гостях. Все результаты остаются открытыми.¦TipsPro 每天早上发布今明两天比赛的预测。统计模型比较各队主客场进失球。所有结果均公开保留。¦ينشر TipsPro كل صباح توقعات لمباريات اليوم والغد. يقارن نموذج إحصائي الأهداف داخل الأرض وخارجها. تبقى كل النتائج علنية.
+=O modelo usa a distribuição de Poisson
+Das Modell wendet die Poisson-Verteilung auf die Tore jedes Teams zu Hause und auswärts an. Nur Spiele über einer Mindestwahrscheinlichkeit werden gewählt. Kein Modell garantiert Ergebnisse.¦Il modello applica la distribuzione di Poisson ai gol di ogni squadra in casa e in trasferta. Entrano solo le partite sopra una probabilità minima. Nessun modello garantisce risultati.¦Het model past de Poissonverdeling toe op de doelpunten van elk team, thuis en uit. Alleen wedstrijden boven een minimumkans worden gekozen. Geen enkel model garandeert resultaat.¦Model stosuje rozkład Poissona do goli każdej drużyny u siebie i na wyjeździe. Wybierane są tylko mecze powyżej minimalnego prawdopodobieństwa. Żaden model nie gwarantuje wyniku.¦Modelul aplică distribuția Poisson la golurile fiecărei echipe, acasă și în deplasare. Intră doar meciurile peste o probabilitate minimă. Niciun model nu garantează rezultate.¦Model, her takımın iç saha ve deplasman gollerine Poisson dağılımı uygular. Yalnızca asgari olasılığı geçen maçlar seçilir. Hiçbir model sonuç garantisi vermez.¦Модель применяет распределение Пуассона к голам каждой команды дома и в гостях. Выбираются только матчи выше минимальной вероятности. Ни одна модель не гарантирует результат.¦模型对各队主客场进失球应用泊松分布，仅选取超过最低概率的比赛。任何模型都不保证结果。¦يطبق النموذج توزيع بواسون على أهداف كل فريق داخل أرضه وخارجها. تُختار فقط المباريات التي تتجاوز احتمالًا أدنى. لا يوجد نموذج يضمن النتائج.
+=O campeonato português junta|A primeira divisão |A segunda divisão inglesa|A principal prova europeia|A liga norte-americana
+Das Modell vergleicht bei jedem Spiel die erzielten und kassierten Tore zu Hause und auswärts und wählt nur Spiele mit klarem Vorteil. Jeder Tipp zeigt, wie sicher er ist.¦Per ogni partita il modello confronta gol fatti e subiti in casa e in trasferta e sceglie solo quelle con un vantaggio chiaro. Ogni pronostico mostra il livello di fiducia.¦Het model vergelijkt per wedstrijd de doelpunten voor en tegen, thuis en uit, en kiest alleen wedstrijden met een duidelijk voordeel. Elke tip toont het vertrouwen.¦Model porównuje gole strzelone i stracone u siebie i na wyjeździe i wybiera tylko mecze z wyraźną przewagą. Każdy typ pokazuje poziom pewności.¦Modelul compară golurile marcate și primite acasă și în deplasare și alege doar meciurile cu un avantaj clar. Fiecare pont arată nivelul de încredere.¦Model her maçta içeride ve dışarıda atılan ve yenen golleri karşılaştırır ve yalnızca net avantaj gördüğü maçları seçer. Her tahmin güven düzeyini gösterir.¦Модель сравнивает забитые и пропущенные голы дома и в гостях и выбирает только матчи с явным преимуществом. Каждый прогноз показывает уровень уверенности.¦模型比较每场比赛双方主客场的进失球，仅选取优势明显的比赛。每条预测都显示信心等级。¦يقارن النموذج الأهداف المسجلة والمستقبلة داخل الأرض وخارجها ويختار فقط المباريات ذات الأفضلية الواضحة. يعرض كل توقع مستوى الثقة.
+#grupo MOD: expressão sobre o texto inglês do modelo
+=^\{n\} (person|people) online now$
+{n} online¦{n} online¦{n} online¦Online: {n}¦{n} online¦{n} çevrimiçi¦Онлайн: {n}¦{n} 人在线¦{n} متصل الآن
+=^\{n\} games?$
+Spiele: {n}¦Partite: {n}¦Duels: {n}¦Mecze: {n}¦Meciuri: {n}¦{n} maç¦Матчи: {n}¦{n} 场¦المباريات: {n}
+=^games?$
+Spiele¦partite¦duels¦mecze¦meciuri¦maç¦матчи¦场¦مباريات
+=^\{n\} live$
+{n} live¦{n} in diretta¦{n} live¦{n} na żywo¦{n} live¦{n} canlı¦{n} live¦{n} 场进行中¦{n} مباشر
+=^See the \{n\} games$
+Alle Spiele ({n})¦Tutte le partite ({n})¦Alle wedstrijden ({n})¦Wszystkie mecze ({n})¦Toate meciurile ({n})¦Tüm maçlar ({n})¦Все матчи ({n})¦查看全部 {n} 场¦كل المباريات ({n})
+=^Today \{h\}$
+Heute {h}¦Oggi {h}¦Vandaag {h}¦Dziś {h}¦Azi {h}¦Bugün {h}¦Сегодня {h}¦今天 {h}¦اليوم {h}
+=^Tomorrow \{h\}$
+Morgen {h}¦Domani {h}¦Morgen {h}¦Jutro {h}¦Mâine {h}¦Yarın {h}¦Завтра {h}¦明天 {h}¦غدًا {h}
+=^At \{h\}$
+{h}¦{h}¦{h}¦{h}¦{h}¦{h}¦{h}¦{h}¦{h}
+=^Started \{h\}$
+Start: {h}¦Inizio: {h}¦Begonnen: {h}¦Początek: {h}¦Început: {h}¦Başlangıç: {h}¦Начало: {h}¦{h} 开赛¦بدأت {h}
+=^Updated at \{h\}$
+Aktualisiert: {h}¦Aggiornato: {h}¦Bijgewerkt: {h}¦Aktualizacja: {h}¦Actualizat: {h}¦Güncellendi: {h}¦Обновлено: {h}¦更新于 {h}¦آخر تحديث {h}
+=^HT:
+Halbzeit: {n1}-{n2}¦Primo tempo: {n1}-{n2}¦Rust: {n1}-{n2}¦Do przerwy: {n1}-{n2}¦Pauză: {n1}-{n2}¦İlk yarı: {n1}-{n2}¦Перерыв: {n1}-{n2}¦半场：{n1}-{n2}¦الشوط الأول: {n1}-{n2}
+=^Pens:
+Elfmeter: {n1}-{n2}¦Rigori: {n1}-{n2}¦Strafschoppen: {n1}-{n2}¦Karne: {n1}-{n2}¦Penalty: {n1}-{n2}¦Penaltılar: {n1}-{n2}¦Пенальти: {n1}-{n2}¦点球：{n1}-{n2}¦ركلات الترجيح: {n1}-{n2}
+=min ago$
+vor {n} Min.¦{n} min fa¦{n} min geleden¦{n} min temu¦acum {n} min¦{n} dk önce¦{n} мин. назад¦{n} 分钟前¦قبل {n} د
+=h ago$
+vor {n} Std.¦{n} h fa¦{n} uur geleden¦{n} godz. temu¦acum {n} h¦{n} sa önce¦{n} ч. назад¦{n} 小时前¦قبل {n} س
+=^1 day ago$
+vor 1 Tag¦1 giorno fa¦1 dag geleden¦1 dzień temu¦acum 1 zi¦1 gün önce¦1 д. назад¦1 天前¦قبل يوم
+=days ago$
+vor {n} Tagen¦{n} giorni fa¦{n} dagen geleden¦{n} dni temu¦acum {n} zile¦{n} gün önce¦{n} д. назад¦{n} 天前¦قبل {n} أيام
+=^Confidence
+Vertrauen {n}/5¦Fiducia {n}/5¦Vertrouwen {n}/5¦Pewność {n}/5¦Încredere {n}/5¦Güven {n}/5¦Уверенность {n}/5¦信心 {n}/5¦الثقة {n}/5
+=^\{n\}-game acca$
+Kombi, Spiele: {n}¦Multipla da {n}¦Combi van {n}¦Kupon, mecze: {n}¦Combinat, meciuri: {n}¦{n} maçlık kombine¦Экспресс, матчи: {n}¦{n} 场串关¦مجمّع، المباريات: {n}
+=^Very high risk
+Sehr hohes Risiko: gewinnt seltener als 1 von {n} Mal¦Rischio molto alto: vince meno di 1 volta su {n}¦Zeer hoog risico: wint minder dan 1 op de {n} keer¦Bardzo wysokie ryzyko: wygrywa rzadziej niż 1 raz na {n}¦Risc foarte mare: câștigă mai puțin de 1 dată din {n}¦Çok yüksek risk: {n} denemede 1'den az tutar¦Очень высокий риск: реже 1 раза из {n}¦风险极高：{n} 次中不到 1 次¦مخاطرة عالية جدًا: أقل من مرة واحدة من كل {n}
+=^Open ·
+Öffnen · {n}¦Apri · {n}¦Open · {n}¦Otwórz · {n}¦Deschide · {n}¦Aç · {n}¦Открыть · {n}¦解锁 · {n}¦افتح · {n}
+=^VIP: open everything
+VIP: alles öffnen für {m}¦VIP: apri tutto per {m}¦VIP: alles open voor {m}¦VIP: wszystko za {m}¦VIP: totul pentru {m}¦VIP: her şey {m}¦VIP: всё за {m}¦VIP：{m} 解锁全部¦VIP: افتح كل شيء مقابل {m}
+=tips to open now plus
+Jetzt offen zum Freischalten: {n}, dazu täglich neue Tipps, ohne Münzen. Jederzeit kündbar.¦Pronostici da aprire ora: {n}, più i nuovi ogni giorno, senza monete. Disdici quando vuoi.¦Nu te openen: {n}, plus elke dag nieuwe tips, zonder munten. Altijd opzegbaar.¦Typy do otwarcia: {n}, plus nowe codziennie, bez monet. Anulujesz kiedy chcesz.¦Ponturi de deschis acum: {n}, plus altele noi zilnic, fără monede. Anulezi oricând.¦Şimdi açılacak tahmin: {n}, ayrıca her gün yenileri, jetonsuz. İstediğin an iptal.¦Сейчас доступно прогнозов: {n}, плюс новые каждый день, без монет. Отмена в любой момент.¦现有 {n} 条预测可看，每日更新，无需金币。可随时取消。¦توقعات متاحة الآن: {n}، وجديدة كل يوم دون عملات. ألغِ متى شئت.
+=^won out of
+Treffer (beendet: {n})¦vinti su {n} chiusi¦goed van {n} afgesloten¦trafione (zakończone: {n})¦câștigate din {n} încheiate¦tutan (sonuçlanan: {n})¦верных (завершено: {n})¦命中率（已结束 {n} 条）¦صحيحة (المنتهية: {n})
+=^\{n\}% won$
+{n}% Treffer¦{n}% vinti¦{n}% goed¦{n}% trafionych¦{n}% câștigate¦%{n} tuttu¦{n}% верных¦命中率 {n}%¦{n}% صحيحة
+=^\{n1\} of \{n2\}$
+{n1} / {n2}¦{n1} / {n2}¦{n1} / {n2}¦{n1} / {n2}¦{n1} / {n2}¦{n1} / {n2}¦{n1} / {n2}¦{n1} / {n2}¦{n1} / {n2}
+=^You have \{n\} coins and
+Deine Münzen: {n} · VIP aktiv¦Le tue monete: {n} · VIP attivo¦Jouw munten: {n} · VIP actief¦Twoje monety: {n} · VIP aktywny¦Monedele tale: {n} · VIP activ¦Jetonların: {n} · VIP aktif¦Твои монеты: {n} · VIP активен¦您的金币：{n} · VIP 有效¦عملاتك: {n} · VIP نشط
+=^You have \{n\} coins$
+Deine Münzen: {n}¦Le tue monete: {n}¦Jouw munten: {n}¦Twoje monety: {n}¦Monedele tale: {n}¦Jetonların: {n}¦Твои монеты: {n}¦您的金币：{n}¦عملاتك: {n}
+=^Unlocks up to
+Für bis zu {n} Einzeltipps¦Sblocca fino a {n} singole¦Voor maximaal {n} enkele tips¦Single do odblokowania: do {n}¦Deblochează până la {n} simple¦En fazla {n} tekli tahmin açar¦Одиночных прогнозов: до {n}¦最多解锁 {n} 条单场¦يفتح حتى {n} توقعًا مفردًا
+=^This tip costs
+Preis: {n} · deine Münzen: {n2}¦Prezzo: {n} · le tue monete: {n2}¦Prijs: {n} · jouw munten: {n2}¦Cena: {n} · twoje monety: {n2}¦Preț: {n} · monedele tale: {n2}¦Fiyat: {n} · jetonların: {n2}¦Цена: {n} · твои монеты: {n2}¦价格：{n} · 您的金币：{n2}¦السعر: {n} · عملاتك: {n2}
+=^Get free coins with
+Hol dir Gratis-Münzen mit dem täglichen Bonus¦Ricevi monete gratis con il bonus giornaliero¦Krijg gratis munten met de dagelijkse bonus¦Odbierz darmowe monety z bonusem dziennym¦Primește monede gratuite cu bonusul zilnic¦Günlük bonusla ücretsiz jeton al¦Получай бесплатные монеты с ежедневным бонусом¦通过每日奖励领取免费金币¦احصل على عملات مجانية بالمكافأة اليومية
+=^Buy a pack
+Kauf ein Paket oder hol dir Gratis-Münzen¦Acquista un pacchetto o ricevi monete gratis¦Koop een pakket of krijg gratis munten¦Kup pakiet lub odbierz darmowe monety¦Cumpără un pachet sau primește monede gratuite¦Paket al ya da ücretsiz jeton kazan¦Купи пакет или получи бесплатные монеты¦购买金币包或领取免费金币¦اشترِ باقة أو احصل على عملات مجانية
+=^Unlocked for
+Freigeschaltet · {n}¦Sbloccato · {n}¦Geopend · {n}¦Odblokowano · {n}¦Deblocat · {n}¦Açıldı · {n}¦Открыто · {n}¦已解锁 · {n}¦تم الفتح · {n}
+=^Unlocked:
+Freigeschaltet: {t1} - {t2}¦Sbloccato: {t1} - {t2}¦Geopend: {t1} - {t2}¦Odblokowano: {t1} - {t2}¦Deblocat: {t1} - {t2}¦Açıldı: {t1} - {t2}¦Открыто: {t1} - {t2}¦已解锁：{t1} - {t2}¦تم الفتح: {t1} - {t2}
+=^(Buy|Purchase of) \{n\} coins
+Münzen kaufen: {n}¦Acquisto monete: {n}¦Munten kopen: {n}¦Zakup monet: {n}¦Cumpărare monede: {n}¦Jeton satın al: {n}¦Покупка монет: {n}¦购买金币：{n}¦شراء عملات: {n}
+=^Pay \{m\}
+{m} zahlen¦Paga {m}¦Betaal {m}¦Zapłać {m}¦Plătește {m}¦Öde: {m}¦Оплатить {m}¦支付 {m}¦ادفع {m}
+=^Official video
+Offizielles Video: {y} (YouTube)¦Video ufficiale: {y} (YouTube)¦Officiële video: {y} (YouTube)¦Oficjalne wideo: {y} (YouTube)¦Video oficial: {y} (YouTube)¦Resmî video: {y} (YouTube)¦Официальное видео: {y} (YouTube)¦官方视频：{y}（YouTube）¦فيديو رسمي: {y} (YouTube)
+=^Watch highlights of
+Highlights: {t1} {n1}, {t2} {n2}¦Highlights: {t1} {n1}, {t2} {n2}¦Samenvatting: {t1} {n1}, {t2} {n2}¦Skrót: {t1} {n1}, {t2} {n2}¦Rezumat: {t1} {n1}, {t2} {n2}¦Özet: {t1} {n1}, {t2} {n2}¦Обзор: {t1} {n1}, {t2} {n2}¦集锦：{t1} {n1}，{t2} {n2}¦ملخص: {t1} {n1}، {t2} {n2}
+=tips: today and tomorrow$
+{l}: Tipps für heute und morgen¦{l}: pronostici per oggi e domani¦{l}: tips voor vandaag en morgen¦{l}: typy na dziś i jutro¦{l}: ponturi pentru azi și mâine¦{l}: bugün ve yarın için tahminler¦{l}: прогнозы на сегодня и завтра¦{l}：今明两天预测¦{l}: توقعات اليوم والغد
+=^All \{l:s\} tips
+{l}: alle Tipps¦{l}: tutti i pronostici¦{l}: alle tips¦{l}: wszystkie typy¦{l}: toate ponturile¦{l}: tüm tahminler¦{l}: все прогнозы¦{l}：全部预测¦{l}: كل التوقعات
+=^Tip: \{x\}
+Tipp: {x}¦Pronostico: {x}¦Tip: {x}¦Typ: {x}¦Pont: {x}¦Tahmin: {x}¦Прогноз: {x}¦预测：{x}¦التوقع: {x}
+=^Result: \{n1\}
+Ergebnis: {n1}-{n2}¦Risultato: {n1}-{n2}¦Uitslag: {n1}-{n2}¦Wynik: {n1}-{n2}¦Rezultat: {n1}-{n2}¦Sonuç: {n1}-{n2}¦Результат: {n1}-{n2}¦比分：{n1}-{n2}¦النتيجة: {n1}-{n2}
+=^More games:
+Weitere Spiele: {l}¦Altre partite: {l}¦Meer wedstrijden: {l}¦Więcej meczów: {l}¦Mai multe meciuri: {l}¦Diğer maçlar: {l}¦Ещё матчи: {l}¦更多比赛：{l}¦مباريات أخرى: {l}
+=^No active tips for
+{l}: derzeit keine aktiven Tipps. Neue kommen jeden Morgen, wenn das Modell einen Vorteil findet.¦{l}: nessun pronostico attivo. I nuovi escono ogni mattina, quando il modello trova un vantaggio.¦{l}: geen actieve tips. Nieuwe komen elke ochtend, als het model een voordeel vindt.¦{l}: brak aktywnych typów. Nowe pojawiają się co rano, gdy model znajdzie przewagę.¦{l}: niciun pont activ. Cele noi apar în fiecare dimineață, când modelul găsește un avantaj.¦{l}: aktif tahmin yok. Model avantaj bulduğunda her sabah yenileri yayınlanır.¦{l}: активных прогнозов нет. Новые выходят каждое утро, когда модель находит преимущество.¦{l}：暂无有效预测。模型发现优势时，每天早上发布新预测。¦{l}: لا توجد توقعات نشطة. تصدر الجديدة كل صباح عندما يجد النموذج أفضلية.
+=won in the latest settled games
+Treffer in den letzten beendeten Spielen: {n1}/{n2}¦Vinti nelle ultime partite chiuse: {n1}/{n2}¦Goed in de laatste wedstrijden: {n1}/{n2}¦Trafione w ostatnich meczach: {n1}/{n2}¦Câștigate în ultimele meciuri: {n1}/{n2}¦Son maçlarda tutan: {n1}/{n2}¦Верных в последних матчах: {n1}/{n2}¦近期命中：{n1}/{n2}¦الصحيحة في آخر المباريات: {n1}/{n2}
+=\{n1\}-\{n2\} result and tip
+{t1} - {t2}: Ergebnis {n1}-{n2} und Tipp¦{t1} - {t2}: risultato {n1}-{n2} e pronostico¦{t1} - {t2}: uitslag {n1}-{n2} en tip¦{t1} - {t2}: wynik {n1}-{n2} i typ¦{t1} - {t2}: rezultat {n1}-{n2} și pont¦{t1} - {t2}: sonuç {n1}-{n2} ve tahmin¦{t1} - {t2}: результат {n1}-{n2} и прогноз¦{t1} - {t2}：比分 {n1}-{n2} 与预测¦{t1} - {t2}: النتيجة {n1}-{n2} والتوقع
+=: result and tip$
+{t1} - {t2}: Ergebnis und Tipp¦{t1} - {t2}: risultato e pronostico¦{t1} - {t2}: uitslag en tip¦{t1} - {t2}: wynik i typ¦{t1} - {t2}: rezultat și pont¦{t1} - {t2}: sonuç ve tahmin¦{t1} - {t2}: результат и прогноз¦{t1} - {t2}：比分与预测¦{t1} - {t2}: النتيجة والتوقع
+=^\{t1\} v \{t2\} tip \(
+Tipp: {t1} - {t2} ({d})¦Pronostico: {t1} - {t2} ({d})¦Tip: {t1} - {t2} ({d})¦Typ: {t1} - {t2} ({d})¦Pont: {t1} - {t2} ({d})¦Tahmin: {t1} - {t2} ({d})¦Прогноз: {t1} - {t2} ({d})¦预测：{t1} - {t2}（{d}）¦التوقع: {t1} - {t2} ({d})
+=^\{t1\} v \{t2\} tip$
+Tipp: {t1} - {t2}¦Pronostico: {t1} - {t2}¦Tip: {t1} - {t2}¦Typ: {t1} - {t2}¦Pont: {t1} - {t2}¦Tahmin: {t1} - {t2}¦Прогноз: {t1} - {t2}¦预测：{t1} - {t2}¦التوقع: {t1} - {t2}
+=^\{l:s\} tips$
+Tipps: {l}¦Pronostici: {l}¦Tips: {l}¦Typy: {l}¦Ponturi: {l}¦Tahminler: {l}¦Прогнозы: {l}¦预测：{l}¦توقعات: {l}
+=^\{d\} \(Portugal time\)
+{d} (Zeit in Portugal)¦{d} (ora del Portogallo)¦{d} (tijd in Portugal)¦{d} (czas portugalski)¦{d} (ora Portugaliei)¦{d} (Portekiz saati)¦{d} (время Португалии)¦{d}（葡萄牙时间）¦{d} (توقيت البرتغال)
+=to win \(incl
+Sieg {t} (inkl. Verlängerung)¦Vince {t} (suppl. inclusi)¦{t} wint (incl. verlenging)¦Wygra {t} (z dogrywką)¦Câștigă {t} (incl. prelungiri)¦{t} kazanır (uzatma dahil)¦Победа {t} (вкл. овертайм)¦{t} 胜（含加时）¦فوز {t} (مع الوقت الإضافي)
+=to win or draw$
+{t} verliert nicht¦{t} non perde¦{t} verliest niet¦{t} nie przegra¦{t} nu pierde¦{t} yenilmez¦{t} не проиграет¦{t} 不败¦{t} لا يخسر
+=in the NHL\) at home
+{t} (NHL: {n}.), zu Hause, pro Spiel: Tore {n1}, Gegentore {n2}¦{t} (NHL: {n}°), in casa, a partita: gol fatti {n1}, subiti {n2}¦{t} (NHL: {n}e), thuis, per wedstrijd: voor {n1}, tegen {n2}¦{t} (NHL: {n}.), u siebie, na mecz: strzelone {n1}, stracone {n2}¦{t} (NHL: locul {n}), acasă, pe meci: marcate {n1}, primite {n2}¦{t} (NHL: {n}.), iç saha, maç başına: attığı {n1}, yediği {n2}¦{t} (НХЛ: {n}-е место), дома, за матч: забито {n1}, пропущено {n2}¦{t}（NHL 第 {n}），主场场均：进 {n1}，失 {n2}¦{t} (المركز {n} في NHL)، على أرضه لكل مباراة: سجل {n1}، استقبل {n2}
+=\) at home: score
+{t} ({n}.), zu Hause, pro Spiel: Tore {n1}, Gegentore {n2}¦{t} ({n}°), in casa, a partita: gol fatti {n1}, subiti {n2}¦{t} ({n}e), thuis, per wedstrijd: voor {n1}, tegen {n2}¦{t} ({n}.), u siebie, na mecz: strzelone {n1}, stracone {n2}¦{t} (locul {n}), acasă, pe meci: marcate {n1}, primite {n2}¦{t} ({n}.), iç saha, maç başına: attığı {n1}, yediği {n2}¦{t} ({n}-е место), дома, за матч: забито {n1}, пропущено {n2}¦{t}（第 {n}），主场场均：进 {n1}，失 {n2}¦{t} (المركز {n})، على أرضه لكل مباراة: سجل {n1}، استقبل {n2}
+=\) away: score
+{t} ({n}.), auswärts: Tore {n1}, Gegentore {n2}¦{t} ({n}°), in trasferta: gol fatti {n1}, subiti {n2}¦{t} ({n}e), uit: voor {n1}, tegen {n2}¦{t} ({n}.), na wyjeździe: strzelone {n1}, stracone {n2}¦{t} (locul {n}), în deplasare: marcate {n1}, primite {n2}¦{t} ({n}.), deplasman: attığı {n1}, yediği {n2}¦{t} ({n}-е место), в гостях: забито {n1}, пропущено {n2}¦{t}（第 {n}），客场：进 {n1}，失 {n2}¦{t} (المركز {n})، خارج أرضه: سجل {n1}، استقبل {n2}
+=^The model expects
+Torprognose des Modells: {t1} {n1}, {t2} {n2}. Wahrscheinlichkeit: {x}, {n}%¦Gol previsti dal modello: {t1} {n1}, {t2} {n2}. Probabilità: {x}, {n}%¦Verwachte goals volgens het model: {t1} {n1}, {t2} {n2}. Kans: {x}, {n}%¦Gole według modelu: {t1} {n1}, {t2} {n2}. Prawdopodobieństwo: {x}, {n}%¦Goluri estimate de model: {t1} {n1}, {t2} {n2}. Probabilitate: {x}, {n}%¦Modelin gol beklentisi: {t1} {n1}, {t2} {n2}. Olasılık: {x}, %{n}¦Ожидаемые голы по модели: {t1} {n1}, {t2} {n2}. Вероятность: {x}, {n}%¦模型预期进球：{t1} {n1}，{t2} {n2}。概率：{x}，{n}%¦الأهداف المتوقعة حسب النموذج: {t1} {n1}، {t2} {n2}. الاحتمال: {x}، {n}%
+=^a \{t\} win$
+Sieg {t}¦vittoria {t}¦winst {t}¦wygrana {t}¦victorie {t}¦{t} galibiyeti¦победа {t}¦{t} 胜¦فوز {t}
+=avoiding defeat
+{t} verliert nicht¦{t} non perde¦{t} verliest niet¦{t} nie przegra¦{t} nu pierde¦{t} yenilmez¦{t} не проиграет¦{t} 不败¦{t} لا يخسر
+=^over \{n\} goals
+über {n} Tore¦over {n} gol¦meer dan {n} goals¦powyżej {n} gola¦peste {n} goluri¦{n} gol üstü¦больше {n} гола¦大于 {n} 球¦أكثر من {n} هدف
+=^under \{n\} goals
+unter {n} Tore¦under {n} gol¦minder dan {n} goals¦poniżej {n} gola¦sub {n} goluri¦{n} gol altı¦меньше {n} гола¦小于 {n} 球¦أقل من {n} هدف
+=^Together, the model
+Wahrscheinlichkeit, dass alle {n1} gewinnen: {n}%¦Probabilità di indovinarli tutti ({n1}): {n}%¦Kans dat alle {n1} goed zijn: {n}%¦Prawdopodobieństwo trafienia wszystkich ({n1}): {n}%¦Probabilitatea de a câștiga toate ({n1}): {n}%¦Hepsinin ({n1}) tutma olasılığı: %{n}¦Вероятность, что зайдут все ({n1}): {n}%¦{n1} 场全部命中的概率：{n}%¦احتمال صحة الكل ({n1}): {n}%
+=^Total reference odds
+Gesamtquote (Richtwert): {n}¦Quota totale indicativa: {n}¦Totale quotering (indicatief): {n}¦Kurs łączny (orientacyjny): {n}¦Cotă totală orientativă: {n}¦Toplam oran (bilgi amaçlı): {n}¦Общий коэффициент (справочно): {n}¦参考总赔率：{n}¦المعامل الإجمالي المرجعي: {n}
+=^There are \{n\} tips and
+Tipps: {n}, und alle müssen gewinnen¦Pronostici: {n}, e devono vincere tutti¦Tips: {n}, en ze moeten allemaal goed zijn¦Typy: {n}, i wszystkie muszą być trafione¦Ponturi: {n}, și toate trebuie să câștige¦Tahmin sayısı: {n}, hepsi tutmalı¦Прогнозов: {n}, и все должны зайти¦共 {n} 条预测，必须全部命中¦عدد التوقعات: {n}، ويجب أن تصح كلها
+=^This is a very high-risk
+Das ist eine sehr riskante Wette: Sie verliert fast immer und gewinnt im Schnitt seltener als 1 von {n} Mal¦È una scommessa a rischio molto alto: perde quasi sempre e vince in media meno di 1 volta su {n}¦Dit is een weddenschap met zeer hoog risico: ze verliest bijna altijd en wint gemiddeld minder dan 1 op de {n} keer¦To zakład o bardzo wysokim ryzyku: prawie zawsze przegrywa, a wygrywa średnio rzadziej niż 1 raz na {n}¦Este un pariu cu risc foarte mare: pierde aproape mereu și câștigă, în medie, mai puțin de 1 dată din {n}¦Bu çok yüksek riskli bir bahistir: neredeyse hep kaybeder, ortalama {n} denemede 1'den az kazanır¦Это ставка с очень высоким риском: почти всегда проигрывает и в среднем выигрывает реже 1 раза из {n}¦这是风险极高的投注：几乎总是输，平均 {n} 次中不到 1 次¦هذا رهان عالي المخاطرة جدًا: يخسر في أغلب الأحيان ويربح في المتوسط أقل من مرة من كل {n}
+=knock out
+Elfmeterschießen: {t} weiter, {t2} ausgeschieden¦Ai rigori: passa {t}, eliminato {t2}¦Na strafschoppen: {t} door, {t2} uitgeschakeld¦Po karnych: awans {t}, odpada {t2}¦La penalty: {t} merge mai departe, {t2} eliminată¦Penaltılarla: tur atlayan {t}, elenen {t2}¦По пенальти: дальше {t}, выбывает {t2}¦点球大战：{t} 晋级，{t2} 出局¦بركلات الترجيح: يتأهل {t} ويخرج {t2}
+=(draw 0-0|goalless draw)$
+{t1} - {t2}: torloses Remis¦{t1} - {t2}: pareggio senza gol¦{t1} - {t2}: doelpuntloos gelijkspel¦{t1} - {t2}: bezbramkowy remis¦{t1} - {t2}: remiză fără goluri¦{t1} - {t2}: golsüz beraberlik¦{t1} - {t2}: нулевая ничья¦{t1} - {t2}：互交白卷¦{t1} - {t2}: تعادل سلبي
+=(-goal game|share the points \(\{n1\}-\{n2\}\)|draw \{n1\}-\{n2\})$
+{t1} - {t2}: {n1}-{n2} unentschieden¦{t1} - {t2}: pareggio {n1}-{n2}¦{t1} - {t2}: gelijkspel {n1}-{n2}¦{t1} - {t2}: remis {n1}-{n2}¦{t1} - {t2}: egal {n1}-{n2}¦{t1} - {t2}: {n1}-{n2} berabere¦{t1} - {t2}: ничья {n1}-{n2}¦{t1} - {t2}：{n1}-{n2} 战平¦{t1} - {t2}: تعادل {n1}-{n2}
+=^\{k\}: \{t1\} thrash
+{k}: alle Ergebnisse, Kantersieg {t1} - {t2} {n1}-{n2} ({y})¦{k}: tutti i risultati, goleada {t1} - {t2} {n1}-{n2} ({y})¦{k}: alle uitslagen, ruime zege {t1} - {t2} {n1}-{n2} ({y})¦{k}: wszystkie wyniki, pogrom {t1} - {t2} {n1}-{n2} ({y})¦{k}: toate rezultatele, scor mare {t1} - {t2} {n1}-{n2} ({y})¦{k}: tüm sonuçlar, farklı skor {t1} - {t2} {n1}-{n2} ({y})¦{k}: все результаты, разгром {t1} - {t2} {n1}-{n2} ({y})¦{k}：全部赛果，大胜 {t1} - {t2} {n1}-{n2}（{y}）¦{k}: كل النتائج، فوز كبير {t1} - {t2} {n1}-{n2} ({y})
+=^\{k\}: \{n\} goals in
+{k}: alle Ergebnisse ({y}), Tore: {n}, Spiele: {n2}¦{k}: tutti i risultati ({y}), gol: {n}, partite: {n2}¦{k}: alle uitslagen ({y}), goals: {n}, wedstrijden: {n2}¦{k}: wszystkie wyniki ({y}), gole: {n}, mecze: {n2}¦{k}: toate rezultatele ({y}), goluri: {n}, meciuri: {n2}¦{k}: tüm sonuçlar ({y}), gol: {n}, maç: {n2}¦{k}: все результаты ({y}), голы: {n}, матчи: {n2}¦{k}：全部赛果（{y}），{n2} 场 {n} 球¦{k}: كل النتائج ({y})، الأهداف: {n}، المباريات: {n2}
+=^\{t1\} thrash \{t2\}
+Kantersieg für {t1}: {n1}-{n2} gegen {t2}¦Goleada di {t1}: {n1}-{n2} contro {t2}¦Ruime zege voor {t1}: {n1}-{n2} tegen {t2}¦{t1} - {t2}: wysoka wygrana {n1}-{n2}¦Victorie la scor: {t1} - {t2} {n1}-{n2}¦{t1} - {t2}: farklı galibiyet {n1}-{n2}¦Крупная победа: {t1} - {t2} {n1}-{n2}¦{t1} {n1}-{n2} 大胜 {t2}¦فوز كبير: {t1} - {t2} {n1}-{n2}
+=(come from behind|comeback:)
+{t1} dreht das Spiel: {n1}-{n2} gegen {t2}¦Rimonta di {t1}: {n1}-{n2} contro {t2}¦{t1} draait de wedstrijd om: {n1}-{n2} tegen {t2}¦{t1} odwraca losy meczu: {n1}-{n2}, rywal {t2}¦{t1} întoarce scorul: {n1}-{n2} cu {t2}¦{t1} geri döndü: {n1}-{n2}, rakip {t2}¦Камбэк {t1}: {n1}-{n2}, соперник {t2}¦{t1} 逆转 {t2}，{n1}-{n2}¦عودة {t1}: {n1}-{n2} أمام {t2}
+=win in a row$
+{t1} schlägt {t2}: {r} Sieg in Folge¦{t1} batte {t2}: {r} vittoria di fila¦{t1} verslaat {t2}: {r} zege op rij¦{t1} - {t2}: {r} wygrana z rzędu¦{t1} învinge {t2}: victoria {r} la rând¦{t1} - {t2}: üst üste {r} galibiyet¦{t1} - {t2}: {r}-я победа подряд¦{t1} 击败 {t2}，{r}连胜¦{t1} يفوز على {t2}: الفوز {r} على التوالي
+=defeat in a row$
+{t1} schlägt {t2}, das die {r} Niederlage in Folge kassiert¦{t1} batte {t2}, alla {r} sconfitta di fila¦{t1} verslaat {t2}, dat de {r} nederlaag op rij lijdt¦{t1} - {t2}: {r} porażka z rzędu drużyny {t2}¦{t1} învinge {t2}, aflată la înfrângerea {r} la rând¦{t1} - {t2}: {t2} üst üste {r} yenilgisini aldı¦{t1} - {t2}: у {t2} {r}-е поражение подряд¦{t1} 击败 {t2}，后者{r}连败¦{t1} يفوز على {t2} الذي يتلقى الخسارة {r} على التوالي
+=^Leaders \{t1\}
+Tabellenführer {t1} gewinnt {n1}-{n2} gegen {t2}¦La capolista {t1} vince {n1}-{n2} contro {t2}¦Koploper {t1} wint met {n1}-{n2} van {t2}¦Lider {t1} wygrywa {n1}-{n2}, rywal {t2}¦Lidera {t1} câștigă {n1}-{n2} cu {t2}¦Lider {t1} kazandı: {n1}-{n2}, rakip {t2}¦Лидер {t1} побеждает {n1}-{n2}, соперник {t2}¦榜首 {t1} {n1}-{n2} 战胜 {t2}¦المتصدر {t1} يفوز {n1}-{n2} على {t2}
+=^\{t1\} win \{n1\}-\{n2\} (away to|at)
+Auswärtssieg für {t1}: {n1}-{n2} bei {t2}¦{t1} vince {n1}-{n2} in casa di {t2}¦{t1} wint met {n1}-{n2} bij {t2}¦Wyjazdowa wygrana: {t1} {n1}-{n2}, rywal {t2}¦{t1} câștigă {n1}-{n2} în deplasare la {t2}¦{t1} deplasmanda kazandı: {n1}-{n2}, rakip {t2}¦Победа в гостях: {t1} {n1}-{n2}, соперник {t2}¦{t1} 客场 {n1}-{n2} 取胜 {t2}¦{t1} يفوز {n1}-{n2} على أرض {t2}
+=^\{t1\} (beat|thrashed) \{t2\} \{n1\}-\{n2\}\{q\}\{s\}, in round
+{l}, Spieltag {n}: {t1} gewinnt {n1}-{n2} gegen {t2}{u}¦{l}, giornata {n}: {t1} vince {n1}-{n2} contro {t2}{u}¦{l}, speelronde {n}: {t1} wint met {n1}-{n2} van {t2}{u}¦{l}, kolejka {n}: {t1} wygrywa {n1}-{n2}, rywal {t2}{u}¦{l}, etapa {n}: {t1} câștigă {n1}-{n2} cu {t2}{u}¦{l}, {n}. hafta: {t1} kazandı, {n1}-{n2}, rakip {t2}{u}¦{l}, тур {n}: {t1} побеждает {n1}-{n2}, соперник {t2}{u}¦{l} 第 {n} 轮：{t1} {n1}-{n2} 战胜 {t2}{u}¦{l}، الجولة {n}: {t1} يفوز {n1}-{n2} على {t2}{u}
+=^\{t1\} (beat|thrashed) \{t2\} \{n1\}-\{n2\}\{q\}\{s\}, in \{l\}
+{l}: {t1} gewinnt {n1}-{n2} gegen {t2}{u}¦{l}: {t1} vince {n1}-{n2} contro {t2}{u}¦{l}: {t1} wint met {n1}-{n2} van {t2}{u}¦{l}: {t1} wygrywa {n1}-{n2}, rywal {t2}{u}¦{l}: {t1} câștigă {n1}-{n2} cu {t2}{u}¦{l}: {t1} kazandı, {n1}-{n2}, rakip {t2}{u}¦{l}: {t1} побеждает {n1}-{n2}, соперник {t2}{u}¦{l}：{t1} {n1}-{n2} 战胜 {t2}{u}¦{l}: {t1} يفوز {n1}-{n2} على {t2}{u}
+=drew 0-0 \{s\}, in round
+{l}, Spieltag {n}: {t1} und {t2} trennen sich torlos¦{l}, giornata {n}: {t1} e {t2} pareggiano senza gol¦{l}, speelronde {n}: {t1} en {t2} spelen doelpuntloos gelijk¦{l}, kolejka {n}: {t1} - {t2}, bezbramkowy remis¦{l}, etapa {n}: {t1} și {t2}, egal fără goluri¦{l}, {n}. hafta: {t1} - {t2}, golsüz beraberlik¦{l}, тур {n}: {t1} - {t2}, нулевая ничья¦{l} 第 {n} 轮：{t1} 与 {t2} 互交白卷¦{l}، الجولة {n}: {t1} و{t2} يتعادلان دون أهداف
+=drew \{n1\}-\{n2\} \{s\}, in round
+{l}, Spieltag {n}: {t1} und {t2} trennen sich {n1}-{n2}¦{l}, giornata {n}: {t1} e {t2} pareggiano {n1}-{n2}¦{l}, speelronde {n}: {t1} en {t2} spelen {n1}-{n2} gelijk¦{l}, kolejka {n}: {t1} - {t2}, remis {n1}-{n2}¦{l}, etapa {n}: {t1} și {t2}, egal {n1}-{n2}¦{l}, {n}. hafta: {t1} - {t2}, {n1}-{n2} berabere¦{l}, тур {n}: {t1} - {t2}, ничья {n1}-{n2}¦{l} 第 {n} 轮：{t1} 与 {t2} {n1}-{n2} 战平¦{l}، الجولة {n}: {t1} و{t2} يتعادلان {n1}-{n2}
+=drew 0-0 \{s\}, in \{l\}
+{l}: {t1} und {t2} trennen sich torlos¦{l}: {t1} e {t2} pareggiano senza gol¦{l}: {t1} en {t2} spelen doelpuntloos gelijk¦{l}: {t1} - {t2}, bezbramkowy remis¦{l}: {t1} și {t2}, egal fără goluri¦{l}: {t1} - {t2}, golsüz beraberlik¦{l}: {t1} - {t2}, нулевая ничья¦{l}：{t1} 与 {t2} 互交白卷¦{l}: {t1} و{t2} يتعادلان دون أهداف
+=drew \{n1\}-\{n2\} \{s\}, in \{l\}
+{l}: {t1} und {t2} trennen sich {n1}-{n2}¦{l}: {t1} e {t2} pareggiano {n1}-{n2}¦{l}: {t1} en {t2} spelen {n1}-{n2} gelijk¦{l}: {t1} - {t2}, remis {n1}-{n2}¦{l}: {t1} și {t2}, egal {n1}-{n2}¦{l}: {t1} - {t2}, {n1}-{n2} berabere¦{l}: {t1} - {t2}, ничья {n1}-{n2}¦{l}：{t1} 与 {t2} {n1}-{n2} 战平¦{l}: {t1} و{t2} يتعادلان {n1}-{n2}
+=^On penalties
+Elfmeterschießen: {t} gewinnt {n1}-{n2}¦Ai rigori vince {t} {n1}-{n2}¦Na strafschoppen wint {t} met {n1}-{n2}¦Karne: wygrywa {t} {n1}-{n2}¦La penalty câștigă {t} cu {n1}-{n2}¦Penaltılarda kazanan {t}: {n1}-{n2}¦По пенальти побеждает {t}: {n1}-{n2}¦点球大战 {t} {n1}-{n2} 获胜¦بركلات الترجيح يفوز {t} {n1}-{n2}
+=^All \{n\} goals came (in the second|after)
+Alle {n} Tore fielen nach der Pause¦Tutti i {n} gol sono arrivati nella ripresa¦Alle {n} goals vielen na rust¦Wszystkie gole ({n}) padły po przerwie¦Toate golurile ({n}) au venit după pauză¦Gollerin tamamı ({n}) ikinci yarıda geldi¦Все голы ({n}) забиты после перерыва¦{n} 个进球全部在下半场¦جاءت كل الأهداف ({n}) بعد الاستراحة
+=^All the goals came in the first half
+Alle Tore fielen vor der Pause: Das {n1}-{n2} zur Halbzeit blieb bestehen¦Tutti i gol nel primo tempo: l'{n1}-{n2} dell'intervallo non è cambiato¦Alle goals vielen voor rust: de ruststand {n1}-{n2} bleef staan¦Wszystkie gole przed przerwą: wynik {n1}-{n2} już się nie zmienił¦Toate golurile în prima repriză: scorul {n1}-{n2} nu s-a mai schimbat¦Tüm goller ilk yarıda geldi: {n1}-{n2} skoru değişmedi¦Все голы в первом тайме: счёт {n1}-{n2} больше не изменился¦全部进球都在上半场：{n1}-{n2} 的比分保持到终场¦كل الأهداف في الشوط الأول: بقيت النتيجة {n1}-{n2}
+=^The game was already level at half-time
+Schon zur Pause stand es {n1}-{n2}; danach traf jedes Team noch gleich oft¦Già in parità all'intervallo, {n1}-{n2}; poi stessi gol per parte¦Bij rust was het al gelijk, {n1}-{n2}; daarna scoorden beide teams evenveel¦Do przerwy też był remis, {n1}-{n2}; potem obie drużyny strzeliły tyle samo¦Egal și la pauză, {n1}-{n2}; apoi același număr de goluri de fiecare parte¦Devrede de eşitlik vardı, {n1}-{n2}; ikinci yarıda iki takım eşit sayıda gol attı¦К перерыву тоже была ничья, {n1}-{n2}; затем команды забили поровну¦中场时也是平局 {n1}-{n2}，下半场双方进球数相同¦كان التعادل قائمًا عند الاستراحة {n1}-{n2}، ثم سجل كل فريق العدد نفسه
+=recovered in the second half and drew level
+Zur Pause führte {t1} {n1}-{n2}, doch {t2} glich nach der Pause aus¦All'intervallo {t1} era avanti {n1}-{n2}, ma {t2} ha pareggiato nella ripresa¦Bij rust leidde {t1} met {n1}-{n2}, maar {t2} maakte na rust gelijk¦Do przerwy prowadził zespół {t1}, {n1}-{n2}, ale {t2} wyrównał po przerwie¦La pauză conducea {t1}, {n1}-{n2}, dar {t2} a egalat în repriza a doua¦Devrede {t1} öndeydi, {n1}-{n2}; {t2} ikinci yarıda eşitledi¦К перерыву вела команда {t1}, {n1}-{n2}, но {t2} сравнивает счёт во втором тайме¦中场时 {t1} {n1}-{n2} 领先，但 {t2} 在下半场扳平¦تقدم {t1} {n1}-{n2} عند الاستراحة، لكن {t2} أدرك التعادل في الشوط الثاني
+=^\{t\} led \{n1\}-\{n2\} at half-time$
+Halbzeit: {t} führte {n1}-{n2}¦All'intervallo {t} era avanti {n1}-{n2}¦Bij rust leidde {t} met {n1}-{n2}¦Do przerwy prowadził zespół {t}, {n1}-{n2}¦La pauză conducea {t}, {n1}-{n2}¦Devrede {t} öndeydi, {n1}-{n2}¦К перерыву вела команда {t}, {n1}-{n2}¦中场时 {t} {n1}-{n2} 领先¦تقدم {t} {n1}-{n2} عند الاستراحة
+=^The comeback came
+Die Wende kam nach der Pause (Tore {t}: {n})¦La rimonta è arrivata nella ripresa (gol di {t}: {n})¦De ommekeer kwam na rust (goals {t}: {n})¦Zwrot nastąpił po przerwie (gole {t}: {n})¦Revenirea a venit după pauză (goluri {t}: {n})¦Geri dönüş ikinci yarıda geldi ({t} golleri: {n})¦Перелом наступил после перерыва (голы {t}: {n})¦逆转发生在下半场（{t} 进球：{n}）¦جاءت العودة بعد الاستراحة (أهداف {t}: {n})
+=^The only goal of the game
+Das einzige Tor fiel nach der Pause und brachte den Sieg für {t}¦L'unico gol è arrivato nella ripresa e ha dato la vittoria a {t}¦Het enige doelpunt viel na rust en bezorgde {t} de zege¦Jedyny gol padł po przerwie i dał wygraną drużynie {t}¦Singurul gol a venit după pauză și a adus victoria pentru {t}¦Tek gol ikinci yarıda geldi ve galibiyeti getirdi: {t}¦Единственный гол забит после перерыва, победа — {t}¦全场唯一进球出现在下半场，{t} 取胜¦جاء الهدف الوحيد بعد الاستراحة ومنح الفوز لـ {t}
+=^It was all settled in the first half
+Alles entschied sich vor der Pause: {t} führte schon {n1}-{n2}, und dabei blieb es¦Tutto deciso nel primo tempo: {t} era già avanti {n1}-{n2} e il risultato non è cambiato¦Alles was voor rust beslist: {t} leidde al met {n1}-{n2} en dat bleef zo¦Wszystko rozstrzygnęło się przed przerwą: {t} na prowadzeniu {n1}-{n2}, wynik się nie zmienił¦Totul s-a decis în prima repriză: {t} conducea deja {n1}-{n2} și scorul nu s-a schimbat¦Her şey ilk yarıda belli oldu: {t} {n1}-{n2} öndeydi ve skor değişmedi¦Всё решилось в первом тайме: {t} впереди {n1}-{n2}, и счёт не изменился¦上半场已定胜负：{t} {n1}-{n2} 领先，比分未再改变¦حُسم كل شيء في الشوط الأول: تقدم {t} {n1}-{n2} ولم تتغير النتيجة
+=^It was level at half-time
+Zur Pause stand es {n1}-{n2}¦All'intervallo era {n1}-{n2}¦Bij rust was het {n1}-{n2}¦Do przerwy był remis, {n1}-{n2}¦La pauză era egal, {n1}-{n2}¦Devrede beraberlik vardı, {n1}-{n2}¦К перерыву была ничья, {n1}-{n2}¦中场时 {n1}-{n2} 战平¦كان التعادل {n1}-{n2} عند الاستراحة
+=^In the second half \{t\} scored the goal that made the difference
+Nach der Pause erzielte {t} den entscheidenden Treffer¦Nella ripresa {t} ha segnato il gol decisivo¦Na rust maakte {t} het verschil met een goal¦Po przerwie decydujący gol: {t}¦După pauză, golul decisiv: {t}¦İkinci yarıda belirleyici gol: {t}¦После перерыва решающий гол: {t}¦下半场 {t} 打入制胜球¦في الشوط الثاني سجل {t} هدف الفوز
+=^In the second half \{t\} scored \{n1\} goals
+Nach der Pause entschied {t} das Spiel (Tore: {n1})¦Nella ripresa {t} ha deciso la partita (gol: {n1})¦Na rust besliste {t} de wedstrijd (goals: {n1})¦Po przerwie mecz rozstrzygnął zespół {t} (gole: {n1})¦După pauză, {t} a decis meciul (goluri: {n1})¦İkinci yarıda maçı çözen takım: {t} (gol: {n1})¦После перерыва исход решает {t} (голы: {n1})¦下半场 {t} 锁定胜局（进球：{n1}）¦حسم {t} المباراة في الشوط الثاني (الأهداف: {n1})
+=and held on, although
+{t} führte zur Pause {n1}-{n2} und hielt den Vorsprung trotz eines Gegentors von {t2}¦{t} era avanti {n1}-{n2} all'intervallo e ha tenuto il vantaggio nonostante il gol di {t2}¦{t} leidde bij rust met {n1}-{n2} en hield stand, al scoorde {t2} nog¦{t} na prowadzeniu {n1}-{n2} do przerwy i z wygraną na końcu, mimo gola drużyny {t2}¦{t} conducea {n1}-{n2} la pauză și a păstrat avantajul, deși {t2} a marcat¦{t} devrede {n1}-{n2} öndeydi ve {t2} gol atsa da üstünlüğünü korudu¦К перерыву {t} впереди {n1}-{n2} и удерживает преимущество, хотя {t2} забивает во втором тайме¦{t} 中场 {n1}-{n2} 领先，尽管 {t2} 下半场进球，仍守住优势¦تقدم {t} {n1}-{n2} عند الاستراحة وحافظ على تقدمه رغم تسجيل {t2}
+=and extended the lead
+{t} führte zur Pause {n1}-{n2} und baute den Vorsprung danach aus¦{t} era avanti {n1}-{n2} all'intervallo e ha allungato nella ripresa¦{t} leidde bij rust met {n1}-{n2} en liep daarna uit¦{t} na prowadzeniu {n1}-{n2} do przerwy, potem przewaga wzrosła¦{t} conducea {n1}-{n2} la pauză și și-a mărit avantajul¦{t} devrede {n1}-{n2} öndeydi ve farkı açtı¦К перерыву {t} впереди {n1}-{n2}, затем преимущество выросло¦{t} 中场 {n1}-{n2} 领先，下半场扩大优势¦تقدم {t} {n1}-{n2} عند الاستراحة ثم وسّع الفارق
+=and the second half brought \{n\} more goals$
+{t} führte zur Pause {n1}-{n2}; danach fielen noch {n} Tore¦{t} era avanti {n1}-{n2} all'intervallo; poi altri {n} gol¦{t} leidde bij rust met {n1}-{n2}; daarna vielen nog {n} goals¦{t} na prowadzeniu {n1}-{n2} do przerwy; potem kolejne gole: {n}¦{t} conducea {n1}-{n2} la pauză; apoi alte goluri: {n}¦{t} devrede {n1}-{n2} öndeydi; ikinci yarıda {n} gol daha¦К перерыву {t} впереди {n1}-{n2}; затем ещё голы: {n}¦{t} 中场 {n1}-{n2} 领先，下半场又有 {n} 球¦تقدم {t} {n1}-{n2} عند الاستراحة، ثم جاءت أهداف أخرى: {n}
+=top the table.*more than
+Tabellenführer: {t}, Punkte: {n}, Spiele: {n1}, Vorsprung auf {t2}: {n2}¦Capolista: {t}, punti: {n}, partite: {n1}, vantaggio su {t2}: {n2}¦Koploper: {t}, punten: {n}, wedstrijden: {n1}, voorsprong op {t2}: {n2}¦Lider: {t}, punkty: {n}, mecze: {n1}, przewaga nad {t2}: {n2}¦Lider: {t}, puncte: {n}, meciuri: {n1}, avans față de {t2}: {n2}¦Lider: {t}, puan: {n}, maç: {n1}, {t2} ile fark: {n2}¦Лидер: {t}, очки: {n}, матчи: {n1}, отрыв от {t2}: {n2}¦榜首：{t}，{n1} 场 {n} 分，领先 {t2} {n2} 分¦المتصدر: {t}، النقاط: {n}، المباريات: {n1}، الفارق عن {t2}: {n2}
+=top the table.*level with
+Tabellenführer: {t}, Punkte: {n}, Spiele: {n1}, punktgleich mit {t2}¦Capolista: {t}, punti: {n}, partite: {n1}, a pari punti con {t2}¦Koploper: {t}, punten: {n}, wedstrijden: {n1}, gelijk met {t2}¦Lider: {t}, punkty: {n}, mecze: {n1}, tyle samo co {t2}¦Lider: {t}, puncte: {n}, meciuri: {n1}, la egalitate cu {t2}¦Lider: {t}, puan: {n}, maç: {n1}, {t2} ile eşit¦Лидер: {t}, очки: {n}, матчи: {n1}, столько же у {t2}¦榜首：{t}，{n1} 场 {n} 分，与 {t2} 同分¦المتصدر: {t}، النقاط: {n}، المباريات: {n1}، بالتساوي مع {t2}
+=behind leaders
+{t}: Platz {n}, Punkte: {n1}, Spiele: {n2}, Rückstand auf Platz 1 ({t2}): {n3}¦{t}: posizione {n}, punti: {n1}, partite: {n2}, distacco dalla capolista {t2}: {n3}¦{t}: plaats {n}, punten: {n1}, wedstrijden: {n2}, achterstand op koploper {t2}: {n3}¦{t}: miejsce {n}, punkty: {n1}, mecze: {n2}, strata do lidera ({t2}): {n3}¦{t}: locul {n}, puncte: {n1}, meciuri: {n2}, distanța față de lider ({t2}): {n3}¦{t}: {n}. sıra, puan: {n1}, maç: {n2}, lider {t2} ile fark: {n3}¦{t}: место {n}, очки: {n1}, матчи: {n2}, отставание от лидера ({t2}): {n3}¦{t}：第 {n} 名，{n2} 场 {n1} 分，落后榜首 {t2} {n3} 分¦{t}: المركز {n}، النقاط: {n1}، المباريات: {n2}، الفارق عن المتصدر {t2}: {n3}
+=^\{t\} are \{n:o\}, with \{n1\} points
+{t}: Platz {n}, Punkte: {n1}, Spiele: {n2}¦{t}: posizione {n}, punti: {n1}, partite: {n2}¦{t}: plaats {n}, punten: {n1}, wedstrijden: {n2}¦{t}: miejsce {n}, punkty: {n1}, mecze: {n2}¦{t}: locul {n}, puncte: {n1}, meciuri: {n2}¦{t}: {n}. sıra, puan: {n1}, maç: {n2}¦{t}: место {n}, очки: {n1}, матчи: {n2}¦{t}：第 {n} 名，{n2} 场 {n1} 分¦{t}: المركز {n}، النقاط: {n1}، المباريات: {n2}
+=^\{t\} are \{n:o\}, with 1 point
+{t}: Platz {n}, Punkte: 1, Spiele: {n2}¦{t}: posizione {n}, punti: 1, partite: {n2}¦{t}: plaats {n}, punten: 1, wedstrijden: {n2}¦{t}: miejsce {n}, punkty: 1, mecze: {n2}¦{t}: locul {n}, puncte: 1, meciuri: {n2}¦{t}: {n}. sıra, puan: 1, maç: {n2}¦{t}: место {n}, очки: 1, матчи: {n2}¦{t}：第 {n} 名，{n2} 场 1 分¦{t}: المركز {n}، النقاط: 1، المباريات: {n2}
+=^They have won \{w\}
+Siege in Folge ({l}): {w}¦Vittorie di fila ({l}): {w}¦Zeges op rij ({l}): {w}¦Wygrane z rzędu ({l}): {w}¦Victorii la rând ({l}): {w}¦Üst üste galibiyet ({l}): {w}¦Побед подряд ({l}): {w}¦{l} 连胜场次：{w}¦انتصارات متتالية ({l}): {w}
+=^\{t\} have won \{w\}
+{t}, Siege in Folge ({l}): {w}¦{t}, vittorie di fila ({l}): {w}¦{t}, zeges op rij ({l}): {w}¦{t}, wygrane z rzędu ({l}): {w}¦{t}, victorii la rând ({l}): {w}¦{t}, üst üste galibiyet ({l}): {w}¦{t}, побед подряд ({l}): {w}¦{t}，{l} 连胜场次：{w}¦{t}، انتصارات متتالية ({l}): {w}
+=^They are unbeaten
+Spiele ohne Niederlage ({l}): {w}¦Partite senza sconfitte ({l}): {w}¦Ongeslagen wedstrijden ({l}): {w}¦Mecze bez porażki ({l}): {w}¦Meciuri fără înfrângere ({l}): {w}¦Yenilgisiz maç ({l}): {w}¦Матчей без поражений ({l}): {w}¦{l} 不败场次：{w}¦مباريات دون هزيمة ({l}): {w}
+=^\{t\} are unbeaten
+{t}, Spiele ohne Niederlage ({l}): {w}¦{t}, partite senza sconfitte ({l}): {w}¦{t}, ongeslagen wedstrijden ({l}): {w}¦{t}, mecze bez porażki ({l}): {w}¦{t}, meciuri fără înfrângere ({l}): {w}¦{t}, yenilgisiz maç ({l}): {w}¦{t}, матчей без поражений ({l}): {w}¦{t}，{l} 不败场次：{w}¦{t}، مباريات دون هزيمة ({l}): {w}
+=^They have lost their last
+Niederlagen in Folge ({l}): {w}¦Sconfitte di fila ({l}): {w}¦Nederlagen op rij ({l}): {w}¦Porażki z rzędu ({l}): {w}¦Înfrângeri la rând ({l}): {w}¦Üst üste yenilgi ({l}): {w}¦Поражений подряд ({l}): {w}¦{l} 连败场次：{w}¦هزائم متتالية ({l}): {w}
+=^\{t\} have lost their last
+{t}, Niederlagen in Folge ({l}): {w}¦{t}, sconfitte di fila ({l}): {w}¦{t}, nederlagen op rij ({l}): {w}¦{t}, porażki z rzędu ({l}): {w}¦{t}, înfrângeri la rând ({l}): {w}¦{t}, üst üste yenilgi ({l}): {w}¦{t}, поражений подряд ({l}): {w}¦{t}，{l} 连败场次：{w}¦{t}، هزائم متتالية ({l}): {w}
+=^They are without a win
+Spiele ohne Sieg ({l}): {w}¦Partite senza vittorie ({l}): {w}¦Wedstrijden zonder zege ({l}): {w}¦Mecze bez wygranej ({l}): {w}¦Meciuri fără victorie ({l}): {w}¦Galibiyetsiz maç ({l}): {w}¦Матчей без побед ({l}): {w}¦{l} 不胜场次：{w}¦مباريات دون فوز ({l}): {w}
+=^\{t\} are without a win
+{t}, Spiele ohne Sieg ({l}): {w}¦{t}, partite senza vittorie ({l}): {w}¦{t}, wedstrijden zonder zege ({l}): {w}¦{t}, mecze bez wygranej ({l}): {w}¦{t}, meciuri fără victorie ({l}): {w}¦{t}, galibiyetsiz maç ({l}): {w}¦{t}, матчей без побед ({l}): {w}¦{t}，{l} 不胜场次：{w}¦{t}، مباريات دون فوز ({l}): {w}
+=^Last five games in the competition
+Letzte fünf Spiele im Wettbewerb: {c}¦Ultime cinque partite nella competizione: {c}¦Laatste vijf wedstrijden in de competitie: {c}¦Ostatnie pięć meczów w rozgrywkach: {c}¦Ultimele cinci meciuri în competiție: {c}¦Bu kulvardaki son beş maç: {c}¦Последние пять матчей турнира: {c}¦该赛事近五场：{c}¦آخر خمس مباريات في المسابقة: {c}
+=^In their last five games
+{t}, letzte fünf Spiele im Wettbewerb: {c}¦{t}, ultime cinque partite nella competizione: {c}¦{t}, laatste vijf wedstrijden in de competitie: {c}¦{t}, ostatnie pięć meczów w rozgrywkach: {c}¦{t}, ultimele cinci meciuri în competiție: {c}¦{t}, bu kulvardaki son beş maç: {c}¦{t}, последние пять матчей турнира: {c}¦{t} 该赛事近五场：{c}¦{t}، آخر خمس مباريات في المسابقة: {c}
+=^\{t\} have \{c\}
+{t}: {c}¦{t}: {c}¦{t}: {c}¦{t}: {c}¦{t}: {c}¦{t}: {c}¦{t}: {c}¦{t}：{c}¦{t}: {c}
+=they have scored 1 goal and conceded
+Tore in dieser Saison: 1, Gegentore: {n2}¦Gol fatti in stagione: 1, subiti: {n2}¦Goals dit seizoen: 1 voor, {n2} tegen¦Gole w sezonie: strzelone 1, stracone {n2}¦Goluri în sezon: marcate 1, primite {n2}¦Sezondaki goller: attığı 1, yediği {n2}¦Голы в сезоне: забито 1, пропущено {n2}¦本赛季进 1 球，失 {n2} 球¦أهداف الموسم: سجل 1، استقبل {n2}
+=they have scored \{n1\} goals and conceded
+Tore in dieser Saison: {n1}, Gegentore: {n2}¦Gol fatti in stagione: {n1}, subiti: {n2}¦Goals dit seizoen: {n1} voor, {n2} tegen¦Gole w sezonie: strzelone {n1}, stracone {n2}¦Goluri în sezon: marcate {n1}, primite {n2}¦Sezondaki goller: attığı {n1}, yediği {n2}¦Голы в сезоне: забито {n1}, пропущено {n2}¦本赛季进 {n1} 球，失 {n2} 球¦أهداف الموسم: سجل {n1}، استقبل {n2}
+=^Next up in
+Nächste Spiele ({l}): {p}¦Prossime partite ({l}): {p}¦Volgende wedstrijden ({l}): {p}¦Następne mecze ({l}): {p}¦Următoarele meciuri ({l}): {p}¦Sıradaki maçlar ({l}): {p}¦Следующие матчи ({l}): {p}¦下一场（{l}）：{p}¦المباريات التالية ({l}): {p}
+=^\{t1\} travel to
+{t2} - {t1} ({d})¦{t2} - {t1} ({d})¦{t2} - {t1} ({d})¦{t2} - {t1} ({d})¦{t2} - {t1} ({d})¦{t2} - {t1} ({d})¦{t2} - {t1} ({d})¦{t2} - {t1}（{d}）¦{t2} - {t1} ({d})
+=^\{t1\} host
+{t1} - {t2} ({d})¦{t1} - {t2} ({d})¦{t1} - {t2} ({d})¦{t1} - {t2} ({d})¦{t1} - {t2} ({d})¦{t1} - {t2} ({d})¦{t1} - {t2} ({d})¦{t1} - {t2}（{d}）¦{t1} - {t2} ({d})
+=headlines today's
+{l}: {t1} - {t2} ist das Topspiel heute (Spiele: {n})¦{l}: {t1} - {t2} è il big match di oggi (partite: {n})¦{l}: {t1} - {t2} is vandaag de topper (wedstrijden: {n})¦{l}: {t1} - {t2} hitem dnia (mecze: {n})¦{l}: {t1} - {t2}, meciul zilei (meciuri: {n})¦{l}: günün maçı {t1} - {t2} (maç: {n})¦{l}: {t1} - {t2}, главный матч дня (матчи: {n})¦{l}：今日焦点战 {t1} - {t2}（共 {n} 场）¦{l}: {t1} - {t2} أبرز مباريات اليوم (العدد: {n})
+=^There are \{n\} games in \{l\}
+{l}, Spiele {s}: {n}¦{l}, partite {s}: {n}¦{l}, wedstrijden {s}: {n}¦{l}, mecze {s}: {n}¦{l}, meciuri {s}: {n}¦{l}, {s} maç sayısı: {n}¦{l}, матчи {s}: {n}¦{l}{s}共有 {n} 场比赛¦{l}، مباريات {s}: {n}
+=^The first kicks off
+Erster Anstoß: {h} (Zeit in Portugal)¦Prima partita: {h} (ora del Portogallo)¦Eerste aftrap: {h} (tijd in Portugal)¦Pierwszy mecz: {h} (czas portugalski)¦Primul meci: {h} (ora Portugaliei)¦İlk maç: {h} (Portekiz saati)¦Первый матч: {h} (время Португалии)¦首场开赛：{h}（葡萄牙时间）¦المباراة الأولى: {h} (توقيت البرتغال)
+=^The game between the highest-placed
+Duell der bestplatzierten Teams: {t1} - {t2}, {h}¦Sfida tra le squadre meglio piazzate: {t1} - {t2}, {h}¦Duel tussen de hoogst geplaatste teams: {t1} - {t2}, {h}¦Mecz najwyżej notowanych drużyn: {t1} - {t2}, {h}¦Duelul echipelor cel mai bine clasate: {t1} - {t2}, {h}¦En üst sıradaki takımların maçı: {t1} - {t2}, {h}¦Матч самых высоких по таблице команд: {t1} - {t2}, {h}¦排名最高球队的对决：{t1} - {t2}，{h}¦مواجهة الفريقين الأعلى ترتيبًا: {t1} - {t2}، {h}
+=^\{n\} players share the lead
+{l}: {n} Spieler teilen sich Platz 1 der Torschützenliste¦{l}: {n} giocatori in testa alla classifica marcatori¦{l}: {n} spelers delen de leiding bij de topscorers¦{l}: liderzy strzelców, zawodników: {n}¦{l}: lideri la marcatori, jucători: {n}¦{l}: gol krallığında zirvede {n} oyuncu¦{l}: лидеров среди бомбардиров: {n}¦{l}：{n} 名球员并列射手榜首位¦{l}: يتقاسم صدارة الهدافين {n} لاعبين
+=^\{y\} and \{y2\} share the lead
+{l}: {y} und {y2} führen gemeinsam die Torschützenliste an¦{l}: {y} e {y2} guidano insieme la classifica marcatori¦{l}: {y} en {y2} gaan samen aan kop bij de topscorers¦{l}: {y} i {y2} razem na czele strzelców¦{l}: {y} și {y2}, împreună în fruntea marcatorilor¦{l}: gol krallığında zirvede {y} ve {y2}¦{l}: {y} и {y2} делят лидерство среди бомбардиров¦{l}：{y} 与 {y2} 并列射手榜首位¦{l}: {y} و{y2} يتقاسمان صدارة الهدافين
+=leads the scoring chart
+{l}: {y} führt die Torschützenliste an (Tore: {n})¦{l}: {y} guida la classifica marcatori (gol: {n})¦{l}: {y} is topscorer (goals: {n})¦{l}: {y} na czele strzelców (gole: {n})¦{l}: {y}, în fruntea marcatorilor (goluri: {n})¦{l}: gol krallığı lideri {y} (gol: {n})¦{l}: {y} — лучший бомбардир (голы: {n})¦{l}：{y} 领跑射手榜（{n} 球）¦{l}: {y} يتصدر الهدافين (الأهداف: {n})
+=at the top of the scoring chart
+{l}: an der Spitze der Torschützenliste stehen {n} Spieler mit je {n1} Toren¦{l}: in testa ai marcatori {n} giocatori con {n1} gol¦{l}: {n} spelers aan kop met {n1} goals¦{l}: na czele strzelców zawodników: {n}, gole: {n1}¦{l}: în fruntea marcatorilor, jucători: {n}, goluri: {n1}¦{l}: zirvede {n1} golle {n} oyuncu¦{l}: во главе списка бомбардиров игроков: {n}, голы: {n1}¦{l}：{n} 名球员以 {n1} 球并列榜首¦{l}: في الصدارة {n} لاعبين، الأهداف: {n1}
+=^\{y\}, of \{t\}, has
+{y} ({t}): {n} Tore, Vorsprung auf {y2}: {n1} ({l})¦{y} ({t}): {n} gol, vantaggio su {y2}: {n1} ({l})¦{y} ({t}): {n} goals, voorsprong op {y2}: {n1} ({l})¦{y} ({t}): gole {n}, przewaga, {y2}: {n1} ({l})¦{y} ({t}): goluri {n}, avans față de {y2}: {n1} ({l})¦{y} ({t}): {n} gol, {y2} ile fark: {n1} ({l})¦{y} ({t}): голы {n}, отрыв, {y2}: {n1} ({l})¦{y}（{t}）：{n} 球，领先 {y2} {n1} 球（{l}）¦{y} ({t}): الأهداف {n}، الفارق عن {y2}: {n1} ({l})
+=have the most players in the top ten
+Die meisten Spieler in den Top Ten: {t} ({w})¦Più giocatori tra i primi dieci: {t} ({w})¦Meeste spelers in de top tien: {t} ({w})¦Najwięcej zawodników w dziesiątce: {t} ({w})¦Cei mai mulți jucători în top zece: {t} ({w})¦İlk onda en çok oyuncusu olan takım: {t} ({w})¦Больше всего игроков в десятке: {t} ({w})¦前十名中球员最多的球队：{t}（{w}）¦أكثر الفرق لاعبين بين العشرة الأوائل: {t} ({w})
+=has scored the most penalties in this group, with 1$
+Meiste Elfmetertore: {y} (1)¦Più gol su rigore: {y} (1)¦Meeste goals uit strafschoppen: {y} (1)¦Najwięcej goli z karnych: {y} (1)¦Cele mai multe goluri din penalty: {y} (1)¦En çok penaltı golü: {y} (1)¦Больше всего голов с пенальти: {y} (1)¦点球进球最多：{y}（1）¦الأكثر تسجيلًا من ركلات الجزاء: {y} (1)
+=has scored the most penalties
+Meiste Elfmetertore: {y} ({n})¦Più gol su rigore: {y} ({n})¦Meeste goals uit strafschoppen: {y} ({n})¦Najwięcej goli z karnych: {y} ({n})¦Cele mai multe goluri din penalty: {y} ({n})¦En çok penaltı golü: {y} ({n})¦Больше всего голов с пенальти: {y} ({n})¦点球进球最多：{y}（{n}）¦الأكثر تسجيلًا من ركلات الجزاء: {y} ({n})
+=games were played in the
+{i}, {d}. Spiele: {n}, Tore: {n1}¦{i}, {d}. Partite: {n}, gol: {n1}¦{i}, {d}. Wedstrijden: {n}, goals: {n1}¦{i}, {d}. Mecze: {n}, gole: {n1}¦{i}, {d}. Meciuri: {n}, goluri: {n1}¦{i}, {d}. Maç: {n}, gol: {n1}¦{i}, {d}. Матчи: {n}, голы: {n1}¦{i}，{d}。比赛：{n}，进球：{n1}¦{i}، {d}. المباريات: {n}، الأهداف: {n1}
+=^Home teams had
+Heimteams: {c1}; Auswärtsteams: {c2}; {c3}¦Squadre di casa: {c1}; in trasferta: {c2}; {c3}¦Thuisploegen: {c1}; uitploegen: {c2}; {c3}¦Gospodarze: {c1}; goście: {c2}; {c3}¦Gazde: {c1}; oaspeți: {c2}; {c3}¦Ev sahipleri: {c1}; deplasman: {c2}; {c3}¦Хозяева: {c1}; гости: {c2}; {c3}¦主队：{c1}；客队：{c2}；{c3}¦المضيفون: {c1}؛ الضيوف: {c2}؛ {c3}
+=^The biggest margin
+Höchster Sieg: {t1} - {t2} {n1}-{n2}¦Scarto maggiore: {t1} - {t2} {n1}-{n2}¦Grootste verschil: {t1} - {t2} {n1}-{n2}¦Największa różnica: {t1} - {t2} {n1}-{n2}¦Cea mai mare diferență: {t1} - {t2} {n1}-{n2}¦En farklı skor: {t1} - {t2} {n1}-{n2}¦Самый крупный счёт: {t1} - {t2} {n1}-{n2}¦最大分差：{t1} - {t2} {n1}-{n2}¦أكبر فارق: {t1} - {t2} {n1}-{n2}
+=^\{t1\} beat \{t2\} \{n1\}-\{n2\}$
+{t1} gewinnt {n1}-{n2} gegen {t2}¦{t1} vince {n1}-{n2} contro {t2}¦{t1} wint met {n1}-{n2} van {t2}¦{t1} wygrywa {n1}-{n2}, rywal {t2}¦{t1} câștigă {n1}-{n2} cu {t2}¦{t1} kazandı: {n1}-{n2}, rakip {t2}¦{t1} побеждает {n1}-{n2}, соперник {t2}¦{t1} {n1}-{n2} 战胜 {t2}¦{t1} يفوز {n1}-{n2} على {t2}
+=^\{t\} to win$
+Sieg {t}¦Vince {t}¦{t} wint¦Wygra {t}¦Câștigă {t}¦{t} kazanır¦Победа {t}¦{t} 胜¦فوز {t}
+=^\{t1\} v \{t2\}: \{x\} \(\{n\}\)$
+{t1} - {t2}: {x} ({n})¦{t1} - {t2}: {x} ({n})¦{t1} - {t2}: {x} ({n})¦{t1} - {t2}: {x} ({n})¦{t1} - {t2}: {x} ({n})¦{t1} - {t2}: {x} ({n})¦{t1} - {t2}: {x} ({n})¦{t1} - {t2}：{x}（{n}）¦{t1} - {t2}: {x} ({n})
+=^\{t1\} v \{t2\}: \{n\}%$
+{t1} - {t2}: {n}%¦{t1} - {t2}: {n}%¦{t1} - {t2}: {n}%¦{t1} - {t2}: {n}%¦{t1} - {t2}: {n}%¦{t1} - {t2}: %{n}¦{t1} - {t2}: {n}%¦{t1} - {t2}：{n}%¦{t1} - {t2}: {n}%
+=^\{t1\} v \{t2\}: \{x\}$
+{t1} - {t2}: {x}¦{t1} - {t2}: {x}¦{t1} - {t2}: {x}¦{t1} - {t2}: {x}¦{t1} - {t2}: {x}¦{t1} - {t2}: {x}¦{t1} - {t2}: {x}¦{t1} - {t2}：{x}¦{t1} - {t2}: {x}
+=^\{t1\} \{n1\} - \{n2\} \{t2\}$
+{t1} {n1} - {n2} {t2}¦{t1} {n1} - {n2} {t2}¦{t1} {n1} - {n2} {t2}¦{t1} {n1} - {n2} {t2}¦{t1} {n1} - {n2} {t2}¦{t1} {n1} - {n2} {t2}¦{t1} {n1} - {n2} {t2}¦{t1} {n1} - {n2} {t2}¦{t1} {n1} - {n2} {t2}
+=^\{t1\} (v|-) \{t2\}$
+{t1} - {t2}¦{t1} - {t2}¦{t1} - {t2}¦{t1} - {t2}¦{t1} - {t2}¦{t1} - {t2}¦{t1} - {t2}¦{t1} - {t2}¦{t1} - {t2}

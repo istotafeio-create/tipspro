@@ -1,0 +1,605 @@
+// Gerado por linguas/gera.js: não editar à mão.
+(function(){
+var G="ar",I=1,X={"r":"رقم #","c":["فوز","تعادل","خسارة"],"u":" (بعد الوقت الإضافي)"};window.LOCAL="ar";
+var FIXOS=`Prognósticos¦توقعات
+Notícias¦أخبار
+Histórico¦السجل
+Moedas¦العملات
+moedas¦عملات
++ Moedas¦+ عملات
+Entrar¦دخول
+Juntar-me¦انضم
+Sair¦خروج
+App TipsPro grátis¦تطبيق TipsPro مجاني
+App grátis¦تطبيق مجاني
+Descarregar a app¦حمّل التطبيق
+TipsPro, início¦TipsPro، الرئيسية
+Secções¦الأقسام
+Caminho¦المسار
+Prognósticos de Futebol e Hóquei¦توقعات كرة القدم والهوكي
+Prognósticos de futebol para hoje e amanhã¦توقعات كرة القدم لليوم والغد
+Sobre o TipsPro¦عن TipsPro
+O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança, e todos os resultados ficam no histórico público de acertos. Começa com 5 moedas grátis.¦ينشر TipsPro كل صباح توقعات كرة القدم وهوكي الجليد لمباريات اليوم والغد. يعرض كل توقع التحليل والاحتمال ومستوى الثقة، وتبقى جميع النتائج في السجل العام. ابدأ بخمس عملات مجانية.
+Prognósticos por liga¦توقعات حسب الدوري
+18+ | Joga com responsabilidade.¦+18 | العب بمسؤولية.
+Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).¦توقعات TipsPro آراء مبنية على الإحصاءات ولا تضمن النتائج. لا يقبل TipsPro الرهانات ولا علاقة له بشركات المراهنة. إذا لم يعد اللعب ترفيهًا، فاطلب المساعدة في بلدك.
+Os prognósticos são opiniões baseadas em estatística e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Ajuda: em França, Joueurs Info Service, 09 74 75 13 13; em Portugal, SICAD, linha 1414.¦التوقعات آراء مبنية على الإحصاءات ولا تضمن النتائج. لا يقبل TipsPro الرهانات ولا علاقة له بشركات المراهنة.
+Segue-nos:¦تابعنا:
+As moedas ficam guardadas na tua conta e não têm valor monetário.¦تُحفظ العملات في حسابك وليست لها قيمة نقدية.
+Privacidade¦الخصوصية
+Apagar a conta¦حذف الحساب
+Tens 18 anos ou mais?¦هل عمرك 18 سنة أو أكثر؟
+O TipsPro é só para maiores de idade. Os prognósticos são opiniões e não garantem resultados.¦TipsPro للبالغين فقط. التوقعات آراء ولا تضمن النتائج.
+Sim, tenho 18+¦نعم، +18
+Não¦لا
+Até breve¦إلى اللقاء
+O TipsPro é só para maiores de 18 anos.¦TipsPro لمن هم فوق 18 سنة فقط.
+Futebol¦كرة القدم
+⚽ Futebol¦⚽ كرة القدم
+Basquetebol¦كرة السلة
+🏀 Basquetebol¦🏀 كرة السلة
+Hóquei no gelo¦هوكي الجليد
+🏒 Hóquei no gelo¦🏒 هوكي الجليد
+Ténis¦التنس
+🎾 Ténis¦🎾 التنس
+Simples¦مفرد
+Combinada¦مجمّع
+Tip do dia¦توقع اليوم
+Mais escolhido¦الأكثر اختيارًا
++20% bónus¦+20% إضافية
+VIP: tudo desbloqueado¦VIP: كل شيء مفتوح
+9,99 €/mês¦9,99 €/شهر
+Não foi possível carregar os prognósticos¦تعذر تحميل التوقعات
+Cotas médias¦متوسط الاحتمالات
+Cota total¦المعامل الإجمالي
+Confiança¦الثقة
+Prognóstico¦التوقع
+Prognóstico bloqueado¦توقع مقفل
+Equipa vence e golos¦الفائز والأهداف
+Acertou¦صحيح
+Falhou¦خاطئ
+Desbloqueado¦مفتوح
+Quero o VIP¦أريد VIP
+Entrar ou criar conta¦تسجيل الدخول أو إنشاء حساب
+Últimas notícias¦آخر الأخبار
+Ver todas as notícias¦كل الأخبار
+Escritas pelo TipsPro ao longo do dia, logo depois dos jogos.¦يكتبها TipsPro بعد المباريات مباشرة.
+Todas¦الكل
+Todos¦الكل
+Liga¦الدوري
+Dia¦اليوم
+As notícias aparecem aqui depois dos jogos.¦تظهر الأخبار هنا بعد المباريات.
+A carregar as notícias…¦جارٍ تحميل الأخبار…
+Fotografias ilustrativas,¦صور توضيحية،
+Fotografias ilustrativas.¦صور توضيحية.
+Fotografia ilustrativa.¦صورة توضيحية.
+créditos¦المصادر
+Créditos¦المصادر
+Resumos em vídeo¦ملخصات بالفيديو
+Resumo em vídeo¦ملخص بالفيديو
+Ver todos os vídeos¦كل الفيديوهات
+Fechar¦إغلاق
+Cancelar¦إلغاء
+Golo!¦هدف!
+Intervalo¦الشوط
+Prolong.¦إضافي
+Penáltis¦ترجيح
+Parado¦متوقفة
+Em jogo¦جارية
+Fim¦انتهت
+Adiado¦مؤجلة
+Cancelado¦ملغاة
+Ver resumo¦شاهد الملخص
+A atualização está atrasada.¦التحديث متأخر.
+Atualiza sozinho.¦يتحدث تلقائيًا.
+Os golos podem aparecer com alguns minutos de atraso, e os jogos de outros países com mais.¦قد تظهر الأهداف بتأخير بضع دقائق، ومباريات الدول الأخرى بتأخير أكبر.
+Nenhum jogo encontrado com esse nome.¦لا توجد مباراة بهذا الاسم.
+Não há jogos a decorrer noutros países agora.¦لا توجد مباريات جارية في دول أخرى الآن.
+Não há jogos de outros países neste dia.¦لا توجد مباريات لدول أخرى في هذا اليوم.
+Ontem¦أمس
+Hoje¦اليوم
+Amanhã¦غدًا
+Os resultados de futebol em direto do TipsPro.¦نتائج كرة القدم المباشرة من TipsPro.
+Em direto¦مباشر
+em direto¦مباشر
+Vídeos¦فيديو
+Resumos¦ملخصات
+Os resumos aparecem aqui sozinhos, normalmente algumas horas depois do jogo. Fotografias ilustrativas:¦تظهر الملخصات هنا تلقائيًا، عادة بعد ساعات من المباراة. صور توضيحية:
+Todas as ligas¦كل الدوريات
+Não consegui carregar os jogos. Vou tentar outra vez daqui a pouco.¦تعذر تحميل المباريات. ستتم إعادة المحاولة قريبًا.
+A carregar os jogos…¦جارٍ تحميل المباريات…
+A carregar…¦جارٍ التحميل…
+A carregar prognósticos¦جارٍ تحميل التوقعات
+Não há jogos a decorrer agora. Vê os jogos de hoje e de amanhã.¦لا توجد مباريات جارية الآن. شاهد مباريات اليوم والغد.
+Não há jogos das principais ligas neste dia.¦لا توجد مباريات للدوريات الكبرى في هذا اليوم.
+A decorrer agora¦جارية الآن
+Próximos jogos de hoje¦مباريات اليوم القادمة
+Próximos jogos¦المباريات القادمة
+Ver todos no GoloPro¦الكل على GoloPro
+GoloPro, resultados em direto¦GoloPro، نتائج مباشرة
+Jogos em direto¦مباريات مباشرة
+Todos os países¦كل الدول
+Procurar país, liga ou equipa¦ابحث عن دولة أو دوري أو فريق
+Notícias de futebol¦أخبار كرة القدم
+Canal grátis no Telegram¦قناة تيليجرام مجانية
+Os jogos do dia no teu telemóvel¦مباريات اليوم على هاتفك
+Atualizado todos os dias às 8h¦يُحدَّث كل صباح
+Prognósticos para¦توقعات
+hoje e amanhã¦اليوم والغد
+Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.¦يختارها نموذج إحصائي بناءً على الأهداف والمستوى والترتيب. تُراجع كل نتيجة تلقائيًا.
+Criar conta grátis · 5 moedas¦حساب مجاني · 5 عملات
+Ver histórico de acertos¦شاهد السجل
+prognósticos ativos¦توقعات نشطة
+Novo¦جديد
+histórico a começar¦السجل في بدايته
+ligas hoje¦دوريات اليوم
+Destaques do dia¦أبرز توقعات اليوم
+Todos os prognósticos¦كل التوقعات
+Simples 1 moeda¦مفرد: عملة واحدة
+Tip do dia 3¦توقع اليوم: 3
+Combinada: o preço depende dos jogos¦المجمّع: السعر حسب المباريات
+Horas do teu país¦التوقيت حسب بلدك
+Modelo estatístico, sem garantia de ganhos¦نموذج إحصائي دون ضمان للربح
+Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.¦الاحتمالات: متوسط عدة شركات، للاسترشاد فقط، وتتغير حتى المباراة. لا علاقة لنا بشركات المراهنة.
+O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.¦التنس في فترة توقف. تعود التوقعات في يناير.
+O basquetebol chega em breve.¦كرة السلة قريبًا.
+Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦لا توجد توقعات لهذه الرياضة بعد. التالية صباح الغد.
+Como funciona¦كيف يعمل
+Cria conta grátis¦أنشئ حسابًا مجانيًا
+Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦تحصل على 5 عملات للبدء وعملتين كل يوم.
+Abre os prognósticos¦افتح التوقعات
+Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.¦المفرد بعملة واحدة، وتوقع اليوم بثلاث. سعر المجمّع يظهر على الزر.
+Ou VIP com tudo aberto.¦أو VIP مع كل شيء مفتوح.
+Acompanha os resultados¦تابع النتائج
+Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.¦تُعلَّم كل مباراة تلقائيًا صحيحة أو خاطئة وتبقى في السجل العام.
+Prognósticos novos todos os dias¦توقعات جديدة كل يوم
+Histórico público e verificado¦سجل عام وموثق
+Pagamento seguro com Stripe¦دفع آمن عبر Stripe
+Cancelas o VIP quando quiseres¦ألغِ VIP متى شئت
+Leva o TipsPro no bolso¦TipsPro في جيبك
+Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.¦ثبّت التطبيق وافتح توقعات اليوم بلمسة. خفيف ومحدّث دائمًا.
+A app na Google Play está a caminho¦تطبيق Google Play في الطريق
+Em breve na¦قريبًا على
+Histórico de resultados¦سجل النتائج
+Todos os prognósticos fechados ficam públicos e gratuitos.¦كل التوقعات المنتهية عامة ومجانية.
+Acertos no total¦إجمالي الصحيحة
+Data¦التاريخ
+Jogo¦المباراة
+Jogos¦المباريات
+Resultado¦النتيجة
+Ainda sem resultados. Os jogos de hoje e de amanhã aparecem aqui sozinhos quando acabarem.¦لا نتائج بعد. تظهر المباريات هنا عند انتهائها.
+Cria uma conta grátis e recebe 5 moedas para desbloquear prognósticos.¦أنشئ حسابًا مجانيًا واحصل على 5 عملات لفتح التوقعات.
+As compras de moedas e VIP estão em pausa por agora. Podes continuar a ganhar moedas grátis aqui em baixo.¦شراء العملات وVIP متوقف حاليًا. لا يزال بإمكانك كسب عملات مجانية أدناه.
+Todos os prognósticos abertos durante 30 dias.¦كل التوقعات مفتوحة لمدة 30 يومًا.
+Ativo¦نشط
+Comprar¦شراء
+Tens o VIP ativo.¦اشتراك VIP نشط.
+Já tens VIP?¦لديك VIP بالفعل؟
+Gerir ou cancelar o VIP¦إدارة VIP أو إلغاؤه
+(entra com o email que usaste no pagamento; o VIP fica ativo até ao fim do mês já pago).¦(ادخل بالبريد المستخدم في الدفع؛ يبقى VIP نشطًا حتى نهاية الشهر المدفوع).
+Moedas grátis¦عملات مجانية
+Bónus diário¦مكافأة يومية
+Bónus de boas-vindas¦مكافأة ترحيبية
+Subscrição VIP (30 dias)¦اشتراك VIP (30 يومًا)
++2 moedas por dia¦+2 عملة يوميًا
++2 moedas¦+2 عملة
+Volta amanhã¦عد غدًا
+Receber¦استلام
+Convidar amigos¦دعوة الأصدقاء
+Partilha o TipsPro com quem gosta de desporto¦شارك TipsPro مع محبي الرياضة
+Copiar convite¦نسخ الدعوة
+Movimentos¦الحركات
+Sem movimentos.¦لا توجد حركات.
+A minha conta¦حسابي
+Podes apagar a conta quando quiseres. As moedas, os movimentos e os prognósticos abertos são apagados para sempre.¦يمكنك حذف حسابك متى شئت. تُحذف العملات والحركات والتوقعات المفتوحة نهائيًا.
+Apagar a minha conta¦حذف حسابي
+Criar conta¦إنشاء حساب
+Entra para usar as tuas moedas.¦سجّل الدخول لاستخدام عملاتك.
+Conta grátis com 5 moedas de boas-vindas.¦حساب مجاني مع 5 عملات ترحيبية.
+Email¦البريد الإلكتروني
+Palavra-passe¦كلمة المرور
+Não tenho conta¦ليس لدي حساب
+Já tenho conta¦لدي حساب
+Email ou palavra-passe errados.¦البريد أو كلمة المرور غير صحيحة.
+Já existe uma conta com este email.¦يوجد حساب بهذا البريد.
+Confirma primeiro o teu email (vê a caixa de correio).¦أكّد بريدك أولًا (تحقق من صندوق الوارد).
+Demasiadas tentativas. Tenta daqui a pouco.¦محاولات كثيرة. حاول بعد قليل.
+A palavra-passe tem de ter pelo menos 6 caracteres.¦يجب ألا تقل كلمة المرور عن 6 أحرف.
+Algo correu mal. Tenta outra vez.¦حدث خطأ. حاول مرة أخرى.
+Faltam moedas¦العملات غير كافية
+Ver moedas¦عرض العملات
+Não tens moedas suficientes¦ليس لديك عملات كافية
+Não foi possível desbloquear¦تعذر الفتح
+Assinar VIP¦الاشتراك في VIP
+Total:¦الإجمالي:
+por mês, cancelas quando quiseres¦شهريًا، ألغِ متى شئت
+Os pagamentos estão a ser ativados e chegam muito em breve. Até lá, usa o bónus diário para ganhar moedas grátis.¦سيتم تفعيل الدفع قريبًا. حتى ذلك الحين استخدم المكافأة اليومية.
+O pagamento é feito na página segura do Stripe. No fim voltas ao TipsPro e o VIP fica logo na tua conta.¦يتم الدفع في صفحة Stripe الآمنة. بعدها يُفعَّل VIP في حسابك فورًا.
+O pagamento é feito na página segura do Stripe. No fim voltas ao TipsPro e as moedas ficam logo na tua conta.¦يتم الدفع في صفحة Stripe الآمنة. بعدها تصل العملات إلى حسابك فورًا.
+Pagamento recebido! A atualizar a tua conta…¦تم استلام الدفع! جارٍ تحديث حسابك…
+Já está na tua conta!¦أصبح في حسابك!
+App instalada!¦تم تثبيت التطبيق!
+No iPhone, abre o site no¦على iPhone، افتح الموقع في
+, carrega em¦، واضغط
+Partilhar¦مشاركة
+(o quadrado com a seta para cima) e depois em¦(المربع مع السهم للأعلى) ثم
+Adicionar ao ecrã principal¦إضافة إلى الشاشة الرئيسية
+Android:¦أندرويد:
+abre o site no Chrome, carrega nos¦افتح الموقع في Chrome واضغط على
+3 pontos¦النقاط الثلاث
+em cima à direita e escolhe¦أعلى اليمين واختر
+Instalar app¦تثبيت التطبيق
+ou¦أو
+Computador:¦الحاسوب:
+carrega no ícone de instalar, à direita da barra de endereço.¦انقر على أيقونة التثبيت يمين شريط العنوان.
+Apagar a conta?¦حذف الحساب؟
+Perdes todas as moedas e o acesso.¦ستفقد كل العملات وإمكانية الدخول.
+Não dá para voltar atrás.¦لا يمكن التراجع عن ذلك.
+Sim, apagar¦نعم، احذف
+Tens o VIP ativo. Cancela-o primeiro e apaga a conta quando terminar.¦اشتراك VIP نشط. ألغه أولًا ثم احذف الحساب عند انتهائه.
+Não foi possível apagar a conta¦تعذر حذف الحساب
+Conta apagada¦تم حذف الحساب
+Sessão terminada¦تم تسجيل الخروج
+Sessão iniciada¦تم تسجيل الدخول
+Já recebeste o bónus de hoje¦حصلت على مكافأة اليوم بالفعل
+Não foi possível receber o bónus¦تعذر استلام المكافأة
+Convite¦دعوة
+Convite copiado¦تم نسخ الدعوة
+Junta-te ao TipsPro: prognósticos de futebol, basquetebol e hóquei, com 5 moedas grátis para começar. https://www.tipsprobet.com¦انضم إلى TipsPro: توقعات كرة القدم والهوكي مع 5 عملات مجانية. https://www.tipsprobet.com
+Confirma o teu email¦أكّد بريدك
+Enviámos um link para¦أرسلنا رابطًا إلى
+. Abre-o para ativar a conta e receber as 5 moedas.¦. افتحه لتفعيل الحساب واستلام 5 عملات.
+Conta criada: +5 moedas¦تم إنشاء الحساب: +5 عملات
+Página não encontrada¦الصفحة غير موجودة
+Este prognóstico já não existe. Vê os jogos de cada liga:¦هذا التوقع لم يعد موجودًا. المباريات حسب الدوري:
+Prognósticos de futebol por liga¦توقعات كرة القدم حسب الدوري
+Prognósticos de futebol por liga: hoje e amanhã¦توقعات كرة القدم حسب الدوري: اليوم والغد
+O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora. Todos os resultados ficam num histórico público, com os acertos e as falhas.¦ينشر TipsPro كل صباح توقعات لمباريات اليوم والغد. يقارن نموذج إحصائي الأهداف داخل الأرض وخارجها. تبقى كل النتائج علنية.
+Os próximos prognósticos saem às 8h.¦تصدر التوقعات التالية في الصباح.
+Últimos resultados¦آخر النتائج
+Como são feitos¦كيف تُعد
+O modelo usa a distribuição de Poisson sobre os golos que cada equipa marca e sofre em casa e fora. Só entram os jogos em que a probabilidade passa um mínimo. Nenhum modelo garante resultados.¦يطبق النموذج توزيع بواسون على أهداف كل فريق داخل أرضه وخارجها. تُختار فقط المباريات التي تتجاوز احتمالًا أدنى. لا يوجد نموذج يضمن النتائج.
+O modelo usa a distribuição de Poisson sobre os golos que cada equipa marca e sofre em casa e fora, com mais prudência quando há poucos jogos. Só entram os jogos em que a probabilidade passa um mínimo. Nenhum modelo garante resultados.¦يطبق النموذج توزيع بواسون على أهداف كل فريق داخل أرضه وخارجها. تُختار فقط المباريات التي تتجاوز احتمالًا أدنى. لا يوجد نموذج يضمن النتائج.
+Outras ligas¦دوريات أخرى
+O campeonato português junta Benfica, FC Porto e Sporting a equipas que pontuam muito em casa. O fator casa pesa, por isso o modelo olha em separado para os golos marcados e sofridos em casa e fora.¦يقارن النموذج الأهداف المسجلة والمستقبلة داخل الأرض وخارجها ويختار فقط المباريات ذات الأفضلية الواضحة. يعرض كل توقع مستوى الثقة.
+A primeira divisão inglesa tem 20 equipas e jogos muito equilibrados. Mesmo os favoritos perdem pontos fora, e é por isso que cada prognóstico mostra o nível de confiança.¦يقارن النموذج الأهداف المسجلة والمستقبلة داخل الأرض وخارجها ويختار فقط المباريات ذات الأفضلية الواضحة. يعرض كل توقع مستوى الثقة.
+A primeira divisão espanhola, com Real Madrid, Barcelona e Atlético de Madrid. A diferença entre o topo e o fundo da tabela costuma notar-se mais nos jogos em casa.¦يقارن النموذج الأهداف المسجلة والمستقبلة داخل الأرض وخارجها ويختار فقط المباريات ذات الأفضلية الواضحة. يعرض كل توقع مستوى الثقة.
+A primeira divisão italiana, conhecida pela organização defensiva. Aqui o modelo compara os golos sofridos de cada equipa com a média da liga antes de escolher entre vitória e número de golos.¦يقارن النموذج الأهداف المسجلة والمستقبلة داخل الأرض وخارجها ويختار فقط المباريات ذات الأفضلية الواضحة. يعرض كل توقع مستوى الثقة.
+A primeira divisão alemã tem 18 equipas e costuma ser uma das grandes ligas europeias com mais golos por jogo, o que favorece os prognósticos de mais de 2,5 golos.¦يقارن النموذج الأهداف المسجلة والمستقبلة داخل الأرض وخارجها ويختار فقط المباريات ذات الأفضلية الواضحة. يعرض كل توقع مستوى الثقة.
+A primeira divisão francesa, com 18 equipas. O PSG domina, mas os jogos entre equipas do meio da tabela são muito disputados e pedem atenção à forma em casa e fora.¦يقارن النموذج الأهداف المسجلة والمستقبلة داخل الأرض وخارجها ويختار فقط المباريات ذات الأفضلية الواضحة. يعرض كل توقع مستوى الثقة.
+A primeira divisão dos Países Baixos, com Ajax, PSV e Feyenoord. É um campeonato aberto e ofensivo, onde as duas equipas marcam com frequência.¦يقارن النموذج الأهداف المسجلة والمستقبلة داخل الأرض وخارجها ويختار فقط المباريات ذات الأفضلية الواضحة. يعرض كل توقع مستوى الثقة.
+A segunda divisão inglesa tem 24 equipas e 46 jornadas. É longa e imprevisível, por isso o modelo só escolhe os jogos em que encontra uma vantagem clara.¦يقارن النموذج الأهداف المسجلة والمستقبلة داخل الأرض وخارجها ويختار فقط المباريات ذات الأفضلية الواضحة. يعرض كل توقع مستوى الثقة.
+A principal prova europeia de clubes. Há menos jogos por equipa do que num campeonato, por isso o modelo é mais prudente e puxa os números para a média da competição.¦يقارن النموذج الأهداف المسجلة والمستقبلة داخل الأرض وخارجها ويختار فقط المباريات ذات الأفضلية الواضحة. يعرض كل توقع مستوى الثقة.
+A liga norte-americana de hóquei no gelo tem jogos quase todos os dias. Os prognósticos de vitória contam com o prolongamento, e os de golos usam a linha de 5,5.¦يقارن النموذج الأهداف المسجلة والمستقبلة داخل الأرض وخارجها ويختار فقط المباريات ذات الأفضلية الواضحة. يعرض كل توقع مستوى الثقة.
+Estatísticas das equipas¦إحصاءات الفريقين
+A análise deste jogo está na app.¦تحليل هذه المباراة في التطبيق.
+O que dizia o modelo¦ماذا قال النموذج
+O nosso prognóstico¦توقعنا
+O palpite e a probabilidade estão na app. Cria uma conta grátis e recebe 5 moedas para abrir prognósticos.¦التوقع والاحتمال في التطبيق. أنشئ حسابًا مجانيًا واحصل على 5 عملات.
+Ver o prognóstico¦شاهد التوقع
+Resultado: por confirmar¦النتيجة: قيد التأكيد
+Equipa¦الفريق
+Golos +/-¦فارق الأهداف
+Golos¦الأهداف
+Pontos¦النقاط
+Hora¦الوقت
+Jogador¦اللاعب
+Casa¦المضيف
+Fora¦الضيف
+▶ Ver o resumo do jogo em vídeo¦▶ شاهد ملخص المباراة
+Notícia escrita automaticamente pelo TipsPro com dados dos jogos.¦كُتب تلقائيًا بواسطة TipsPro من بيانات المباريات.
+Classificação à hora da notícia.¦الترتيب وقت النشر.
+Football data provided by the Football-Data.org API.¦Football data provided by the Football-Data.org API.
+Mais notícias¦المزيد من الأخبار
+Notícias de futebol: resultados, classificações e jogos de hoje¦أخبار كرة القدم: النتائج والترتيب ومباريات اليوم
+Resultados, classificações, jogos do dia e marcadores e resumos de todos os países.¦نتائج وترتيب ومباريات اليوم والهدافون وملخصات من كل الدول.
+As próximas notícias saem quando acabarem os jogos.¦تصدر الأخبار التالية بعد انتهاء المباريات.
+Classificação¦الترتيب
+Como ficam as equipas¦وضع الفريقين
+A forma das equipas¦مستوى الفريقين
+O que vem a seguir¦ما التالي
+Todos os jogos e horas¦كل المباريات والأوقات
+Os dez melhores marcadores¦أفضل عشرة هدافين
+Todos os resultados¦كل النتائج
+A primeira parte acabou sem golos.¦انتهى الشوط الأول دون أهداف.
+Ao intervalo ainda não havia golos.¦لا أهداف حتى الاستراحة.
+Os dois golos apareceram na segunda parte.¦جاء الهدفان في الشوط الثاني.
+Prognóstico estatístico, não garante ganhos.¦توقع إحصائي لا يضمن الربح.
+As cotas são a média de várias casas e mudam até ao jogo.¦الاحتمالات متوسط عدة شركات وتتغير حتى المباراة.
+Odd combinada mais alta, risco maior.¦معامل أعلى يعني مخاطرة أكبر.
+Combinada do dia¦مجمّع اليوم
+Combinada cota 50¦مجمّع معامل 50
+Mais de 2,5¦أكثر من 2.5
+Menos de 2,5¦أقل من 2.5
+Mais de 5,5¦أكثر من 5.5
+Menos de 5,5¦أقل من 5.5
+Ambas marcam: Sim¦كلاهما يسجل: نعم
+as duas equipas marcarem¦تسجيل الفريقين
+(hora de Portugal)¦(توقيت البرتغال)
+Domínio público¦ملكية عامة`;
+var MODELOS=`{n} pessoa online agora¦{n} متصل الآن
+{n} pessoas online agora¦{n} متصل الآن
+{n} jogo¦المباريات: {n}
+{n} jogos¦المباريات: {n}
+jogo¦مباريات
+jogos¦مباريات
+{n} em direto¦{n} مباشر
+Ver os {n} jogos¦كل المباريات ({n})
+Hoje {h}¦اليوم {h}
+Amanhã {h}¦غدًا {h}
+Às {h}¦{h}
+Começou às {h}¦بدأت {h}
+Atualizado às {h}¦آخر تحديث {h}
+Intervalo: {n1}-{n2}¦الشوط الأول: {n1}-{n2}
+Penáltis: {n1}-{n2}¦ركلات الترجيح: {n1}-{n2}
+há {n} min¦قبل {n} د
+há {n} h¦قبل {n} س
+há 1 dia¦قبل يوم
+há {n} dias¦قبل {n} أيام
+Confiança {n} de 5¦الثقة {n}/5
+Confiança {n}/5¦الثقة {n}/5
+Combinada de {n} jogos¦مجمّع، المباريات: {n}
+Risco muito alto: acerta menos de 1 vez em {n}¦مخاطرة عالية جدًا: أقل من مرة واحدة من كل {n}
+Abrir · {n}¦افتح · {n}
+VIP: abre tudo por {m}¦VIP: افتح كل شيء مقابل {m}
+{n} prognósticos por abrir agora e os novos de todos os dias, sem gastar moedas. Cancelas quando quiseres.¦توقعات متاحة الآن: {n}، وجديدة كل يوم دون عملات. ألغِ متى شئت.
+acertos em {n} fechados¦صحيحة (المنتهية: {n})
+{n}% de acertos¦{n}% صحيحة
+{n1} de {n2}¦{n1} / {n2}
+Tens {n} moedas¦عملاتك: {n}
+Tens {n} moedas e acesso VIP ativo¦عملاتك: {n} · VIP نشط
+Desbloqueia até {n} prognósticos simples¦يفتح حتى {n} توقعًا مفردًا
+Este prognóstico custa {n} moeda e tens {n2}¦السعر: {n} · عملاتك: {n2}
+Este prognóstico custa {n} moedas e tens {n2}¦السعر: {n} · عملاتك: {n2}
+Recebe moedas grátis com o bónus diário¦احصل على عملات مجانية بالمكافأة اليومية
+Compra um pacote ou recebe moedas grátis¦اشترِ باقة أو احصل على عملات مجانية
+Desbloqueado por {n} moeda¦تم الفتح · {n}
+Desbloqueado por {n} moedas¦تم الفتح · {n}
+Desbloqueio: {t1} vs {t2}¦تم الفتح: {t1} - {t2}
+Comprar {n} moedas¦شراء عملات: {n}
+Compra de {n} moedas¦شراء عملات: {n}
+Pagar {m}¦ادفع {m}
+Vídeo oficial de {y}, no leitor do YouTube¦فيديو رسمي: {y} (YouTube)
+Vídeo oficial de {y}, no YouTube¦فيديو رسمي: {y} (YouTube)
+Ver o resumo de {t1} {n1}, {t2} {n2}¦ملخص: {t1} {n1}، {t2} {n2}
+Prognósticos {l}: hoje e amanhã¦{l}: توقعات اليوم والغد
+Todos os prognósticos {l}¦{l}: كل التوقعات
+Prognóstico: {x}¦التوقع: {x}
+Resultado: {n1}-{n2}¦النتيجة: {n1}-{n2}
+Mais jogos: {l}¦مباريات أخرى: {l}
+Não há prognósticos ativos para {l}. Os novos saem todos os dias às 8h, quando o modelo encontra jogos com vantagem.¦{l}: لا توجد توقعات نشطة. تصدر الجديدة كل صباح عندما يجد النموذج أفضلية.
+{n1} de {n2} prognóstico certo nos últimos jogos fechados¦الصحيحة في آخر المباريات: {n1}/{n2}
+{n1} de {n2} prognósticos certos nos últimos jogos fechados¦الصحيحة في آخر المباريات: {n1}/{n2}
+{t1} x {t2}: resultado e prognóstico¦{t1} - {t2}: النتيجة والتوقع
+{t1} x {t2}: resultado {n1}-{n2} e prognóstico¦{t1} - {t2}: النتيجة {n1}-{n2} والتوقع
+Prognóstico {t1} x {t2} ({d})¦التوقع: {t1} - {t2} ({d})
+Prognóstico {t1} x {t2}¦التوقع: {t1} - {t2}
+Prognósticos {l}¦توقعات: {l}
+{d} (hora de Portugal)¦{d} (توقيت البرتغال)
+{t1} x {t2}: {x} ({n})¦{t1} - {t2}: {x} ({n})
+{t1} x {t2}: {n}%¦{t1} - {t2}: {n}%
+{t1} x {t2}: {x}¦{t1} - {t2}: {x}
+{t} vence (incl. prolongamento)¦فوز {t} (مع الوقت الإضافي)
+{t} não perde¦{t} لا يخسر
+{t} ({n}.º da NHL) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} (المركز {n} في NHL)، على أرضه لكل مباراة: سجل {n1}، استقبل {n2}
+{t} ({n}.º) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} (المركز {n})، على أرضه لكل مباراة: سجل {n1}، استقبل {n2}
+{t} ({n}.º) fora: marca {n1} e sofre {n2}¦{t} (المركز {n})، خارج أرضه: سجل {n1}، استقبل {n2}
+O modelo estima {n1} golos para ~o{t1} e {n2} para ~o{t2}, e dá {n}% de probabilidade a {x}¦الأهداف المتوقعة حسب النموذج: {t1} {n1}، {t2} {n2}. الاحتمال: {x}، {n}%
+O modelo estima {n1} golos para {t1} e {n2} para {t2}, e dá {n}% de probabilidade a {x}¦الأهداف المتوقعة حسب النموذج: {t1} {n1}، {t2} {n2}. الاحتمال: {x}، {n}%
+vitória ~do{t}¦فوز {t}
+~o{t} não perder¦{t} لا يخسر
+mais de {n} golos¦أكثر من {n} هدف
+menos de {n} golos¦أقل من {n} هدف
+Juntos, o modelo dá {n}% de probabilidade de acertar os {n1}¦احتمال صحة الكل ({n1}): {n}%
+Cota total de referência: {n}¦المعامل الإجمالي المرجعي: {n}
+São {n} prognósticos e têm de acertar todos¦عدد التوقعات: {n}، ويجب أن تصح كلها
+É uma aposta de risco muito alto: falha quase sempre e acerta, em média, menos de 1 vez em {n}¦هذا رهان عالي المخاطرة جدًا: يخسر في أغلب الأحيان ويربح في المتوسط أقل من مرة من كل {n}
+{t} elimina ~o{t2} nos penáltis¦بركلات الترجيح: يتأهل {t} ويخرج {t2}
+{t1} e {t2} empatam sem golos¦{t1} - {t2}: تعادل سلبي
+{t1} e {t2} não saem do nulo¦{t1} - {t2}: تعادل سلبي
+{t1} e {t2} empatam {n1}-{n2} num jogo com {n} golos¦{t1} - {t2}: تعادل {n1}-{n2}
+{t1} e {t2} dividem os pontos ({n1}-{n2})¦{t1} - {t2}: تعادل {n1}-{n2}
+{t1} e {t2} empatam {n1}-{n2}¦{t1} - {t2}: تعادل {n1}-{n2}
+{k}: {t1} goleia {t2} por {n1}-{n2}, todos os resultados ~do{y}¦{k}: كل النتائج، فوز كبير {t1} - {t2} {n1}-{n2} ({y})
+{k}: {n} golos em {n2} jogos, os resultados ~do{y}¦{k}: كل النتائج ({y})، الأهداف: {n}، المباريات: {n2}
+{t1} goleia ~o{t2} por {n1}-{n2}¦فوز كبير: {t1} - {t2} {n1}-{n2}
+{t1} goleia {t2} ({n1}-{n2})¦فوز كبير: {t1} - {t2} {n1}-{n2}
+{t1} dá a volta e vence ~o{t2} por {n1}-{n2}¦عودة {t1}: {n1}-{n2} أمام {t2}
+Reviravolta ~do{t1}: {n1}-{n2} frente ~ao{t2}¦عودة {t1}: {n1}-{n2} أمام {t2}
+{t1} vence ~o{t2} e soma a {r} vitória seguida¦{t1} يفوز على {t2}: الفوز {r} على التوالي
+{t1} vence ~o{t2}, que soma a {r} derrota seguida¦{t1} يفوز على {t2} الذي يتلقى الخسارة {r} على التوالي
+Líder {t1} vence ~o{t2} por {n1}-{n2}¦المتصدر {t1} يفوز {n1}-{n2} على {t2}
+{t1} vence em casa ~do{t2} por {n1}-{n2}¦{t1} يفوز {n1}-{n2} على أرض {t2}
+{t1} ganha {n1}-{n2} no terreno ~do{t2}¦{t1} يفوز {n1}-{n2} على أرض {t2}
+~O{t1} venceu ~o{t2} por {n1}-{n2}{q}{s}, na {n}.ª jornada ~do{l}{u}¦{l}، الجولة {n}: {t1} يفوز {n1}-{n2} على {t2}{u}
+~O{t1} goleou ~o{t2} por {n1}-{n2}{q}{s}, na {n}.ª jornada ~do{l}{u}¦{l}، الجولة {n}: {t1} يفوز {n1}-{n2} على {t2}{u}
+~O{t1} venceu ~o{t2} por {n1}-{n2}{q}{s}, na {l}{u}¦{l}: {t1} يفوز {n1}-{n2} على {t2}{u}
+~O{t1} goleou ~o{t2} por {n1}-{n2}{q}{s}, na {l}{u}¦{l}: {t1} يفوز {n1}-{n2} على {t2}{u}
+~O{t1} e ~o{t2} empataram sem golos {s}, na {n}.ª jornada ~do{l}¦{l}، الجولة {n}: {t1} و{t2} يتعادلان دون أهداف
+~O{t1} e ~o{t2} empataram por {n1}-{n2} {s}, na {n}.ª jornada ~do{l}¦{l}، الجولة {n}: {t1} و{t2} يتعادلان {n1}-{n2}
+~O{t1} e ~o{t2} empataram sem golos {s}, na {l}¦{l}: {t1} و{t2} يتعادلان دون أهداف
+~O{t1} e ~o{t2} empataram por {n1}-{n2} {s}, na {l}¦{l}: {t1} و{t2} يتعادلان {n1}-{n2}
+Nos penáltis, ~o{t} foi mais forte e ganhou por {n1}-{n2}¦بركلات الترجيح يفوز {t} {n1}-{n2}
+Os {n} golos apareceram todos na segunda parte¦جاءت كل الأهداف ({n}) بعد الاستراحة
+Os golos marcaram-se todos na primeira parte: o {n1}-{n2} do intervalo já não mudou até ao fim¦كل الأهداف في الشوط الأول: بقيت النتيجة {n1}-{n2}
+O jogo já estava empatado ao intervalo, com {n1}-{n2}, e a segunda parte trouxe mais um golo para cada lado¦كان التعادل قائمًا عند الاستراحة {n1}-{n2}، ثم سجل كل فريق العدد نفسه
+O jogo já estava empatado ao intervalo, com {n1}-{n2}, e a segunda parte trouxe mais {w} golos para cada lado e nova igualdade¦كان التعادل قائمًا عند الاستراحة {n1}-{n2}، ثم سجل كل فريق العدد نفسه
+~O{t1} foi para o intervalo a vencer por {n1}-{n2}, mas ~o{t2} conseguiu recuperar na segunda parte e chegou ao empate¦تقدم {t1} {n1}-{n2} عند الاستراحة، لكن {t2} أدرك التعادل في الشوط الثاني
+~O{t} chegou ao intervalo em vantagem, por {n1}-{n2}¦تقدم {t} {n1}-{n2} عند الاستراحة
+A reviravolta veio depois do descanso, com {n} golo ~do{t}¦جاءت العودة بعد الاستراحة (أهداف {t}: {n})
+A reviravolta veio depois do descanso, com {n} golos ~do{t}¦جاءت العودة بعد الاستراحة (أهداف {t}: {n})
+O único golo do encontro apareceu depois do intervalo e deu os três pontos ~ao{t}¦جاء الهدف الوحيد بعد الاستراحة ومنح الفوز لـ {t}
+O único golo do encontro apareceu depois do intervalo e deu a vitória ~ao{t}¦جاء الهدف الوحيد بعد الاستراحة ومنح الفوز لـ {t}
+Os {n} golos apareceram todos depois do intervalo¦جاءت كل الأهداف ({n}) بعد الاستراحة
+Ficou tudo decidido na primeira parte: ~o{t} já vencia por {n1}-{n2} ao intervalo e o resultado não mudou¦حُسم كل شيء في الشوط الأول: تقدم {t} {n1}-{n2} ولم تتغير النتيجة
+Ao intervalo havia empate, {n1}-{n2}¦كان التعادل {n1}-{n2} عند الاستراحة
+Na segunda parte ~o{t} marcou o golo que fez a diferença, contra {n} golo ~do{t2}¦في الشوط الثاني سجل {t} هدف الفوز
+Na segunda parte ~o{t} marcou o golo que fez a diferença¦في الشوط الثاني سجل {t} هدف الفوز
+Na segunda parte ~o{t} marcou {n1} golos que fizeram a diferença, contra {n} golo ~do{t2}¦حسم {t} المباراة في الشوط الثاني (الأهداف: {n1})
+Na segunda parte ~o{t} marcou {n1} golos que fizeram a diferença, contra {n} golos ~do{t2}¦حسم {t} المباراة في الشوط الثاني (الأهداف: {n1})
+Na segunda parte ~o{t} marcou {n1} golos que fizeram a diferença¦حسم {t} المباراة في الشوط الثاني (الأهداف: {n1})
+~O{t} já vencia por {n1}-{n2} ao intervalo e segurou a vantagem, apesar de ~o{t2} ainda ter marcado na segunda parte¦تقدم {t} {n1}-{n2} عند الاستراحة وحافظ على تقدمه رغم تسجيل {t2}
+~O{t} já vencia por {n1}-{n2} ao intervalo e aumentou a vantagem na segunda parte¦تقدم {t} {n1}-{n2} عند الاستراحة ثم وسّع الفارق
+~O{t} já vencia por {n1}-{n2} ao intervalo, e a segunda parte trouxe mais {n} golos¦تقدم {t} {n1}-{n2} عند الاستراحة، ثم جاءت أهداف أخرى: {n}
+~O{t} lidera a classificação com {n} pontos em {n1} jogos, mais {n2} do que ~o{t2}¦المتصدر: {t}، النقاط: {n}، المباريات: {n1}، الفارق عن {t2}: {n2}
+~O{t} lidera a classificação com {n} pontos em {n1} jogos, os mesmos pontos ~do{t2}¦المتصدر: {t}، النقاط: {n}، المباريات: {n1}، بالتساوي مع {t2}
+~O{t} está no {n}.º lugar, com {n1} pontos em {n2} jogos, a {n3} do líder, ~o{t2}¦{t}: المركز {n}، النقاط: {n1}، المباريات: {n2}، الفارق عن المتصدر {t2}: {n3}
+~O{t} está no {n}.º lugar, com {n1} pontos em {n2} jogos¦{t}: المركز {n}، النقاط: {n1}، المباريات: {n2}
+~O{t} está no {n}.º lugar, com 1 ponto em {n2} jogos¦{t}: المركز {n}، النقاط: 1، المباريات: {n2}
+Soma {w} vitórias seguidas na {l}¦انتصارات متتالية ({l}): {w}
+~O{t} soma {w} vitórias seguidas na {l}¦{t}، انتصارات متتالية ({l}): {w}
+Não perde há {w} jogos na {l}¦مباريات دون هزيمة ({l}): {w}
+~O{t} não perde há {w} jogos na {l}¦{t}، مباريات دون هزيمة ({l}): {w}
+Perdeu os últimos {w} jogos na {l}¦هزائم متتالية ({l}): {w}
+~O{t} perdeu os últimos {w} jogos na {l}¦{t}، هزائم متتالية ({l}): {w}
+Não ganha há {w} jogos na {l}¦مباريات دون فوز ({l}): {w}
+~O{t} não ganha há {w} jogos na {l}¦{t}، مباريات دون فوز ({l}): {w}
+Nos últimos cinco jogos da prova tem {c}¦آخر خمس مباريات في المسابقة: {c}
+Nos últimos cinco jogos da prova, ~o{t} tem {c}¦{t}، آخر خمس مباريات في المسابقة: {c}
+~O{t} tem {c}¦{t}: {c}
+No campeonato já marcou 1 golo e sofreu {n2}¦أهداف الموسم: سجل 1، استقبل {n2}
+No campeonato já marcou {n1} golos e sofreu {n2}¦أهداف الموسم: سجل {n1}، استقبل {n2}
+Na competição já marcou 1 golo e sofreu {n2}¦أهداف الموسم: سجل 1، استقبل {n2}
+Na competição já marcou {n1} golos e sofreu {n2}¦أهداف الموسم: سجل {n1}، استقبل {n2}
+No próximo jogo ~do{l}, {p}¦المباريات التالية ({l}): {p}
+~o{t1} joga em casa ~do{t2} ({d})¦{t2} - {t1} ({d})
+~o{t1} recebe ~o{t2} ({d})¦{t1} - {t2} ({d})
+{l}: {t1} x {t2} em destaque nos {n} jogos de hoje¦{l}: {t1} - {t2} أبرز مباريات اليوم (العدد: {n})
+Há {n} jogos ~do{l} {s}¦{l}، مباريات {s}: {n}
+O primeiro começa às {h}, hora de Portugal¦المباراة الأولى: {h} (توقيت البرتغال)
+O jogo com as equipas mais bem classificadas é {t1} x {t2}, às {h}¦مواجهة الفريقين الأعلى ترتيبًا: {t1} - {t2}، {h}
+{n} jogadores dividem a liderança dos marcadores ~do{l}¦{l}: يتقاسم صدارة الهدافين {n} لاعبين
+{y} e {y2} dividem a liderança dos marcadores ~do{l}¦{l}: {y} و{y2} يتقاسمان صدارة الهدافين
+{y} lidera os marcadores ~do{l} com {n} golos¦{l}: {y} يتصدر الهدافين (الأهداف: {n})
+Há {n} jogadores com {n1} golos no topo da lista de marcadores ~do{l}¦{l}: في الصدارة {n} لاعبين، الأهداف: {n1}
+{y}, ~do{t}, tem {n} golos na {l}, mais {n1} do que {y2}¦{y} ({t}): الأهداف {n}، الفارق عن {y2}: {n1} ({l})
+~O{t} é a equipa com mais jogadores entre os dez melhores: tem {w}¦أكثر الفرق لاعبين بين العشرة الأوائل: {t} ({w})
+{y} é quem mais marcou de penálti neste grupo, com 1 golo dessa forma¦الأكثر تسجيلًا من ركلات الجزاء: {y} (1)
+{y} é quem mais marcou de penálti neste grupo, com {n} golos dessa forma¦الأكثر تسجيلًا من ركلات الجزاء: {y} ({n})
+Jogaram-se {n} jogos na prova {i} a {d}, com {n1} golo no total¦{i}، {d}. المباريات: {n}، الأهداف: {n1}
+Jogaram-se {n} jogos na prova {i} a {d}, com {n1} golos no total¦{i}، {d}. المباريات: {n}، الأهداف: {n1}
+As equipas da casa somaram {c1}, as de fora {c2}, e houve {c3}¦المضيفون: {c1}؛ الضيوف: {c2}؛ {c3}
+A maior diferença foi no {t1} x {t2}, que acabou {n1}-{n2}¦أكبر فارق: {t1} - {t2} {n1}-{n2}
+{t1} vence ~o{t2} por {n1}-{n2}¦{t1} يفوز {n1}-{n2} على {t2}
+{t1} bate ~o{t2} por {n1}-{n2}¦{t1} يفوز {n1}-{n2} على {t2}
+{t} vence¦فوز {t}
+{t1} x {t2}¦{t1} - {t2}
+{t1} vs {t2}¦{t1} - {t2}
+{t1} {n1} - {n2} {t2}¦{t1} {n1} - {n2} {t2}
+{t1} - {t2}¦{t1} - {t2}`;
+var NOMES=`Atlético de Madrid¦Atlético Madrid
+Barcelona¦Barcelona
+Sevilha¦Sevilla
+Valência¦Valencia
+Friburgo¦Freiburg
+Augsburgo¦Augsburg
+Estugarda¦Stuttgart
+Union Berlim¦Union Berlin
+Hamburgo¦Hamburg
+Inter de Milão¦Inter Milan
+Nápoles¦Napoli
+Bolonha¦Bologna
+Génova¦Genoa
+Veneza¦Venezia
+Marselha¦Marseille
+Mónaco¦Monaco
+Estrasburgo¦Strasbourg
+Serie A italiana¦الدوري الإيطالي
+Liga dos Campeões¦دوري أبطال أوروبا
+Bayern Munique¦بايرن ميونخ
+Colónia¦كولن
+Internacional¦دولي
+Inglaterra¦إنجلترا
+Escócia¦اسكتلندا
+País de Gales¦ويلز
+Irlanda do Norte¦أيرلندا الشمالية
+Turquia¦تركيا
+Mianmar (Birmânia)¦ميانمار
+Côte d’Ivoire (Costa do Marfim)¦ساحل العاج
+Congo-Brazzaville¦الكونغو
+Congo-Kinshasa¦الكونغو الديمقراطية`;
+var parte=function(l){return l.map(function(x){return x.split(' ')})};
+var MESES=parte(['janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro','enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre','janvier février mars avril mai juin juillet août septembre octobre novembre décembre','January February March April May June July August September October November December']);
+var DIAS=parte(['domingo segunda-feira terça-feira quarta-feira quinta-feira sexta-feira sábado','domingo lunes martes miércoles jueves viernes sábado','dimanche lundi mardi mercredi jeudi vendredi samedi','Sunday Monday Tuesday Wednesday Thursday Friday Saturday']);
+var CURTOS='Domingo Segunda Terça Quarta Quinta Sexta Sábado'.split(' ');
+var NUM=parte(['dois três quatro cinco seis sete oito nove dez','dos tres cuatro cinco seis siete ocho nueve diez','deux trois quatre cinq six sept huit neuf dix','two three four five six seven eight nine ten']);
+var ORD=parte(['primeira segunda terceira quarta quinta sexta sétima oitava nona décima','primera segunda tercera cuarta quinta sexta séptima octava novena décima','première deuxième troisième quatrième cinquième sixième septième huitième neuvième dixième','first second third fourth fifth sixth seventh eighth ninth tenth']);
+var LOC=window.LOCAL||G,dsem=function(i){return new Intl.DateTimeFormat(LOC,{weekday:'long',timeZone:'UTC'}).format(new Date(Date.UTC(2023,0,1+i)))};
+var E=X?', ':{es:' y ',fr:' et ',en:' and '}[G];
+var lim=function(s){return s.replace(/\s+/g,' ').trim()},FX=new Map(),NM=new Map();
+FIXOS.trim().split('\n').forEach(function(l){var c=l.split('¦');FX.set(lim(c[0]),c[I])});
+NOMES.trim().split('\n').forEach(function(l){var c=l.split('¦');NM.set(c[0],c[I])});
+// Países: a lista de nomes vem do próprio navegador.
+var PAIS=new Map();try{var A=new Intl.DisplayNames(['pt-PT'],{type:'region'}),B=new Intl.DisplayNames([LOC],{type:'region'});
+ for(var a=65;a<91;a++)for(var b=65;b<91;b++){var cod=String.fromCharCode(a,b),np=A.of(cod);if(np&&np!==cod&&!PAIS.has(np))PAIS.set(np,B.of(cod))}}catch(e){}
+var M='\u0002';
+var ordEn=function(n){n=+n;return n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th')};
+var nome=function(s){return NM.get(s)||s},pais=function(s){return NM.get(s)||PAIS.get(s)||null};
+var data=function(s){
+ var m=/^(?:([a-zç\u00c0-\u017f-]+), )?(\d{1,2}) de ([a-zç]+)(?: de (\d{4}))?(?:(?:,| às) (\d\d:\d\d))?$/.exec(s),d,i;
+ if(m&&(i=MESES[0].indexOf(m[3]))>=0){d=m[1]?DIAS[0].indexOf(m[1]):-1;if(m[1]&&d<0)return null;
+  if(X){var o={day:'numeric',month:'long',timeZone:'UTC'};if(m[4])o.year='numeric';return (d<0?'':dsem(d)+', ')+new Intl.DateTimeFormat(LOC+'-u-nu-latn',o).format(new Date(Date.UTC(m[4]||2024,i,+m[2])))+(m[5]?', '+m[5]:'')}
+  var x=MESES[I][i],w=d<0?'':DIAS[I][d],f=m[5]?', '+m[5]:'';
+  return G==='es'?(w&&w+', ')+m[2]+' de '+x+(m[4]?' de '+m[4]:'')+f:(w&&w+' ')+(G==='fr'&&m[2]==='1'?'1er':m[2])+' '+x+(m[4]?' '+m[4]:'')+f}
+ d=DIAS[0].indexOf(s);if(d>=0)return X?dsem(d):DIAS[I][d];d=CURTOS.indexOf(s);if(X&&d>=0)return dsem(d);return d>=0?DIAS[I][d][0].toUpperCase()+DIAS[I][d].slice(1):null};
+var TIPOS={
+ n:['\\d+(?:[.,]\\d+)?',function(s){return /en|zh|ar/.test(G)?s.replace(',','.'):s}],
+ h:['\\d\\d:\\d\\d',function(s){return s}],m:['.+?',function(s){return tr(s)}],
+ t:['[^]+?',function(s){return M+nome(s)}],y:['[^]+?',function(s){return s}],
+ l:['[^]+?',function(s,o){var r=nome(s);return G==='en'&&!o&&/^(Premier League|Bundesliga|Eredivisie|Champions League|Championship|Italian Serie A)$/.test(r)?'the '+r:r}],
+ d:['[^]+?',data],k:['[^]+?',pais],x:['[^]+',function(s){var r=tr(s);return r===s?null:r}],
+ i:['[^]+ \\([^]+\\)',function(s){return tr(s)}],
+ s:['(?:neste|nesta) [a-z\u00c0-\u017f-]+',function(s){var d=DIAS[0].indexOf(s.split(' ')[1]);return d<0?null:X?'('+dsem(d)+')':{es:'este ',fr:'ce ',en:'on '}[G]+DIAS[I][d]}],
+ w:['[a-z\u00c0-\u017f]+|\\d+',function(s){if(/^\d/.test(s))return s;if(X)return s==='um'?'1':NUM[0].indexOf(s==='duas'?'dois':s)<0?null:NUM[0].indexOf(s==='duas'?'dois':s)+2+'';if(s==='um')return{es:'uno',fr:'un',en:'one'}[G];var i=NUM[0].indexOf(s==='duas'?'dois':s);return i<0?null:NUM[I][i]}],
+ r:['[a-z\u00c0-\u017f]+|\\d+\\.ª',function(s){var i=ORD[0].indexOf(s),n=parseInt(s,10);if(X)return i>=0||n?X.r.replace('#',i>=0?i+1:n):null;return i>=0?ORD[I][i]:n?G==='es'?n+'.ª':G==='fr'?n+'e':ordEn(n):null}],
+ c:['\\d+ (?:vit|emp|der)[^.]*?',function(s){if(X)return s.split(/, | e /).map(function(w){var q=w.split(' ');return X.c['ved'.indexOf(q[1][0])]+' '+q[0]}).join(', ');var p={'vitória':['victoria','victoire','win'],'vitórias':['victorias','victoires','wins'],'empate':['empate','nul','draw'],'empates':['empates','nuls','draws'],'derrota':['derrota','défaite','defeat'],'derrotas':['derrotas','défaites','defeats']};
+  return s.replace(/[a-zó]{3,}/g,function(w){return p[w]?p[w][I-1]:w}).replace(/ e /g,E)}],
+ p:['[^]+',function(s){var l=s.split(') e ').map(function(x,i,a){if(i<a.length-1)x+=')';var r=tr(x);return r===x?null:r});return l.indexOf(null)>=0?null:l.join(E)}],
+ q:[', fora de casa, | ',function(s){return s===' '||X?' ':{es:', fuera de casa, ',fr:" à l'extérieur ",en:' away '}[G]}],
+ u:['(?:, depois do prolongamento)?',function(s){return s?X?X.u:{es:', tras la prórroga',fr:', après prolongation',en:', after extra time'}[G]:''}]};
+var ART={o:'(?:os|as|o|a) ',O:'(?:Os|As|O|A) ','do':'(?:dos|das|do|da) ',ao:'(?:aos|às|ao|à) '};
+var MD=MODELOS.trim().split('\n').map(function(l){var c=l.split('¦'),v=[];
+ var r=c[0].replace(/[.*+?^$()|[\]\\]/g,'\\$&').replace(/~(do|ao|o|O)/g,function(_,x){return ART[x]}).replace(/\{(\w)(\d?)\}/g,function(_,t,n){v.push(t+n);return '('+TIPOS[t][0]+')'});
+ return{r:new RegExp('^'+r+'$'),v:v,o:c[I]}});
+var acerta=function(s){
+ if(G==='fr')s=s.replace(/\b([Dd])e \u0002(?=[AEIOUÉ])/g,"$1'").replace(/\b([Qq])ue \u0002(?=[AEIOUÉ])/g,"$1u'").replace(/\bde \u0002Le /g,'du ').replace(/\bà \u0002Le /g,'au ').replace(/\bde (?=Eredivisie)/g,"d'")
+  .replace(/(^|\D)1e journée/g,function(_,x){return x+'1re journée'}).replace(/(^|\D)1e(?![\wé])/g,function(_,x){return x+'1er'});
+ if(G==='es')s=s.replace(/ y \u0002(?=I|Hi)/g,' e ');
+ return s.replace(/\bla (?=LaLiga)/g,'').replace(/\u0002/g,'')};
+// Onde acaba cada frase. Os pontos das abreviaturas e dos números das equipas (Acad. Viseu, 1. FC Köln) não contam.
+var frases=function(s){return s.replace(/([.!?…]) (?=[A-ZÀ-Ý])/g,function(m,x,i,t){var a=t.slice(0,i);return /(?:^|\s)(?:Acad|St|Sta|Sto|Dep|Atl|Utd|Dr|Jr)$/.test(a)||/(?:^|\s)\d{1,2}$/.test(a)&&/^(FC|SC|SV|FSV|Frauen|Bundesliga|Liga|Division|Lig)\b/.test(t.slice(i+2))?m:x+'\u0001'}).split('\u0001')};
+var modelo=function(s){for(var i=0;i<MD.length;i++){var q=MD[i],m=q.r.exec(s);if(!m)continue;var val={},ok=true;
+  for(var j=0;j<q.v.length&&ok;j++){if('tlyix'.indexOf(q.v[j][0])>=0&&frases(m[j+1]).length>1){ok=false;break}var z=TIPOS[q.v[j][0]][1](m[j+1]);val[q.v[j]]=[m[j+1],z];if(z==null)ok=false}
+  if(ok)return q.o.replace(/\{(\w\d?)(?::(\w))?\}/g,function(_,k,o){var x=val[k];return o==='o'?ordEn(x[0]):o==='s'?TIPOS.l[1](x[0],1):x[1]})}
+ return null};
+var um=function(s){var r=FX.get(s);if(r!=null)return r;if((r=NM.get(s)||PAIS.get(s)||data(s)))return r;
+ var m=/^(\S+ )?(.+) \((.+)\)$/u.exec(s);if(m&&(r=pais(m[3])))return (m[1]||'')+nome(m[2])+' ('+r+')';
+ // Emblema do desporto antes do nome da liga.
+ if((m=/^([⚽🏀🏒🎾]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
+ return modelo(s)};
+var guarda=new Map();
+var tr=function(s){if(!/[A-Za-z\u00c0-\u017f]/.test(s))return s;var k=lim(s),r=guarda.get(k);if(r!=null)return r;
+ r=FX.get(k);
+ if(r==null&&/ \| TipsPro$/.test(k))r=tr(k.slice(0,-10))+' | TipsPro';
+ // Combinada: um prognóstico por jogo.
+ if(r==null&&/ x .*: .* \+ .* x .*: /.test(k)&&frases(k).length<2)r=k.split(' + ').map(tr).join(' + ');
+ if(r==null&&/\.$/.test(k)){r=um(k.slice(0,-1));if(r!=null)r+=X&&X.p||'.'}
+ if(r==null)r=um(k);
+ if(r==null&&/^› /.test(k))r='› '+tr(k.slice(2));
+ if(r==null&&k.indexOf('·')>=0)r=k.split(/(\s*·\s*)/).map(function(x,i){return i%2||!x?x:tr(x)}).join('');
+ if(r==null){var f=frases(k);
+  if(f.length>1){var o=[],i=0,j;while(i<f.length){for(j=f.length;j>i+1&&!FX.has(f.slice(i,j).join(' '));)j--;o.push(tr(f.slice(i,j).join(' ')));i=j}r=o.join(' ')}}
+ if(r==null&&k.indexOf('; ')>=0)r=k.split('; ').map(tr).join(G==='fr'?' ; ':'; ');
+ r=r==null?k:acerta(r);if(r===k&&window.FALTA)window.FALTA.add(k);
+ if(guarda.size>6000)guarda.clear();guarda.set(k,r);return r};
+window.T=tr;
+// Traduz tudo o que aparece na página, antes de ser mostrado.
+var feito=new WeakMap(),AT=['placeholder','aria-label','title','alt'];
+var texto=function(n){var s=n.data;if(feito.get(n)===s||!/\S/.test(s))return;var p=n.parentNode;
+ if(p&&(/^(SCRIPT|STYLE|OPTION|TEXTAREA)$/i.test(p.nodeName)||p.closest&&p.closest('[translate=no]')))return;
+ var r=tr(s);if(r!==lim(s)){r=/^\s*/.exec(s)[0]+r+/\s*$/.exec(s)[0];feito.set(n,r);n.data=r}else feito.set(n,s)};
+var anda=function(n){if(n.nodeType===3)return texto(n);if(n.nodeType!==1)return;
+ for(var e=document.createTreeWalker(n,5),x=n;x;x=e.nextNode()){if(x.nodeType===3)texto(x);else for(var i=0;i<4;i++)if(x.hasAttribute(AT[i])){var v=x.getAttribute(AT[i]),r=v&&tr(v);if(r&&r!==lim(v))x.setAttribute(AT[i],r)}}};
+new MutationObserver(function(l){l.forEach(function(m){if(m.type==='characterData')texto(m.target);else m.addedNodes.forEach(anda)})}).observe(document.documentElement,{childList:true,characterData:true,subtree:true});
+anda(document.documentElement);
+})();

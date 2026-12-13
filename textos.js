@@ -2,8 +2,9 @@
 // Marcas: {n} número, {h} hora, {t} equipa, {l} liga, {d} data, {s} "neste sábado", {w} número por extenso, {r} ordinal,
 // {c} vitórias/empates/derrotas, {k} país, {p} próximos jogos, {x} texto que também se traduz, {y} texto que fica igual.
 // ~o ~O ~do ~ao apanham o artigo no masculino e no feminino.
+// As outras línguas (alemão, italiano, chinês…) são geradas a partir deste ficheiro: node linguas/gera.js
 (function(){
-var G=window.LANG,I={es:1,fr:2,en:3}[G];if(!I)return;
+var X=null,G=window.LANG,I={es:1,fr:2,en:3}[G];if(!I)return;
 var FIXOS=`
 Prognósticos¦Pronósticos¦Pronostics¦Tips
 Notícias¦Noticias¦Actualités¦News
@@ -531,12 +532,13 @@ var DIAS=parte(['domingo segunda-feira terça-feira quarta-feira quinta-feira se
 var CURTOS='Domingo Segunda Terça Quarta Quinta Sexta Sábado'.split(' ');
 var NUM=parte(['dois três quatro cinco seis sete oito nove dez','dos tres cuatro cinco seis siete ocho nueve diez','deux trois quatre cinq six sept huit neuf dix','two three four five six seven eight nine ten']);
 var ORD=parte(['primeira segunda terceira quarta quinta sexta sétima oitava nona décima','primera segunda tercera cuarta quinta sexta séptima octava novena décima','première deuxième troisième quatrième cinquième sixième septième huitième neuvième dixième','first second third fourth fifth sixth seventh eighth ninth tenth']);
-var E={es:' y ',fr:' et ',en:' and '}[G];
+var LOC=window.LOCAL||G,dsem=function(i){return new Intl.DateTimeFormat(LOC,{weekday:'long',timeZone:'UTC'}).format(new Date(Date.UTC(2023,0,1+i)))};
+var E=X?', ':{es:' y ',fr:' et ',en:' and '}[G];
 var lim=function(s){return s.replace(/\s+/g,' ').trim()},FX=new Map(),NM=new Map();
 FIXOS.trim().split('\n').forEach(function(l){var c=l.split('¦');FX.set(lim(c[0]),c[I])});
 NOMES.trim().split('\n').forEach(function(l){var c=l.split('¦');NM.set(c[0],c[I])});
 // Países: a lista de nomes vem do próprio navegador.
-var PAIS=new Map();try{var A=new Intl.DisplayNames(['pt-PT'],{type:'region'}),B=new Intl.DisplayNames([G],{type:'region'});
+var PAIS=new Map();try{var A=new Intl.DisplayNames(['pt-PT'],{type:'region'}),B=new Intl.DisplayNames([LOC],{type:'region'});
  for(var a=65;a<91;a++)for(var b=65;b<91;b++){var cod=String.fromCharCode(a,b),np=A.of(cod);if(np&&np!==cod&&!PAIS.has(np))PAIS.set(np,B.of(cod))}}catch(e){}
 var M='\u0002';
 var ordEn=function(n){n=+n;return n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th')};
@@ -544,24 +546,25 @@ var nome=function(s){return NM.get(s)||s},pais=function(s){return NM.get(s)||PAI
 var data=function(s){
  var m=/^(?:([a-zç\u00c0-\u017f-]+), )?(\d{1,2}) de ([a-zç]+)(?: de (\d{4}))?(?:(?:,| às) (\d\d:\d\d))?$/.exec(s),d,i;
  if(m&&(i=MESES[0].indexOf(m[3]))>=0){d=m[1]?DIAS[0].indexOf(m[1]):-1;if(m[1]&&d<0)return null;
+  if(X){var o={day:'numeric',month:'long',timeZone:'UTC'};if(m[4])o.year='numeric';return (d<0?'':dsem(d)+', ')+new Intl.DateTimeFormat(LOC+'-u-nu-latn',o).format(new Date(Date.UTC(m[4]||2024,i,+m[2])))+(m[5]?', '+m[5]:'')}
   var x=MESES[I][i],w=d<0?'':DIAS[I][d],f=m[5]?', '+m[5]:'';
   return G==='es'?(w&&w+', ')+m[2]+' de '+x+(m[4]?' de '+m[4]:'')+f:(w&&w+' ')+(G==='fr'&&m[2]==='1'?'1er':m[2])+' '+x+(m[4]?' '+m[4]:'')+f}
- d=DIAS[0].indexOf(s);if(d>=0)return DIAS[I][d];d=CURTOS.indexOf(s);return d>=0?DIAS[I][d][0].toUpperCase()+DIAS[I][d].slice(1):null};
+ d=DIAS[0].indexOf(s);if(d>=0)return X?dsem(d):DIAS[I][d];d=CURTOS.indexOf(s);if(X&&d>=0)return dsem(d);return d>=0?DIAS[I][d][0].toUpperCase()+DIAS[I][d].slice(1):null};
 var TIPOS={
- n:['\\d+(?:[.,]\\d+)?',function(s){return G==='en'?s.replace(',','.'):s}],
+ n:['\\d+(?:[.,]\\d+)?',function(s){return /en|zh|ar/.test(G)?s.replace(',','.'):s}],
  h:['\\d\\d:\\d\\d',function(s){return s}],m:['.+?',function(s){return tr(s)}],
  t:['[^]+?',function(s){return M+nome(s)}],y:['[^]+?',function(s){return s}],
  l:['[^]+?',function(s,o){var r=nome(s);return G==='en'&&!o&&/^(Premier League|Bundesliga|Eredivisie|Champions League|Championship|Italian Serie A)$/.test(r)?'the '+r:r}],
  d:['[^]+?',data],k:['[^]+?',pais],x:['[^]+',function(s){var r=tr(s);return r===s?null:r}],
  i:['[^]+ \\([^]+\\)',function(s){return tr(s)}],
- s:['(?:neste|nesta) [a-z\u00c0-\u017f-]+',function(s){var d=DIAS[0].indexOf(s.split(' ')[1]);return d<0?null:{es:'este ',fr:'ce ',en:'on '}[G]+DIAS[I][d]}],
- w:['[a-z\u00c0-\u017f]+|\\d+',function(s){if(/^\d/.test(s))return s;if(s==='um')return{es:'uno',fr:'un',en:'one'}[G];var i=NUM[0].indexOf(s==='duas'?'dois':s);return i<0?null:NUM[I][i]}],
- r:['[a-z\u00c0-\u017f]+|\\d+\\.ª',function(s){var i=ORD[0].indexOf(s),n=parseInt(s,10);return i>=0?ORD[I][i]:n?G==='es'?n+'.ª':G==='fr'?n+'e':ordEn(n):null}],
- c:['\\d+ (?:vit|emp|der)[^.]*?',function(s){var p={'vitória':['victoria','victoire','win'],'vitórias':['victorias','victoires','wins'],'empate':['empate','nul','draw'],'empates':['empates','nuls','draws'],'derrota':['derrota','défaite','defeat'],'derrotas':['derrotas','défaites','defeats']};
+ s:['(?:neste|nesta) [a-z\u00c0-\u017f-]+',function(s){var d=DIAS[0].indexOf(s.split(' ')[1]);return d<0?null:X?'('+dsem(d)+')':{es:'este ',fr:'ce ',en:'on '}[G]+DIAS[I][d]}],
+ w:['[a-z\u00c0-\u017f]+|\\d+',function(s){if(/^\d/.test(s))return s;if(X)return s==='um'?'1':NUM[0].indexOf(s==='duas'?'dois':s)<0?null:NUM[0].indexOf(s==='duas'?'dois':s)+2+'';if(s==='um')return{es:'uno',fr:'un',en:'one'}[G];var i=NUM[0].indexOf(s==='duas'?'dois':s);return i<0?null:NUM[I][i]}],
+ r:['[a-z\u00c0-\u017f]+|\\d+\\.ª',function(s){var i=ORD[0].indexOf(s),n=parseInt(s,10);if(X)return i>=0||n?X.r.replace('#',i>=0?i+1:n):null;return i>=0?ORD[I][i]:n?G==='es'?n+'.ª':G==='fr'?n+'e':ordEn(n):null}],
+ c:['\\d+ (?:vit|emp|der)[^.]*?',function(s){if(X)return s.split(/, | e /).map(function(w){var q=w.split(' ');return X.c['ved'.indexOf(q[1][0])]+' '+q[0]}).join(', ');var p={'vitória':['victoria','victoire','win'],'vitórias':['victorias','victoires','wins'],'empate':['empate','nul','draw'],'empates':['empates','nuls','draws'],'derrota':['derrota','défaite','defeat'],'derrotas':['derrotas','défaites','defeats']};
   return s.replace(/[a-zó]{3,}/g,function(w){return p[w]?p[w][I-1]:w}).replace(/ e /g,E)}],
  p:['[^]+',function(s){var l=s.split(') e ').map(function(x,i,a){if(i<a.length-1)x+=')';var r=tr(x);return r===x?null:r});return l.indexOf(null)>=0?null:l.join(E)}],
- q:[', fora de casa, | ',function(s){return s===' '?s:{es:', fuera de casa, ',fr:" à l'extérieur ",en:' away '}[G]}],
- u:['(?:, depois do prolongamento)?',function(s){return s?{es:', tras la prórroga',fr:', après prolongation',en:', after extra time'}[G]:''}]};
+ q:[', fora de casa, | ',function(s){return s===' '||X?' ':{es:', fuera de casa, ',fr:" à l'extérieur ",en:' away '}[G]}],
+ u:['(?:, depois do prolongamento)?',function(s){return s?X?X.u:{es:', tras la prórroga',fr:', après prolongation',en:', after extra time'}[G]:''}]};
 var ART={o:'(?:os|as|o|a) ',O:'(?:Os|As|O|A) ','do':'(?:dos|das|do|da) ',ao:'(?:aos|às|ao|à) '};
 var MD=MODELOS.trim().split('\n').map(function(l){var c=l.split('¦'),v=[];
  var r=c[0].replace(/[.*+?^$()|[\]\\]/g,'\\$&').replace(/~(do|ao|o|O)/g,function(_,x){return ART[x]}).replace(/\{(\w)(\d?)\}/g,function(_,t,n){v.push(t+n);return '('+TIPOS[t][0]+')'});
@@ -588,7 +591,7 @@ var tr=function(s){if(!/[A-Za-z\u00c0-\u017f]/.test(s))return s;var k=lim(s),r=g
  if(r==null&&/ \| TipsPro$/.test(k))r=tr(k.slice(0,-10))+' | TipsPro';
  // Combinada: um prognóstico por jogo.
  if(r==null&&/ x .*: .* \+ .* x .*: /.test(k)&&frases(k).length<2)r=k.split(' + ').map(tr).join(' + ');
- if(r==null&&/\.$/.test(k)){r=um(k.slice(0,-1));if(r!=null)r+='.'}
+ if(r==null&&/\.$/.test(k)){r=um(k.slice(0,-1));if(r!=null)r+=X&&X.p||'.'}
  if(r==null)r=um(k);
  if(r==null&&/^› /.test(k))r='› '+tr(k.slice(2));
  if(r==null&&k.indexOf('·')>=0)r=k.split(/(\s*·\s*)/).map(function(x,i){return i%2||!x?x:tr(x)}).join('');

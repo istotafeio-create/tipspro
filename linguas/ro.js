@@ -1,0 +1,605 @@
+// Gerado por linguas/gera.js: não editar à mão.
+(function(){
+var G="ro",I=1,X={"r":"a #-a","c":["victorii","egaluri","înfrângeri"],"u":" (după prelungiri)"};window.LOCAL="ro";
+var FIXOS=`Prognósticos¦Ponturi
+Notícias¦Știri
+Histórico¦Istoric
+Moedas¦Monede
+moedas¦monede
++ Moedas¦+ Monede
+Entrar¦Intră
+Juntar-me¦Intră
+Sair¦Ieși
+App TipsPro grátis¦Aplicația TipsPro gratuită
+App grátis¦Aplicație gratuită
+Descarregar a app¦Descarcă aplicația
+TipsPro, início¦TipsPro, acasă
+Secções¦Secțiuni
+Caminho¦Cale
+Prognósticos de Futebol e Hóquei¦Ponturi fotbal și hochei
+Prognósticos de futebol para hoje e amanhã¦Ponturi de fotbal pentru azi și mâine
+Sobre o TipsPro¦Despre TipsPro
+O TipsPro publica todos os dias às 8h prognósticos de futebol e hóquei no gelo para os jogos de hoje e de amanhã: Liga Portugal, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Championship, Liga dos Campeões e NHL. Cada prognóstico mostra a análise, a probabilidade e a confiança, e todos os resultados ficam no histórico público de acertos. Começa com 5 moedas grátis.¦TipsPro publică în fiecare dimineață ponturi de fotbal și hochei pentru meciurile de azi și de mâine. Fiecare pont arată analiza, probabilitatea și încrederea, iar toate rezultatele rămân în istoricul public. Începi cu 5 monede gratuite.
+Prognósticos por liga¦Ponturi pe ligi
+18+ | Joga com responsabilidade.¦18+ | Joacă responsabil.
+Os prognósticos do TipsPro são opiniões baseadas em estatística e análise e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Se o jogo deixou de ser diversão, procura ajuda (em França: Joueurs Info Service, 09 74 75 13 13; em Portugal: SICAD, linha 1414).¦Ponturile TipsPro sunt opinii bazate pe statistică și nu garantează rezultate. TipsPro nu acceptă pariuri și nu are legătură cu case de pariuri. Dacă jocul nu mai e distracție, cere ajutor în țara ta.
+Os prognósticos são opiniões baseadas em estatística e não garantem resultados. O TipsPro não aceita apostas nem tem ligação a casas de apostas. Ajuda: em França, Joueurs Info Service, 09 74 75 13 13; em Portugal, SICAD, linha 1414.¦Ponturile sunt opinii bazate pe statistică și nu garantează rezultate. TipsPro nu acceptă pariuri și nu are legătură cu case de pariuri.
+Segue-nos:¦Urmărește-ne:
+As moedas ficam guardadas na tua conta e não têm valor monetário.¦Monedele rămân în contul tău și nu au valoare monetară.
+Privacidade¦Confidențialitate
+Apagar a conta¦Șterge contul
+Tens 18 anos ou mais?¦Ai 18 ani sau mai mult?
+O TipsPro é só para maiores de idade. Os prognósticos são opiniões e não garantem resultados.¦TipsPro este doar pentru majori. Ponturile sunt opinii și nu garantează rezultate.
+Sim, tenho 18+¦Da, am 18+
+Não¦Nu
+Até breve¦Pe curând
+O TipsPro é só para maiores de 18 anos.¦TipsPro este doar pentru persoane peste 18 ani.
+Futebol¦Fotbal
+⚽ Futebol¦⚽ Fotbal
+Basquetebol¦Baschet
+🏀 Basquetebol¦🏀 Baschet
+Hóquei no gelo¦Hochei pe gheață
+🏒 Hóquei no gelo¦🏒 Hochei
+Ténis¦Tenis
+🎾 Ténis¦🎾 Tenis
+Simples¦Simplu
+Combinada¦Combinat
+Tip do dia¦Pontul zilei
+Mais escolhido¦Cel mai ales
++20% bónus¦+20% bonus
+VIP: tudo desbloqueado¦VIP: totul deblocat
+9,99 €/mês¦9,99 €/lună
+Não foi possível carregar os prognósticos¦Ponturile nu au putut fi încărcate
+Cotas médias¦Cote medii
+Cota total¦Cotă totală
+Confiança¦Încredere
+Prognóstico¦Pont
+Prognóstico bloqueado¦Pont blocat
+Equipa vence e golos¦Câștigătoare și goluri
+Acertou¦Câștigat
+Falhou¦Pierdut
+Desbloqueado¦Deblocat
+Quero o VIP¦Vreau VIP
+Entrar ou criar conta¦Intră sau creează cont
+Últimas notícias¦Ultimele știri
+Ver todas as notícias¦Toate știrile
+Escritas pelo TipsPro ao longo do dia, logo depois dos jogos.¦Scrise de TipsPro, imediat după meciuri.
+Todas¦Toate
+Todos¦Toate
+Liga¦Ligă
+Dia¦Zi
+As notícias aparecem aqui depois dos jogos.¦Știrile apar aici după meciuri.
+A carregar as notícias…¦Se încarcă știrile…
+Fotografias ilustrativas,¦Fotografii ilustrative,
+Fotografias ilustrativas.¦Fotografii ilustrative.
+Fotografia ilustrativa.¦Fotografie ilustrativă.
+créditos¦credite
+Créditos¦Credite
+Resumos em vídeo¦Rezumate video
+Resumo em vídeo¦Rezumat video
+Ver todos os vídeos¦Toate videoclipurile
+Fechar¦Închide
+Cancelar¦Anulează
+Golo!¦Gol!
+Intervalo¦Pauză
+Prolong.¦Prel.
+Penáltis¦Penalty
+Parado¦Oprit
+Em jogo¦Live
+Fim¦Final
+Adiado¦Amânat
+Cancelado¦Anulat
+Ver resumo¦Vezi rezumatul
+A atualização está atrasada.¦Actualizarea are întârziere.
+Atualiza sozinho.¦Se actualizează singur.
+Os golos podem aparecer com alguns minutos de atraso, e os jogos de outros países com mais.¦Golurile pot apărea cu câteva minute întârziere, iar meciurile din alte țări mai târziu.
+Nenhum jogo encontrado com esse nome.¦Niciun meci găsit cu acest nume.
+Não há jogos a decorrer noutros países agora.¦Niciun meci live în alte țări acum.
+Não há jogos de outros países neste dia.¦Niciun meci din alte țări în această zi.
+Ontem¦Ieri
+Hoje¦Azi
+Amanhã¦Mâine
+Os resultados de futebol em direto do TipsPro.¦Rezultate de fotbal live de la TipsPro.
+Em direto¦Live
+em direto¦live
+Vídeos¦Video
+Resumos¦Rezumate
+Os resumos aparecem aqui sozinhos, normalmente algumas horas depois do jogo. Fotografias ilustrativas:¦Rezumatele apar aici singure, de obicei la câteva ore după meci. Fotografii ilustrative:
+Todas as ligas¦Toate ligile
+Não consegui carregar os jogos. Vou tentar outra vez daqui a pouco.¦Nu am putut încărca meciurile. Încerc din nou imediat.
+A carregar os jogos…¦Se încarcă meciurile…
+A carregar…¦Se încarcă…
+A carregar prognósticos¦Se încarcă ponturile
+Não há jogos a decorrer agora. Vê os jogos de hoje e de amanhã.¦Niciun meci live acum. Vezi meciurile de azi și mâine.
+Não há jogos das principais ligas neste dia.¦Niciun meci din ligile mari în această zi.
+A decorrer agora¦Live acum
+Próximos jogos de hoje¦Următoarele meciuri de azi
+Próximos jogos¦Următoarele meciuri
+Ver todos no GoloPro¦Toate pe GoloPro
+GoloPro, resultados em direto¦GoloPro, rezultate live
+Jogos em direto¦Meciuri live
+Todos os países¦Toate țările
+Procurar país, liga ou equipa¦Caută țară, ligă sau echipă
+Notícias de futebol¦Știri de fotbal
+Canal grátis no Telegram¦Canal Telegram gratuit
+Os jogos do dia no teu telemóvel¦Meciurile zilei pe telefonul tău
+Atualizado todos os dias às 8h¦Actualizat în fiecare dimineață
+Prognósticos para¦Ponturi pentru
+hoje e amanhã¦azi și mâine
+Escolhidos por um modelo estatístico a partir dos golos marcados e sofridos, da forma em casa e fora e da classificação. Cada resultado é verificado automaticamente.¦Alese de un model statistic pe baza golurilor, formei și clasamentului. Fiecare rezultat este verificat automat.
+Criar conta grátis · 5 moedas¦Cont gratuit · 5 monede
+Ver histórico de acertos¦Vezi istoricul
+prognósticos ativos¦ponturi active
+Novo¦Nou
+histórico a começar¦istoric la început
+ligas hoje¦ligi azi
+Destaques do dia¦Recomandările zilei
+Todos os prognósticos¦Toate ponturile
+Simples 1 moeda¦Simplu 1 monedă
+Tip do dia 3¦Pontul zilei 3
+Combinada: o preço depende dos jogos¦Combinat: prețul depinde de meciuri
+Horas do teu país¦Ore în fusul tău orar
+Modelo estatístico, sem garantia de ganhos¦Model statistic, fără garanția câștigului
+Cotas: média de várias casas, só para referência, mudam até ao jogo. Não temos ligação a casas de apostas.¦Cote: media mai multor case, orientativ, se schimbă până la meci. Nu avem legătură cu casele de pariuri.
+O ténis está em pausa de fim de época. Os prognósticos voltam em janeiro, com o arranque da época na Austrália.¦Tenisul e în pauză. Ponturile revin în ianuarie.
+O basquetebol chega em breve.¦Baschetul vine în curând.
+Ainda não há prognósticos para este desporto. Os próximos saem amanhã às 8h.¦Încă nu sunt ponturi pentru acest sport. Următoarele apar mâine dimineață.
+Como funciona¦Cum funcționează
+Cria conta grátis¦Creează cont gratuit
+Recebes 5 moedas para começar e mais 2 todos os dias com o bónus diário.¦Primești 5 monede la început și încă 2 în fiecare zi.
+Abre os prognósticos¦Deschide ponturile
+Simples por 1 moeda, Tip do dia por 3. O preço da combinada depende dos jogos que tem e aparece no botão.¦Simplu pentru 1 monedă, Pontul zilei pentru 3. Prețul combinatului apare pe buton.
+Ou VIP com tudo aberto.¦Sau VIP cu totul deschis.
+Acompanha os resultados¦Urmărește rezultatele
+Cada jogo é marcado sozinho como acertou ou falhou e fica no histórico público.¦Fiecare meci este marcat automat câștigat sau pierdut și rămâne în istoricul public.
+Prognósticos novos todos os dias¦Ponturi noi în fiecare zi
+Histórico público e verificado¦Istoric public și verificat
+Pagamento seguro com Stripe¦Plată sigură cu Stripe
+Cancelas o VIP quando quiseres¦Anulezi VIP oricând
+Leva o TipsPro no bolso¦TipsPro în buzunar
+Instala a app no telemóvel e abre os prognósticos do dia num toque. É leve, não ocupa espaço e atualiza sozinha.¦Instalează aplicația și deschide ponturile zilei dintr-o atingere. Ușoară și mereu actualizată.
+A app na Google Play está a caminho¦Aplicația din Google Play e pe drum
+Em breve na¦În curând pe
+Histórico de resultados¦Istoricul rezultatelor
+Todos os prognósticos fechados ficam públicos e gratuitos.¦Toate ponturile încheiate sunt publice și gratuite.
+Acertos no total¦Total câștigate
+Data¦Data
+Jogo¦Meci
+Jogos¦Meciuri
+Resultado¦Rezultat
+Ainda sem resultados. Os jogos de hoje e de amanhã aparecem aqui sozinhos quando acabarem.¦Încă niciun rezultat. Meciurile apar aici când se termină.
+Cria uma conta grátis e recebe 5 moedas para desbloquear prognósticos.¦Creează un cont gratuit și primești 5 monede pentru a debloca ponturi.
+As compras de moedas e VIP estão em pausa por agora. Podes continuar a ganhar moedas grátis aqui em baixo.¦Cumpărarea de monede și VIP este în pauză. Poți primi în continuare monede gratuite mai jos.
+Todos os prognósticos abertos durante 30 dias.¦Toate ponturile deschise 30 de zile.
+Ativo¦Activ
+Comprar¦Cumpără
+Tens o VIP ativo.¦VIP-ul tău este activ.
+Já tens VIP?¦Ai deja VIP?
+Gerir ou cancelar o VIP¦Gestionează sau anulează VIP
+(entra com o email que usaste no pagamento; o VIP fica ativo até ao fim do mês já pago).¦(intră cu emailul folosit la plată; VIP rămâne activ până la sfârșitul lunii plătite).
+Moedas grátis¦Monede gratuite
+Bónus diário¦Bonus zilnic
+Bónus de boas-vindas¦Bonus de bun venit
+Subscrição VIP (30 dias)¦Abonament VIP (30 de zile)
++2 moedas por dia¦+2 monede pe zi
++2 moedas¦+2 monede
+Volta amanhã¦Revino mâine
+Receber¦Primește
+Convidar amigos¦Invită prieteni
+Partilha o TipsPro com quem gosta de desporto¦Împarte TipsPro cu iubitorii de sport
+Copiar convite¦Copiază invitația
+Movimentos¦Tranzacții
+Sem movimentos.¦Nicio tranzacție.
+A minha conta¦Contul meu
+Podes apagar a conta quando quiseres. As moedas, os movimentos e os prognósticos abertos são apagados para sempre.¦Îți poți șterge contul oricând. Monedele, tranzacțiile și ponturile deschise se șterg definitiv.
+Apagar a minha conta¦Șterge contul meu
+Criar conta¦Creează cont
+Entra para usar as tuas moedas.¦Intră pentru a folosi monedele.
+Conta grátis com 5 moedas de boas-vindas.¦Cont gratuit cu 5 monede de bun venit.
+Email¦Email
+Palavra-passe¦Parolă
+Não tenho conta¦Nu am cont
+Já tenho conta¦Am deja cont
+Email ou palavra-passe errados.¦Email sau parolă greșite.
+Já existe uma conta com este email.¦Există deja un cont cu acest email.
+Confirma primeiro o teu email (vê a caixa de correio).¦Confirmă mai întâi emailul (verifică inboxul).
+Demasiadas tentativas. Tenta daqui a pouco.¦Prea multe încercări. Încearcă mai târziu.
+A palavra-passe tem de ter pelo menos 6 caracteres.¦Parola trebuie să aibă cel puțin 6 caractere.
+Algo correu mal. Tenta outra vez.¦Ceva nu a mers. Încearcă din nou.
+Faltam moedas¦Monede insuficiente
+Ver moedas¦Vezi monedele
+Não tens moedas suficientes¦Nu ai destule monede
+Não foi possível desbloquear¦Nu s-a putut debloca
+Assinar VIP¦Abonează-te VIP
+Total:¦Total:
+por mês, cancelas quando quiseres¦pe lună, anulezi oricând
+Os pagamentos estão a ser ativados e chegam muito em breve. Até lá, usa o bónus diário para ganhar moedas grátis.¦Plățile vor fi active în curând. Până atunci, folosește bonusul zilnic.
+O pagamento é feito na página segura do Stripe. No fim voltas ao TipsPro e o VIP fica logo na tua conta.¦Plata se face pe pagina sigură Stripe. Apoi VIP apare imediat în cont.
+O pagamento é feito na página segura do Stripe. No fim voltas ao TipsPro e as moedas ficam logo na tua conta.¦Plata se face pe pagina sigură Stripe. Apoi monedele apar imediat în cont.
+Pagamento recebido! A atualizar a tua conta…¦Plată primită! Se actualizează contul…
+Já está na tua conta!¦E în contul tău!
+App instalada!¦Aplicație instalată!
+No iPhone, abre o site no¦Pe iPhone, deschide site-ul în
+, carrega em¦, apasă
+Partilhar¦Distribuie
+(o quadrado com a seta para cima) e depois em¦(pătratul cu săgeata în sus) și apoi
+Adicionar ao ecrã principal¦Adaugă pe ecranul principal
+Android:¦Android:
+abre o site no Chrome, carrega nos¦deschide site-ul în Chrome, apasă pe cele
+3 pontos¦3 puncte
+em cima à direita e escolhe¦din dreapta sus și alege
+Instalar app¦Instalează aplicația
+ou¦sau
+Computador:¦Calculator:
+carrega no ícone de instalar, à direita da barra de endereço.¦apasă pe pictograma de instalare din dreapta barei de adrese.
+Apagar a conta?¦Ștergi contul?
+Perdes todas as moedas e o acesso.¦Pierzi toate monedele și accesul.
+Não dá para voltar atrás.¦Nu se poate anula.
+Sim, apagar¦Da, șterge
+Tens o VIP ativo. Cancela-o primeiro e apaga a conta quando terminar.¦VIP-ul tău este activ. Anulează-l întâi și șterge contul când expiră.
+Não foi possível apagar a conta¦Contul nu a putut fi șters
+Conta apagada¦Cont șters
+Sessão terminada¦Ai ieșit
+Sessão iniciada¦Ai intrat
+Já recebeste o bónus de hoje¦Ai primit deja bonusul de azi
+Não foi possível receber o bónus¦Bonusul nu a putut fi primit
+Convite¦Invitație
+Convite copiado¦Invitație copiată
+Junta-te ao TipsPro: prognósticos de futebol, basquetebol e hóquei, com 5 moedas grátis para começar. https://www.tipsprobet.com¦Intră pe TipsPro: ponturi de fotbal și hochei, cu 5 monede gratuite. https://www.tipsprobet.com
+Confirma o teu email¦Confirmă emailul
+Enviámos um link para¦Am trimis un link la
+. Abre-o para ativar a conta e receber as 5 moedas.¦. Deschide-l pentru a activa contul și a primi 5 monede.
+Conta criada: +5 moedas¦Cont creat: +5 monede
+Página não encontrada¦Pagina nu a fost găsită
+Este prognóstico já não existe. Vê os jogos de cada liga:¦Acest pont nu mai există. Meciuri pe ligi:
+Prognósticos de futebol por liga¦Ponturi de fotbal pe ligi
+Prognósticos de futebol por liga: hoje e amanhã¦Ponturi de fotbal pe ligi: azi și mâine
+O TipsPro publica todos os dias às 8h (hora de França) prognósticos para os jogos de hoje e de amanhã. Cada escolha vem de um modelo estatístico que compara os golos marcados e sofridos em casa e fora. Todos os resultados ficam num histórico público, com os acertos e as falhas.¦TipsPro publică în fiecare dimineață ponturi pentru meciurile de azi și de mâine. Un model statistic compară golurile de acasă și din deplasare. Toate rezultatele rămân publice.
+Os próximos prognósticos saem às 8h.¦Următoarele ponturi apar dimineața.
+Últimos resultados¦Ultimele rezultate
+Como são feitos¦Cum sunt făcute
+O modelo usa a distribuição de Poisson sobre os golos que cada equipa marca e sofre em casa e fora. Só entram os jogos em que a probabilidade passa um mínimo. Nenhum modelo garante resultados.¦Modelul aplică distribuția Poisson la golurile fiecărei echipe, acasă și în deplasare. Intră doar meciurile peste o probabilitate minimă. Niciun model nu garantează rezultate.
+O modelo usa a distribuição de Poisson sobre os golos que cada equipa marca e sofre em casa e fora, com mais prudência quando há poucos jogos. Só entram os jogos em que a probabilidade passa um mínimo. Nenhum modelo garante resultados.¦Modelul aplică distribuția Poisson la golurile fiecărei echipe, acasă și în deplasare. Intră doar meciurile peste o probabilitate minimă. Niciun model nu garantează rezultate.
+Outras ligas¦Alte ligi
+O campeonato português junta Benfica, FC Porto e Sporting a equipas que pontuam muito em casa. O fator casa pesa, por isso o modelo olha em separado para os golos marcados e sofridos em casa e fora.¦Modelul compară golurile marcate și primite acasă și în deplasare și alege doar meciurile cu un avantaj clar. Fiecare pont arată nivelul de încredere.
+A primeira divisão inglesa tem 20 equipas e jogos muito equilibrados. Mesmo os favoritos perdem pontos fora, e é por isso que cada prognóstico mostra o nível de confiança.¦Modelul compară golurile marcate și primite acasă și în deplasare și alege doar meciurile cu un avantaj clar. Fiecare pont arată nivelul de încredere.
+A primeira divisão espanhola, com Real Madrid, Barcelona e Atlético de Madrid. A diferença entre o topo e o fundo da tabela costuma notar-se mais nos jogos em casa.¦Modelul compară golurile marcate și primite acasă și în deplasare și alege doar meciurile cu un avantaj clar. Fiecare pont arată nivelul de încredere.
+A primeira divisão italiana, conhecida pela organização defensiva. Aqui o modelo compara os golos sofridos de cada equipa com a média da liga antes de escolher entre vitória e número de golos.¦Modelul compară golurile marcate și primite acasă și în deplasare și alege doar meciurile cu un avantaj clar. Fiecare pont arată nivelul de încredere.
+A primeira divisão alemã tem 18 equipas e costuma ser uma das grandes ligas europeias com mais golos por jogo, o que favorece os prognósticos de mais de 2,5 golos.¦Modelul compară golurile marcate și primite acasă și în deplasare și alege doar meciurile cu un avantaj clar. Fiecare pont arată nivelul de încredere.
+A primeira divisão francesa, com 18 equipas. O PSG domina, mas os jogos entre equipas do meio da tabela são muito disputados e pedem atenção à forma em casa e fora.¦Modelul compară golurile marcate și primite acasă și în deplasare și alege doar meciurile cu un avantaj clar. Fiecare pont arată nivelul de încredere.
+A primeira divisão dos Países Baixos, com Ajax, PSV e Feyenoord. É um campeonato aberto e ofensivo, onde as duas equipas marcam com frequência.¦Modelul compară golurile marcate și primite acasă și în deplasare și alege doar meciurile cu un avantaj clar. Fiecare pont arată nivelul de încredere.
+A segunda divisão inglesa tem 24 equipas e 46 jornadas. É longa e imprevisível, por isso o modelo só escolhe os jogos em que encontra uma vantagem clara.¦Modelul compară golurile marcate și primite acasă și în deplasare și alege doar meciurile cu un avantaj clar. Fiecare pont arată nivelul de încredere.
+A principal prova europeia de clubes. Há menos jogos por equipa do que num campeonato, por isso o modelo é mais prudente e puxa os números para a média da competição.¦Modelul compară golurile marcate și primite acasă și în deplasare și alege doar meciurile cu un avantaj clar. Fiecare pont arată nivelul de încredere.
+A liga norte-americana de hóquei no gelo tem jogos quase todos os dias. Os prognósticos de vitória contam com o prolongamento, e os de golos usam a linha de 5,5.¦Modelul compară golurile marcate și primite acasă și în deplasare și alege doar meciurile cu un avantaj clar. Fiecare pont arată nivelul de încredere.
+Estatísticas das equipas¦Statisticile echipelor
+A análise deste jogo está na app.¦Analiza acestui meci este în aplicație.
+O que dizia o modelo¦Ce spunea modelul
+O nosso prognóstico¦Pontul nostru
+O palpite e a probabilidade estão na app. Cria uma conta grátis e recebe 5 moedas para abrir prognósticos.¦Pontul și probabilitatea sunt în aplicație. Creează un cont gratuit și primești 5 monede.
+Ver o prognóstico¦Vezi pontul
+Resultado: por confirmar¦Rezultat: de confirmat
+Equipa¦Echipă
+Golos +/-¦Golaveraj
+Golos¦Goluri
+Pontos¦Puncte
+Hora¦Ora
+Jogador¦Jucător
+Casa¦Gazde
+Fora¦Oaspeți
+▶ Ver o resumo do jogo em vídeo¦▶ Vezi rezumatul video
+Notícia escrita automaticamente pelo TipsPro com dados dos jogos.¦Articol scris automat de TipsPro din datele meciurilor.
+Classificação à hora da notícia.¦Clasament la momentul știrii.
+Football data provided by the Football-Data.org API.¦Football data provided by the Football-Data.org API.
+Mais notícias¦Mai multe știri
+Notícias de futebol: resultados, classificações e jogos de hoje¦Știri de fotbal: rezultate, clasamente și meciurile de azi
+Resultados, classificações, jogos do dia e marcadores e resumos de todos os países.¦Rezultate, clasamente, meciurile zilei, marcatori și rezumate din toate țările.
+As próximas notícias saem quando acabarem os jogos.¦Următoarele știri apar după meciuri.
+Classificação¦Clasament
+Como ficam as equipas¦Cum stau echipele
+A forma das equipas¦Forma echipelor
+O que vem a seguir¦Ce urmează
+Todos os jogos e horas¦Toate meciurile și orele
+Os dez melhores marcadores¦Top zece marcatori
+Todos os resultados¦Toate rezultatele
+A primeira parte acabou sem golos.¦Prima repriză fără goluri.
+Ao intervalo ainda não havia golos.¦La pauză, niciun gol.
+Os dois golos apareceram na segunda parte.¦Ambele goluri în repriza a doua.
+Prognóstico estatístico, não garante ganhos.¦Pont statistic, nu garantează câștiguri.
+As cotas são a média de várias casas e mudam até ao jogo.¦Cotele sunt media mai multor case și se schimbă până la meci.
+Odd combinada mais alta, risco maior.¦Cotă combinată mai mare, risc mai mare.
+Combinada do dia¦Combinatul zilei
+Combinada cota 50¦Combinat cotă 50
+Mais de 2,5¦Peste 2,5
+Menos de 2,5¦Sub 2,5
+Mais de 5,5¦Peste 5,5
+Menos de 5,5¦Sub 5,5
+Ambas marcam: Sim¦Ambele marchează: Da
+as duas equipas marcarem¦goluri de la ambele echipe
+(hora de Portugal)¦(ora Portugaliei)
+Domínio público¦Domeniu public`;
+var MODELOS=`{n} pessoa online agora¦{n} online
+{n} pessoas online agora¦{n} online
+{n} jogo¦Meciuri: {n}
+{n} jogos¦Meciuri: {n}
+jogo¦meciuri
+jogos¦meciuri
+{n} em direto¦{n} live
+Ver os {n} jogos¦Toate meciurile ({n})
+Hoje {h}¦Azi {h}
+Amanhã {h}¦Mâine {h}
+Às {h}¦{h}
+Começou às {h}¦Început: {h}
+Atualizado às {h}¦Actualizat: {h}
+Intervalo: {n1}-{n2}¦Pauză: {n1}-{n2}
+Penáltis: {n1}-{n2}¦Penalty: {n1}-{n2}
+há {n} min¦acum {n} min
+há {n} h¦acum {n} h
+há 1 dia¦acum 1 zi
+há {n} dias¦acum {n} zile
+Confiança {n} de 5¦Încredere {n}/5
+Confiança {n}/5¦Încredere {n}/5
+Combinada de {n} jogos¦Combinat, meciuri: {n}
+Risco muito alto: acerta menos de 1 vez em {n}¦Risc foarte mare: câștigă mai puțin de 1 dată din {n}
+Abrir · {n}¦Deschide · {n}
+VIP: abre tudo por {m}¦VIP: totul pentru {m}
+{n} prognósticos por abrir agora e os novos de todos os dias, sem gastar moedas. Cancelas quando quiseres.¦Ponturi de deschis acum: {n}, plus altele noi zilnic, fără monede. Anulezi oricând.
+acertos em {n} fechados¦câștigate din {n} încheiate
+{n}% de acertos¦{n}% câștigate
+{n1} de {n2}¦{n1} / {n2}
+Tens {n} moedas¦Monedele tale: {n}
+Tens {n} moedas e acesso VIP ativo¦Monedele tale: {n} · VIP activ
+Desbloqueia até {n} prognósticos simples¦Deblochează până la {n} simple
+Este prognóstico custa {n} moeda e tens {n2}¦Preț: {n} · monedele tale: {n2}
+Este prognóstico custa {n} moedas e tens {n2}¦Preț: {n} · monedele tale: {n2}
+Recebe moedas grátis com o bónus diário¦Primește monede gratuite cu bonusul zilnic
+Compra um pacote ou recebe moedas grátis¦Cumpără un pachet sau primește monede gratuite
+Desbloqueado por {n} moeda¦Deblocat · {n}
+Desbloqueado por {n} moedas¦Deblocat · {n}
+Desbloqueio: {t1} vs {t2}¦Deblocat: {t1} - {t2}
+Comprar {n} moedas¦Cumpărare monede: {n}
+Compra de {n} moedas¦Cumpărare monede: {n}
+Pagar {m}¦Plătește {m}
+Vídeo oficial de {y}, no leitor do YouTube¦Video oficial: {y} (YouTube)
+Vídeo oficial de {y}, no YouTube¦Video oficial: {y} (YouTube)
+Ver o resumo de {t1} {n1}, {t2} {n2}¦Rezumat: {t1} {n1}, {t2} {n2}
+Prognósticos {l}: hoje e amanhã¦{l}: ponturi pentru azi și mâine
+Todos os prognósticos {l}¦{l}: toate ponturile
+Prognóstico: {x}¦Pont: {x}
+Resultado: {n1}-{n2}¦Rezultat: {n1}-{n2}
+Mais jogos: {l}¦Mai multe meciuri: {l}
+Não há prognósticos ativos para {l}. Os novos saem todos os dias às 8h, quando o modelo encontra jogos com vantagem.¦{l}: niciun pont activ. Cele noi apar în fiecare dimineață, când modelul găsește un avantaj.
+{n1} de {n2} prognóstico certo nos últimos jogos fechados¦Câștigate în ultimele meciuri: {n1}/{n2}
+{n1} de {n2} prognósticos certos nos últimos jogos fechados¦Câștigate în ultimele meciuri: {n1}/{n2}
+{t1} x {t2}: resultado e prognóstico¦{t1} - {t2}: rezultat și pont
+{t1} x {t2}: resultado {n1}-{n2} e prognóstico¦{t1} - {t2}: rezultat {n1}-{n2} și pont
+Prognóstico {t1} x {t2} ({d})¦Pont: {t1} - {t2} ({d})
+Prognóstico {t1} x {t2}¦Pont: {t1} - {t2}
+Prognósticos {l}¦Ponturi: {l}
+{d} (hora de Portugal)¦{d} (ora Portugaliei)
+{t1} x {t2}: {x} ({n})¦{t1} - {t2}: {x} ({n})
+{t1} x {t2}: {n}%¦{t1} - {t2}: {n}%
+{t1} x {t2}: {x}¦{t1} - {t2}: {x}
+{t} vence (incl. prolongamento)¦Câștigă {t} (incl. prelungiri)
+{t} não perde¦{t} nu pierde
+{t} ({n}.º da NHL) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} (NHL: locul {n}), acasă, pe meci: marcate {n1}, primite {n2}
+{t} ({n}.º) em casa: marca {n1} e sofre {n2} golos por jogo¦{t} (locul {n}), acasă, pe meci: marcate {n1}, primite {n2}
+{t} ({n}.º) fora: marca {n1} e sofre {n2}¦{t} (locul {n}), în deplasare: marcate {n1}, primite {n2}
+O modelo estima {n1} golos para ~o{t1} e {n2} para ~o{t2}, e dá {n}% de probabilidade a {x}¦Goluri estimate de model: {t1} {n1}, {t2} {n2}. Probabilitate: {x}, {n}%
+O modelo estima {n1} golos para {t1} e {n2} para {t2}, e dá {n}% de probabilidade a {x}¦Goluri estimate de model: {t1} {n1}, {t2} {n2}. Probabilitate: {x}, {n}%
+vitória ~do{t}¦victorie {t}
+~o{t} não perder¦{t} nu pierde
+mais de {n} golos¦peste {n} goluri
+menos de {n} golos¦sub {n} goluri
+Juntos, o modelo dá {n}% de probabilidade de acertar os {n1}¦Probabilitatea de a câștiga toate ({n1}): {n}%
+Cota total de referência: {n}¦Cotă totală orientativă: {n}
+São {n} prognósticos e têm de acertar todos¦Ponturi: {n}, și toate trebuie să câștige
+É uma aposta de risco muito alto: falha quase sempre e acerta, em média, menos de 1 vez em {n}¦Este un pariu cu risc foarte mare: pierde aproape mereu și câștigă, în medie, mai puțin de 1 dată din {n}
+{t} elimina ~o{t2} nos penáltis¦La penalty: {t} merge mai departe, {t2} eliminată
+{t1} e {t2} empatam sem golos¦{t1} - {t2}: remiză fără goluri
+{t1} e {t2} não saem do nulo¦{t1} - {t2}: remiză fără goluri
+{t1} e {t2} empatam {n1}-{n2} num jogo com {n} golos¦{t1} - {t2}: egal {n1}-{n2}
+{t1} e {t2} dividem os pontos ({n1}-{n2})¦{t1} - {t2}: egal {n1}-{n2}
+{t1} e {t2} empatam {n1}-{n2}¦{t1} - {t2}: egal {n1}-{n2}
+{k}: {t1} goleia {t2} por {n1}-{n2}, todos os resultados ~do{y}¦{k}: toate rezultatele, scor mare {t1} - {t2} {n1}-{n2} ({y})
+{k}: {n} golos em {n2} jogos, os resultados ~do{y}¦{k}: toate rezultatele ({y}), goluri: {n}, meciuri: {n2}
+{t1} goleia ~o{t2} por {n1}-{n2}¦Victorie la scor: {t1} - {t2} {n1}-{n2}
+{t1} goleia {t2} ({n1}-{n2})¦Victorie la scor: {t1} - {t2} {n1}-{n2}
+{t1} dá a volta e vence ~o{t2} por {n1}-{n2}¦{t1} întoarce scorul: {n1}-{n2} cu {t2}
+Reviravolta ~do{t1}: {n1}-{n2} frente ~ao{t2}¦{t1} întoarce scorul: {n1}-{n2} cu {t2}
+{t1} vence ~o{t2} e soma a {r} vitória seguida¦{t1} învinge {t2}: victoria {r} la rând
+{t1} vence ~o{t2}, que soma a {r} derrota seguida¦{t1} învinge {t2}, aflată la înfrângerea {r} la rând
+Líder {t1} vence ~o{t2} por {n1}-{n2}¦Lidera {t1} câștigă {n1}-{n2} cu {t2}
+{t1} vence em casa ~do{t2} por {n1}-{n2}¦{t1} câștigă {n1}-{n2} în deplasare la {t2}
+{t1} ganha {n1}-{n2} no terreno ~do{t2}¦{t1} câștigă {n1}-{n2} în deplasare la {t2}
+~O{t1} venceu ~o{t2} por {n1}-{n2}{q}{s}, na {n}.ª jornada ~do{l}{u}¦{l}, etapa {n}: {t1} câștigă {n1}-{n2} cu {t2}{u}
+~O{t1} goleou ~o{t2} por {n1}-{n2}{q}{s}, na {n}.ª jornada ~do{l}{u}¦{l}, etapa {n}: {t1} câștigă {n1}-{n2} cu {t2}{u}
+~O{t1} venceu ~o{t2} por {n1}-{n2}{q}{s}, na {l}{u}¦{l}: {t1} câștigă {n1}-{n2} cu {t2}{u}
+~O{t1} goleou ~o{t2} por {n1}-{n2}{q}{s}, na {l}{u}¦{l}: {t1} câștigă {n1}-{n2} cu {t2}{u}
+~O{t1} e ~o{t2} empataram sem golos {s}, na {n}.ª jornada ~do{l}¦{l}, etapa {n}: {t1} și {t2}, egal fără goluri
+~O{t1} e ~o{t2} empataram por {n1}-{n2} {s}, na {n}.ª jornada ~do{l}¦{l}, etapa {n}: {t1} și {t2}, egal {n1}-{n2}
+~O{t1} e ~o{t2} empataram sem golos {s}, na {l}¦{l}: {t1} și {t2}, egal fără goluri
+~O{t1} e ~o{t2} empataram por {n1}-{n2} {s}, na {l}¦{l}: {t1} și {t2}, egal {n1}-{n2}
+Nos penáltis, ~o{t} foi mais forte e ganhou por {n1}-{n2}¦La penalty câștigă {t} cu {n1}-{n2}
+Os {n} golos apareceram todos na segunda parte¦Toate golurile ({n}) au venit după pauză
+Os golos marcaram-se todos na primeira parte: o {n1}-{n2} do intervalo já não mudou até ao fim¦Toate golurile în prima repriză: scorul {n1}-{n2} nu s-a mai schimbat
+O jogo já estava empatado ao intervalo, com {n1}-{n2}, e a segunda parte trouxe mais um golo para cada lado¦Egal și la pauză, {n1}-{n2}; apoi același număr de goluri de fiecare parte
+O jogo já estava empatado ao intervalo, com {n1}-{n2}, e a segunda parte trouxe mais {w} golos para cada lado e nova igualdade¦Egal și la pauză, {n1}-{n2}; apoi același număr de goluri de fiecare parte
+~O{t1} foi para o intervalo a vencer por {n1}-{n2}, mas ~o{t2} conseguiu recuperar na segunda parte e chegou ao empate¦La pauză conducea {t1}, {n1}-{n2}, dar {t2} a egalat în repriza a doua
+~O{t} chegou ao intervalo em vantagem, por {n1}-{n2}¦La pauză conducea {t}, {n1}-{n2}
+A reviravolta veio depois do descanso, com {n} golo ~do{t}¦Revenirea a venit după pauză (goluri {t}: {n})
+A reviravolta veio depois do descanso, com {n} golos ~do{t}¦Revenirea a venit după pauză (goluri {t}: {n})
+O único golo do encontro apareceu depois do intervalo e deu os três pontos ~ao{t}¦Singurul gol a venit după pauză și a adus victoria pentru {t}
+O único golo do encontro apareceu depois do intervalo e deu a vitória ~ao{t}¦Singurul gol a venit după pauză și a adus victoria pentru {t}
+Os {n} golos apareceram todos depois do intervalo¦Toate golurile ({n}) au venit după pauză
+Ficou tudo decidido na primeira parte: ~o{t} já vencia por {n1}-{n2} ao intervalo e o resultado não mudou¦Totul s-a decis în prima repriză: {t} conducea deja {n1}-{n2} și scorul nu s-a schimbat
+Ao intervalo havia empate, {n1}-{n2}¦La pauză era egal, {n1}-{n2}
+Na segunda parte ~o{t} marcou o golo que fez a diferença, contra {n} golo ~do{t2}¦După pauză, golul decisiv: {t}
+Na segunda parte ~o{t} marcou o golo que fez a diferença¦După pauză, golul decisiv: {t}
+Na segunda parte ~o{t} marcou {n1} golos que fizeram a diferença, contra {n} golo ~do{t2}¦După pauză, {t} a decis meciul (goluri: {n1})
+Na segunda parte ~o{t} marcou {n1} golos que fizeram a diferença, contra {n} golos ~do{t2}¦După pauză, {t} a decis meciul (goluri: {n1})
+Na segunda parte ~o{t} marcou {n1} golos que fizeram a diferença¦După pauză, {t} a decis meciul (goluri: {n1})
+~O{t} já vencia por {n1}-{n2} ao intervalo e segurou a vantagem, apesar de ~o{t2} ainda ter marcado na segunda parte¦{t} conducea {n1}-{n2} la pauză și a păstrat avantajul, deși {t2} a marcat
+~O{t} já vencia por {n1}-{n2} ao intervalo e aumentou a vantagem na segunda parte¦{t} conducea {n1}-{n2} la pauză și și-a mărit avantajul
+~O{t} já vencia por {n1}-{n2} ao intervalo, e a segunda parte trouxe mais {n} golos¦{t} conducea {n1}-{n2} la pauză; apoi alte goluri: {n}
+~O{t} lidera a classificação com {n} pontos em {n1} jogos, mais {n2} do que ~o{t2}¦Lider: {t}, puncte: {n}, meciuri: {n1}, avans față de {t2}: {n2}
+~O{t} lidera a classificação com {n} pontos em {n1} jogos, os mesmos pontos ~do{t2}¦Lider: {t}, puncte: {n}, meciuri: {n1}, la egalitate cu {t2}
+~O{t} está no {n}.º lugar, com {n1} pontos em {n2} jogos, a {n3} do líder, ~o{t2}¦{t}: locul {n}, puncte: {n1}, meciuri: {n2}, distanța față de lider ({t2}): {n3}
+~O{t} está no {n}.º lugar, com {n1} pontos em {n2} jogos¦{t}: locul {n}, puncte: {n1}, meciuri: {n2}
+~O{t} está no {n}.º lugar, com 1 ponto em {n2} jogos¦{t}: locul {n}, puncte: 1, meciuri: {n2}
+Soma {w} vitórias seguidas na {l}¦Victorii la rând ({l}): {w}
+~O{t} soma {w} vitórias seguidas na {l}¦{t}, victorii la rând ({l}): {w}
+Não perde há {w} jogos na {l}¦Meciuri fără înfrângere ({l}): {w}
+~O{t} não perde há {w} jogos na {l}¦{t}, meciuri fără înfrângere ({l}): {w}
+Perdeu os últimos {w} jogos na {l}¦Înfrângeri la rând ({l}): {w}
+~O{t} perdeu os últimos {w} jogos na {l}¦{t}, înfrângeri la rând ({l}): {w}
+Não ganha há {w} jogos na {l}¦Meciuri fără victorie ({l}): {w}
+~O{t} não ganha há {w} jogos na {l}¦{t}, meciuri fără victorie ({l}): {w}
+Nos últimos cinco jogos da prova tem {c}¦Ultimele cinci meciuri în competiție: {c}
+Nos últimos cinco jogos da prova, ~o{t} tem {c}¦{t}, ultimele cinci meciuri în competiție: {c}
+~O{t} tem {c}¦{t}: {c}
+No campeonato já marcou 1 golo e sofreu {n2}¦Goluri în sezon: marcate 1, primite {n2}
+No campeonato já marcou {n1} golos e sofreu {n2}¦Goluri în sezon: marcate {n1}, primite {n2}
+Na competição já marcou 1 golo e sofreu {n2}¦Goluri în sezon: marcate 1, primite {n2}
+Na competição já marcou {n1} golos e sofreu {n2}¦Goluri în sezon: marcate {n1}, primite {n2}
+No próximo jogo ~do{l}, {p}¦Următoarele meciuri ({l}): {p}
+~o{t1} joga em casa ~do{t2} ({d})¦{t2} - {t1} ({d})
+~o{t1} recebe ~o{t2} ({d})¦{t1} - {t2} ({d})
+{l}: {t1} x {t2} em destaque nos {n} jogos de hoje¦{l}: {t1} - {t2}, meciul zilei (meciuri: {n})
+Há {n} jogos ~do{l} {s}¦{l}, meciuri {s}: {n}
+O primeiro começa às {h}, hora de Portugal¦Primul meci: {h} (ora Portugaliei)
+O jogo com as equipas mais bem classificadas é {t1} x {t2}, às {h}¦Duelul echipelor cel mai bine clasate: {t1} - {t2}, {h}
+{n} jogadores dividem a liderança dos marcadores ~do{l}¦{l}: lideri la marcatori, jucători: {n}
+{y} e {y2} dividem a liderança dos marcadores ~do{l}¦{l}: {y} și {y2}, împreună în fruntea marcatorilor
+{y} lidera os marcadores ~do{l} com {n} golos¦{l}: {y}, în fruntea marcatorilor (goluri: {n})
+Há {n} jogadores com {n1} golos no topo da lista de marcadores ~do{l}¦{l}: în fruntea marcatorilor, jucători: {n}, goluri: {n1}
+{y}, ~do{t}, tem {n} golos na {l}, mais {n1} do que {y2}¦{y} ({t}): goluri {n}, avans față de {y2}: {n1} ({l})
+~O{t} é a equipa com mais jogadores entre os dez melhores: tem {w}¦Cei mai mulți jucători în top zece: {t} ({w})
+{y} é quem mais marcou de penálti neste grupo, com 1 golo dessa forma¦Cele mai multe goluri din penalty: {y} (1)
+{y} é quem mais marcou de penálti neste grupo, com {n} golos dessa forma¦Cele mai multe goluri din penalty: {y} ({n})
+Jogaram-se {n} jogos na prova {i} a {d}, com {n1} golo no total¦{i}, {d}. Meciuri: {n}, goluri: {n1}
+Jogaram-se {n} jogos na prova {i} a {d}, com {n1} golos no total¦{i}, {d}. Meciuri: {n}, goluri: {n1}
+As equipas da casa somaram {c1}, as de fora {c2}, e houve {c3}¦Gazde: {c1}; oaspeți: {c2}; {c3}
+A maior diferença foi no {t1} x {t2}, que acabou {n1}-{n2}¦Cea mai mare diferență: {t1} - {t2} {n1}-{n2}
+{t1} vence ~o{t2} por {n1}-{n2}¦{t1} câștigă {n1}-{n2} cu {t2}
+{t1} bate ~o{t2} por {n1}-{n2}¦{t1} câștigă {n1}-{n2} cu {t2}
+{t} vence¦Câștigă {t}
+{t1} x {t2}¦{t1} - {t2}
+{t1} vs {t2}¦{t1} - {t2}
+{t1} {n1} - {n2} {t2}¦{t1} {n1} - {n2} {t2}
+{t1} - {t2}¦{t1} - {t2}`;
+var NOMES=`Atlético de Madrid¦Atlético Madrid
+Barcelona¦Barcelona
+Sevilha¦Sevilla
+Valência¦Valencia
+Friburgo¦Freiburg
+Augsburgo¦Augsburg
+Estugarda¦Stuttgart
+Union Berlim¦Union Berlin
+Hamburgo¦Hamburg
+Inter de Milão¦Inter Milan
+Nápoles¦Napoli
+Bolonha¦Bologna
+Génova¦Genoa
+Veneza¦Venezia
+Marselha¦Marseille
+Mónaco¦Monaco
+Estrasburgo¦Strasbourg
+Serie A italiana¦Serie A
+Liga dos Campeões¦Liga Campionilor
+Bayern Munique¦Bayern München
+Colónia¦Köln
+Internacional¦Internațional
+Inglaterra¦Anglia
+Escócia¦Scoția
+País de Gales¦Țara Galilor
+Irlanda do Norte¦Irlanda de Nord
+Turquia¦Turcia
+Mianmar (Birmânia)¦Myanmar
+Côte d’Ivoire (Costa do Marfim)¦Coasta de Fildeș
+Congo-Brazzaville¦Congo
+Congo-Kinshasa¦RD Congo`;
+var parte=function(l){return l.map(function(x){return x.split(' ')})};
+var MESES=parte(['janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro','enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre','janvier février mars avril mai juin juillet août septembre octobre novembre décembre','January February March April May June July August September October November December']);
+var DIAS=parte(['domingo segunda-feira terça-feira quarta-feira quinta-feira sexta-feira sábado','domingo lunes martes miércoles jueves viernes sábado','dimanche lundi mardi mercredi jeudi vendredi samedi','Sunday Monday Tuesday Wednesday Thursday Friday Saturday']);
+var CURTOS='Domingo Segunda Terça Quarta Quinta Sexta Sábado'.split(' ');
+var NUM=parte(['dois três quatro cinco seis sete oito nove dez','dos tres cuatro cinco seis siete ocho nueve diez','deux trois quatre cinq six sept huit neuf dix','two three four five six seven eight nine ten']);
+var ORD=parte(['primeira segunda terceira quarta quinta sexta sétima oitava nona décima','primera segunda tercera cuarta quinta sexta séptima octava novena décima','première deuxième troisième quatrième cinquième sixième septième huitième neuvième dixième','first second third fourth fifth sixth seventh eighth ninth tenth']);
+var LOC=window.LOCAL||G,dsem=function(i){return new Intl.DateTimeFormat(LOC,{weekday:'long',timeZone:'UTC'}).format(new Date(Date.UTC(2023,0,1+i)))};
+var E=X?', ':{es:' y ',fr:' et ',en:' and '}[G];
+var lim=function(s){return s.replace(/\s+/g,' ').trim()},FX=new Map(),NM=new Map();
+FIXOS.trim().split('\n').forEach(function(l){var c=l.split('¦');FX.set(lim(c[0]),c[I])});
+NOMES.trim().split('\n').forEach(function(l){var c=l.split('¦');NM.set(c[0],c[I])});
+// Países: a lista de nomes vem do próprio navegador.
+var PAIS=new Map();try{var A=new Intl.DisplayNames(['pt-PT'],{type:'region'}),B=new Intl.DisplayNames([LOC],{type:'region'});
+ for(var a=65;a<91;a++)for(var b=65;b<91;b++){var cod=String.fromCharCode(a,b),np=A.of(cod);if(np&&np!==cod&&!PAIS.has(np))PAIS.set(np,B.of(cod))}}catch(e){}
+var M='\u0002';
+var ordEn=function(n){n=+n;return n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th')};
+var nome=function(s){return NM.get(s)||s},pais=function(s){return NM.get(s)||PAIS.get(s)||null};
+var data=function(s){
+ var m=/^(?:([a-zç\u00c0-\u017f-]+), )?(\d{1,2}) de ([a-zç]+)(?: de (\d{4}))?(?:(?:,| às) (\d\d:\d\d))?$/.exec(s),d,i;
+ if(m&&(i=MESES[0].indexOf(m[3]))>=0){d=m[1]?DIAS[0].indexOf(m[1]):-1;if(m[1]&&d<0)return null;
+  if(X){var o={day:'numeric',month:'long',timeZone:'UTC'};if(m[4])o.year='numeric';return (d<0?'':dsem(d)+', ')+new Intl.DateTimeFormat(LOC+'-u-nu-latn',o).format(new Date(Date.UTC(m[4]||2024,i,+m[2])))+(m[5]?', '+m[5]:'')}
+  var x=MESES[I][i],w=d<0?'':DIAS[I][d],f=m[5]?', '+m[5]:'';
+  return G==='es'?(w&&w+', ')+m[2]+' de '+x+(m[4]?' de '+m[4]:'')+f:(w&&w+' ')+(G==='fr'&&m[2]==='1'?'1er':m[2])+' '+x+(m[4]?' '+m[4]:'')+f}
+ d=DIAS[0].indexOf(s);if(d>=0)return X?dsem(d):DIAS[I][d];d=CURTOS.indexOf(s);if(X&&d>=0)return dsem(d);return d>=0?DIAS[I][d][0].toUpperCase()+DIAS[I][d].slice(1):null};
+var TIPOS={
+ n:['\\d+(?:[.,]\\d+)?',function(s){return /en|zh|ar/.test(G)?s.replace(',','.'):s}],
+ h:['\\d\\d:\\d\\d',function(s){return s}],m:['.+?',function(s){return tr(s)}],
+ t:['[^]+?',function(s){return M+nome(s)}],y:['[^]+?',function(s){return s}],
+ l:['[^]+?',function(s,o){var r=nome(s);return G==='en'&&!o&&/^(Premier League|Bundesliga|Eredivisie|Champions League|Championship|Italian Serie A)$/.test(r)?'the '+r:r}],
+ d:['[^]+?',data],k:['[^]+?',pais],x:['[^]+',function(s){var r=tr(s);return r===s?null:r}],
+ i:['[^]+ \\([^]+\\)',function(s){return tr(s)}],
+ s:['(?:neste|nesta) [a-z\u00c0-\u017f-]+',function(s){var d=DIAS[0].indexOf(s.split(' ')[1]);return d<0?null:X?'('+dsem(d)+')':{es:'este ',fr:'ce ',en:'on '}[G]+DIAS[I][d]}],
+ w:['[a-z\u00c0-\u017f]+|\\d+',function(s){if(/^\d/.test(s))return s;if(X)return s==='um'?'1':NUM[0].indexOf(s==='duas'?'dois':s)<0?null:NUM[0].indexOf(s==='duas'?'dois':s)+2+'';if(s==='um')return{es:'uno',fr:'un',en:'one'}[G];var i=NUM[0].indexOf(s==='duas'?'dois':s);return i<0?null:NUM[I][i]}],
+ r:['[a-z\u00c0-\u017f]+|\\d+\\.ª',function(s){var i=ORD[0].indexOf(s),n=parseInt(s,10);if(X)return i>=0||n?X.r.replace('#',i>=0?i+1:n):null;return i>=0?ORD[I][i]:n?G==='es'?n+'.ª':G==='fr'?n+'e':ordEn(n):null}],
+ c:['\\d+ (?:vit|emp|der)[^.]*?',function(s){if(X)return s.split(/, | e /).map(function(w){var q=w.split(' ');return X.c['ved'.indexOf(q[1][0])]+' '+q[0]}).join(', ');var p={'vitória':['victoria','victoire','win'],'vitórias':['victorias','victoires','wins'],'empate':['empate','nul','draw'],'empates':['empates','nuls','draws'],'derrota':['derrota','défaite','defeat'],'derrotas':['derrotas','défaites','defeats']};
+  return s.replace(/[a-zó]{3,}/g,function(w){return p[w]?p[w][I-1]:w}).replace(/ e /g,E)}],
+ p:['[^]+',function(s){var l=s.split(') e ').map(function(x,i,a){if(i<a.length-1)x+=')';var r=tr(x);return r===x?null:r});return l.indexOf(null)>=0?null:l.join(E)}],
+ q:[', fora de casa, | ',function(s){return s===' '||X?' ':{es:', fuera de casa, ',fr:" à l'extérieur ",en:' away '}[G]}],
+ u:['(?:, depois do prolongamento)?',function(s){return s?X?X.u:{es:', tras la prórroga',fr:', après prolongation',en:', after extra time'}[G]:''}]};
+var ART={o:'(?:os|as|o|a) ',O:'(?:Os|As|O|A) ','do':'(?:dos|das|do|da) ',ao:'(?:aos|às|ao|à) '};
+var MD=MODELOS.trim().split('\n').map(function(l){var c=l.split('¦'),v=[];
+ var r=c[0].replace(/[.*+?^$()|[\]\\]/g,'\\$&').replace(/~(do|ao|o|O)/g,function(_,x){return ART[x]}).replace(/\{(\w)(\d?)\}/g,function(_,t,n){v.push(t+n);return '('+TIPOS[t][0]+')'});
+ return{r:new RegExp('^'+r+'$'),v:v,o:c[I]}});
+var acerta=function(s){
+ if(G==='fr')s=s.replace(/\b([Dd])e \u0002(?=[AEIOUÉ])/g,"$1'").replace(/\b([Qq])ue \u0002(?=[AEIOUÉ])/g,"$1u'").replace(/\bde \u0002Le /g,'du ').replace(/\bà \u0002Le /g,'au ').replace(/\bde (?=Eredivisie)/g,"d'")
+  .replace(/(^|\D)1e journée/g,function(_,x){return x+'1re journée'}).replace(/(^|\D)1e(?![\wé])/g,function(_,x){return x+'1er'});
+ if(G==='es')s=s.replace(/ y \u0002(?=I|Hi)/g,' e ');
+ return s.replace(/\bla (?=LaLiga)/g,'').replace(/\u0002/g,'')};
+// Onde acaba cada frase. Os pontos das abreviaturas e dos números das equipas (Acad. Viseu, 1. FC Köln) não contam.
+var frases=function(s){return s.replace(/([.!?…]) (?=[A-ZÀ-Ý])/g,function(m,x,i,t){var a=t.slice(0,i);return /(?:^|\s)(?:Acad|St|Sta|Sto|Dep|Atl|Utd|Dr|Jr)$/.test(a)||/(?:^|\s)\d{1,2}$/.test(a)&&/^(FC|SC|SV|FSV|Frauen|Bundesliga|Liga|Division|Lig)\b/.test(t.slice(i+2))?m:x+'\u0001'}).split('\u0001')};
+var modelo=function(s){for(var i=0;i<MD.length;i++){var q=MD[i],m=q.r.exec(s);if(!m)continue;var val={},ok=true;
+  for(var j=0;j<q.v.length&&ok;j++){if('tlyix'.indexOf(q.v[j][0])>=0&&frases(m[j+1]).length>1){ok=false;break}var z=TIPOS[q.v[j][0]][1](m[j+1]);val[q.v[j]]=[m[j+1],z];if(z==null)ok=false}
+  if(ok)return q.o.replace(/\{(\w\d?)(?::(\w))?\}/g,function(_,k,o){var x=val[k];return o==='o'?ordEn(x[0]):o==='s'?TIPOS.l[1](x[0],1):x[1]})}
+ return null};
+var um=function(s){var r=FX.get(s);if(r!=null)return r;if((r=NM.get(s)||PAIS.get(s)||data(s)))return r;
+ var m=/^(\S+ )?(.+) \((.+)\)$/u.exec(s);if(m&&(r=pais(m[3])))return (m[1]||'')+nome(m[2])+' ('+r+')';
+ // Emblema do desporto antes do nome da liga.
+ if((m=/^([⚽🏀🏒🎾]) (.+)$/u.exec(s))&&(r=um(m[2]))!=null)return m[1]+' '+r;
+ return modelo(s)};
+var guarda=new Map();
+var tr=function(s){if(!/[A-Za-z\u00c0-\u017f]/.test(s))return s;var k=lim(s),r=guarda.get(k);if(r!=null)return r;
+ r=FX.get(k);
+ if(r==null&&/ \| TipsPro$/.test(k))r=tr(k.slice(0,-10))+' | TipsPro';
+ // Combinada: um prognóstico por jogo.
+ if(r==null&&/ x .*: .* \+ .* x .*: /.test(k)&&frases(k).length<2)r=k.split(' + ').map(tr).join(' + ');
+ if(r==null&&/\.$/.test(k)){r=um(k.slice(0,-1));if(r!=null)r+=X&&X.p||'.'}
+ if(r==null)r=um(k);
+ if(r==null&&/^› /.test(k))r='› '+tr(k.slice(2));
+ if(r==null&&k.indexOf('·')>=0)r=k.split(/(\s*·\s*)/).map(function(x,i){return i%2||!x?x:tr(x)}).join('');
+ if(r==null){var f=frases(k);
+  if(f.length>1){var o=[],i=0,j;while(i<f.length){for(j=f.length;j>i+1&&!FX.has(f.slice(i,j).join(' '));)j--;o.push(tr(f.slice(i,j).join(' ')));i=j}r=o.join(' ')}}
+ if(r==null&&k.indexOf('; ')>=0)r=k.split('; ').map(tr).join(G==='fr'?' ; ':'; ');
+ r=r==null?k:acerta(r);if(r===k&&window.FALTA)window.FALTA.add(k);
+ if(guarda.size>6000)guarda.clear();guarda.set(k,r);return r};
+window.T=tr;
+// Traduz tudo o que aparece na página, antes de ser mostrado.
+var feito=new WeakMap(),AT=['placeholder','aria-label','title','alt'];
+var texto=function(n){var s=n.data;if(feito.get(n)===s||!/\S/.test(s))return;var p=n.parentNode;
+ if(p&&(/^(SCRIPT|STYLE|OPTION|TEXTAREA)$/i.test(p.nodeName)||p.closest&&p.closest('[translate=no]')))return;
+ var r=tr(s);if(r!==lim(s)){r=/^\s*/.exec(s)[0]+r+/\s*$/.exec(s)[0];feito.set(n,r);n.data=r}else feito.set(n,s)};
+var anda=function(n){if(n.nodeType===3)return texto(n);if(n.nodeType!==1)return;
+ for(var e=document.createTreeWalker(n,5),x=n;x;x=e.nextNode()){if(x.nodeType===3)texto(x);else for(var i=0;i<4;i++)if(x.hasAttribute(AT[i])){var v=x.getAttribute(AT[i]),r=v&&tr(v);if(r&&r!==lim(v))x.setAttribute(AT[i],r)}}};
+new MutationObserver(function(l){l.forEach(function(m){if(m.type==='characterData')texto(m.target);else m.addedNodes.forEach(anda)})}).observe(document.documentElement,{childList:true,characterData:true,subtree:true});
+anda(document.documentElement);
+})();
